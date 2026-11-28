@@ -1,0 +1,131 @@
+{
+ "title": "Official tools and next steps",
+ "intro": "Free official sites where you can check your own situation:",
+ "items": [
+  {
+   "name": "Get your medical records (HHS)",
+   "url": "https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html",
+   "note": "Your legal right to copies of your medical records and how to request them.",
+   "match": [
+    "medical",
+    "records",
+    "documentation",
+    "evidence",
+    "treatment",
+    "doctor",
+    "proof"
+   ],
+   "default": true
+  },
+  {
+   "name": "Find your state insurance department (NAIC)",
+   "url": "https://content.naic.org/state-insurance-departments",
+   "note": "Complain about an insurer that delays, denies or lowballs your claim.",
+   "match": [
+    "insurance",
+    "adjuster",
+    "insurer",
+    "denied",
+    "lowball",
+    "bad faith",
+    "tactic",
+    "offer"
+   ],
+   "default": true
+  },
+  {
+   "name": "NHTSA vehicle recall lookup",
+   "url": "https://www.nhtsa.gov/recalls",
+   "note": "Check whether a vehicle involved in a crash had an open safety recall.",
+   "match": [
+    "defect",
+    "airbag",
+    "recall",
+    "product liability",
+    "faulty",
+    "tire"
+   ]
+  },
+  {
+   "name": "State workers' compensation agencies (U.S. Department of Labor)",
+   "url": "https://www.dol.gov/agencies/owcp/wc",
+   "note": "Find the agency that handles workers' comp claims in your state.",
+   "match": [
+    "workers comp",
+    "workers compensation",
+    "work injur",
+    "workplace",
+    "on the job",
+    "employer"
+   ]
+  },
+  {
+   "name": "File a safety complaint with OSHA",
+   "url": "https://www.osha.gov/workers/file-complaint",
+   "note": "Report unsafe working conditions that caused or could cause injury.",
+   "match": [
+    "workplace",
+    "construction",
+    "unsafe",
+    "osha",
+    "employer",
+    "work injur"
+   ]
+  },
+  {
+   "name": "CDC: traumatic brain injury and concussion",
+   "url": "https://www.cdc.gov/traumatic-brain-injury/",
+   "note": "Symptoms, danger signs and recovery information for head injuries.",
+   "match": [
+    "brain",
+    "concussion",
+    "head injur",
+    "tbi"
+   ]
+  },
+  {
+   "name": "Social Security disability benefits",
+   "url": "https://www.ssa.gov/disability",
+   "note": "Apply for disability benefits if an injury keeps you from working.",
+   "match": [
+    "disability",
+    "permanent",
+    "catastrophic",
+    "serious injur",
+    "cannot work",
+    "lost wages",
+    "spinal"
+   ]
+  },
+  {
+   "name": "FMCSA company safety lookup",
+   "url": "https://safer.fmcsa.dot.gov/",
+   "note": "Look up a trucking company's safety record and registration.",
+   "match": [
+    "truck",
+    "semi",
+    "commercial vehicle",
+    "18 wheeler",
+    "big rig"
+   ]
+  },
+  {
+   "name": "Find a lawyer or affordable legal aid (USA.gov)",
+   "url": "https://www.usa.gov/legal-aid",
+   "note": "Official list of free and low-cost legal help programs you can search by state.",
+   "match": [
+    "attorney",
+    "lawyer",
+    "lawsuit",
+    "hire",
+    "representation",
+    "contingency",
+    "legal",
+    "afford",
+    "low income",
+    "legal aid"
+   ],
+   "default": true
+  }
+ ]
+}
