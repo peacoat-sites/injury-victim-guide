@@ -13,7 +13,7 @@ title = "Injury Victim Guide"
 disableHugoGeneratorInject = true
 
 
-enableRobotsTXT = true
+enableRobotsTXT = false
 enableEmoji = true
 
 [pagination]
