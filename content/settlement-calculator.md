@@ -1,11 +1,11 @@
 ---
-title: "Personal Injury Settlement Calculator, Estimate Your Case Value"
+title: "Personal Injury Settlement Calculator: Estimate Case Value"
 hide_title: true
 slug: "personal-injury-settlement-calculator"
 date: 2026-06-10
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
-description: "Use our free personal injury settlement range estimator to get a rough idea of what your case might be worth. Understand economic damages, pain and suffering multipliers, and how comparative negligence affects your recovery."
+description: "A free personal injury settlement calculator that gives a rough case value range, covering how settlements are calculated and comparative negligence."
 categories: ["Settlement Values"]
 image: ""
 faqs:
