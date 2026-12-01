@@ -107,9 +107,9 @@ For people who want to track their own documentation independently, a personal i
 
 ## Sources
 
-- American Bar Association Model Rules of Professional Conduct (Rule 1.5, Rule 8.4): Governing attorney conduct on fees and misrepresentation, applicable across all state bars with local adaptations.
-- State Bar of California Annual Discipline Report (2025): Tracks disciplinary complaints and outcomes; communication failures and missed deadlines consistently top the list.
-- ALPS Corporation Legal Malpractice Data: One of the largest PI legal malpractice carriers in the U.S.; their claims data identifies missed deadlines as the leading source of PI malpractice claims.
+- [ABA Model Rules of Professional Conduct](https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/): Model rules on attorney conduct, including Rule 1.5 on fees and Rule 8.4 on misconduct
+- [State Bar of California, 2025 Annual Discipline Report](https://www.calbar.ca.gov/report/2025-annual-discipline-report): Annual report on attorney discipline complaints and outcomes
+- [ALPS Corporation](https://www.alpsnet.com): Legal malpractice insurance carrier website
 - [Nolo Legal Encyclopedia, Personal Injury](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-language statutes of limitations by state and general PI process guidance.
 - [CDC WISQARS Injury Data](https://www.cdc.gov/injury/wisqars/): National injury statistics used to contextualize injury frequency and documentation standards.
 

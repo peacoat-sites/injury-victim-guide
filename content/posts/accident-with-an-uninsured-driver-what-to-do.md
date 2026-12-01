@@ -120,7 +120,6 @@ The American Bar Association's public resources on personal injury rights are wo
 - [CDC WISQARS Injury Data](https://www.cdc.gov/injury/wisqars/): Web-based Injury Statistics Query and Reporting System, motor vehicle injury epidemiology by age and severity
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer guidance on UM/UIM coverage requirements by state
 - [American Bar Association Public Education](https://www.americanbar.org/groups/public_education/): Plain-language resources on personal injury rights and legal process
-- Insurance Research Council (2023): "Uninsured Motorists" report, foundation for 1-in-8 national statistic and state-level variance data
 
 ---
 

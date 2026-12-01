@@ -98,9 +98,9 @@ Before you sign any settlement, ask your treating doctor in writing whether the 
 
 - [American Bar Association Public Education](https://www.americanbar.org/groups/public_education/): Guidance on legal representation in workers compensation disputes
 - [CDC WISQARS Injury Data](https://www.cdc.gov/injury/wisqars/): National data on workplace injury rates, types, and long-term outcomes
-- National Council on Compensation Insurance (NCCI): Annual workers compensation system reports, including claim duration and cost data by state and injury type
-- U.S. Department of Labor, Office of Workers' Compensation Programs: Federal workers comp program data and state-by-state benefit comparisons
-- Workers Compensation Research Institute (WCRI): Peer-reviewed studies on claim duration, treatment outcomes, and settlement patterns across states
+- [National Council on Compensation Insurance (NCCI)](https://www.ncci.com/pages/default.aspx): Workers compensation insurance data, research, and reports
+- [U.S. Department of Labor, Office of Workers' Compensation Programs (OWCP)](https://www.dol.gov/agencies/owcp): Federal workers' compensation programs and related information
+- [Workers Compensation Research Institute (WCRI)](https://www.wcrinet.org/): Research on workers' compensation systems, including claims and outcomes
 
 ---
 

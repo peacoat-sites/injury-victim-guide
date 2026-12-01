@@ -105,7 +105,6 @@ Worked example 3: A Georgia driver (traditional fault state) broke her wrist in 
 - [CDC Injury Center (WISQARS)](https://www.cdc.gov/injury/wisqars/): National injury statistics used to contextualize accident claim rates
 - [Michigan Department of Insurance and Financial Services](https://www.michigan.gov/difs): Details on Michigan's 2019 no-fault reform and current PIP tier options
 - [Insurance Research Council](https://www.insurance-research.org/): Studies on PIP fraud prevalence and no-fault system costs
-- State insurance department websites for Florida, New York, Minnesota, and Pennsylvania: Current statutory PIP minimums and threshold definitions, verified July 2026
 
 ---
 

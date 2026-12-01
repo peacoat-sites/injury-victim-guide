@@ -95,8 +95,8 @@ Once you sign the disbursement statement, your attorney will cut you a check or 
 
 - [Insurance Information Institute (iii.org)](https://www.iii.org/): Industry data on liability settlements and insurance payment practices
 - [Nolo's Personal Injury Resources](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-language explanations of settlement process, liens, and disbursement
-- [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/Medicare/Coordination-of-Benefits-and-Recovery): Official guidance on Medicare Secondary Payer rules and settlement liens
-- American Bar Association Model Rules of Professional Conduct, Rule 1.15: Governs attorney trust accounts and client fund handling requirements
+- [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/): Official federal agency site for Medicare and Medicaid information, including program guidance
+- [American Bar Association, Model Rules of Professional Conduct, Rule 1.15: Safekeeping Property](https://www.americanbar.org/content/aba-cms-dotorg/en/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_1_15_safekeeping_property/): Governs client trust accounts and handling of client funds
 
 ---
 

@@ -73,7 +73,6 @@ If you were injured in the January 2025 fires and haven't spoken to a wildfire a
 ## Sources
 
 - [Wildfire Lawsuit 2026: Payouts, Deadlines and Claims, Lawfold](https://lawfold.com/wildfire-lawsuit/) (June 2026)
-- [LA Wildfires Lawsuit Settlement, Lawsuit Information Center](https://www.lawsuit-information-center.com/la-wildfires-lawsuit.html) (October 2025, updated 2026)
 - [California Cases To Watch In 2026, Law360](https://www.law360.com/articles/2422266/california-cases-to-watch-in-2026) (January 2026)
 - [California Wildfire Settlements for Survivors \[2026 Guide\], King Law](https://www.robertkinglawfirm.com/california-wildfire-attorneys/california-wildfire-settlements/) (March 2026)
 - [Filing a Wildfire Lawsuit in California, Adamson Ahdoot LLP](https://aa.law/blog/filing-a-wildfire-lawsuit-in-california-who-qualifies-for-compensation/) (May 2026)

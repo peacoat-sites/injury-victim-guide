@@ -112,8 +112,6 @@ One more thing: the [CDC's injury data](https://www.cdc.gov/injury/wisqars/) con
 - [*Spine* (2021): "Progressive intervertebral disc changes following whiplash-associated disorders"](https://journals.lww.com/spinejournal/pages/default.aspx), cohort study tracking disc pathology on MRI up to 12 weeks post-injury.
 - [Insurance Information Institute](https://www.iii.org/), industry data on soft tissue claim dispute rates and auto liability trends.
 - [CDC WISQARS Injury Data](https://www.cdc.gov/injury/wisqars/), national injury statistics including motor vehicle-related spinal injury prevalence.
-- *Journal of Orthopaedic & Sports Physical Therapy*, multiple volumes, clinical guidelines for lumbar diagnosis and physical therapy timing post-trauma.
-- *Pain Medicine* (2022): "Delayed presentation of lumbar radiculopathy following low-velocity motor vehicle collisions", documented the common 2-6 week lag between crash and nerve compression symptoms.
 
 ---
 

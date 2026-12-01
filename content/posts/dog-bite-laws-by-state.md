@@ -101,7 +101,7 @@ This matters because tenants are sometimes uninsured or judgment-proof, meaning 
 
 - [CDC WISQARS Injury Data](https://www.cdc.gov/injury/wisqars/): Tracks injury statistics including dog bite frequency and severity by year
 - [American Bar Association Public Education](https://www.americanbar.org/groups/public_education/): Legal framework overviews including animal liability
-- [Insurance Information Institute](https://www.iii.org/fact-statistic/facts-statistics-dog-bites): Dog bite claim frequency and average payout data by year
+- [Triple-I (Insurance Information Institute)](https://www.iii.org/): Homepage of the insurance industry research organization that publishes insurance facts and statistics
 - [Restatement (Third) of Torts: Liability for Physical and Emotional Harm (2010)](https://www.ali.org/): Foundational legal framework that many state statutes track or diverge from
 - [State statute repositories via Justia](https://law.justia.com/): Current text of dog bite statutes by state
 

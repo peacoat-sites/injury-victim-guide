@@ -100,10 +100,8 @@ As of July 2026, an urgent care visit for post-accident evaluation typically run
 
 ## Sources
 
-- Pain Reports (2019): Study on delayed pain onset following motor vehicle collisions, examining adrenaline-mediated symptom suppression in acute trauma.
-- Spine Journal (2021): Research on whiplash injury progression and timing of peak symptom presentation in cervical spine soft tissue injuries.
 - [CDC Injury Prevention & Control / WISQARS](https://www.cdc.gov/injury/wisqars/): National data on traumatic brain injury causes, with motor vehicle crashes consistently ranking among the top mechanisms.
-- American College of Surgeons Trauma Guidelines: Clinical protocols for blunt abdominal trauma evaluation including splenic laceration timelines.
+- [American College of Surgeons: Trauma Protocols Repository](https://www.facs.org/quality-programs/trauma/quality/pips/trauma-protocols-repository/): ACS trauma protocols, including a blunt splenic injury protocol.
 - [American Bar Association, Public Education Division](https://www.americanbar.org/groups/public_education/): Guidance on the intersection of injury claims, medical documentation, and legal process following auto accidents.
 
 ---

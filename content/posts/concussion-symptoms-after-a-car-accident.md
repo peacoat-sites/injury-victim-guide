@@ -92,9 +92,6 @@ Result: Returned to full duty at week 14. Because every rehabilitation session w
 ## Sources
 
 - [CDC Traumatic Brain Injury Data](https://www.cdc.gov/traumaticbraininjury/): Official federal statistics on TBI incidence, outcomes, and post-concussion syndrome prevalence.
-- *Brain Injury* journal (multiple mTBI studies): Peer-reviewed research on underdiagnosis rates in motor vehicle collision survivors and symptom timeline data.
-- *JAMA Neurology* (2023): "Neuroimaging in mild traumatic brain injury: limitations of conventional CT and MRI." Addresses the sensitivity gap in standard imaging.
-- *Frontiers in Neurology*: Research on diffusion tensor imaging and white matter changes in post-concussion syndrome.
 - [Insurance Information Institute (iii.org)](https://www.iii.org/): Industry data on auto insurance claims, injury documentation, and settlement patterns.
 
 ---

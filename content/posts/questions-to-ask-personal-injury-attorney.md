@@ -123,7 +123,6 @@ Consult at least two attorneys before choosing. Consultations are free. The comp
 ## Sources
 
 - [www.kaboompics.com](https://www.pexels.com/@karola-g)
-- How many of those went to trial? That
 
 ---
 

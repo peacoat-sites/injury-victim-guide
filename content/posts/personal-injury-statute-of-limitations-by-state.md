@@ -125,4 +125,3 @@ You don't need to file a lawsuit today. What you need is to know exactly how muc
 - [Insurance Information Institute](https://www.iii.org/)
 - [Cozen O'Connor: Louisiana adopts a two-year statute of limitations for tort claims](https://www.cozen.com/subrogation/resources/publications/louisiana-adopts-two-year-statute-of-limitations-for-tort-claims) (2024)
 - [American Bar Association: Florida tort reform, three key changes](https://www.americanbar.org/groups/litigation/resources/newsletters/mass-torts/florida-tort-reform-three-key-changes/) (2023)
-- State statutes of limitations and comparative fault rules, compiled July 2026

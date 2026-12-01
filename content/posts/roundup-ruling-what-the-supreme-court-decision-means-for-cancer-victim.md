@@ -74,7 +74,7 @@ The people most affected by this ruling weren't in the courtroom on June 25. The
 - [Supreme Court Blocks Roundup Lawsuits: What It Means for You – California Personal Injury Lawyers Blog](https://www.californiapersonalinjurylawyersblog.com/supreme-court-blocks-roundup-lawsuits-what-it-means-for-you/) (June 26, 2026)
 - [Roundup Lawsuit Update – ConsumerNotice.org](https://www.consumernotice.org/legal/roundup-lawsuits/) (June–July 2026)
 - [Thoughts on Monsanto Co. v. Durnell – Stanford Law School](https://law.stanford.edu/2026/06/26/thoughts-on-monsanto-co-v-durnell/) (June 26, 2026)
-- [Supreme Court Rules FIFRA Preempts Roundup Cancer Lawsuits – AgWeb](https://www.agweb.com/news/supreme-court-rules-fifra-preempts-roundup-cancer-lawsuits) (June 25, 2026)
+- [Supreme Court Rules FIFRA Preempts Roundup Cancer Lawsuits, AgWeb](https://www.agweb.com/news/supreme-court-rules-fifra-preempts-roundup-cancer-lawsuits): Report on the Monsanto v. Durnell ruling.
 
 ---
 

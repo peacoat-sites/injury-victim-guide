@@ -113,10 +113,10 @@ Fifth, consider a personal injury settlement workbook to track everything: lien 
 ## Sources
 
 - [National Structured Settlements Trade Association (NSSTA)](https://www.nssta.com/): Annual data on structured settlement volumes and tax treatment of injury proceeds.
-- [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/Medicare/Coordination-of-Benefits-and-Recovery): Official guidance on Medicare Secondary Payer Act and conditional payment recovery processes.
+- [Centers for Medicare & Medicaid Services (CMS), Coordination of Benefits & Recovery Overview](https://www.cms.gov/medicare/coordination-benefits-recovery/overview): Official CMS guidance on coordination of benefits and recovery
 - [National Consumer Law Center](https://www.nclc.org/): State-by-state exemption strength analysis for personal injury and judgment proceeds.
 - [Social Security Administration (SSA) Program Operations Manual System (POMS)](https://secure.ssa.gov/poms.nsf/home): Official rules on Special Needs Trusts and settlement proceeds for SSI/Medicaid recipients.
-- Wos v. E.M.A., 568 U.S. 627 (2013): Supreme Court ruling limiting state Medicaid lien claims to proportional medical expense portions of settlements.
+- [Wos v. E.M.A., 568 U.S. 627 (2013)](https://supreme.justia.com/cases/federal/us/568/627/): Supreme Court decision on state Medicaid lien claims against settlements
 
 ---
 

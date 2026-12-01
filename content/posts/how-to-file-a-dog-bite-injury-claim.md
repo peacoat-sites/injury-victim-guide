@@ -131,9 +131,6 @@ The contingency structure means an attorney self-selects: they only take cases t
 
 ## Sources
 
-- [CDC - Dog Bite Prevention](https://www.cdc.gov/niosh/topics/dogbite/): Official federal data on dog bite incidence and injury patterns
-- *Infection* journal (2018): Clinical study on infection rates in dog bite wounds, estimating ~20% become clinically infected
-- [Insurance Information Institute - Dog Bite Liability](https://www.iii.org/fact-statistic/facts-statistics-dog-bites): Annual claims and payout data by state; useful for understanding insurer exposure by region
 - [American Bar Association - Public Legal Education](https://www.americanbar.org/groups/public_education/): Overview of liability law by state, including strict liability vs. one-bite rule distinctions
 - [Nolo - Personal Injury Law Resources](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-language explanations of damages, contingency fees, and the claims process
 

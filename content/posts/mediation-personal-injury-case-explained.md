@@ -87,11 +87,11 @@ One more group who should be cautious: anyone without legal representation. Medi
 
 ## Sources
 
-- **American Bar Association**: Resources on alternative dispute resolution and mediation standards for civil cases
-- **Insurance Information Institute (iii.org)**: Data and guidance on insurance claim practices and consumer rights
-- **CDC WISQARS (cdc.gov/injury/wisqars)**: Injury statistics and economic cost estimates for personal injury context
-- **IRS Publication 4345**: "Settlements, Taxability," covering federal tax treatment of personal injury settlements
-- **Uniform Mediation Act**: Model legislation adopted by many states, governing confidentiality and mediator conduct; available through the Uniform Law Commission (uniformlaws.org)
+- [American Bar Association, Dispute Resolution](https://www.americanbar.org/groups/dispute_resolution/): ABA resources on mediation and alternative dispute resolution
+- [Insurance Information Institute (Triple-I)](https://www.iii.org/): Data and information on insurance and consumer topics
+- [CDC WISQARS](https://wisqars.cdc.gov/): Web-based Injury Statistics Query and Reporting System with injury data
+- [IRS, Tax Implications of Settlements and Judgments](https://www.irs.gov/government-entities/tax-implications-of-settlements-and-judgments): IRS page on settlement taxability, linking Publication 4345
+- [Uniform Law Commission](https://www.uniformlaws.org/committees/community-home?CommunityKey=45ba3ebd-1a6c-4a6c-8f5d-0ba1b5c1d0c0): Uniform Law Commission community page for the Uniform Mediation Act
 
 ---
 

@@ -121,10 +121,9 @@ One area without reliable public data is how often insurers actually weaponize p
 ## Sources
 
 - [Nolo Personal Injury Legal Encyclopedia](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-language explanations of HIPAA rights, medical records access, and personal injury claim procedures.
-- [HHS Office for Civil Rights, HIPAA Authorization Requirements](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/authorizations/index.html): Official federal guidance on what constitutes a valid HIPAA authorization for disclosure of protected health information.
 - [42 CFR Part 2, SAMHSA](https://www.samhsa.gov/about-us/who-we-are/laws-regulations/confidentiality-regulations-faqs): Federal regulations governing confidentiality of substance use disorder treatment records, separate from and more restrictive than HIPAA.
 - [CDC WISQARS Injury Data](https://www.cdc.gov/injury/wisqars/): Centers for Disease Control injury surveillance data covering medically-treated injury incidence in the U.S.
-- Insurance Research Council, *Fraud and Buildup in Auto Injury Insurance Claims* (industry report): Long-running industry study series on claims practices and insurer review of medical records in auto injury claims.
+- [Insurance Research Council, Fraud and Buildup in Auto Injury Insurance Claims](https://insurance-research.org/news/insurance-research-council-finds-fraud-and-buildup-add-77-billion-excess-payments-auto-injury): IRC study on fraud and buildup in auto injury claims
 
 ---
 

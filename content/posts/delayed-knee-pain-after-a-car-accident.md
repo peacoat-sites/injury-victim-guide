@@ -92,9 +92,8 @@ Another worked pattern: a passenger in a car accident, knee pain onset on day fo
 
 - [CDC WISQARS Injury Data](https://www.cdc.gov/injury/wisqars/): National injury surveillance data including motor vehicle crash injury statistics
 - [Insurance Information Institute](https://www.iii.org/): Industry data on PIP coverage, claim timelines, and auto insurance structures
-- Lohmander, L.S. et al., "The long-term consequence of anterior cruciate ligament and meniscus injuries," *American Journal of Sports Medicine* (2007): Longitudinal outcomes data on soft tissue knee injuries
-- American Academy of Orthopaedic Surgeons Clinical Practice Guidelines (current as of August 2026): Recommendations on imaging timing for soft tissue knee injuries
-- Boden, B.P. et al., "Mechanism of Injury of the Anterior Cruciate Ligament," *Journal of the American Academy of Orthopaedic Surgeons* (2010): Mechanism and injury pattern data relevant to dashboard-type impacts
+- [Lohmander et al. (2007), The American Journal of Sports Medicine: The Long-term Consequence of Anterior Cruciate Ligament and Meniscus Injuries](https://doi.org/10.1177/0363546507307396): Long-term outcomes of ACL and meniscus injuries
+- [American Academy of Orthopaedic Surgeons: Quality Programs & Guidelines](https://www.aaos.org/quality/quality-programs/): AAOS clinical practice guidelines and quality programs
 
 ---
 

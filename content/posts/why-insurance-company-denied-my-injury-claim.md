@@ -126,7 +126,6 @@ The [CDC's injury statistics](https://www.cdc.gov/injury/wisqars/) put into shar
 ## Sources
 
 - [Nolo Personal Injury Encyclopedia](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-language explanation of injury claims, insurance coverage, and state-specific rules.
-- *Journal of Insurance Regulation* (2019): Study on consumer complaints and regulatory action against insurers; documents patterns of improper denials and claims handling failures.
 - [United Policyholders](https://www.uphelp.org): Nonprofit consumer advocacy organization with state-specific resources on insurance claim rights and appeal strategies.
 - [CDC Injury Data & Statistics (WISQARS)](https://www.cdc.gov/injury/wisqars/): National data on injury incidence, costs, and outcomes in the United States.
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org): Regulatory body overseeing state insurance commissioner guidelines, including complaint filing resources.

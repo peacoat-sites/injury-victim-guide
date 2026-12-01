@@ -117,8 +117,8 @@ Worked example: A 45-year-old contractor in Ohio with T4 paraplegia settled 11 m
 - [NSCISC Annual Statistical Report (2025)](https://www.nscisc.uab.edu/): National Spinal Cord Injury Statistical Center data on injury incidence, costs, and demographics
 - [CDC Injury Data & Statistics](https://www.cdc.gov/injury/wisqars/): Secondary complication rates and long-term outcomes for traumatic injury survivors
 - [Nolo's Personal Injury Resources](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-language explanations of damages categories and settlement structures
-- Internal Revenue Code Section 104(a)(2): Federal tax exclusion for physical injury settlement proceeds, including structured annuity payments
-- American Association for Justice (AAJ): Civil litigation timeline data and plaintiff outcome research
+- [26 U.S. Code Section 104](https://www.law.cornell.edu/uscode/text/26/104): Federal tax treatment of compensation for injuries or sickness, including section 104(a)(2)
+- [American Association for Justice (AAJ)](https://www.justice.org/): Homepage of the national trial lawyer association for plaintiffs
 
 ---
 

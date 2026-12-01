@@ -104,9 +104,8 @@ If you're trying to document your own claim carefully, something like a dedicate
 
 - [Insurance Information Institute (iii.org)](https://www.iii.org/): Industry reference on auto liability standards and negligence doctrine history across U.S. states
 - [CDC WISQARS (Injury Data)](https://www.cdc.gov/injury/wisqars/): National injury statistics including motor vehicle accident prevalence and severity data
-- Enjuris State Law Survey (2026): Compiled state-by-state negligence system classifications, updated as of 2026
-- Restatement (Third) of Torts: Apportionment of Liability (American Law Institute): The academic and legal foundation for modern comparative fault systems
-- FindLaw / Justia State Statutes Databases: Primary source verification for individual state contributory/comparative negligence statutes
+- [American Law Institute: Completing the Restatement Third, Torts](https://www.ali.org/news/articles/completing-restatement-third-torts): ALI page on the Restatement of the Law Third, Torts, including Apportionment of Liability
+- [Justia Law](https://law.justia.com/): Free database of state statutes and case law for checking state negligence rules
 
 ---
 

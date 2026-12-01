@@ -104,9 +104,8 @@ Write down the names of everyone you speak to at the insurance company, the date
 
 - [CDC WISQARS Injury Data](https://www.cdc.gov/injury/wisqars/): National data on motor vehicle injury rates and patterns, including delayed-onset injury presentation
 - [American Bar Association Public Education Resources](https://www.americanbar.org/groups/public_education/): Guidance on consumer rights in insurance claims and when to seek legal counsel
-- Insurance Research Council (2023): "Represented vs. Unrepresented Claimants" report documenting settlement differential between claimants with and without legal representation
-- National Association of Insurance Commissioners (NAIC): State-by-state guidance on policyholder rights and cooperation clause standards, current as of July 2026
-- Insurance Information Institute: "Auto Claims Process" overview, including adjuster roles and claimant obligations
+- [National Association of Insurance Commissioners (NAIC)](https://content.naic.org): Association of state insurance regulators with consumer and regulatory information
+- [Insurance Information Institute: How to file an auto insurance claim](https://www.iii.org/article/how-to-file-an-auto-insurance-claim): Overview of the auto claims process, including the adjuster's role
 
 ---
 

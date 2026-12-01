@@ -89,7 +89,6 @@ What complicates this: each insurer will try to point fault at the other driver 
 - [Insurance Information Institute (iii.org)](https://www.iii.org/): Overview of auto insurance coverages including liability, PIP, MedPay, and UM/UIM
 - [Nolo.com Personal Injury Legal Encyclopedia](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-language explanations of fault, claims processes, and your rights as an injured party
 - [National Highway Traffic Safety Administration (NHTSA)](https://www.nhtsa.gov/): Crash statistics and state-specific traffic safety data
-- [Insurance Regulatory Information, your state's Department of Insurance]: Each state's DOI publishes consumer guides explaining coverage requirements and complaint processes; search "[your state] department of insurance"
 
 ---
 

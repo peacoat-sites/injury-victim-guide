@@ -109,9 +109,9 @@ If you're documenting your own injury and want to stay organized through this pr
 
 - [Insurance Information Institute](https://www.iii.org/): Data on auto liability coverage requirements, policy structures, and claim processes
 - [CDC WISQARS (Web-based Injury Statistics Query and Reporting System)](https://www.cdc.gov/injury/wisqars/): National data on injury frequency, costs, and leading causes
-- National Association of Insurance Commissioners (NAIC): State-by-state minimum liability requirements and consumer complaint data
-- American Bar Association: Overview of personal injury tort law categories and litigation procedures
-- Insurance Research Council: Studies on bodily injury claim severity trends and settlement patterns
+- [National Association of Insurance Commissioners (NAIC)](https://content.naic.org/): Insurance regulator association with state insurance department information and consumer resources
+- [American Bar Association](https://www.americanbar.org/): National lawyers' professional association with legal information and resources
+- [Insurance Research Council (IRC)](https://insurance-research.org/): Research organization publishing studies on insurance claims, including bodily injury claims
 
 ---
 

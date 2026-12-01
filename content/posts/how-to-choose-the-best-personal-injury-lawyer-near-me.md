@@ -126,9 +126,9 @@ The right attorney is out there. The search just requires a little more delibera
 
 - [Nolo's Personal Injury Legal Resources](https://www.nolo.com/legal-encyclopedia/personal-injury): Comprehensive overview of PI law, contingency fees, and how to evaluate attorneys.
 - [Insurance Information Institute (III)](https://www.iii.org/): Industry data on claims outcomes, insurer practices, and consumer rights in injury claims.
-- American Bar Association Standing Committee on Ethics and Professional Responsibility: Guidelines on attorney advertising and fee agreements.
-- RAND Institute for Civil Justice: Research on civil litigation outcomes, settlement rates, and factors affecting injury claim values.
-- Martindale-Hubbell / Avvo Attorney Ratings: Peer and client review systems used to assess attorney reputation and disciplinary history.
+- [ABA Standing Committee on Ethics and Professional Responsibility](https://www.americanbar.org/groups/professional_responsibility/committees_commissions/ethicsandprofessionalresponsibility/): ABA committee on legal ethics and professional responsibility
+- [RAND Institute for Civil Justice](https://www.rand.org/education-employment-infrastructure/centers/civil-justice.html): Research on civil litigation and the civil justice system
+- [Martindale.com](https://www.martindale.com/): Online directory of attorneys and law firms for consumers
 
 ---
 

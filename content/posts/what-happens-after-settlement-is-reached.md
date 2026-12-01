@@ -99,11 +99,11 @@ Don't take tax guidance from your personal injury attorney unless they're also a
 
 ## Sources
 
-- [Centers for Medicare and Medicaid Services (CMS)]: Medicare Secondary Payer information and the Medicare Secondary Payer Recovery Portal
-- [Internal Revenue Service (IRS)]: Publication 4345, "Settlements, Taxability," explaining the tax treatment of personal injury awards
-- [American Bar Association]: Resources on contingency fee agreements and client trust account rules under the Model Rules of Professional Conduct
-- [Insurance Information Institute (iii.org)]: Subrogation and state-by-state overview of insurance recovery rules
-- [National Center for State Courts]: Resources on state civil procedure timelines and post-settlement processes
+- [Centers for Medicare & Medicaid Services](https://www.cms.gov/): Federal agency site with Medicare and Medicaid information, including Medicare Secondary Payer resources
+- [Internal Revenue Service, Publication 4345](https://www.irs.gov/pub/irs-pdf/p4345.pdf): Settlements, Taxability, covering the tax treatment of settlements including personal injury awards
+- [American Bar Association](https://www.americanbar.org): Professional association for lawyers, publisher of the Model Rules of Professional Conduct
+- [Insurance Information Institute](https://www.iii.org/): Consumer and industry information on insurance topics
+- [National Center for State Courts](https://www.ncsc.org/): Court research and resources supporting state court administration and procedure
 
 ---
 

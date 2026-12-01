@@ -90,8 +90,7 @@ Also: if someone at the scene says anything like "oh, that drain has been leakin
 - [Insurance Information Institute](https://www.iii.org/): Industry data on premises liability claims and slip-and-fall frequency
 - [CDC WISQARS Injury Data](https://www.cdc.gov/injury/wisqars/): National data on unintentional fall injuries and emergency department visits
 - [National Floor Safety Institute](https://www.nfsi.org/): Research on slip-and-fall incident rates and prevention standards
-- American Bar Association (2023): Survey data on evidence quality and settlement outcomes in personal injury claims
-- Cornell Law School Legal Information Institute: Plain-language overview of premises liability and negligence standards
+- [Cornell Law School Legal Information Institute](https://www.law.cornell.edu/): Free online legal resources, including law and legal explanations
 
 ---
 

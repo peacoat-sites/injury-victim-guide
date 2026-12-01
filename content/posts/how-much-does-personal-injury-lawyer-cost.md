@@ -123,7 +123,6 @@ The Insurance Information Institute has noted that one of the biggest sources of
 - [Insurance Information Institute (iii.org)](https://www.iii.org/): Industry data on insurance claims, consumer rights, and settlement processes.
 - [American Bar Association Model Rules of Professional Conduct](https://www.americanbar.org/groups/public_education/): Governs attorney fee agreements, contingency structures, and disclosure requirements.
 - [National Center for State Courts](https://www.ncsc.org/): Data on civil case timelines and litigation costs across jurisdictions.
-- Bureau of Justice Statistics, Civil Justice Survey: Aggregated data on personal injury verdicts and plaintiff recovery rates in state courts.
 
 ---
 

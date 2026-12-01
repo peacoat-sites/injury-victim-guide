@@ -87,10 +87,8 @@ The [CDC's injury data](https://www.cdc.gov/injury/wisqars/) puts motor vehicle 
 
 ## Sources
 
-- Borchgrevink GE et al. (1995): "Acute treatment of whiplash neck sprain injuries," *BMJ* 311:773-776. Foundational RCT on early mobilization vs. immobilization.
-- Carroll LJ et al. (2008): "Course and prognostic factors for neck pain in whiplash-associated disorders," *Spine* 33(4S):S83-S92. Large prospective study on recovery predictors.
-- Kamper SJ et al. (2008): "Course and prognostic factors of whiplash: A systematic review and meta-analysis," *Journal of Orthopaedic & Sports Physical Therapy* 38(5):255-267.
-- Quebec Task Force on Whiplash-Associated Disorders (1995): Classification framework still in wide clinical use as of 2026.
+- [Carroll et al. (2008), Spine: Course and Prognostic Factors for Neck Pain in Whiplash-Associated Disorders (WAD)](https://doi.org/10.1097/brs.0b013e3181643eb8): Research on recovery course and prognostic factors for neck pain after whiplash
+- [Kamper et al. (2008), Pain: Course and prognostic factors of whiplash: A systematic review and meta-analysis](https://doi.org/10.1016/j.pain.2008.02.019): Systematic review and meta-analysis of whiplash recovery and prognostic factors
 - [Nolo Personal Injury Resources](https://www.nolo.com/legal-encyclopedia/personal-injury): Accessible legal and medical background on whiplash claims.
 
 ---

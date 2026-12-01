@@ -112,7 +112,7 @@ One more scenario worth walking through: a concrete form laborer in Illinois was
 - [OSHA Construction Safety and Health](https://www.osha.gov/construction): OSHA's official guidance on the Fatal Four hazards and regulatory standards for construction sites
 - [Insurance Information Institute (iii.org)](https://www.iii.org/): Data on workers' compensation costs, claim structures, and employer liability
 - [Nolo Personal Injury Legal Resources](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-language explanations of negligence, damages, and state-specific claim rules
-- Liberty Mutual Workplace Safety Index (2022): Annual industry report estimating direct costs of serious workplace injuries across U.S. industries
+- [Liberty Mutual Workplace Safety Index (2022)](https://business.libertymutual.com/wp-content/uploads/2022/06/WSI-1000_2022.pdf): Liberty Mutual's 2022 report on workplace safety and injury costs
 
 ---
 

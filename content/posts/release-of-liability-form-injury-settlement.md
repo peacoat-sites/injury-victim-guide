@@ -92,9 +92,8 @@ Get a lien search done, or have your attorney do it, before any release is signe
 
 - [CDC WISQARS (Web-based Injury Statistics Query and Reporting System)](https://www.cdc.gov/injury/wisqars/): Official injury cost and fatality data from the Centers for Disease Control and Prevention.
 - [American Bar Association, Public Education Division](https://www.americanbar.org/groups/public_education/): Guidance on consumer legal rights, including settlement and contract basics.
-- Uniform Commercial Code and State Contract Law Principles: Govern enforceability of releases; vary by state, particularly regarding "unknown claims" waivers.
-- Ahlborn v. Arkansas Department of Health (U.S. Supreme Court, 2006): Foundational ruling on Medicaid lien limitations in personal injury settlements.
-- California Civil Code Section 1542: The most-cited state statute on releasing unknown claims; frequently used as a model in other jurisdictions.
+- [Arkansas Department of Health and Human Services v. Ahlborn (2006)](https://supreme.justia.com/cases/federal/us/547/268/): U.S. Supreme Court ruling on Medicaid liens and limits on recovery from personal injury settlements
+- [California Civil Code Section 1542](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1542): California statute on general releases and unknown claims
 
 ---
 

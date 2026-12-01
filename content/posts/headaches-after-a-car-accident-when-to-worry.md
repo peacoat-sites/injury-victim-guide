@@ -101,10 +101,9 @@ The [Insurance Information Institute](https://www.iii.org/) notes that documenta
 ## Sources
 
 - [National Institute of Neurological Disorders and Stroke (NINDS)](https://www.ninds.nih.gov/): Overview of traumatic brain injury, post-concussion syndrome, and intracranial bleeding.
-- *Neurology* Journal: Research on post-traumatic headache prevalence and persistence following mild TBI; widely cited in emergency medicine.
 - [Insurance Information Institute (III)](https://www.iii.org/): Data on auto accident claims, documentation practices, and settlement patterns.
 - [Nolo Personal Injury Resources](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-language guides to injury claims, symptom documentation, and dealing with insurance adjusters.
-- American Academy of Neurology (AAN): Clinical guidelines on concussion diagnosis and management, including post-traumatic headache classification (current as of July 2026).
+- [American Academy of Neurology (AAN)](https://www.aan.com/): Professional neurology organization with clinical resources and guidelines
 
 ---
 

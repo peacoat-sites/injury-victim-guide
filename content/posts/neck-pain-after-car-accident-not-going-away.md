@@ -109,11 +109,9 @@ If your neck pain is genuinely not resolving, you're probably past the point whe
 
 ## Sources
 
-- [The Spine Journal (2020)](https://www.spinejournalonline.com): Systematic review on long-term outcomes of whiplash-associated disorders; approximately 50% of patients report persistent symptoms at one year.
 - [American Bar Association Public Education](https://www.americanbar.org/groups/public_education/): Guidance on personal injury claims, documentation standards, and claimant rights.
 - [CDC Injury Center (WISQARS)](https://www.cdc.gov/injury/wisqars/): National data on motor vehicle crash injuries and long-term musculoskeletal disability burden.
-- Bogduk, N. & Marsland, A. (1988, *Spine*): Foundational research identifying cervical zygapophyseal (facet) joints as a primary pain source in whiplash, later validated by subsequent medial branch block studies.
-- Panjabi, M.M. (2006, *Journal of Electromyography and Kinesiology*): Research on whiplash-induced subfailure injuries to cervical ligaments and their relationship to long-term instability.
+- [Bogduk & Marsland (1988), Spine: The Cervical Zygapophysial Joints as a Source of Neck Pain](https://doi.org/10.1097/00007632-198806000-00003): Research on cervical facet joints as a source of neck pain
 
 ---
 

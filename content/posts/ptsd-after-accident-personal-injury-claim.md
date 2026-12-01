@@ -93,11 +93,11 @@ The [CDC's injury data resources](https://www.cdc.gov/injury/wisqars/) don't add
 
 ## Sources
 
-- **American Psychiatric Association:** DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition), criteria for PTSD diagnosis
-- **American Bar Association, Public Education Division:** Consumer guides on personal injury claims and working with attorneys
-- **National Center for PTSD (U.S. Department of Veterans Affairs):** Clinical and research information on PTSD diagnosis, prevalence, and treatment
-- **CDC Injury Center (WISQARS):** Injury data and statistics on causes and prevalence of traumatic injury in the U.S.
-- **Insurance Information Institute:** Consumer resources on how personal injury claims are evaluated and settled
+- [American Psychiatric Association: What Is Posttraumatic Stress Disorder (PTSD)?](https://www.psychiatry.org/patients-families/ptsd/what-is-ptsd/): APA overview of PTSD; the DSM-5 is an APA publication
+- [American Bar Association, Public Education](https://www.americanbar.org/groups/public_education/): Public education resources from the ABA, including consumer legal guides
+- [National Center for PTSD (U.S. Department of Veterans Affairs)](https://www.ptsd.va.gov/): Clinical and research information on PTSD, including diagnosis and treatment
+- [CDC Injury Center, WISQARS](https://www.cdc.gov/injury/wisqars/index.html): Injury data and statistics on causes and prevalence of injury in the U.S.
+- [Insurance Information Institute](https://www.iii.org/): Consumer resources on insurance, including how claims are handled
 
 ---
 

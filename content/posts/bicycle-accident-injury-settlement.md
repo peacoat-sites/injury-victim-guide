@@ -98,8 +98,8 @@ What surprises people: consultations are almost universally free. You have nothi
 
 - [Insurance Information Institute](https://www.iii.org/): Industry data on liability claim payouts, auto and liability insurance statistics
 - [American Bar Association Public Education Resources](https://www.americanbar.org/groups/public_education/): Plain-language guides to personal injury law and comparative fault by state
-- [National Highway Traffic Safety Administration (NHTSA)](https://www.nhtsa.gov/road-safety/bicycles): Bicycle crash data, fatality statistics, and safety research
-- Insurance Research Council (IRC): Periodic reports on bodily injury claim severity and settlement trends (most recent data through 2025)
+- [NHTSA Bicycle Safety](https://www.nhtsa.gov/road-safety/bicycle-safety): National Highway Traffic Safety Administration page on bicycle safety.
+- [Insurance Research Council (IRC)](https://insurance-research.org/): Research organization publishing studies on insurance claims, including bodily injury claims
 - [Bicycle Coalition of Greater Philadelphia](https://bicyclecoalition.org/): Rider rights resources and documentation guidance for crash victims
 
 ---

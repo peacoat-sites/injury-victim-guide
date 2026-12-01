@@ -101,7 +101,6 @@ What the research does show: a 2022 analysis by Jury Verdict Research found that
 - [National Center for State Courts Civil Justice Survey](https://www.ncsc.org/): Tracks civil case disposition rates, trial rates, and verdict data by jurisdiction and case type.
 - [American Bar Foundation](https://www.americanbarfoundation.org/): Research on the declining civil trial rate in U.S. federal and state courts.
 - [Insurance Information Institute](https://www.iii.org/): Industry data on litigation rates, settlement patterns, and insurer risk modeling.
-- Jury Verdict Research (2022 analysis): Median civil jury award data by case type, injury severity, and jurisdiction.
 - [Nolo Legal Encyclopedia, Personal Injury](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-language breakdowns of trial procedures, evidence rules, and witness preparation.
 
 ---

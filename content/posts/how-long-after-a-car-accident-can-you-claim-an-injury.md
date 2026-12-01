@@ -129,9 +129,7 @@ Talk to a personal injury attorney before you give a recorded statement to the o
 
 - [Insurance Information Institute (iii.org)](https://www.iii.org/): Industry data on auto claims, coverage requirements, and policyholder rights
 - [CDC WISQARS Injury Data](https://www.cdc.gov/injury/wisqars/): National injury statistics including motor vehicle crash outcomes and delayed presentations
-- State civil procedure codes (California CCP §335.1, Texas CPRC §16.003, Florida §95.11, New York CPLR §214, Louisiana CC Art. 3492): Statutes of limitation for personal injury
-- Servicemembers Civil Relief Act (50 U.S.C. §3936): Federal tolling protections for active military
-- American Journal of Emergency Medicine: Research on delayed symptom onset in low-speed vehicle collisions
+- [CRS, Servicemembers Civil Relief Act Section-by-Section Summary](https://www.congress.gov/crs_external_products/R/PDF/R45283/R45283.5.pdf): Summary covering 50 U.S.C. §3936, tolling of limitation periods for servicemembers
 
 ---
 

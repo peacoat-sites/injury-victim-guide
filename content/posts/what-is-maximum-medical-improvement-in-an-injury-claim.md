@@ -89,10 +89,9 @@ One thing the guides can't fully capture: pain that doesn't show on imaging. Chr
 ## Sources
 
 - [American Medical Association Guides to the Evaluation of Permanent Impairment, 6th Edition](https://www.ama-assn.org): The primary framework for impairment ratings used in 40+ U.S. states.
-- Journal of Occupational and Environmental Medicine (2022): Study on IME outcome bias comparing insurer-retained vs. claimant-retained examiners.
 - [Insurance Information Institute](https://www.iii.org/): Industry data on workers' compensation benefit structures and claim resolution timelines.
 - [Nolo's Personal Injury Legal Encyclopedia](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-language guides on IME rights, settlement timing, and claimant protections.
-- National Council on Compensation Insurance (NCCI): Annual data reports on average workers' comp claim duration and settlement values by injury type.
+- [National Council on Compensation Insurance (NCCI)](https://www.ncci.com/pages/default.aspx): Workers' compensation insurance data, research, and reports
 
 ---
 

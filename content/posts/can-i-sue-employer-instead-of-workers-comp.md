@@ -109,8 +109,8 @@ If you want to track your injury documentation carefully from day one, a structu
 - [American Bar Association, Public Education Division](https://www.americanbar.org/groups/public_education/): Overview of workers' compensation as exclusive remedy and exceptions by state.
 - [Insurance Information Institute](https://www.iii.org/): Workers' compensation claim statistics and average cost data by injury type.
 - [OSHA Workers' Rights resource](https://www.osha.gov/workers): Federal guidance on employer obligations and third-party liability in workplace injuries.
-- National Council on Compensation Insurance (NCCI): Annual state-by-state workers' comp benefit and claim trend data.
-- Cornell Law School Legal Information Institute, "Workers' Compensation": Plain-language explanation of exclusive remedy doctrine and exceptions.
+- [National Council on Compensation Insurance (NCCI)](https://www.ncci.com/pages/default.aspx): Workers' compensation insurance data, research, and trend information
+- [Cornell Law School Legal Information Institute, Workers' Compensation](https://www.law.cornell.edu/wex/workers%27_compensation): Plain-language legal overview of workers' compensation
 
 ---
 

@@ -94,7 +94,6 @@ Comparative negligence can also factor in. If the investigation shows the other 
 - [CDC Injury Center / WISQARS](https://www.cdc.gov/injury/wisqars/): Injury statistics by mechanism and age group, useful for establishing injury context
 - [Insurance Information Institute](https://www.iii.org/): Coverage structure for commercial and government vehicle liability
 - [National School Transportation Association (NSTA)](https://www.yellowbuses.org/): Industry standards for school bus operations and contractor accountability
-- Your state's Government Claims Act or Tort Claims Act: Controls notice requirements and damage limits for suits against public entities (find through your state legislature's official website)
 
 ---
 

@@ -101,11 +101,11 @@ That last one matters. A temporary improvement can happen with some bowel injuri
 
 ## Sources
 
-- [National Highway Traffic Safety Administration (NHTSA)]: Crash injury data and biomechanics research on seatbelt-related trauma
-- [American College of Surgeons, ATLS (Advanced Trauma Life Support) guidelines]: Clinical standards for evaluating blunt abdominal trauma in emergency settings
-- [Insurance Information Institute (III)]: Explanations of how auto insurance claims are evaluated, including injury documentation standards
-- [Nolo Legal Encyclopedia, Personal Injury section]: Plain-language overviews of personal injury law, causation requirements, and claim timelines
-- [MedlinePlus, National Library of Medicine]: Patient-level information on abdominal trauma, internal bleeding, and splenic injuries
+- [National Highway Traffic Safety Administration (NHTSA)](https://www.nhtsa.gov): Federal agency for vehicle safety, with crash data and research
+- [American College of Surgeons, Advanced Trauma Life Support](https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/): ATLS course and clinical standards for trauma evaluation
+- [Insurance Information Institute](https://www.iii.org/): Consumer information on insurance, including auto insurance claims
+- [Nolo](https://www.nolo.com): Plain-language legal information, including personal injury topics
+- [MedlinePlus, National Library of Medicine](https://medlineplus.gov/): Patient-level health information from the National Library of Medicine
 
 ---
 

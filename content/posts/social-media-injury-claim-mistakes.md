@@ -94,9 +94,6 @@ Feeling frustrated about having to modify behavior because an insurance company 
 
 - [American Bar Association, Formal Opinion on Social Media Research](https://www.americanbar.org/groups/public_education/): Guidance on attorney ethics and social media investigation, including use of third-party investigators to access claimant profiles.
 - [CDC WISQARS Injury Data](https://www.cdc.gov/injury/wisqars/): Injury surveillance data supporting delayed symptom onset in soft tissue injuries and overall injury claim statistics.
-- Sugarman, Stephen D. (2021): "Judges as Tort Law-Makers," reviewing how courts have handled digital evidence standards in civil litigation, University of California, Berkeley School of Law.
-- LexisNexis Risk Solutions, "Social Media and Insurance Claims" (industry report): Documents prevalence of social media monitoring in personal injury claim investigations, including SIU unit practices.
-- Byrd, James A., "Electronic Evidence in Civil Litigation" (2022): Practical analysis of discovery rules covering social media content, spoliation standards, and claimant obligations during active litigation.
 
 ---
 

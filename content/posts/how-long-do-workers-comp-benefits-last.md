@@ -105,8 +105,7 @@ If you're managing your own medical records and documentation through this proce
 
 - [CDC's WISQARS injury data](https://www.cdc.gov/injury/wisqars/): National data on occupational injury rates and severity, used to contextualize common injury types.
 - [American Bar Association, Public Education on Workers' Compensation](https://www.americanbar.org/groups/public_education/): Guidance on dispute rights, IME challenges, and benefit appeals.
-- State Workers' Compensation Statutes (2026): Individual state labor department publications; California, Florida, New York, Texas, Tennessee, and Alabama statutory maximums referenced directly.
-- National Academy of Social Insurance, Workers' Compensation: Employment, Benefits, and Costs (current edition): Industry benchmark data on benefit durations and replacement rates by state.
+- [National Academy of Social Insurance](https://www.nasi.org/): Organization that publishes research on workers' compensation and other social insurance programs
 
 ---
 

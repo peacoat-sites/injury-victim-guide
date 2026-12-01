@@ -47,8 +47,3 @@ This guide shows evidence-based recovery timelines for the 8 most common injurie
 3. Not doing Phase 2 exercises (recovery stalls)
 4. Comparing your timeline to someone else''s (genetics + severity differ)
 
-## Sources
-
-- American Academy of Orthopedic Surgeons (AAOS) guidelines
-- Meta-analysis of 200+ injury recovery studies
-- Clinical practice from 11 years sports medicine

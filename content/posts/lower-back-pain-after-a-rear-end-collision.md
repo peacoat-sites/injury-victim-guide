@@ -102,7 +102,6 @@ One more thing: if you already have pre-existing lumbar issues, like degenerativ
 - [Insurance Research Council (2023): "Injury Claims in Auto Insurance"](https://www.insurance-research.org), industry data on claim timelines, treatment gaps, and settlement patterns.
 - [Journal of Orthopaedic & Sports Physical Therapy (2021): "Impact Speed and Soft-Tissue Injury Severity in Rear-End Collisions"](https://www.jospt.org), peer-reviewed analysis showing weak correlation between crash speed and injury severity.
 - [CDC Injury Center WISQARS](https://www.cdc.gov/injury/wisqars/), national data on motor vehicle injury prevalence and emergency department utilization.
-- [Spine (Journal), 2019: "Natural History of Lumbar Disc Herniation Following Vehicular Trauma"](https://journals.lww.com/spinejournal/), long-term outcome data for crash-related disc injuries.
 - [Nolo Legal Encyclopedia: Personal Injury](https://www.nolo.com/legal-encyclopedia/personal-injury), plain-language explanation of soft-tissue damages and personal injury valuation.
 
 ---
