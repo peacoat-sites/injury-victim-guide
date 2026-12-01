@@ -18,7 +18,7 @@ faqs:
  - q: "What if the other driver had no insurance?"
    a: "You may still have options. Your own uninsured motorist (UM) coverage can step in. If you don't have it, this is an important reminder to add it immediately. You can also sue the at-fault driver personally, though collecting on a judgment against someone with no assets can be practically difficult."
  - q: "Do I need a lawyer for a car accident settlement?"
-   a: "Not always. For minor injuries with clear liability and a quick, fair-looking offer, some people handle claims on their own successfully. But for any injury requiring surgery, hospitalization, ongoing treatment, or resulting in permanent limitation, having a personal injury attorney evaluate your case costs you nothing upfront (most work on contingency) and almost always results in a higher recovery even after the attorney's fee. In my experience, insurers simply negotiate differently when they know you have representation."
+   a: "Not always. For minor injuries with clear liability and a quick, fair-looking offer, some people handle claims on their own successfully. But for any injury requiring surgery, hospitalization, ongoing treatment, or resulting in permanent limitation, having a personal injury attorney evaluate your case costs you nothing upfront (most work on contingency) and often results in a higher recovery even after the attorney's fee. Insurers tend to negotiate differently when they know you have representation, so ask for a free consultation and compare what the attorney expects to recover against the offer on the table before you decide."
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
 author_title: "Medical Documentation"

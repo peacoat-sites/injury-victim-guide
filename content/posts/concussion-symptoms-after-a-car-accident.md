@@ -28,7 +28,7 @@ faqs:
 
 Roughly 3.8 million people experience a sports- or recreation-related concussion every year in the United States, according to the CDC, but that number almost certainly undercounts the real figure because car accident concussions get tallied separately, and many never get reported at all. Research published in the journal *Brain Injury* indicates that up to 50% of people who sustain a mild traumatic brain injury (mTBI) in a motor vehicle collision are discharged from the emergency room without ever receiving a formal concussion diagnosis. Many go home with a headache, assume they're fine, and don't understand why they feel strange for the next three weeks.
 
-I made this mistake myself, in a way. Not personally as a crash victim, but professionally: I once reviewed a claim file for a woman in Phoenix who had rear-ended a truck at around 35 mph. The ER notes said "no loss of consciousness," the CT scan was normal, and I flagged the file for a low settlement offer because there was "no objective evidence of brain injury." I was wrong. Normal CT scans are completely consistent with concussion. The injury is functional, not structural, and standard imaging almost never shows it. I cringe thinking about how many files I processed that way before I understood what I was actually looking at.
+Insurers and even some clinicians make a common mistake here. Say a driver rear-ends a truck at around 35 mph. The ER notes say "no loss of consciousness," the CT scan is normal, and a claims reviewer flags the file for a low offer because there is "no objective evidence of brain injury." That conclusion is wrong. Normal CT scans are completely consistent with concussion. The injury is functional, not structural, and standard imaging almost never shows it. If an insurer cites a clean scan to dispute your concussion, ask them to explain how a test that cannot detect functional injury rules one out.
 
 So let's get into it. Because if you've been in a car accident and something feels off, but everyone keeps telling you the scans are clean, you need to understand what's actually happening inside your skull.
 
@@ -40,9 +40,9 @@ Standard CT scans and MRIs detect structural damage: bleeding, swelling, torn ti
 
 ## The Symptoms: What to Watch For, and When They Show Up
 
-This is where things get genuinely complicated, and where I see people get blindsided. Concussion symptoms after a car accident don't always announce themselves immediately. The adrenaline response during and after a crash is powerful enough to mask a lot. I've read hundreds of statements from crash victims who said they "felt fine at the scene" and then woke up the next morning feeling like they'd been hit by a second truck.
+This is where things get genuinely complicated, and where people get blindsided. Concussion symptoms after a car accident don't always announce themselves immediately. The adrenaline response during and after a crash is powerful enough to mask a lot. It is common for someone to feel fine at the scene and then wake up the next morning with a pounding headache, fog, and dizziness. If that happens to you, treat it as a real change and get evaluated rather than assuming you slept wrong.
 
-Here's a rough breakdown of symptom timing based on what the clinical literature describes and what I've observed in claim files over a combined 20-plus years on both sides of this:
+Here's a rough breakdown of symptom timing based on what the clinical literature describes:
 
 | Symptom Category | Common Examples | Typical Onset | When to Worry |
 |---|---|---|---|
@@ -53,7 +53,7 @@ Here's a rough breakdown of symptom timing based on what the clinical literature
 | Vestibular | Balance problems, feeling "off," motion sickness in vehicles | Hours to 7 days | Persistent or worsening |
 | Post-concussion syndrome | Any of the above persisting beyond 4 weeks | 1 month+ | Requires specialist referral |
 
-The physical symptoms tend to come first and feel the most obvious. But what most people don't realize is that the emotional and cognitive symptoms can be delayed by a week or more and are often the most disruptive to daily life. A reader contacted me after a freeway collision in Sacramento last year; she'd been back to work within four days, thought she was recovered, and then completely fell apart at a meeting when she couldn't follow a conversation she would normally have led with ease. That's a concussion. It presented late, it confused everyone around her, and it wasn't taken seriously for another two weeks because the original ER discharge had said she was fine.
+The physical symptoms tend to come first and feel the most obvious. But what most people don't realize is that the emotional and cognitive symptoms can be delayed by a week or more and are often the most disruptive to daily life. Picture someone who is back at work within four days, thinks they have recovered, and then falls apart in a meeting because they can't follow a conversation they would normally have led with ease. That is a typical late-presenting concussion. It confuses everyone around the person, and it often isn't taken seriously because the original ER discharge said they were fine. If new cognitive or emotional symptoms appear days after a crash, tell your doctor right away and say plainly that they started after the accident.
 
 Pay particular attention to these red flags that require immediate emergency care: a headache that dramatically worsens after it seemed to stabilize, repeated vomiting, one pupil larger than the other, slurred speech, seizures, inability to recognize people or places, or losing consciousness. Those can indicate a more serious bleed that initial imaging might have missed on timing. Get back to an ER immediately.
 
@@ -63,7 +63,7 @@ The drop-off in that chart is real, but the tail is where the serious cases hide
 
 ## The Documentation Problem (And Why It Will Hurt You Later)
 
-Here's where my adjuster brain kicks in, and I want to be blunt with you.
+Here's where insurance practice matters most, so the advice is blunt.
 
 Insurance companies, including your own, are trained to look for gaps in medical treatment. If you didn't go to the doctor until five days after the crash, that gap will be used to argue your symptoms aren't related. If you went once and then stopped going, that will be used to argue you recovered quickly. If you described your headache as "mild" to the triage nurse because you were trying not to be dramatic, that word "mild" will appear in your medical records and follow you for months.
 

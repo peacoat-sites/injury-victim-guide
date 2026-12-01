@@ -40,7 +40,7 @@ Here's what the insurance company's adjuster is actually doing when your claim c
 
 What most people don't realize is that adjusters are trained to look for gaps. A gap of more than two or three weeks between your accident date and your first medical visit gets flagged. A gap mid-treatment gets flagged. An inconsistency between what you told the ER doctor and what you told your orthopedist six weeks later gets flagged. These gaps don't automatically kill your case, but every one of them is something the other side will use to argue your injuries weren't serious, or weren't caused by their client.
 
-I've seen claims cut in half over a six-week treatment gap the client couldn't explain. In reality, the person couldn't afford to miss work for appointments. Completely understandable. But without documentation of *why* there was a gap, the adjuster just sees a gap.
+A treatment gap you can't explain can sharply reduce what an adjuster is willing to pay. Often the real reason is ordinary: you couldn't afford to miss work for appointments, or you had no transportation. That is completely understandable, but without documentation of *why* there was a gap, the adjuster just sees a gap. If you pause treatment, tell your provider the reason so it goes into the chart, and keep any texts, emails, or work schedules that back it up.
 
 The other thing records do is establish something called the "causal link," which is lawyer-speak for the chain connecting the accident to your injury to your treatment. Your attorney and the opposing side will both build arguments around that chain. Strong records make the chain obvious. Weak or missing records make it a debate.
 
@@ -66,7 +66,7 @@ I'll be direct about something most articles won't say plainly. If you have a pr
 
 What they'll argue is that your pain, limitation, or need for treatment existed before the accident. Sometimes that's partially true. But "partially true" is not the same as "you get nothing." Most states recognize a legal concept often called the "eggshell plaintiff" rule, which means a defendant takes you as they find you. If you had a mildly arthritic knee and the accident made it significantly worse, you may still be entitled to compensation for the worsening.
 
-The way you fight this is with records that clearly document your *baseline* before the accident and the *change* after. This is why I tell anyone who'll listen: if you see a doctor before an accident for a chronic condition, those records showing you were managing fine are actually valuable later. They become your before-and-after comparison.
+The way you fight this is with records that clearly document your *baseline* before the accident and the *change* after. If you saw a doctor before the accident for a chronic condition, records showing you were managing fine are actually valuable later. They become your before-and-after comparison. Request those older records early too, so you know what they say before the insurance company reads them.
 
 The Nolo personal injury resources are worth reading on this point because they explain clearly how pre-existing conditions are handled across different claim types, without oversimplifying it.
 
@@ -76,7 +76,7 @@ The Nolo personal injury resources are worth reading on this point because they 
 
 Medical records contain errors more often than patients realize. Wrong dates, misspelled medications, notes copied from a previous visit and accidentally applied to a new one, a doctor who misunderstood something you said and documented it differently. In a normal medical context, these errors are annoying but usually not dangerous. In a personal injury case, they can be case-altering.
 
-I once saw a case where an ER nurse charted "patient denies pain" when the patient had actually said "denies *chest* pain." The patient had significant back pain from a car accident. That three-word difference showed up in the defense's summary judgment motion.
+One wrong word can change how a record reads. For example, say an ER nurse charts "patient denies pain" when the patient actually said "denies *chest* pain." If that patient had significant back pain from a car accident, the defense could point to that line to argue there was no pain at the time. A short charting slip like that can end up quoted in a defense motion, so read the ER and first-visit notes closely for exactly this kind of shorthand.
 
 You can request corrections to your medical records under HIPAA. The process involves submitting a written amendment request, and the provider can actually decline if they believe the record is accurate. But the attempt matters, and your attorney can address disputed entries in other ways, including with a sworn statement from you explaining the discrepancy.
 

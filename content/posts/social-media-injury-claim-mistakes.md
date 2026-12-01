@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Three days after her car accident, a woman I'll call Dana posted a photo on Instagram. She was at her cousin's birthday party, smiling, holding a piece of cake. The caption said "finally feeling more like myself." Her attorney didn't find out about that post until the insurance company's lawyer brought it up during mediation. The settlement offer dropped by more than half that same afternoon.
+Say a claimant, call her Dana, posts a photo on Instagram three days after a car accident. She is at her cousin's birthday party, smiling, holding a piece of cake. The caption says "finally feeling more like myself." Her attorney never sees the post. The first time it comes up is when the insurance company's lawyer raises it during mediation, and the settlement offer drops. This is a hypothetical, but it shows how a single smiling photo, stripped of context, can be used to argue that injuries are minor. The fix is simple: assume anything you post can reach the other side, and tell your attorney about any posts, tags, or photos of you that exist, so nothing surprises them at the table.
 
 Insurance adjusters spend years on the other side of that table. Insurance adjusters are looking for that photo.
 
@@ -80,7 +80,7 @@ In contrast, one documented scenario involved a claimant who posted a video of h
 
 ---
 
-## The Part That Makes Me Genuinely Frustrated
+## The Part That Is Genuinely Frustrating
 
 What is genuinely troubling about all of this is that it punishes people for being human. Nobody should have to perform their suffering for an insurance company. The fact that you went to your cousin's birthday party doesn't mean your injuries aren't real. People push through pain. People have good days and bad days. People don't stay home in bed for six months just because they're injured.
 

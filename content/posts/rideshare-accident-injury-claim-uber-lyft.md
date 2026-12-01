@@ -90,7 +90,7 @@ Keeping organized records throughout the entire process will save you real money
 
 ## Dealing With Uber and Lyft's Insurance Companies
 
-Here's the part nobody wants to hear: the insurance companies working with Uber and Lyft are very good at their jobs. Their job is to resolve claims for as little money as possible. Adjusters are trained to resolve claims for as little money as possible. I know how this works from the inside.
+Here's the part nobody wants to hear: the insurance companies working with Uber and Lyft are very good at their jobs. Their job is to resolve claims for as little money as possible, and adjusters are trained to do exactly that. Treat every call as a negotiation, not a courtesy. Before you talk to anyone, ask for the adjuster's name and the claim number, and keep your own notes on what was said and when.
 
 When you report the accident, you'll be assigned a claims representative. They'll be polite. They'll seem helpful. They might offer a quick settlement within days. That early offer is almost never in your best interest, especially if you're still receiving medical treatment and don't yet know the full extent of your injuries.
 

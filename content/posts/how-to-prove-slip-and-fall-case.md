@@ -47,7 +47,7 @@ Then there's damages. You must show actual harm: medical bills, lost wages, docu
 
 ## The Evidence That Actually Wins These Cases
 
-What surprised me on the claims side was how many people would call within days of a fall, furious and hurting, but with almost nothing usable to work with. The [wet floor](/wet-floor-slip-and-fall-injury/) had dried by then. The broken handrail was fixed. Surveillance footage had been overwritten. Property owners don't always do this maliciously. They just have no legal duty to preserve your case.
+Many people wait days after a fall before they think about evidence, and by then almost nothing usable is left. The [wet floor](/wet-floor-slip-and-fall-injury/) has dried. The broken handrail has been fixed. Surveillance footage has been overwritten. Property owners don't always do this maliciously. They just have no legal duty to preserve your case. That is why the first hours matter most: capture the hazard yourself before it changes, and ask in writing that the owner keep any footage.
 
 Here's what you need to get, fast:
 

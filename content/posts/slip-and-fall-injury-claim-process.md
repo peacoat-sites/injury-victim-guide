@@ -73,7 +73,7 @@ Once you've stabilized and documented, the formal claim process begins. Here's w
 
 **Notifying the property owner's insurer.** You or an attorney will file a claim with the property owner's liability insurance carrier. Slip and fall claims typically go through the property's general liability or commercial property policy, not your own insurance.
 
-**The investigation period.** The insurer assigns an adjuster (I was one of these for 12 years) who reviews the incident report, pulls surveillance footage if it exists, talks to employees or witnesses, and evaluates your medical records. This is the phase where what you documented in the first 48 hours becomes critically important. Insurers move at their own pace here. Weeks, sometimes months.
+**The investigation period.** The insurer assigns an adjuster who reviews the incident report, pulls surveillance footage if it exists, talks to employees or witnesses, and evaluates your medical records. This is the phase where what you documented in the first 48 hours becomes especially important, because the adjuster will compare your account against those records. Insurers move at their own pace here. Weeks, sometimes months.
 
 **The demand letter.** Once your medical treatment has reached what's called "maximum medical improvement", the point where your doctors expect your condition to stabilize, you or your attorney can send a demand letter to the insurer. This letter lays out the facts, the liability argument, your medical expenses, lost wages, and pain and suffering damages. It asks for a specific settlement amount.
 
@@ -106,7 +106,7 @@ The Insurance Information Institute reports that liability claims, including sli
 
 ## Should You Hire an Attorney, and When?
 
-Here's what I tell people when they ask: it depends on the severity of your injury and the complexity of your situation.
+The honest answer to whether you need an attorney is that it depends on the severity of your injury and the complexity of your situation.
 
 For minor injuries with quick recovery and a cooperative property owner, some people handle small claims themselves or negotiate directly with the insurer. That's a legitimate choice.
 

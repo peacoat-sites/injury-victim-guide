@@ -41,7 +41,7 @@ Your claim's value isn't determined by a single formula. It's shaped by the stre
 
 If you're trying to understand why one soft tissue claim settles for $15,000 and another reaches $200,000, here are the variables that actually matter.
 
-**Medical documentation and treatment consistency.** This is the single biggest lever you have. A continuous record of treatment, from an ER visit right through to physical therapy and specialist follow-up, tells a coherent story. Gaps in treatment are the first thing an adjuster uses to argue you weren't that hurt. I've seen solid claims shrink significantly because someone waited three weeks before seeing a doctor, or stopped going to PT after feeling slightly better.
+**Medical documentation and treatment consistency.** This is the single biggest lever you have. A continuous record of treatment, from an ER visit right through to physical therapy and specialist follow-up, tells a coherent story. Gaps in treatment are the first thing an adjuster uses to argue you weren't that hurt. A solid claim can shrink significantly if you wait three weeks before seeing a doctor, or stop going to PT after feeling slightly better. The adjuster will argue the injury healed on its own or came from something else. If you do have to pause treatment, say because of cost, a work conflict, or a scheduling problem, have the reason written in your chart, and ask your doctor before you stop PT so the record shows a planned discharge instead of a drop-off.
 
 **Objective findings versus subjective complaints.** "My neck hurts" is subjective. An MRI showing a C5-C6 disc herniation with nerve impingement is objective. Both matter, but objective findings make it exponentially harder for the carrier to lowball you.
 

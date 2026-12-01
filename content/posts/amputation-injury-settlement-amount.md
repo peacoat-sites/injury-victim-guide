@@ -25,7 +25,7 @@ author_title: "Claims Process"
 author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people I talk to after a [catastrophic injury](/catastrophic-injury-lawsuit-process/) have already made at least one serious mistake with their claim before they ever call an attorney. They've given a recorded statement to the insurance adjuster. They've accepted a quick "goodwill" payment that quietly released part of their claim. They've posted a photo on Instagram trying to prove they're coping okay.
+Many people have already made at least one serious mistake with their claim after a [catastrophic injury](/catastrophic-injury-lawsuit-process/) before they ever call an attorney. Common ones: giving a recorded statement to the insurance adjuster, accepting a quick "goodwill" payment that quietly released part of the claim, or posting a photo on Instagram to show they're coping okay. Before you do any of these, check three things: do not give a recorded statement until an attorney has advised you, read any payment paperwork for release language before you cash or sign anything, and stay off social media about your recovery.
 
 With amputation injuries specifically, that pattern plays out differently. The damages are so obviously severe that insurance companies don't bother lowballing the way they do with soft tissue cases. Instead, they go quiet. They drag their feet. They wait for your medical bills to pile up and your savings to drain while their defense team builds a strategy.
 

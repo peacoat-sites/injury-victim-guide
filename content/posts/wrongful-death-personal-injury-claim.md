@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Someone you loved died because of another person's negligence. You're probably exhausted, you might be deep in grief, and somewhere in the middle of all that, someone told you that you might have a "wrongful death claim." And now you're sitting here trying to figure out what that even means while also trying to hold everything else together.
 
-I've sat across from a lot of families in that exact spot. What I want to do here is give you the kind of clear, honest explanation that most legal websites bury under a pile of qualifications. You deserve to understand what you're actually dealing with.
+Families in this position are often exhausted, grieving, and unsure where to start. This guide aims to give you the kind of clear, honest explanation that most legal websites bury under a pile of qualifications. You deserve to understand what you're actually dealing with.
 
 ## What a Wrongful Death Claim Actually Is
 
@@ -43,7 +43,7 @@ Not every family member has the legal standing to file a wrongful death lawsuit.
 
 In most states, the surviving spouse, adult children, and sometimes parents of the deceased can file, particularly if the deceased had no spouse or children. Some states extend this to siblings, financial dependents, or anyone who was financially dependent on the person who died. California, Texas, Florida, New York, they all handle the eligible parties list a little differently.
 
-Here's what I tell people who ask: check your state's specific statute before assuming anything. The [Insurance Information Institute](https://www.iii.org/) has a solid overview of how state laws differ, and it's a good starting point before you talk to anyone.
+Before assuming anything, check your state's specific statute. Look for who is allowed to file, who must file as personal representative, and what the filing deadline is. The [Insurance Information Institute](https://www.iii.org/) has a solid overview of how state laws differ, and it's a good starting point before you talk to anyone.
 
 There's also the question of who actually files the lawsuit. In many states, the suit must be filed by a "personal representative" of the deceased's estate, even if the compensation will ultimately go to surviving family members. That means someone (often named in a will, or appointed by a probate court) formally brings the case. The family members are the real beneficiaries, but procedurally there's a middleman role involved. This sounds more complicated than it usually ends up being in practice, but it does mean the legal and family dynamics can get messy when families aren't unified.
 

@@ -104,7 +104,7 @@ Worth knowing, even if you never need it.
 
 ---
 
-## My Actual Recommendation
+## The Actual Recommendation
 
 Don't sign the insurer's release before talking to a personal injury attorney.
 

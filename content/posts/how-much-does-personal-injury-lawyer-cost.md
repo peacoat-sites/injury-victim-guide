@@ -89,7 +89,7 @@ Car accidents and slip-and-fall cases (the most common types) almost always use 
 
 Wrongful death cases and catastrophic injury cases with high potential damages attract highly experienced attorneys willing to work on contingency because the upside justifies the investment. If you have a serious case, you're actually more likely to find an excellent attorney willing to take it without any upfront cost to you.
 
-One thing I tell people who contact me directly: if an attorney is demanding a significant retainer (upfront payment) for a standard personal injury case, that's a yellow flag worth paying attention to. Not automatic disqualification, but worth asking why.
+One warning sign to watch for: if an attorney demands a significant retainer (upfront payment) for a standard personal injury case, treat it as a yellow flag. Most firms handling these cases work on contingency and advance the costs themselves. A retainer is not automatic disqualification, but ask why it is required, what it covers, whether any unused portion is refunded, and get the answers in writing before you sign.
 
 ---
 

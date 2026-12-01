@@ -25,7 +25,7 @@ author_title: "Settlements"
 author_bio: "Maya Rivera is the byline used at Injury Victim Guide for articles on how injury claims are valued and negotiated. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You walked away from the fender-bender feeling shaken but okay. The other driver exchanged insurance info, a police officer filed a report, and you told everyone on the scene that you were fine. Three days later you wake up and can't turn your head. By day five, you're having headaches so severe you're calling out of work. Sound familiar? I've sat across from dozens of people in this exact situation, and the first thing most of them say is: "I feel stupid. I told them I wasn't hurt." You're not stupid. You're human. And what happened to your body is backed by real biology.
+You walked away from the fender-bender feeling shaken but okay. The other driver exchanged insurance info, a police officer filed a report, and you told everyone on the scene that you were fine. Three days later you wake up and can't turn your head. By day five, you're having headaches so severe you're calling out of work. Sound familiar? Many people in this situation think: "I feel stupid. I told them I wasn't hurt." You're not stupid. You're human. And what happened to your body is backed by real biology.
 
 ---
 
@@ -91,7 +91,7 @@ Even if you feel okay. Tell your doctor you were in a car accident. Report every
 Start on the day of the crash. Every single day, write down how you're feeling physically and mentally. Use a 1-10 scale for pain. Note what you couldn't do, how you slept, whether you missed work. This isn't being dramatic. This is building a case. A plain notebook works, or a structured [injury documentation journal](https://www.amazon.com/s?k=injury+documentation+journal) keeps you consistent. (The site earns a commission on these purchases.)
 
 **Don't sign anything an insurance company sends you immediately.**
-If the other driver's insurance reaches out asking you to sign a medical release or settle, pause. Once you sign a release, you typically can't go back for symptoms that show up later. I watched this unfold repeatedly. Someone settles for $1,500 on day three, feels good about it, then spends $12,000 on physical therapy for a neck injury that appeared on day six. The claim is closed. You're done.
+If the other driver's insurance reaches out asking you to sign a medical release or settle, pause. Once you sign a release, you typically can't go back for symptoms that show up later. Here is how that plays out. Say someone settles for $1,500 on day three and feels good about it, then spends $12,000 on physical therapy for a neck injury that appeared on day six (example numbers). The claim is closed. You're done. Before signing anything, ask whether your symptoms have fully played out and whether a doctor has cleared you.
 
 **Get copies of everything medical.**
 Every doctor visit, imaging result, prescription. Keep originals organized. A [medical records organizer](https://www.amazon.com/s?k=medical+records+organizer) with tabs saves real time if this turns into a legal claim. (Same commission disclosure applies.)
@@ -103,7 +103,7 @@ Most offer free initial consultations. The [American Bar Association](https://ww
 
 ## How Insurance Companies Handle Delayed Injury Claims
 
-Insurance adjusters are trained to close claims fast and cheap. That wasn't a conspiracy when I worked as one. It was the job.
+Insurance adjusters are trained to close claims fast and cheap. That isn't a conspiracy. It's the job, and it helps to know it before you pick up the phone.
 
 When someone calls three days after a crash saying they now have neck pain, the first instinct is doubt. The adjuster's notes will mark the timeline. They'll review what you said at the scene. They'll check whether you got immediate medical care.
 

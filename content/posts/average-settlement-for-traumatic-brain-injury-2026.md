@@ -25,7 +25,7 @@ author_title: "Workplace Injuries"
 author_bio: "Denise Wallace is the byline used at Injury Victim Guide for articles on workers' compensation and workplace injury claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Nobody can tell you what your traumatic brain injury case is worth. Not me, not a personal injury attorney you found at 2 a.m., not a settlement calculator you stumbled across online. What I *can* tell you is that most of what you'll read about "average TBI settlements" is either dangerously misleading or so vague it's useless, and after 12 years on the other side of these claims, I think you deserve a more honest picture.
+Nobody can tell you what your traumatic brain injury case is worth. Not a personal injury attorney you found at 2 a.m., not a settlement calculator you stumbled across online. What this guide can do is explain why most of what you'll read about "average TBI settlements" is either dangerously misleading or so vague it's useless, and give you a more honest picture of what actually drives value.
 
 Let me start with the number everyone wants: studies and jury verdict databases consistently show TBI settlements ranging from under $100,000 for mild cases to well over $10 million for severe ones. A 2023 analysis by Jury Verdict Research put the median plaintiff verdict in [traumatic brain injury cases](/traumatic-brain-injury-claim-guide/) at roughly $1.2 million. That sounds impressive until you understand what that number actually means, where it comes from, and why it probably tells you almost nothing about your specific situation.
 
@@ -70,11 +70,11 @@ Forget the average. These are the variables that actually determine where your c
 
 ## The Mild TBI Problem (And Why It Gets Complicated)
 
-I want to spend more time here because it's where I see the most confusion and the most injustice.
+The mild TBI category deserves extra attention, because it is where claimants face the most confusion and the most unfair outcomes.
 
 The research on mild TBI outcomes is genuinely mixed. Most people with a concussion recover fully within weeks. A meaningful subset, estimates range from 15% to 30% depending on the study, develop what's called Persistent Post-Concussion Syndrome, a cluster of symptoms including headaches, cognitive fog, light sensitivity, irritability, and sleep disruption that can last months or years. The problem is that there's no blood test for this. There's no scan. It lives in reported symptoms and functional testing.
 
-Insurance companies have spent decades building defenses around this ambiguity. I watched it from the inside. Adjusters are trained to look for pre-existing conditions, prior head injuries, anxiety and depression diagnoses (which overlap symptomatically with PCS), and gaps in treatment. None of this means the injury isn't real. It means the claim requires more proof, more documentation, and frankly more experienced legal representation.
+Insurance companies have spent decades building defenses around this ambiguity. Adjusters are trained to look for pre-existing conditions, prior head injuries, anxiety and depression diagnoses (which overlap symptomatically with PCS), and gaps in treatment. Before you talk to anyone, check your own records for each of those four items and ask your doctor to address them in writing. None of this means the injury isn't real. It means the claim requires more proof, more documentation, and frankly more experienced legal representation.
 
 Factors that strengthen these cases include a comprehensive neuropsychological evaluation (not just a brief cognitive screening), detailed records of how life has changed (journals, employer records, family testimony), and sometimes a specialist in functional medicine or brain injury rehabilitation who can address the long-term trajectory. Keeping your records organized and accessible matters enormously over a multi-year process.
 
@@ -90,7 +90,7 @@ Structured settlements are also worth understanding. In high-value TBI cases, es
 
 ---
 
-The honest thing I can tell you after everything I've learned on both sides of these claims: your case is specific to you in ways that no article can fully account for. What I hope you take from this is a clearer framework for asking the right questions, a healthier skepticism of easy answers, and the understanding that the insurance company on the other side has professionals working their angle. You deserve the same.
+The honest bottom line: your case is specific to you in ways that no article can fully account for. What you should take from this is a clearer framework for asking the right questions, a healthier skepticism of easy answers, and the understanding that the insurance company on the other side has professionals working their angle. You deserve the same.
 
 ## Sources & References
 

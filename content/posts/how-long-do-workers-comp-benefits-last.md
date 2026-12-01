@@ -51,7 +51,7 @@ MMI is the moment your treating physician decides your condition has stabilized.
 
 This is the hinge point of your entire claim. Once MMI is declared, your TTD benefits stop (or convert to TPD if you're working light duty). An impairment rating gets assigned. The carrier moves to close or settle the file.
 
-Here's what I saw happen constantly during my adjuster years: the carrier schedules an Independent Medical Exam. The IME doctor, who the insurance company selected and paid for, declares MMI sooner than your treating physician would have. Your benefits get cut off. You appeal. That process takes months.
+Here is a common pattern: the carrier schedules an Independent Medical Exam. The IME doctor, who the insurance company selected and paid for, declares MMI sooner than your treating physician would have. Your benefits get cut off. You appeal. That process takes months. If an IME is scheduled, ask your treating physician for a written opinion on whether you have reached MMI, and request a copy of the IME report as soon as it is issued so you can challenge its findings quickly.
 
 I'm not saying all IME physicians are corrupt. Some are genuinely independent and thorough. But the structural incentive is real, and [the American Bar Association's guidance](https://www.americanbar.org/groups/public_education/) on workers' comp disputes specifically flags IME bias as a documented problem worth challenging. If your IME date is coming up, prepare as if your benefits depend on it. Because they do.
 
@@ -95,9 +95,9 @@ Same injury. Different state. Dramatically different outcomes.
 
 At some point, especially if your injury is serious, the carrier will offer you a settlement. In most states this is called a "compromise and release" or a "stipulated award." The [lump sum](/structured-settlement-vs-lump-sum-injury/) closes out some or all of your future benefit entitlement in exchange for a check today.
 
-I thought settlements were almost always a raw deal for workers until I saw enough cases to revise that view. The honest answer: it depends entirely on your specific prognosis, your state's benefit formula, and the discount rate the carrier is using to calculate present value of your future benefits.
+Settlements are not automatically a raw deal, and they are not automatically a good one. The honest answer: it depends entirely on your specific prognosis, your state's benefit formula, and the discount rate the carrier is using to calculate present value of your future benefits. Ask the carrier how it calculated the offer, then compare it with the total benefits you could expect if you kept your claim open.
 
-What I'd tell a friend sitting across from me at this point: don't sign anything before a workers' comp attorney reviews the math. Most of them take these cases on contingency, meaning they get a percentage of any additional money they negotiate. The consultation is almost always free. One case I reviewed years ago had a worker accepting $41,000 to close a claim that had a calculable future benefit stream of over $118,000. He didn't have a lawyer. The carrier's offer was completely legal.
+Don't sign anything before a workers' comp attorney reviews the math. Most of them take these cases on contingency, meaning they get a percentage of any additional money they negotiate. The consultation is almost always free. Here is a hypothetical example of what is at stake: say a worker without a lawyer accepts $41,000 to close a claim that has a calculable future benefit stream of over $118,000. That would leave more than $77,000 on the table, and the carrier's offer could still be completely legal. A lawyer can check whether the offer reflects what your claim is actually worth.
 
 If you're managing your own medical records and documentation through this process, something like [a personal injury documentation workbook](https://www.amazon.com/s?k=personal+injury+documentation+workbook) (the site may earn a small commission) can help you organize treatment dates, wage records, and benefit letters in one place before any negotiation conversation.
 

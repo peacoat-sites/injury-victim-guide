@@ -42,11 +42,11 @@ The American Medical Association's Guides to the Evaluation of Permanent Impairm
 
 The physician who declares MMI may assign that rating at the same time, or it might be done separately. Depends on the state, the type of claim, and sometimes just the doctor's practice. Workers' comp claims almost always formalize the rating; third-party auto or premises liability claims use it more loosely, as one factor among many.
 
-One detail that doesn't show up in the standard explanations: the actual MMI determination often happens at the end of a routine follow-up appointment, almost as an aside, not a formal sit-down conversation. A reader, Maria from Phoenix, told me her orthopedist mentioned it in passing while she was getting off the exam table. She didn't even know what it meant until the insurance company sent a letter three days later asking to schedule a settlement conference. Don't let that happen to you. Ask at every appointment whether MMI has been documented in your chart.
+One detail that doesn't show up in the standard explanations: the actual MMI determination often happens at the end of a routine follow-up appointment, almost as an aside, not a formal sit-down conversation. For example, say an orthopedist mentions it in passing while you're getting off the exam table. You might not know what it means until the insurance company sends a letter days later asking to schedule a settlement conference. Don't let that happen to you. Ask at every appointment whether MMI has been documented in your chart.
 
 ## Why Insurance Companies Love an Early MMI
 
-I'll be direct here, because I watched this dynamic play out from the inside.
+Here is the plain version: the insurer's interests and yours pull in opposite directions on MMI timing, and the pressure often starts before you notice it.
 
 Insurers have a financial incentive to push for early MMI. The sooner MMI is declared, the sooner future medical costs get capped in the settlement conversation. If your treating physician declares MMI at six months when you're still actively symptomatic, the insurer can argue your damages are now finite and calculable. That argument is a lot easier to make if the clock has already stopped.
 
@@ -66,7 +66,7 @@ This is the table that would have saved Maria and a lot of people like her.
 | MMI disputed, second opinion obtained | Before settlement, after counter-evaluation | Highest potential recovery if disputing a premature or inaccurate MMI |
 | MMI contested and overturned | Further treatment authorized | Claim reopened; value resets based on updated prognosis |
 
-Three worked examples from the types of cases I've reviewed:
+Here are three hypothetical examples of how these cases can play out. The figures are illustrative only:
 
 Soft tissue back injury, MMI declared at 8 weeks → Claimant settled immediately for $18,400 → Six months later, MRI showed herniated disc requiring surgery estimated at $47,000. Settlement was final. No recourse.
 

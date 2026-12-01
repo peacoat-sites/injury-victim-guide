@@ -48,7 +48,7 @@ The sweet spot? An attorney who handles personal injury cases specifically, is l
 
 ## The Contingency Fee System: What It Actually Means for You
 
-Personal injury lawyers almost universally work on contingency. You pay nothing upfront; they take a percentage of your recovery, typically 33% if the case settles before trial and often 40% or more if it goes to litigation. This is actually a good system for injury victims, and I say that as someone who used to sit on the insurance side watching it work.
+Personal injury lawyers almost universally work on contingency. You pay nothing upfront; they take a percentage of your recovery, typically 33% if the case settles before trial and often 40% or more if it goes to litigation. This is actually a good system for injury victims, because the lawyer only earns a fee if you recover money.
 
 Here's why it aligns incentives: your lawyer only gets paid if you do. They're not billing you $400 an hour to write letters; they're motivated to actually win. That said, there are a few things about contingency that catch people off guard.
 
@@ -64,13 +64,13 @@ Third, "no win, no fee" sometimes means you're still on the hook for expenses if
 
 Bar ratings and Martindale-Hubbell scores are useful as a floor, not a ceiling. A lawyer can have stellar ratings and still be someone who settles everything fast and cheap because they've got a high-volume practice.
 
-Here's what I actually look for now, and what I tell people when they ask:
+Here's what to look for, and the checks worth running before you sign with anyone:
 
 **Ask specifically about their case mix.** How many personal injury cases do they handle per year? What percentage of their practice is PI? If they say "oh, 20 or 30 cases a year," that's a smaller boutique operation. Some of those are excellent. But if they're handling 500 cases, ask how that volume affects how much attention your case gets.
 
 **Ask who will actually handle your case.** Big firms sometimes advertise their senior partners in commercials, then assign your case to a first-year associate. Not always bad, but you should know. Ask directly: "Who will I call when I have questions? Who will be in the room when my deposition is taken?"
 
-**Ask what percentage of cases they take to trial versus settle.** Here's a counterintuitive one: a lawyer who never goes to trial has no credibility as a threat. Insurance adjusters (I was one, I know this firsthand) track which attorneys actually litigate and which ones are settlement mills. If the insurance company knows your lawyer always settles, they'll lowball you. An attorney with a genuine trial record gets better settlement offers.
+**Ask what percentage of cases they take to trial versus settle.** Here's a counterintuitive one: a lawyer who never goes to trial has no credibility as a threat. Insurance adjusters track which attorneys actually litigate and which ones are settlement mills. If the insurance company knows your lawyer always settles, they have little reason to raise a low offer. An attorney with a genuine trial record tends to get better settlement offers. Ask when they last tried a case and how it turned out.
 
 **Look at Google and Avvo reviews with specific eyes.** Don't just count stars. Read for patterns. Do multiple reviewers mention poor communication? That's a red flag that tends to be structural, not a one-off. Do reviewers mention the attorney called them personally, explained things clearly, went to trial? Those specifics tell you something.
 
@@ -80,13 +80,13 @@ Here's what I actually look for now, and what I tell people when they ask:
 
 ## The Questions That Reveal the Most
 
-A few specific questions I'd encourage you to ask during a consultation, based on years of watching cases play out from both sides:
+Here are a few specific questions worth asking during a consultation, because the answers show how a lawyer actually thinks about cases:
 
 "What's your honest assessment of my case's value range, and how did you get there?" A good lawyer won't give you a number on day one without records, but they should explain the framework: liability percentage, medical specials, permanency, lost wages. If they throw out a big number immediately with no explanation, that's a red flag. They're selling, not advising.
 
 "Have you handled cases against [the specific insurer]?" This sounds granular, but it matters. Allstate, GEICO, State Farm, Farmers, Liberty Mutual, they all have distinct claims-handling cultures and preferred defense firms. An attorney who's gone up against a particular insurer fifty times knows where they bend and where they dig in.
 
-"What's the biggest mistake clients make that hurts their own case?" This is a favorite of mine. A confident, experienced attorney will answer this immediately, because they've seen it happen repeatedly. Social media posts. Gaps in medical treatment. Giving recorded statements to the other side's adjuster without counsel. The answer tells you how they think about cases.
+"What's the biggest mistake clients make that hurts their own case?" This question is worth asking every attorney you meet. A confident, experienced attorney will answer it immediately, because they have seen it happen repeatedly. Social media posts. Gaps in medical treatment. Giving recorded statements to the other side's adjuster without counsel. The answer tells you how they think about cases.
 
 ---
 
@@ -96,11 +96,11 @@ A woman in suburban Atlanta was rear-ended in 2024, suffered a herniated disc at
 
 A man in Houston with a moderate soft-tissue injury hired a boutique firm with strong trial credentials. Liability was clear (he was hit while stopped at a red light), and the insurer offered $18,000 to start. The attorney filed suit immediately, conducted discovery, and the case settled for $67,000 eight months later. The attorney didn't even have to go to trial; filing suit alone changed the math. → Filing suit, or credibly threatening to, is sometimes the entire negotiating move.
 
-I worked with a reader in late 2025 (she found me through a forum and reached out via email) who had been calling local attorneys and getting nowhere because she assumed she needed someone within ten miles of her small town in rural Tennessee. When she expanded her search to the nearest metro area and found a PI specialist, her case, a premises liability slip-and-fall at a national chain store, was taken immediately. It settled for $38,000. The "local" attorneys she'd called either didn't focus on PI or had conflicts with the store's insurer. Distance was never the issue.
+Say a woman in a small town in rural Tennessee has been calling local attorneys and getting nowhere, because she assumed she needed someone within ten miles. This is a hypothetical example. If she widens her search to the nearest metro area and finds a PI specialist, her case, a premises liability slip-and-fall at a national chain store, may be accepted right away. The "local" attorneys she called may simply not focus on PI, or may have conflicts with the store's insurer. In that situation, distance was never the issue. If local calls go nowhere, search by specialty first and location second.
 
 ---
 
-## The Red Flags I'd Walk Away From
+## The Red Flags Worth Walking Away From
 
 Guarantees of any outcome. No ethical attorney promises a result. Period.
 

@@ -42,7 +42,7 @@ Here's how insurance settlements actually work, explained clearly and directly.
 
 The biology of your neck works against you in a legal and financial sense. The cervical spine, the seven vertebrae running from the base of your skull down to your upper back, is packed with nerves, discs, and soft tissue. A collision doesn't need to be catastrophic to cause real damage there. Studies have documented cervical injury at impact speeds as low as 5 to 10 mph.
 
-Here's the problem: [soft tissue injuries](/soft-tissue-injury-settlement-amounts/) are largely invisible on standard X-rays. An adjuster reviewing your file sees a normal skeletal X-ray and mentally discounts your claim. This is absolutely standard practice. I did it myself for years, and I'm not proud of it.
+Here's the problem: [soft tissue injuries](/soft-tissue-injury-settlement-amounts/) are largely invisible on standard X-rays. An adjuster reviewing your file sees a normal skeletal X-ray and mentally discounts your claim. This is absolutely standard practice. To counter it, ask your doctor to document your symptoms, range of motion limits, and exam findings in the chart, and keep every follow-up visit so the record shows an injury even when the imaging looks normal.
 
 Delayed onset is the other complicating factor. Whiplash, herniated discs, and cervical strain can all take 24 to 72 hours to fully declare themselves. If you told the responding officer "I'm fine," that statement will appear in the police report and an insurance company will absolutely use it against you. This is why the advice to seek medical attention immediately, before you feel "bad enough," is not paranoia. It's strategic self-protection.
 
@@ -98,7 +98,7 @@ Understanding the sequence helps you avoid costly mistakes. Here's a realistic w
 
 ## The Insurance Adjuster's Playbook (And How to Counter It)
 
-I can tell you exactly what adjusters are trained to look for, because I used to look for it.
+Knowing what adjusters are trained to look for helps you avoid handing them reasons to cut your claim. Here are the main things they check.
 
 They will pull your recorded statement and look for anything that minimizes your injury. Never give a recorded statement to the other driver's insurer without legal guidance.
 

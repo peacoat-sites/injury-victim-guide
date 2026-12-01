@@ -34,7 +34,7 @@ Here's the legal reality. Every state in the U.S. prohibits employers from firin
 
 Retaliation for filing a workers' comp claim is illegal. Full stop. Most state statutes frame it as wrongful termination or retaliatory discharge, and some states treat it as a civil rights violation with teeth: the ability to sue for lost wages, emotional distress damages, even punitive damages in egregious cases. The American Bar Association's guidance on employee rights makes clear that workers can't be legally punished for exercising statutory rights, and a workers' comp claim is absolutely a statutory right.
 
-What surprised me, though, was how often the law's protection fails in practice. Not because the law is weak, but because the law requires you to *prove* the firing was retaliatory. And your employer is usually not going to put "fired for filing workers' comp" in writing.
+The law's protection often fails in practice, and not because the law is weak. The law requires you to *prove* the firing was retaliatory. Your employer is usually not going to put "fired for filing workers' comp" in writing, so you will likely need indirect evidence, such as the timing of the firing, a clean prior record, and comments about your injury or claim.
 
 What they'll do instead:
 
@@ -49,7 +49,7 @@ The timing is the tell.
 
 Courts and administrative agencies look hard at timing when evaluating retaliation claims. If you filed a claim in January and got terminated in February with no prior performance issues documented, that's a suspicious pattern. A jury can see that. Employers know this too, which is why sophisticated HR departments often wait longer, or build a paper trail first.
 
-I'll be honest: the research here is mixed on how often retaliation cases succeed. A 2021 analysis from the Workers Compensation Research Institute found that fear of job loss is one of the most commonly cited reasons injured workers *don't* file claims at all. That statistic stuck with me. Retaliation doesn't have to happen to be effective as a deterrent. The mere possibility keeps a lot of people quiet and injured.
+The research is mixed on how often retaliation cases succeed. A 2021 analysis from the Workers Compensation Research Institute found that fear of job loss is one of the most commonly cited reasons injured workers *don't* file claims at all. Retaliation doesn't have to happen to be effective as a deterrent. The mere possibility keeps a lot of people quiet and injured.
 
 The key question in any retaliation case becomes: what changed after you filed? If your employer can point to legitimate, documented, pre-existing reasons for the termination, that's a real obstacle. If the termination came out of nowhere, from a clean performance record, within weeks of your claim, your case looks a lot stronger.
 
@@ -81,7 +81,7 @@ If you can't afford an attorney, many employment lawyers who handle workers' com
 
 ---
 
-The system here genuinely does offer protection. What it doesn't offer is automatic protection. You have to know your rights, move fast, and build your case before the other side builds theirs. That's not cynical, it's just practical. The workers I saw navigate this best were the ones who took the threat seriously from the start, not the ones who assumed good faith would be enough.
+The system here genuinely does offer protection. What it doesn't offer is automatic protection. You have to know your rights, move fast, and build your case before the other side builds theirs. That's not cynical, it's just practical. Workers are in the best position when they take the threat seriously from the start, document early, and don't assume good faith will be enough.
 
 ---
 

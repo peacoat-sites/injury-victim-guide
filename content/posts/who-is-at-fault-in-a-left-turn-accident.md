@@ -28,9 +28,9 @@ lastmod: 2026-11-16T16:00:00Z
 
 A left-turning driver and a driver going straight collide. Both drivers swear they had the light. Both their families insist the other person is lying. Dashcam footage can help resolve the dispute, but only when examined frame by frame. The law on this isn't as clean as people think it is. Left-turn rules vary by state and jurisdiction, and even when one driver clearly violated the law, liability doesn't always fall where drivers expect it to.
 
-Here's what surprised me: the most common assumption is completely backwards. Most people think that if you're turning left, you're automatically at fault. That's what insurance companies *want* you to believe. But that's not how the law actually works, and if you don't understand the real rules, you might accept a settlement that's way too low or give a statement that tanks your case before it even starts.
+The most common assumption here is backwards. Most people think that if you're turning left, you're automatically at fault. That's what insurance companies *want* you to believe. But that's not how the law actually works, and if you don't understand the real rules, you might accept a settlement that's way too low or give a statement that tanks your case before it even starts.
 
-Let me walk you through what I learned, and what the law actually says when a left turn goes wrong.
+Here is what the law actually says when a left turn goes wrong, and what you can do about it.
 
 ## The Basic Rule (and Why It's More Complicated Than It Sounds)
 
@@ -40,15 +40,15 @@ Here's the actual rule in most states: the driver making a left turn has a duty 
 
 Sounds simple. It's not. Because the moment you add in real-world conditions, timing, visibility, weather, signal confusion, things get murky fast.
 
-When I was adjusting, I saw left-turn cases that hinged entirely on whether a stoplight was on its way to red when the turning driver entered the intersection. Not whether it *was* red. Whether it was *turning* red. And here's the thing: a driver approaching a yellow light in most states doesn't have to slam on the brakes. They can proceed through. So a left-turning driver who begins their turn on green, then gets t-boned by someone running a red light two seconds later, might actually have been in the intersection legally, which completely changes who's liable.
+Some left-turn cases hinge entirely on whether a stoplight was on its way to red when the turning driver entered the intersection. Not whether it *was* red. Whether it was *turning* red. And here's the thing: a driver approaching a yellow light in most states doesn't have to slam on the brakes. They can proceed through. So a left-turning driver who begins their turn on green, then gets t-boned by someone running a red light two seconds later, might actually have been in the intersection legally, which completely changes who's liable. If this describes your crash, write down the signal phase as you remember it and look for video that shows the timing.
 
 The traffic laws in most states require the turning driver to yield to oncoming traffic that has the light or the right-of-way. But they don't require the oncoming driver to be paying attention. They don't require perfect reaction time. And they definitely don't assume fault just because you were turning.
 
 ## When the Left-Turning Driver Might Actually Win
 
-This is the part I wish more people knew about before they got in an accident.
+This is the part more people should know before they ever get in an accident.
 
-**You're in a better position than you think if the other driver was speeding.** A lot of adjusters won't volunteer this, but if the oncoming car was doing 45 mph in a 35 zone, that fundamentally changes the math. You might have had a reasonable gap to turn that *would* have been safe at the posted speed limit. The fact that they were going faster changes the analysis. I had a case in Colorado where a woman turned left in front of an SUV that appeared to have adequate distance, until a traffic reconstruction expert clocked the SUV at 47 mph in a 30 mph zone. She wasn't found at fault. The case settled 70/30 in her favor.
+**You're in a better position than you think if the other driver was speeding.** A lot of adjusters won't volunteer this, but if the oncoming car was doing 45 mph in a 35 zone, that fundamentally changes the math. You might have had a reasonable gap to turn that *would* have been safe at the posted speed limit. The fact that they were going faster changes the analysis. For example, say a woman turns left in front of an SUV that appears to be far enough away, but a traffic reconstruction expert later clocks the SUV at 47 mph in a 30 mph zone. Because the speeding made her gap unsafe through no fault of her own, a fault split of 70/30 in her favor is a realistic outcome. If you suspect speeding, ask early about reconstruction analysis, nearby camera footage, and the other car's event data recorder.
 
 **You're also in a better position if the oncoming driver wasn't paying attention.** This is huge. If you have any evidence that the other driver was on their phone, wasn't watching the road, or had obstructed visibility from their own car or from weather/road conditions, that matters. A lot. The oncoming driver has a duty to keep a proper lookout. If they failed that duty, the left-turn doctrine doesn't protect them just because they were going straight.
 
@@ -72,7 +72,7 @@ Fault gets determined by a few specific factors that adjusters and courts actual
 
 ## Who Actually Gets Blamed: The Numbers
 
-Here's what I noticed reviewing thousands of claim files. Roughly 65-70% of left-turn accidents involve the left-turning driver bearing primary fault. That's just the statistical reality. But that also means 30-35% *don't*. And if you're in that 30-35%, you need to know it, because your insurance company isn't going to volunteer that information.
+Here's what the claim patterns show. Roughly 65-70% of left-turn accidents involve the left-turning driver bearing primary fault. That's just the statistical reality. But that also means 30-35% *don't*. And if you're in that 30-35%, you need to know it, because your insurance company isn't going to volunteer that information.
 
 The cases that break the pattern usually share a few things in common. The oncoming driver was speeding (that moves the needle). There was distraction on the oncoming side (phones, passengers, fatigue). The turning driver had a protected turn arrow, meaning they had the light and oncoming traffic didn't. Visibility was genuinely impaired in a way that was documented.
 
@@ -86,13 +86,13 @@ A *protected left turn* means you have a green left-turn arrow, or a light that'
 
 An *unprotected left turn* means you have a green light, but no arrow. You can turn, but you have to yield to oncoming traffic that also has a green light. This is where the headaches happen. Both drivers technically have the light. Both drivers think they have the right-of-way. The law says the turning driver yields, which means they're usually liable if a collision happens.
 
-I had one case where a driver wasn't even aware their intersection had a protected-vs-unprotected setup. Turns out, the left-turn arrow timing had been changed six months earlier due to a reconfigured intersection. She still believed she had a protected turn. She turned confidently, and when an oncoming driver hit her, she immediately assumed she was at fault. She wasn't. The protected arrow was still there. But because she didn't know that, she nearly accepted a settlement that would have been completely unfair. A quick site visit cleared it up.
+Many drivers don't know whether their intersection has a protected or unprotected left turn, and signal timing can change after an intersection is reconfigured. Say a driver still believes she has a protected arrow, turns confidently, gets hit by an oncoming car, and immediately assumes she is at fault. If the arrow was in fact still active, the oncoming driver was the one who ran a red, and accepting blame would lead to a settlement that is completely unfair. Do not accept fault at the scene or in an early statement. Go back to the intersection, watch the full signal cycle, and ask the city traffic department for the signal timing records.
 
 If you're ever in a left-turn collision, the *first* question you should ask (after making sure everyone's okay) is: did you have a left-turn arrow? If you did, your position is much, much stronger.
 
 ## What Evidence Actually Matters When You're Trying to Prove You Weren't at Fault
 
-I always tell people the same thing: assume you'll need proof. Don't assume the police report is accurate. Don't assume the other driver's insurance will be honest. Gather evidence at the scene if you can do so safely.
+The rule to follow is simple: assume you'll need proof. Don't assume the police report is accurate. Don't assume the other driver's insurance will be honest. Gather evidence at the scene if you can do so safely.
 
 Get photos of the traffic signals, the intersection geometry, and the road conditions. If it was raining, take a photo that shows that. If there was glare, note what time of day it was. Dashcam footage is gold, it settles questions about speed, timing, and visibility instantly. If you drive frequently, a dashcam is a practical investment. Video evidence costing $300 to buy and install can save a driver $15,000 in additional liability.
 
@@ -116,7 +116,7 @@ If you were in a left-turn accident that was probably your fault but maybe not e
 
 ## The Dashcam Evidence That Changed Everything
 
-I want to give you a concrete example of how evidence can flip a case, because this happened to someone I knew personally.
+Here is a hypothetical example of how evidence can flip a case.
 
 Then she checked her dashcam footage. The video showed her waiting for oncoming traffic, checking twice, and beginning her turn when the intersection appeared clear. The oncoming sedan appeared in the footage traveling much faster than the posted speed limit, and the driver's head was clearly down, consistent with phone use. By the time the sedan's driver would have seen Sarah's car, there was no distance left to brake. The video reconstruction expert later calculated the sedan was doing 48 mph in a 35 mph zone.
 

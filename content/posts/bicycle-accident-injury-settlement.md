@@ -23,7 +23,7 @@ faqs:
   - q: "What if the driver who hit me didn't have insurance?"
     a: "Your own auto insurance policy (if you have one) may include uninsured motorist (UM) coverage that extends to bicycle accidents. Some homeowner's and renter's insurance policies also provide coverage. Check all your policies carefully and do not assume you're out of options just because the at-fault driver was uninsured."
   - q: "Should I accept the first settlement offer from the insurance company?"
-    a: "Almost never. First offers are routinely low, sometimes dramatically so. Insurance companies know that injured people are under financial pressure and that many will accept the first number they hear. I watched this happen repeatedly from the inside. Counter-offer in writing, with documentation supporting your number, and be prepared for at least two or three rounds of negotiation before reaching a fair figure."
+    a: "Almost never. First offers are routinely low, sometimes dramatically so. Insurance companies know that injured people are under financial pressure and that many will accept the first number they hear. Counter-offer in writing, with documentation supporting your number, and be prepared for at least two or three rounds of negotiation before reaching a fair figure."
 ---
 
 Most cyclists assume that if a driver hits them and it's clearly the driver's fault, a fair settlement will follow naturally. This assumption is often wrong. Insurance companies think about bicycle accident cases differently than cyclists expect.
@@ -36,7 +36,7 @@ Understanding how the other side thinks is the only way to fight back effectivel
 
 Here's where I'll be honest: there's no magic formula, and anyone who quotes you a settlement number before they've seen your medical records and your state's laws is guessing. That said, the components of a bicycle accident settlement are consistent, and knowing them helps you make sure nothing gets left out.
 
-The standard categories of compensation are medical expenses (past and future), lost wages, reduced earning capacity if your injuries are permanent, property damage to the bike and gear, pain and suffering, and in some states, loss of consortium if a spouse was affected. The tricky one is pain and suffering, because that's where adjusters have the most discretion and where I've seen the biggest variations.
+The standard categories of compensation are medical expenses (past and future), lost wages, reduced earning capacity if your injuries are permanent, property damage to the bike and gear, pain and suffering, and in some states, loss of consortium if a spouse was affected. The tricky one is pain and suffering, because that's where adjusters have the most discretion and where outcomes vary the most. Two people with similar injuries can receive very different figures depending on how well the daily impact is documented.
 
 Cyclists often leave property damage on the table. A quality carbon road bike can run $3,500 to $8,000 or more. A helmet that absorbed impact needs to be replaced even if it looks fine. Cycling computers, power meters, custom shoes, Garmin devices, and similar equipment are all compensable. Document every item with purchase receipts if you have them, or current replacement cost if you don't. Adjusters may offer significantly less than actual value. Push back and get an independent appraisal if needed.
 
@@ -48,7 +48,7 @@ These are industry estimates, not guarantees. Your actual outcome depends on pol
 
 This is the part that costs people real money, and it usually happens in the first 72 hours after the crash when you're still in shock, possibly in the hospital, and the last thing on your mind is building a paper record.
 
-Here's what I'd do if I could go back and hand a checklist to every cyclist I saw undercompensated: photograph everything at the scene if you're physically able to. Not just the damage, but the road conditions, any skid marks, traffic control devices, sight lines, and the position of vehicles. Get the police report number before you leave. Get witness names and phone numbers yourself, because officers don't always do this reliably. Note the weather, the time, and whether you had lights on if it was dusk or dark.
+Use this checklist as early as you can: photograph everything at the scene if you're physically able to. Not just the damage, but the road conditions, any skid marks, traffic control devices, sight lines, and the position of vehicles. Get the police report number before you leave. Get witness names and phone numbers yourself, because officers don't always do this reliably. Note the weather, the time, and whether you had lights on if it was dusk or dark.
 
 The detail that only someone who's processed hundreds of these claims would tell you: request the police report within 3-5 business days, before it gets archived into a slower retrieval system. The officer's narrative and their diagram of the accident scene are worth more than almost any other document you'll produce, because they were created contemporaneously by a neutral third party. Adjusters weight them heavily.
 
@@ -72,7 +72,7 @@ Cyclist in Texas, broken collarbone and road rash, driver ran a stop sign → Cy
 
 Cyclist in Florida, fractured pelvis, clear liability → No daily pain journal, inconsistent medical follow-through, three-month gap in treatment → Adjuster argued injuries were not as severe as claimed or were pre-existing → Settled for $62,000 when comparable cases with good documentation settled around $105,000-$130,000.
 
-The pattern I see in that third example breaks my heart every time. Gaps in medical treatment kill settlement values because adjusters are trained to argue you must not have been that hurt if you weren't getting consistent care.
+The third example shows a common and avoidable pattern. Gaps in medical treatment kill settlement values because adjusters are trained to argue you must not have been that hurt if you weren't getting consistent care. If cost or transportation keeps you from an appointment, tell your provider and reschedule promptly so the reason is on record.
 
 ## The Timeline You Should Expect
 
@@ -90,7 +90,7 @@ MMI stands for Maximum Medical Improvement, and it's the most important timeline
 
 ## When to Involve an Attorney
 
-The research here is mixed on whether attorneys always improve net outcomes (after fees), but my personal read after years of watching both sides: for any injury that required hospitalization, involves ongoing treatment, resulted in missed work, or where liability is disputed, you should at least consult with a personal injury attorney before you negotiate. Most take these cases on contingency (no upfront cost, they take 33-40% of the settlement). For clear-cut, soft-tissue cases under maybe $10,000-$15,000, handling it yourself might make sense. For anything with real stakes, I'd want someone in my corner who does this every day.
+The research is mixed on whether attorneys always improve net outcomes (after fees), but for any injury that required hospitalization, involves ongoing treatment, resulted in missed work, or where liability is disputed, you should at least consult with a personal injury attorney before you negotiate. Most take these cases on contingency (no upfront cost, they take 33-40% of the settlement). For clear-cut, soft-tissue cases under maybe $10,000-$15,000, handling it yourself might make sense. For anything with real stakes, having someone on your side who handles these claims every day is worth serious consideration.
 
 What surprises people: consultations are almost universally free. You have nothing to lose by getting one, even if you decide to proceed alone.
 

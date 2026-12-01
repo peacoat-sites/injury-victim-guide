@@ -32,7 +32,7 @@ That surprise is exactly what insurance companies count on. Delayed back pain of
 
 ## Why Your Back Hurts More Now Than It Did at the Scene
 
-Adrenaline is a remarkable painkiller. In the hours following a collision, your body floods itself with stress hormones that genuinely suppress pain signals. I've reviewed police reports where someone told the officer "I feel fine" at the scene and then showed up in an emergency room 36 hours later barely able to walk. That's not exaggeration, and it's not faking. It's biology.
+Adrenaline is a remarkable painkiller. In the hours following a collision, your body floods itself with stress hormones that genuinely suppress pain signals. That is why someone can tell a police officer "I feel fine" at the scene and then end up in an emergency room a day or two later barely able to walk. That's not exaggeration, and it's not faking. It's biology. If you said you felt fine at the scene, that statement reflects the adrenaline, not your actual condition. Tell your doctor exactly what you said and when, so the record shows the pain started later.
 
 What often gets missed is that some injuries don't generate significant inflammation until 48 to 72 hours post-impact. Soft tissue injuries (meaning damage to muscles, ligaments, and tendons rather than bone) follow this pattern almost universally. Your back muscles seize up trying to protect an injured area. That guarding creates its own pain, which creates more guarding. By week two or three, you're dealing with a cascading problem that started the moment of impact.
 
@@ -58,7 +58,7 @@ That last one isn't a "call your doctor when you get a chance" situation. Leg we
 
 Legitimate injury claims often fail not because of bad facts, but because of a documentation gap between the accident date and when the claimant finally seeks consistent care.
 
-Here's a real scenario I encountered: a woman rear-ended on I-95 outside of Jacksonville in early 2024, moderate impact, her car was repaired for around $6,400. She felt achy but manageable for two weeks. At week three, the pain intensified and began radiating down her right leg. She went to a walk-in clinic, got told it was "muscle strain," prescribed cyclobenzaprine, and sent home. She didn't follow up for another month because she was juggling two kids and a job. By the time she consulted a personal injury attorney, the insurance carrier's initial response was that her injury was "inconsistent with the mechanism of loss" and her treatment gap suggested it wasn't related to the accident.
+Here's a hypothetical example of how a documentation gap plays out. Say a woman is rear-ended on a highway, with moderate impact and a repair bill of around $6,400 (an example figure). She feels achy but manageable for two weeks. At week three, the pain intensifies and begins radiating down her right leg. She goes to a walk-in clinic, is told it's "muscle strain," is prescribed a muscle relaxer, and is sent home. She doesn't follow up for another month because she is juggling two kids and a job. By the time she consults a personal injury attorney, the insurance carrier's initial response is that her injury is "inconsistent with the mechanism of loss" and that her treatment gap suggests it wasn't related to the accident. If you are in a similar spot, ask any walk-in clinic for a referral to a spine specialist, schedule the follow-up before you leave, and ask for an MRI if the pain radiates.
 
 She had a herniated disc at L4-L5. Confirmed by MRI. Directly consistent with the accident mechanics.
 

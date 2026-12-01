@@ -14,7 +14,7 @@ slug: "how-much-is-a-herniated-disc-settlement-worth"
 affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people find me after they've already blown it. They settled too fast, they didn't keep the right records, or they took whatever the insurance adjuster dangled at them because it seemed like real money until the third batch of physical therapy invoices arrived.
+Many people start researching their claim after they've already blown it. They settled too fast, they didn't keep the right records, or they took whatever the insurance adjuster dangled at them because it seemed like real money until the third batch of physical therapy invoices arrived.
 
 Herniated disc cases produce wildly variable settlement outcomes. Some settle for $15,000 while nearly identical injuries resolve for $300,000 or more. The difference had almost nothing to do with the injury itself.
 
@@ -67,7 +67,7 @@ Neither is scientific. Both are negotiating tools. What actually matters is leve
 
 ## Documentation: Where Most People Lose Money Without Realizing It
 
-This is where I see the most preventable losses.
+This is where the most preventable losses happen. Records you fail to create now are very hard to rebuild later, and the adjuster will read every gap against you.
 
 The treatment gap kills settlements. Your injury happens in March, you treat through May, then stop until August when it gets worse again. The adjuster argues that gap proves you weren't that injured. Right or wrong, it creates a narrative problem.
 

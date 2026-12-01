@@ -36,7 +36,7 @@ Dog bite cases settle across a wide range, from $3,500 to over a million dollars
 
 ## How Insurance Companies Actually Value These Claims
 
-Let me tell you what happens inside the insurance company when your claim lands on a desk.
+Here is what typically happens inside the insurance company when your claim lands on an adjuster's desk, because knowing the process helps you decide what to document and when to push back.
 
 The adjuster pulls up a software program, most commonly Colossus or a similar claims analytics tool, and starts entering data points: medical bills, treatment duration, injury type, permanency, whether there's scarring. The software spits out a valuation range. The adjuster doesn't blindly follow it, but they don't stray far without a reason.
 

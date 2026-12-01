@@ -42,7 +42,7 @@ Carriers sometimes lowball legitimate claims for extended periods, then scramble
 
 ## The Timeline: What You're Actually Signing Up For
 
-People ask me all the time how long a trial takes. Here's the honest answer: it depends on variables that are genuinely hard to predict.
+How long does a trial take? The honest answer is that it depends on variables that are genuinely hard to predict, such as how contested liability is, how many parties and experts are involved, and how crowded the court's calendar is.
 
 | Case Type | Typical Trial Length | Pre-Trial Prep (after filing) | Total Case Duration |
 |---|---|---|---|
@@ -52,15 +52,15 @@ People ask me all the time how long a trial takes. Here's the honest answer: it 
 | Multi-party/complex liability | 3–6 weeks | 36–60 months | 5–7 years |
 | Medical malpractice | 2–4 weeks | 36–48 months | 4–6 years |
 
-These ranges come from my experience watching cases move through court dockets, cross-referenced with data from the National Center for State Courts, which tracks civil case disposition times by category. Your jurisdiction matters enormously. A case in a rural county in Nebraska moves differently than one in Los Angeles Superior Court, where backlogs have pushed trial dates out by 18+ months in some departments as of 2026.
+These ranges are general estimates, and the National Center for State Courts tracks civil case disposition times by category if you want to compare them against real court data. Your jurisdiction matters enormously. A case in a rural county in Nebraska moves differently than one in Los Angeles Superior Court, where backlogs have pushed trial dates out by 18+ months in some departments as of 2026. Ask your attorney how long cases typically take to reach trial in the specific court where yours would be filed.
 
 ## Jury Selection: The Part Nobody Explains Well
 
-Here's what I got wrong for years: I thought jury selection was just a formality. It's not. It's often where the case is decided.
+Many people assume jury selection is just a formality. It's not. It's often where the case is decided.
 
 The process is called voir dire (French for "to speak the truth"), and it's the phase where attorneys question potential jurors to identify bias. Your attorney is looking for people who can be fair, but more precisely, they're looking for people who are predisposed to hear your story without a wall already up. A juror who was once sued for something, or whose spouse works in insurance, or who had a bad experience with a personal injury attorney they saw advertised on a bus stop, those people often have opinions baked in before opening statements.
 
-What most people don't realize: your attorney can dismiss a limited number of jurors without giving any reason at all. These are called peremptory challenges. Each side typically gets 3–6 of them depending on jurisdiction, and they're spent strategically. I sat in on a trial preparation session years ago where the plaintiff's attorney ranked every prospective juror on a one-page grid with notes like "skeptical of medical bills" and "body language defensive." The science behind jury selection, called litigation consulting, is real. Larger firms use it. Smaller firms rely on attorney instinct and experience. Both can work.
+What most people don't realize: your attorney can dismiss a limited number of jurors without giving any reason at all. These are called peremptory challenges. Each side typically gets 3–6 of them depending on jurisdiction, and they're spent strategically. A careful attorney might rank every prospective juror on a one-page grid with notes like "skeptical of medical bills" and "body language defensive." The science behind jury selection, called litigation consulting, is real. Larger firms use it. Smaller firms rely on attorney instinct and experience. Both can work. Ask your attorney how they prepare for voir dire and which challenges they plan to use.
 
 A worked example of how much it matters: a client in a rear-end accident case with $47,000 in documented medical expenses got a defense verdict (meaning zero dollars) partly because three jurors who made it through selection had strong skepticism about chiropractic care, which made up $31,000 of the bills. Different jury, potentially different outcome. The facts didn't change. The audience did.
 

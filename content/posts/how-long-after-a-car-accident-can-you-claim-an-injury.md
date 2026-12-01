@@ -26,11 +26,13 @@ faqs:
     a: "The statute of limitations applies the same way to passengers as to drivers. You have a claim against the at-fault driver (and potentially your friend's insurer, depending on the policy) and the same deadlines apply. Being a passenger doesn't extend or shorten your window."
 ---
 
-Three years. That's how long a woman I'll call Dana had to file her [injury claim](/what-is-a-personal-injury-claim/), and she came within six weeks of missing the deadline, not because she was being lazy, but because her back pain didn't really show up until eight months after the crash. She assumed that meant she'd waited too long. She almost walked away from a legitimate claim worth tens of thousands of dollars.
+Three years. That's how long a driver with a typical state deadline might have to file an [injury claim](/what-is-a-personal-injury-claim/). Picture someone whose back pain didn't really show up until eight months after the crash. They assume that means they waited too long, and they almost walk away from a legitimate claim worth tens of thousands of dollars. This is a hypothetical example, but the mistake is common. Late-appearing pain does not end your claim, and the deadline usually runs for years, not months.
+
+Please don't walk away from a claim for that reason.
 
 Please don't be Dana.
 
-The question of how long you have to claim an injury after a car accident is one I fielded constantly as an adjuster, and now I hear it from the other side of the table. The honest answer is: it depends on where you live, what kind of claim you're filing, and a handful of timing rules that most people have completely wrong. I'm going to untangle all of it.
+The question of how long you have to claim an injury after a car accident comes up constantly, and the answer trips up a lot of people. The honest answer is: it depends on where you live, what kind of claim you're filing, and a handful of timing rules that most people have completely wrong. This guide untangles all of it.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Most states give you 2-3 years from the accident date to file a personal injury lawsuit, but deadlines vary from 1-6 years.</li><li style="margin:5px 0">Your insurance claim deadline is often much shorter, sometimes just 30-90 days, and is set by your policy, not state law.</li><li style="margin:5px 0">Injuries that appear weeks or months later (like herniated discs) are still claimable, but documentation timing matters enormously.</li><li style="margin:5px 0">Missing your state's statute of limitations almost always kills your case permanently, with very few exceptions.</li><li style="margin:5px 0">Reporting the accident to your insurer immediately is always the right call, even if you feel fine at the scene.</li></ul></div>
 

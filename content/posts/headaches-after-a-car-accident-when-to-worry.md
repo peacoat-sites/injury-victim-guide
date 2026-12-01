@@ -34,7 +34,7 @@ If that's where you are right now, you're in the right place. And I want to give
 
 ## What's actually causing that headache
 
-Here's what I tell people first: a post-accident headache almost always has a physical explanation, and the explanation matters enormously for what you should do next.
+Start here: a post-accident headache almost always has a physical explanation, and the explanation matters enormously for what you should do next.
 
 The most common cause is muscle tension. Your neck and shoulders braced for impact, whether you saw it coming or not. That involuntary bracing can cause the trapezius and suboccipital muscles to seize up, and those muscles refer pain directly into the back of your skull. This is called a cervicogenic headache, and while it sounds scary, it's the most benign version of what you're dealing with. Usually dull, often worse in the morning, frequently accompanied by neck stiffness.
 
@@ -76,11 +76,11 @@ Daily ibuprofen or acetaminophen for a post-accident headache can trigger a medi
 
 ## Documenting your symptoms: the part that actually matters for your claim
 
-I'll be direct about this, because twelve years of adjusting claims taught me one thing above everything else: the people who got fair settlements were almost always the people with the best documentation. Not necessarily the worst injuries. The best records.
+Documentation is the part of a claim you control, so be direct with yourself about it: people who get fair settlements are usually the ones with the best records, not necessarily the ones with the worst injuries. Adjusters evaluate what can be shown on paper, so build that paper trail early.
 
 Starting from day one (or today, if you're behind), keep a daily symptom journal. Write down the date, the time, where the headache is located, what it feels like on a scale of one to ten, what you were doing when it got worse or better, and what medication you took. If you missed work, write it down. If you couldn't pick up your kid because bending over made the pain spike, write it down. These specifics become the foundation of a legitimate injury claim.
 
-A reader reached out to me after an accident in Phoenix in 2024 who hadn't kept any records. She had six weeks of documented doctor visits but nothing tying her daily experience to those visits. Her adjuster used that gap to argue her symptoms were "intermittent and minor." She ultimately settled for significantly less than her documented medical bills. The absence of a daily record cost her.
+Here is a hypothetical example of how the gap plays out. Say someone has six weeks of documented doctor visits but nothing tying her daily experience to those visits. The adjuster can use that gap to argue her symptoms were "intermittent and minor," and she may settle for significantly less than her documented medical bills. A daily record closes that gap by showing how the symptoms affected her between appointments.
 
 If you want a structured way to do this, there are injury documentation journals on Amazon (the site may earn a commission if you buy through a link here) that are specifically designed for personal injury claims, with prompts for pain levels, activity limitations, and treatment notes. They're not magic, but they're better than a crumpled receipt with notes on the back.
 
@@ -92,7 +92,7 @@ For example, a person rear-ended at low speed might decline an ambulance and fee
 
 Scenario: Delayed headache onset, no initial ER visit. Action: Urgent care the next day, consistent follow-up. Result: Symptoms documented from day two, clean paper trail, claim paid without dispute.
 
-Compare that to a situation I watched play out from the adjuster side: a woman in her mid-50s, minor rear-end in a parking lot, headache started on day three. She waited two weeks before seeing a doctor because she "didn't want to be a burden." By then, the gap between the accident and the first medical visit was the adjuster's entire argument. She wasn't lying. But without contemporaneous records, the claim was a fight from the start.
+Compare that to a hypothetical like this: a woman in her mid-50s has a minor rear-end collision in a parking lot, and the headache starts on day three. She waits two weeks before seeing a doctor because she does not want to be a burden. Now the gap between the accident and the first medical visit becomes the adjuster's entire argument. She may be telling the truth, but without contemporaneous records, the claim is a fight from the start. If a headache appears after a crash, get seen promptly and start your symptom notes the same day.
 
 Gap of two weeks between accident and first doctor visit. Adjuster argues gap proves the injury wasn't accident-related. Settlement reduced significantly from initial demand.
 

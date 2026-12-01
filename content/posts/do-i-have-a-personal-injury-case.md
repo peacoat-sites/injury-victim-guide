@@ -46,7 +46,7 @@ Personal injury law, at its core, is about one concept: negligence. To have a vi
 
 **Breach of duty.** Did they actually fail to meet that obligation? A driver who ran a red light breached their duty. A store that left a wet floor unmarked for three hours breached theirs. The breach is the "what they did wrong" part. It's concrete, testable, specific.
 
-**Causation.** Here's where cases often get complicated. You have to show that the breach directly caused your injury, not just that the breach happened and separately that you got hurt. They have to be connected. Insurance adjusters spend enormous energy attacking this element, from my experience. If you had a prior knee injury and you're claiming a new knee injury from a fall, expect that to come up hard.
+**Causation.** Here's where cases often get complicated. You have to show that the breach directly caused your injury, not just that the breach happened and separately that you got hurt. They have to be connected. Insurance adjusters commonly put heavy effort into attacking this element. If you had a prior knee injury and you're claiming a new knee injury from a fall, expect that to come up hard. Ask your doctor to note in your records what changed after the accident compared with your condition before it.
 
 **Damages.** You have to have actually suffered a loss. That's medical bills, lost wages, pain and suffering, or other recognized harms. If you slipped but caught yourself and walked away fine, there's likely no case, because there's nothing to compensate.
 
@@ -72,7 +72,7 @@ Not every accident is someone else's legal fault. That sounds obvious, but it ma
 
 ## How Fault and Comparative Negligence Affect Your Case
 
-One of the most common things I hear: "But I was partly at fault. Does that mean I get nothing?" Not necessarily.
+A common question is: "But I was partly at fault. Does that mean I get nothing?" Not necessarily.
 
 Most states use some form of **comparative negligence**, which means damages get divided based on each party's percentage of fault. Say a jury finds your total damages are $100,000, but also finds you were 20% at fault. In a **pure comparative negligence** state, you'd recover $80,000. In a **modified comparative negligence** state (which most states use), you can typically recover as long as you're less than 50% or 51% at fault, depending on the state. Cross that threshold, and you recover nothing.
 

@@ -22,7 +22,7 @@ faqs:
  - q: "What if the accident was partially my fault?"
    a: "Most states use comparative fault rules, which means your compensation is reduced by your percentage of fault rather than eliminated entirely. If you're told you were partly responsible, that's actually a stronger reason to talk to a lawyer, not a weaker one, because how fault gets allocated is something the insurer has a strong financial interest in shaping."
  - q: "Is a free consultation actually useful, or is it just a sales pitch?"
-   a: "In my experience, a good one is genuinely useful. You should come away knowing whether your case has merit, what the rough timeline looks like, and what your realistic options are. If an attorney won't give you straight answers in a free consultation, that tells you something worth knowing too."
+   a: "A good one is genuinely useful. You should come away knowing whether your case has merit, what the rough timeline looks like, and what your realistic options are. If an attorney won't give you straight answers in a free consultation, that tells you something worth knowing too."
 lastmod: 2026-07-08
 ---
 
@@ -54,7 +54,7 @@ Someone died. Wrongful death cases involve a specific set of legal rules about w
 
 The liability is disputed. If the other party or their insurer is saying the accident was partly or entirely your fault, you need someone in your corner who understands how comparative fault rules work in your state.
 
-You were offered a settlement very quickly. I mean within days of the accident. This is one of the clearest signals I know that the insurer thinks your case is worth more than they're offering. They're trying to close it before you understand the full extent of your injuries. I saw this strategy used constantly from the inside, and it works depressingly often.
+You were offered a settlement very quickly, meaning within days of the accident. This is one of the clearest warning signs that the insurer thinks your case is worth more than they're offering. They're trying to close it before you understand the full extent of your injuries. Fast offers work often because people are stressed, behind on bills, and still unsure how long recovery will take. Before you accept or sign anything, ask whether you have finished treatment and whether your doctor can tell you what future care you may need. Once you sign a release, you generally can't reopen the claim.
 
 You're dealing with a government entity, a trucking company, or an uninsured driver. These situations come with special procedural rules, shorter deadlines, and layers of complexity that can genuinely sink a valid claim if you don't know what you're doing.
 
@@ -64,7 +64,7 @@ People often imagine hiring a lawyer means filing a lawsuit. Most of the time, i
 
 What a lawyer actually does is build the case. That means gathering and preserving evidence before it disappears, getting your medical records organized, working with your doctors to understand your prognosis, calculating the full value of your claim (not just current bills, but future treatment costs and what's called "pain and suffering"), and negotiating with the insurer from a position of actual knowledge.
 
-That last part is where experience shows the most. Adjusters know when they're talking to someone who understands the real value of a claim versus someone who doesn't. I was one of those adjusters. You can tell. And when you can tell, it affects what you offer.
+That last part is where experience shows the most. Adjusters can tell when they're dealing with someone who understands the real value of a claim and someone who doesn't, and it affects what they offer. A claimant who can cite comparable outcomes, document future treatment costs, and explain how pain and suffering is valued tends to get a different conversation than one who simply asks what the insurer can do.
 
 A good personal injury attorney also knows what the insurer has access to. Your recorded statement, for instance. Insurance companies will often request one early, framed as a routine part of processing your claim. It isn't routine. Adjusters are trained to ask questions in ways that elicit answers they can use to minimize your claim later. An attorney will tell you, before you give that statement, exactly what to say and what to decline.
 
@@ -76,13 +76,13 @@ Every state has what's called a statute of limitations for personal injury claim
 
 Two years feels like a long time when you're in it. It isn't.
 
-Building a solid case takes months. Medical records take weeks to obtain. Expert witnesses need time to review materials. Insurers sometimes drag their feet on purpose, letting the clock run down. I've talked to people who called me at the 23-month mark thinking they had plenty of time, and the honest answer was: you're cutting it dangerously close.
+Building a solid case takes months. Medical records take weeks to obtain. Expert witnesses need time to review materials. Insurers sometimes drag their feet on purpose, letting the clock run down. Say, for example, your state has a two-year deadline and you first call a lawyer at the 23-month mark. That leaves about a month to gather records, evaluate the claim, and file, which is dangerously close. Check your state's deadline now, write down the date of your injury, and count backward so you know how much time is left.
 
 [The CDC's injury data](https://www.cdc.gov/injury/wisqars/) shows that unintentional injuries are among the leading causes of death and disability in the United States. The scale of that means millions of people are dealing with claims every year, many of them without knowing their rights or their deadlines.
 
 Contact a lawyer well before you think you need to. Even if just to understand where you stand.
 
-## The Objection I Hear Constantly
+## The Most Common Objection
 
 People push back on hiring a lawyer because they believe the attorney's fee will eat up most of their recovery. I understand why that concern feels logical. It's also, in most cases, wrong.
 

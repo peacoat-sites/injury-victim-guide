@@ -25,9 +25,9 @@ author_title: "Workplace Injuries"
 author_bio: "Denise Wallace is the byline used at Injury Victim Guide for articles on workers' compensation and workplace injury claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Three steps from the bottom. That's where most stair falls happen, and I can tell you that from twelve years of reading accident reports, not from a brochure.
+Stair falls often happen near the bottom, when people think they are almost clear of the stairs and stop paying attention. Whatever step you fell on, the details of where and how you fell will matter to your claim, so note the exact step as soon as you can.
 
-Most people who fall on stairs assume their case is simple: someone didn't fix the steps, they fell, end of story. What I've watched play out hundreds of times is something much messier. Insurance adjusters are trained to find every possible reason the fall was your fault. The handrail was right there. You were wearing socks. You were looking at your phone. You were "familiar with the premises." I used to write those notes myself. Now I spend my time making sure people understand what they're actually up against.
+Most people who fall on stairs assume their case is simple: someone didn't fix the steps, they fell, end of story. In practice it is usually much messier. Insurance adjusters are trained to find every possible reason the fall was your fault. The handrail was right there. You were wearing socks. You were looking at your phone. You were "familiar with the premises." Expect to hear some version of each of these, and understand what you're actually up against before you talk to anyone.
 
 So let's talk about what a stair fall injury case really looks like, from the moment you hit the floor to the moment you have to decide what to do next.
 
@@ -61,7 +61,7 @@ Here's something most people don't realize: [comparative negligence laws](/how-t
 
 This is the part I want you to read twice.
 
-Property owners and their insurers move fast after a serious fall. Stairs get repaired. Carpet gets replaced. Lighting gets upgraded. Surveillance footage gets overwritten, often after just 30 to 72 hours. That's not paranoia. That's standard practice, and I participated in it.
+Property owners and their insurers move fast after a serious fall. Stairs get repaired. Carpet gets replaced. Lighting gets upgraded. Surveillance footage gets overwritten, often after just 30 to 72 hours. That's not paranoia. It's routine practice, so assume the scene will change quickly and document it before it does.
 
 The day of the fall, if you're physically able, you need to document everything. Photographs of the exact step where you fell, the handrail, the lighting conditions, your shoes, any visible wet spots or damage. Video is even better. Get the names of anyone who witnessed the fall. File a written incident report with the property owner or manager and keep a copy.
 

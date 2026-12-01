@@ -44,13 +44,13 @@ The Bureau of Labor Statistics reported that in 2023 there were 1,075 constructi
 
 ## Who Can Actually Be Sued
 
-This is the question I get asked most often, usually with some skepticism attached: "But the guy who dropped the load wasn't trying to hurt me, so how can I sue anyone?"
+Injured workers often push back with some skepticism: "But the guy who dropped the load wasn't trying to hurt me, so how can I sue anyone?"
 
 Negligence in personal injury law doesn't require intent. It requires showing that someone had a duty to keep you reasonably safe, they failed to meet that standard, and that failure caused your injury. On a construction site, that web of potential defendants can be wide.
 
 The general contractor has broad oversight responsibility for site safety. If they failed to enforce safety protocols, didn't require fall protection, or let an unsafe condition persist, they may be liable even if they didn't directly employ you. Equipment manufacturers can be sued under product liability theory if a defective tool, scaffold component, crane, or piece of machinery contributed to your injury. Property owners sometimes retain duties to maintain safe premises conditions. Subcontractors other than your own employer can be defendants too.
 
-One scenario I saw firsthand: a welder employed by a subcontractor was struck by falling debris from a scaffolding system installed by a different subcontractor. The general contractor had been notified of loose boards three days earlier and done nothing. His direct employer was covered by workers' comp. But the scaffold subcontractor and the GC both ended up as defendants in a third-party lawsuit. He settled for a figure that dwarfed his workers' comp benefits.
+Here is a hypothetical example of how this plays out: a welder employed by a subcontractor is struck by falling debris from a scaffolding system installed by a different subcontractor. The general contractor had been notified of loose boards three days earlier and did nothing. His direct employer is covered by workers' comp. But the scaffold subcontractor and the GC can both be named as defendants in a third-party lawsuit, and a settlement in that kind of case can far exceed his workers' comp benefits.
 
 The structure of these cases can look like this:
 
@@ -82,7 +82,7 @@ Falls are not just the leading cause statistically. They're also often the most 
 
 ## What Evidence You Need (And What Disappears Fast)
 
-I can't stress this enough, and it comes from watching cases fall apart that should have won: construction sites are temporary. The exact configuration of a scaffold on the day you got hurt may be completely different 48 hours later. Witnesses cycle through and move to other projects. Surveillance footage gets overwritten. Equipment gets repaired or replaced.
+Evidence is the first thing to protect, because construction sites are temporary. The exact configuration of a scaffold on the day you got hurt may be completely different 48 hours later. Witnesses cycle through and move to other projects. Surveillance footage gets overwritten. Equipment gets repaired or replaced. Cases with real merit can fall apart when this evidence is gone before anyone asks for it.
 
 The most important thing you can do in the days immediately after a serious construction injury, other than getting medical care, is start preserving evidence.
 
@@ -100,7 +100,7 @@ Workers' comp is a no-fault system with defined benefit categories. A third-part
 
 Economic damages are the calculable ones: past medical bills, future medical costs (which in serious cases often require expert testimony from a life-care planner), lost wages to date, and lost future earning capacity if your injuries affect your ability to work going forward. A 35-year-old ironworker who loses a hand has decades of reduced earning capacity ahead, and that gets projected and discounted to present value.
 
-Non-economic damages cover pain and suffering, emotional distress, loss of enjoyment of life, and (in some states) loss of consortium for a spouse. These are harder to quantify, and frankly, insurance companies argue about them aggressively. This is one place where my old colleagues on the adjuster side had the most room to maneuver, because "how much is your pain worth" is subjective. Juries can and do award significant figures here when the injuries are severe and the negligence is clear.
+Non-economic damages cover pain and suffering, emotional distress, loss of enjoyment of life, and (in some states) loss of consortium for a spouse. These are harder to quantify, and insurance companies argue about them aggressively. Because "how much is your pain worth" is subjective, adjusters have the most room to maneuver here, so expect lowball offers and push back with detailed medical records and a record of how the injury changed your daily life. Juries can and do award significant figures here when the injuries are severe and the negligence is clear.
 
 Nolo's personal injury resources have a solid breakdown of how economic vs. non-economic damages work across different claim types, which is worth reading if you want to go deeper on the math.
 

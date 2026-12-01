@@ -18,7 +18,7 @@ faqs:
  - q: "Can I still recover damages if I had a pre-existing condition?"
    a: "Yes. The legal concept is called the 'eggshell plaintiff' rule: defendants take victims as they find them. If a prior neck injury made you more vulnerable to the crash injury, that vulnerability doesn't reduce your recovery. What you can recover is the aggravation of your prior condition caused by the crash. This requires clear medical documentation comparing your pre-crash and post-crash condition, which is another reason prompt and thorough medical care matters."
  - q: "Should I accept the first settlement offer?"
-   a: "Rarely. First offers from insurance adjusters are opening positions, not final offers. They're calculated to close the file quickly and cheaply. In my experience, first offers on soft tissue claims frequently don't account for the full cost of ongoing treatment, lost wages, or pain and suffering. Get the offer in writing, don't respond immediately, and consult an attorney before accepting anything."
+   a: "Rarely. First offers from insurance adjusters are opening positions, not final offers. They're calculated to close the file quickly and cheaply. First offers on soft tissue claims often leave out the full cost of ongoing treatment, lost wages, or pain and suffering, because those totals aren't known yet early in treatment. Check any offer against your medical bills to date, any treatment your doctor still expects you to need, and your lost income. Get the offer in writing, don't respond immediately, and consult an attorney before accepting anything."
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
 author_title: "Medical Documentation"

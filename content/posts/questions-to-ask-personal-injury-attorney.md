@@ -29,7 +29,7 @@ Most people walk into a first consultation with a personal injury attorney and a
 
 Here's what every "questions to ask your attorney" article glosses over: the goal of that first meeting isn't just to find out if you have a claim. It's to audition the lawyer. You're interviewing them. The power dynamic in that room feels tilted toward the attorney, but it isn't. They want your case. You're deciding whether to hand over control of one of the most consequential events in your life to this particular human being.
 
-Twelve years watching how insurance companies respond to different types of legal representation taught me this: the attorney you choose matters enormously. The questions you ask before signing anything can tell you almost everything you need to know.
+The attorney you choose matters enormously, because insurance companies treat claims differently depending on who represents the injured person. The questions you ask before signing anything can tell you almost everything you need to know.
 
 ## Before You Go, Know What You're Actually Evaluating
 
@@ -45,7 +45,7 @@ Not just "how long have you practiced personal injury law?" That's too broad to 
 
 Ask specifically: "How many cases involving [your type of accident or injury] have you handled in the last three years?" Then follow with: "How many of those went to trial?"
 
-That second question is the one lawyers don't love. A lot of personal injury attorneys settle nearly everything and rarely step foot in a courtroom. That's not automatically bad, most cases do settle, and a skilled negotiator can get you a solid result. But insurance adjusters know which law firms actually try cases. A firm with a real litigation track record gets taken more seriously at the negotiating table. I watched this dynamic play out hundreds of times from the other side. The threat of a trial has to be credible.
+That second question is the one lawyers don't love. A lot of personal injury attorneys settle nearly everything and rarely step foot in a courtroom. That's not automatically bad, most cases do settle, and a skilled negotiator can get you a solid result. But insurance adjusters know which law firms actually try cases. A firm with a real litigation track record gets taken more seriously at the negotiating table. The threat of a trial has to be credible, so ask the attorney for recent examples of cases the firm took to verdict, and what happened.
 
 Also ask: "Will you personally be handling my case, or will it be assigned to someone else at the firm?" Big firms sometimes bring in a partner to sign clients, then hand the file to a less experienced associate. You have every right to know who's actually working your case.
 

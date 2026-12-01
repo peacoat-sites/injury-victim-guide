@@ -39,7 +39,7 @@ Supermarkets are what the law calls "business invitees" destinations. When a sto
 
 Here's the part most people miss: "negligence" doesn't mean the store intended to hurt you. It means they either created a dangerous condition, knew about it and didn't fix it, or should have known about it through reasonable inspection. A wet floor near a produce misting system that runs on a 20-minute cycle? The store can't claim they had no idea water accumulates there. That's a condition they created.
 
-What makes grocery stores particularly tricky is that they're run by experienced risk management teams. Their insurance carriers handle hundreds of these claims a year. The adjusters, like I used to be, are trained to look for reasons to reduce or deny your claim. They're not evil. They're doing a job. But their job is not to protect you.
+What makes grocery stores particularly tricky is that they're run by experienced risk management teams. Their insurance carriers handle hundreds of these claims a year. The adjusters are trained to look for reasons to reduce or deny your claim. They're not evil. They're doing a job. But their job is not to protect you, so treat every conversation with one as part of the claim, not a casual chat.
 
 The American Bar Association's public education guidance makes clear that injured parties bear the burden of proving negligence. Which is exactly why your actions immediately after the fall are so critical.
 

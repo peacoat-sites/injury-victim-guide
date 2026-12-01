@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most people think medical malpractice works like this: something goes wrong, you call a lawyer, the hospital apologizes and cuts a check. In reality, medical malpractice is one of the most contested, drawn-out, brutally difficult categories of personal injury law in the country. The average case that actually reaches trial takes three to five years. Many never do.
 
-Before I dug into this properly, I underestimated how many legitimate cases got dropped not because the harm was fake, but because people got tripped up early in the process. Understanding how this actually works, before you need it, is one of the most practical things you can do.
+Many legitimate cases get dropped not because the harm was fake, but because people got tripped up early in the process. Missed filing deadlines, incomplete medical records, and gaps in documentation are common causes. Understanding how this actually works, before you need it, is one of the most practical things you can do.
 
 ## What "Medical Malpractice" Actually Means (It's Not What Most People Think)
 
@@ -66,7 +66,7 @@ Be upfront about everything, including the parts that might not help your case. 
 
 If an attorney takes your case, expert review is next. This isn't a formality. A qualified physician in the same specialty as the defendant will review your records and give an opinion on whether the standard of care was breached and whether that breach caused your harm. In roughly half the states, this opinion is legally required before you can file suit, in the form of a certificate of merit or affidavit of merit.
 
-Here's what surprised me about how often these reviews come back unfavorable: it's not uncommon. Some plaintiff-side attorneys will tell you they decline or drop 70 to 80 percent of cases that come through the door after expert review. Not because the patients aren't hurt. Because the medicine doesn't support the claim.
+Unfavorable expert reviews are common, so do not be caught off guard by one. Some plaintiff-side attorneys will tell you they decline or drop 70 to 80 percent of cases that come through the door after expert review. Not because the patients aren't hurt. Because the medicine doesn't support the claim. If your review comes back negative, ask the attorney exactly what the expert found: a standard of care that was met, or a breach that did not cause the harm.
 
 If your expert review comes back supportive, you're positioned to either attempt pre-litigation settlement or file suit. Many cases settle before trial, but "settle" doesn't mean "quickly." Serious negotiations often don't start until both sides have spent serious time and money on discovery.
 

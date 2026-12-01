@@ -35,7 +35,7 @@ Most articles on this topic will walk you through the appeals process like it's 
 
 The denial letter is a legal document. Read it like one.
 
-Carriers are required to give you a written reason for the denial, and that reason is the map for everything that comes next. The most common reasons I saw:
+Carriers are required to give you a written reason for the denial, and that reason is the map for everything that comes next. The most common reasons given are:
 
 - **"Not arising out of employment"** means they're arguing your injury didn't happen at work or wasn't caused by your job duties.
 - **"No medical evidence of causation"** means their doctor (or your doctor's records) didn't connect the injury clearly enough to your work.

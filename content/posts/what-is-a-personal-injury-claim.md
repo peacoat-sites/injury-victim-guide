@@ -127,7 +127,7 @@ A common mistake is dramatically underestimating non-economic damages because of
 
 ## Why Having an Attorney Changes the Outcome
 
-I'm not going to tell you that you must hire an attorney. But I will tell you what I saw from the other side of the table.
+You don't have to hire an attorney to file a claim. But it helps to understand how the other side of the table operates.
 
 When an unrepresented claimant called in, adjusters knew the statistical reality: people without attorneys typically accept lower settlements. That's not a conspiracy. It's the predictable result of an information imbalance. Insurance companies do this every day. You're doing it once, while injured, while stressed, while not sleeping well.
 

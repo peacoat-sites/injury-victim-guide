@@ -46,7 +46,7 @@ The CDC's injury data reinforces the stakes: motor vehicle crashes are among the
 
 This is where people lose their cases before they even know they have one.
 
-**Step 1: Do not let the other driver talk you out of calling police.** I can't count how many claims I reviewed where the uninsured driver said something like "let's keep this between us" or "I'll pay you cash." They almost never do. And without a police report, you'll have a brutal time filing a UM (uninsured motorist) claim later. Most insurers require it. Call 911, or drive to the nearest precinct if it's a minor impact and the vehicles are movable.
+**Step 1: Do not let the other driver talk you out of calling police.** Uninsured drivers often say something like "let's keep this between us" or "I'll pay you cash." Those promises rarely get kept. And without a police report, you'll have a brutal time filing a UM (uninsured motorist) claim later. Most insurers require it. Call 911, or drive to the nearest precinct if it's a minor impact and the vehicles are movable.
 
 **Step 2: Photograph everything before you move anything.** Both vehicles from four angles. The other driver's license plate. Their face (yes, really, people flee). The VIN visible through the windshield if you can get to it. The road conditions, skid marks, traffic signals. Your phone's GPS metadata will timestamp and geolocate each photo automatically. Adjusters love this.
 
@@ -58,7 +58,7 @@ This is where people lose their cases before they even know they have one.
 
 Here's where most people's understanding falls apart. They think "the other driver has no insurance, so I'm stuck." You're probably not, if you have the right coverage.
 
-**Uninsured Motorist (UM) coverage** pays for your injuries when the at-fault driver has no liability insurance. **Underinsured Motorist (UIM) coverage** kicks in when the other driver's policy limit is too low to cover your damages. In many states, insurers are required to offer both. In a handful of states (including New Hampshire and Virginia, historically), you can waive them. Waiving them is almost always a mistake, and I say that having watched the premium difference up close, it's rarely more than $15 to $40 a month.
+**Uninsured Motorist (UM) coverage** pays for your injuries when the at-fault driver has no liability insurance. **Underinsured Motorist (UIM) coverage** kicks in when the other driver's policy limit is too low to cover your damages. In many states, insurers are required to offer both. In a handful of states (including New Hampshire and Virginia, historically), you can waive them. Waiving them is almost always a mistake, because the premium difference is usually small, often $15 to $40 a month. Ask your insurer for a quote at your current limits and at higher ones before you decide to decline.
 
 UM/UIM typically covers:
 
@@ -95,7 +95,7 @@ That said, it's not always hopeless. A few scenarios where suing makes sense:
 
 When the at-fault driver has identifiable assets (owns property, has a visible income stream), litigation or a [structured settlement](/structured-settlement-vs-lump-sum-injury/) threat can shake loose real money. When the accident involved a commercial vehicle operated by someone who's personally uninsured but whose employer carries coverage, the employer's policy may be reachable. When a third party is partly liable, a municipality for dangerous road conditions, a bar under dram shop liability laws, that defendant likely has collectible insurance.
 
-I spoke with a woman in Phoenix two years ago, I'll call her Rosa, who was rear-ended at a stoplight by a 24-year-old with no insurance and no assets. Her UM claim paid $47,000 toward her medical bills and lost wages. She filed suit against the driver anyway on the advice of her attorney, and three years later, when the driver landed a software job and bought a condo, the existing judgment allowed her to attach wages. She eventually collected another $18,000. Rare outcome. But not impossible.
+Consider a hypothetical example. Say a driver is rear-ended at a stoplight by a 24-year-old with no insurance and no assets. Her UM claim pays $47,000 toward medical bills and lost wages. On her attorney's advice, she also files suit against the driver anyway. Three years later, the driver lands a software job and buys a condo, and the existing judgment lets her attach wages. She eventually collects another $18,000. That is a rare outcome, but not an impossible one. The lesson: a judgment can stay valuable for years, so ask your attorney whether it can be renewed and enforced if the driver's finances change.
 
 ## The Specific Paperwork That Will Haunt You If You Skip It
 
@@ -105,7 +105,7 @@ Keep a folder (physical or digital) containing:
 
 - The police report number and a copy as soon as it's available (usually 3 to 7 business days after the crash)
 - Every medical receipt, bill, and Explanation of Benefits from your health insurer
-- A daily pain and function journal starting the day after the crash (one of the most underused tools I've ever seen, jurors and adjusters both respond to specifics: "couldn't lift my left arm above shoulder height," not "was in pain")
+- A daily pain and function journal starting the day after the crash (one of the most underused tools, since jurors and adjusters both respond to specifics: "couldn't lift my left arm above shoulder height," not "was in pain")
 - Mileage logs for every medical appointment
 - Documentation of missed work, ideally a letter from HR or your direct supervisor on company letterhead
 - All correspondence with your insurer, dated

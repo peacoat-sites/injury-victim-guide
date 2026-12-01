@@ -28,7 +28,7 @@ faqs:
 
 Seventeen years after a spinal cord injury, a person's lifetime care costs can exceed $5 million. These numbers illustrate why settlements need to account for ongoing care costs. A person may need a modified van, a ceiling lift, and a pressure-relief mattress that costs $3,000 every two years for the rest of their life.
 
-That's the reality behind spinal cord [injury settlements](/how-personal-injury-settlements-work/). And if you're reading this, you're probably somewhere in the thick of it, either freshly injured or a few months out, staring at a stack of medical bills, maybe talking to an attorney for the first time, and genuinely unsure what fair even looks like. That's not a failure on your part. These cases are genuinely complicated, and the gap between what insurers initially offer and what a serious spinal injury actually costs over a lifetime is one of the widest I've ever seen in any claims category.
+That's the reality behind spinal cord [injury settlements](/how-personal-injury-settlements-work/). And if you're reading this, you're probably somewhere in the thick of it, either freshly injured or a few months out, staring at a stack of medical bills, maybe talking to an attorney for the first time, and genuinely unsure what fair even looks like. That's not a failure on your part. These cases are genuinely complicated, and the gap between what insurers initially offer and what a serious spinal injury actually costs over a lifetime is often very wide. Before you respond to any offer, ask what future care costs it assumes and whether a life care plan was used to arrive at the number.
 
 Let me walk you through what I know.
 
@@ -57,7 +57,7 @@ I want to be direct about something: these numbers are averages. Your situation 
 
 ## The Gap Between Offer and Reality
 
-Here's what I tell people who call me frustrated after getting a first offer: the initial number is almost never based on your actual lifetime costs. It's based on what the adjuster thinks they can get you to accept.
+If you're frustrated after getting a first offer, know this: the initial number is almost never based on your actual lifetime costs. It's based on what the adjuster thinks they can get you to accept. A useful test is to ask the insurer to itemize how the offer covers future care, equipment replacement, home modifications, and attendant care. If it can't, the number was not built from your needs.
 
 Claims management under financial pressure often prioritizes policy limits and reserves over actual care needs. Settlement offers may be calculated to avoid engagement of a life care planner rather than to cover actual costs.
 

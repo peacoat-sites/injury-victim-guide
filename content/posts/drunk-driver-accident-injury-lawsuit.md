@@ -112,7 +112,7 @@ Most attorneys handling these cases work on contingency, meaning they get paid a
 
 **4. Medical treatment and documentation (ongoing)**
 
-Follow your treatment plan consistently. Gaps in treatment are used by insurance adjusters to argue your injuries weren't serious. I know this because I used that argument. It's cynical, and it works.
+Follow your treatment plan consistently. Insurance adjusters use gaps in treatment to argue your injuries weren't serious. It's cynical, and it works. If you have to miss an appointment, reschedule it right away and note the reason in writing. If a treatment isn't helping or you can't afford it, tell your doctor so the record shows why, rather than leaving an unexplained gap.
 
 **5. Demand and negotiation (typically six months to over a year in)**
 
@@ -132,7 +132,7 @@ If no fair settlement is reached, your case goes before a jury. Drunk driving ca
 
 The adjuster who calls you shortly after the accident is not trying to help you. They're trying to resolve your claim for as little money as possible. That's their job, and they're good at it.
 
-Tactics I watched colleagues use for over a decade:
+Insurance adjusters rely on a handful of familiar tactics:
 
 **The quick, lowball offer.** Catching you before you fully understand your injuries, before you've spoken to an attorney. The offer sounds substantial when you're in pain and scared. It rarely reflects the full value of a serious injury claim.
 

@@ -10,7 +10,7 @@ slug: "lowball-settlement-offer-what-to-do"
 affiliate_disclosure: true
 faqs:
  - q: "Is a first offer from an insurance company ever fair?"
-   a: "It can be, but it's rare. In my experience, a fair first offer usually only happens when liability is crystal clear, the damages are modest and fully documented, and the adjuster has seen all the records. Even then, 'fair' is often still a little low. You should always verify the offer against your actual documented damages before accepting anything."
+   a: "It can be, but it's rare. A fair first offer is most likely when liability is clear, the damages are modest and fully documented, and the adjuster has already seen all the records. Even then, a first offer often leaves some room to negotiate. Always check the offer against your actual documented damages, including medical bills, lost wages, and future treatment, before accepting anything."
  - q: "Should I sign the release that comes with the settlement check?"
    a: "No, not without reading it extremely carefully. A general release typically means you're giving up all future claims related to this incident, forever. If you later discover you need additional surgery or your condition worsens, you can't go back. Never sign a release before your medical treatment is complete, and ideally not before an attorney has reviewed it."
  - q: "Can I negotiate without a lawyer?"

@@ -54,7 +54,7 @@ One more thing on documentation: if you want a structured way to track medical v
 
 ## Understanding Who Pays and Under What Theory
 
-Here's where I see people get it wrong even when they've done everything else right: they assume they need to prove the dog owner was careless. In a lot of states, you don't.
+Here's where people often get it wrong even when they've done everything else right: they assume they need to prove the dog owner was careless. In a lot of states, you don't.
 
 Dog bite liability law runs on two different tracks depending on the state.
 
@@ -76,7 +76,7 @@ Contact the dog owner and ask for their homeowner's or renter's insurance carrie
 
 Then you call the insurer and open a claim. This is different from giving a recorded statement (more on that in a moment). Opening a claim is just putting them on notice.
 
-The insurer will assign an adjuster. That adjuster's job is to close the file for as little as possible. I say that without malice because I was that person. It's the structural incentive of the job. They're not evil; they're measured on reserve accuracy and file closure. Keep that in mind every time they call.
+The insurer will assign an adjuster. That adjuster's job is to close the file for as little as possible. That isn't personal. It's the structural incentive of the job. Adjusters aren't evil; they're measured on reserve accuracy and file closure. Keep that in mind every time they call, and keep your answers short, factual, and in writing whenever you can.
 
 **Do not give a recorded statement without at least consulting an attorney first.** I cannot say this plainly enough. Recorded statements are not about gathering facts. They're about locking you into a version of events that they can use to limit your claim. "Do you have any pre-existing conditions that affect your arm?" asked conversationally over the phone can become part of a causation argument later.
 

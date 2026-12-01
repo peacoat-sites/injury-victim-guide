@@ -37,13 +37,13 @@ Most people have never heard this phrase, but it might be the most important leg
 
 The name comes from old case law imagining a plaintiff with a skull as fragile as an eggshell. Someone negligently bumps you and you suffer a brain bleed that a person without your condition would never have experienced? That's still on them. Courts have applied this logic to arthritis, degenerative disc disease, old fractures, fibromyalgia, prior surgeries, and dozens of other conditions.
 
-Here's what I tell people worried about their prior knee surgery or their history of migraines: the law isn't trying to put you in the same position as someone who never got hurt. It's trying to put you back where you were before this accident happened. If you were managing a bad back with occasional ibuprofen and a reasonable quality of life, and now you're looking at fusion surgery, the gap between those two states is your injury.
+If you're worried about a prior knee surgery or a history of migraines, here is the point to hold onto: the law isn't trying to put you in the same position as someone who never got hurt. It's trying to put you back where you were before this accident happened. If you were managing a bad back with occasional ibuprofen and a reasonable quality of life, and now you're looking at fusion surgery, the gap between those two states is your injury.
 
 The insurance company's job is to blur that gap. Your job, with a good attorney's help, is to define it clearly.
 
 ## What the Adjuster Is Actually Doing When They Ask About Your Medical History
 
-This part I know from the inside, and it's worth being direct about.
+This part trips up a lot of claimants, so it's worth being direct about it.
 
 When an adjuster asks about your prior treatment records, they're usually not gathering information to help you. They're building what we called a "prior condition file." The goal is to find any documentation of symptoms even remotely similar to your current complaints and argue that your current condition is just a continuation of what was already happening.
 

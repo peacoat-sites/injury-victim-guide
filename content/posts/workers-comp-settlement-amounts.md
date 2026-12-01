@@ -15,7 +15,7 @@ slug: "workers-comp-settlement-amounts"
 affiliate_disclosure: true
 faqs:
   - q: "How long does a workers' comp settlement take?"
-    a: "Most straightforward settlements close within three to nine months from the date of injury. Complex cases involving surgery, disputed impairment ratings, or permanent disability determinations can take two to four years. The single biggest delay factor, in my experience, is reaching 'maximum medical improvement' (MMI), the point at which a doctor says your condition is as recovered as it's going to get. You generally can't calculate permanent impairment, and therefore can't finalize a settlement, until MMI is established."
+    a: "Most straightforward settlements close within three to nine months from the date of injury. Complex cases involving surgery, disputed impairment ratings, or permanent disability determinations can take two to four years. The single biggest delay factor is usually reaching 'maximum medical improvement' (MMI), the point at which a doctor says your condition is as recovered as it's going to get. You generally can't calculate permanent impairment, and therefore can't finalize a settlement, until MMI is established."
   - q: "Can I reopen my workers' comp case after a settlement?"
     a: "It depends heavily on what you signed. A 'compromise and release' settlement (common in California and other states) typically closes your case permanently, including future medical treatment for that injury. A 'stipulated award' or 'structured' settlement may leave future medical care open. Read every document before you sign, and specifically ask your attorney or the claims examiner whether the settlement closes out future medical. This is the question people most often wish they'd asked."
   - q: "Does a pre-existing condition reduce my settlement?"
@@ -63,17 +63,17 @@ The ranges look wide because they are. A rotator cuff tear that requires one sur
 
 ## The Reserve Number They Don't Tell You About
 
-Here's something I never saw explained in any consumer-facing resource, and I think it's the most practically useful thing I can share.
+Most consumer-facing resources skip this point, and it may be the most practically useful one in this guide: the insurer's reserve on your claim shapes how much room there is to negotiate.
 
 When a claim opens, the adjuster sets a reserve. That's an internal dollar figure the insurance company has earmarked for your case. It includes projected medical costs, indemnity (wage loss) payments, and an estimate of any future liability. If your reserve is $47,500, the adjuster managing your file generally cannot settle your case above that number without supervisor approval. They often won't tell you the reserve exists, and they definitely won't tell you the amount.
 
-But here's what I tell people: the reserve is knowable, sometimes. In some states, you or your attorney can obtain reserve information through the discovery process in litigation. Even where you can't get the exact number, an experienced workers' comp attorney can estimate it based on the claim's characteristics. Knowing whether you're negotiating toward $30,000 or $150,000 changes everything about strategy.
+The reserve is sometimes knowable. In some states, you or your attorney can obtain reserve information through the discovery process in litigation. Even where you can't get the exact number, an experienced workers' comp attorney can estimate it based on the claim's characteristics. Ask any attorney you consult whether they can estimate the reserve. Knowing whether you're negotiating toward $30,000 or $150,000 changes everything about strategy.
 
-I watched claim after claim settle at or just below the reserve because the injured worker had no idea there was a ceiling in the room.
+Many claims settle at or just below the reserve because the injured worker has no idea there is a ceiling in the room. Before you accept any offer, ask yourself whether it might simply be the reserve, and get an independent opinion on what your claim is worth.
 
 ## Lump Sum vs. Structured Settlement
 
-Most people want the [lump sum](/structured-settlement-vs-lump-sum-injury/). I understand the instinct. But I spent years watching people accept lump sums without understanding what they were trading away, and sometimes that trade was devastating.
+Most people want the [lump sum](/structured-settlement-vs-lump-sum-injury/). The instinct makes sense, since cash now feels certain. But accepting a lump sum without understanding what you are trading away can be a costly mistake. Before you agree, ask what future medical care and long-term income the money has to cover, and compare it against a structured option.
 
 A structured settlement pays you over time, often through an annuity. The total payout is frequently higher than a lump sum offer because the insurance company is buying an annuity at wholesale rates. A case worth a $95,000 lump sum might be structured to pay $140,000 total over ten years. If you're young, healthy outside your injury, and your finances are relatively stable, the structured settlement often wins on pure dollars.
 

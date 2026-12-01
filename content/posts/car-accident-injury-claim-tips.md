@@ -25,9 +25,9 @@ author_title: "Car Accidents"
 author_bio: "Lisa Anderson is the byline used at Injury Victim Guide for articles on car accident claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You walk away from a car accident feeling shaken but okay. You decline the ambulance. You figure it's just some stiffness. Three days later you can't turn your neck, your back is in spasms, and your doctor is talking about an MRI. Now the other driver's insurance company is calling you twice a day, friendly as can be, asking you to give a recorded statement. That adjuster isn't your friend. I know, because I used to be that adjuster.
+You walk away from a car accident feeling shaken but okay. You decline the ambulance. You figure it's just some stiffness. Three days later you can't turn your neck, your back is in spasms, and your doctor is talking about an MRI. Now the other driver's insurance company is calling you twice a day, friendly as can be, asking you to give a recorded statement. That adjuster isn't your friend. Their job is to settle the claim for as little as legally defensible, and a friendly tone is part of how they do it.
 
-Spending 12 years on the insurance side taught me exactly how claims get minimized, delayed, and denied. The good news is that most of those tactics only work when injured people don't know what they're up against. The tips in this article are designed to close that gap.
+Claims get minimized, delayed, and denied through a handful of predictable tactics: early recorded statements, quick lowball offers, and pointing to gaps in treatment or documentation. The good news is that most of those tactics only work when injured people don't know what they're up against. The tips in this article are designed to close that gap.
 
 ---
 
@@ -133,7 +133,7 @@ If you've already received an offer that feels like an insult, our guide on [wha
 
 ---
 
-The car accident itself lasted a few seconds. The claim process that follows can last months or years and affect your finances, your health care, and your quality of life in very real ways. You don't need to become an expert, but you do need to be an informed participant. Document carefully, treat consistently, understand what you're signing, and get professional legal advice before making any decisions you can't undo. That's the short version of everything I learned in 12 years watching how this plays out from the other side of the desk.
+The car accident itself lasted a few seconds. The claim process that follows can last months or years and affect your finances, your health care, and your quality of life in very real ways. You don't need to become an expert, but you do need to be an informed participant. Document carefully, treat consistently, understand what you're signing, and get professional legal advice before making any decisions you can't undo. Insurers expect most claimants to skip those steps, and each one you complete makes your claim harder to minimize.
 
 ---
 

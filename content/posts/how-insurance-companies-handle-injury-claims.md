@@ -40,11 +40,11 @@ The moment a claim comes in, it gets assigned to a specific adjuster, and that a
 
 Adjusters are carrying anywhere from 80 to 150 open files at once, depending on the company and the line of business. They are not bad people, generally. But they're working under quota pressure, reserve pressure (that's the money the company sets aside to cover potential payouts), and the ever-present awareness that their manager can see exactly how long each file has been open. Speed to close is a performance metric.
 
-Here's what I tell people who feel like the adjuster is being friendly and helpful: they might genuinely be a decent person. But friendly doesn't mean their interests align with yours. The adjuster works for the insurance company. Full stop.
+If the adjuster feels friendly and helpful, they might genuinely be a decent person. But friendly doesn't mean their interests align with yours. The adjuster works for the insurance company. Full stop. Be polite, keep your answers short, and put anything important in writing.
 
 Your first contact is often what the industry calls a "recorded statement request." They'll call, explain they just need to get your account of what happened, and ask if they can record it. You are almost never legally required to give one to the other party's insurance company. I'd strongly encourage you to talk to an attorney before you do. That recorded statement gets transcribed, reviewed for inconsistencies, and becomes part of your permanent claim file. Adjusters are trained to ask open-ended questions that lead to clarifying statements that can later be used to cast doubt on the severity of your injuries or your account of how the accident happened.
 
-I watched it happen hundreds of times. A claimant would say something like "I wasn't really paying attention to exactly where I stepped," just being honest, just being a normal human being, and that phrase would end up in the denial rationale three months later.
+Honest, casual remarks are the ones that cause trouble. Say a claimant tells an adjuster, "I wasn't really paying attention to exactly where I stepped." It is just an honest, ordinary thing to say, but that phrase can turn up in a denial rationale months later as evidence of shared fault. Before any recorded statement, decide what facts you need to state, stick to those, and avoid guessing or describing what you were or weren't paying attention to.
 
 ---
 
@@ -68,7 +68,7 @@ You can decline it. You should decline it, usually, if you're still actively tre
 
 Here's my honest, slightly contrarian take: a lot of injury victims actually get better outcomes than they expect if they're patient and organized. Insurance companies count on people being financially stressed and emotionally exhausted enough to take the first number. They're not always wrong. But if you document carefully and you're willing to hold, the math often shifts.
 
-That said, patience isn't always possible. I know what medical bills look like piling up. I know that missing work for six weeks can be catastrophic for a family. Sometimes the right call, practically speaking, is to accept a settlement that isn't perfect because it's what you can manage right now. I'm not here to judge that. I just want you to make that choice with clear eyes, not because you didn't know you had options.
+That said, patience isn't always possible. Medical bills pile up, and missing work for six weeks can be catastrophic for a family. Sometimes the right call, practically speaking, is to accept a settlement that isn't perfect because it's what you can manage right now. There is no shame in that. Just make the choice with clear eyes, not because you didn't know you had options. Before you accept, ask whether your treatment is finished, what your bills and lost wages add up to, and whether a short consultation with an attorney could show you a better range.
 
 ---
 
@@ -94,7 +94,7 @@ You might be wondering at what point you need an attorney versus handling this y
 
 ---
 
-There's a lot that happens inside an insurance claim that claimants never get to see. I spent over a decade on the inside of that process, and I came out of it believing that most injury victims are at a real informational disadvantage from the very first phone call. That's not a conspiracy. It's just what happens when one side does this every day and the other side is doing it for the first and hopefully only time in their life.
+There's a lot that happens inside an insurance claim that claimants never get to see. Most injury victims are at a real informational disadvantage from the very first phone call. That's not a conspiracy. It's just what happens when one side does this every day and the other side is doing it for the first and hopefully only time in their life.
 
 You're allowed to ask questions. You're allowed to take time before responding to offers. You're allowed to talk to an attorney before you talk to an adjuster. None of those things make you difficult. They make you someone who takes their own situation seriously.
 

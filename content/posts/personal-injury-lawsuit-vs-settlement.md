@@ -39,7 +39,7 @@ The practical upside of settling is real though. You get money faster, you avoid
 
 ## What Filing a Lawsuit Actually Means
 
-Filing a lawsuit doesn't mean you're going to trial. That's one of the biggest misconceptions I hear. When you file a personal injury lawsuit, you're formally initiating the legal process, but roughly 95% of civil cases, including personal injury suits, settle before a jury ever hears them. Filing is often a negotiating move as much as anything else.
+Filing a lawsuit doesn't mean you're going to trial. That's one of the biggest misconceptions about the process. When you file a personal injury lawsuit, you're formally initiating the legal process, but roughly 95% of civil cases, including personal injury suits, settle before a jury ever hears them. Filing is often a negotiating move as much as anything else.
 
 Here's what the lawsuit timeline actually looks like:
 
@@ -105,7 +105,7 @@ This table is a general framework, not a formula. Your specific facts, jurisdict
 
 Whether you settle or sue, how you handle the period right after the accident shapes your options enormously. Here's where most people make avoidable mistakes.
 
-**Step 1: Get complete medical care first.** Don't let anyone rush you into a settlement while you're still treating. The full cost of your injuries has to be known before you can evaluate any offer meaningfully. Settling before you reach maximum medical improvement is one of the most common regrets I hear from people who later needed surgery.
+**Step 1: Get complete medical care first.** Don't let anyone rush you into a settlement while you're still treating. The full cost of your injuries has to be known before you can evaluate any offer meaningfully. Settling before you reach maximum medical improvement is a common and costly mistake, because if you later need surgery, the release you signed bars you from asking for more. Before you consider any offer, ask your doctor whether you've reached maximum medical improvement and whether any future treatment is likely.
 
 **Step 2: Document everything obsessively.** Keep a daily log of your pain levels, limitations, and how the injury affects your life. Detailed, handwritten journals tend to resonate with juries because they feel authentic. If you want a structured tool for this, there are injury documentation journals available on Amazon that can help you keep consistent records. *(This site may earn a commission from qualifying purchases.)*
 
@@ -131,7 +131,7 @@ Several common mistakes can derail otherwise strong cases:
 
 ---
 
-The decision between settling and pursuing a lawsuit isn't about which path is inherently better. It's about which path serves your specific situation at this specific moment. Your injuries, your financial pressures, your evidence, and the conduct of the other side all matter. What I know after two decades in and around this process is that the people who fare best are the ones who slow down, get fully informed, and consult a qualified attorney before making any permanent decisions. A signature on a release takes two seconds. Living with the consequences takes much longer.
+The decision between settling and pursuing a lawsuit isn't about which path is inherently better. It's about which path serves your specific situation at this specific moment. Your injuries, your financial pressures, your evidence, and the conduct of the other side all matter. The people who fare best tend to be the ones who slow down, get fully informed, and consult a qualified attorney before making any permanent decisions. A signature on a release takes two seconds. Living with the consequences takes much longer.
 
 ---
 

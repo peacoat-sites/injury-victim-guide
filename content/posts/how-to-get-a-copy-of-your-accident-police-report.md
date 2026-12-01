@@ -51,13 +51,13 @@ This is where people lose time, because there's no single national system. In th
 - State highway patrol or state police (common on interstates and rural roads)
 - A port authority or transit police, in specific locations
 
-When I worked claims in Ohio, I once spent 45 minutes trying to pull a report from what turned out to be an Ohio State Highway Patrol district office, not the local PD, because the crash happened just outside city limits. It's a small thing but it trips people up constantly. If you're not sure which agency responded, check the business card or documentation the officer gave you at the scene. No card? Your county court's traffic division can usually point you in the right direction.
+Reports often get requested from the wrong office. Say a crash happens just outside city limits: the local police department may have no record of it because the state highway patrol or sheriff responded. It's a small thing but it trips people up constantly. If you're not sure which agency responded, check the business card or documentation the officer gave you at the scene. The agency name is usually printed on it, along with the case number. No card? Your county court's traffic division can usually point you in the right direction.
 
 Once you've identified the agency, most jurisdictions in 2026 offer three request methods:
 
 **Online portals** are the fastest. Many departments now use third-party platforms like LexisNexis's police report service or BuyCrash.com (operated by IMS), where you can search by your name and accident date, pay online, and receive a PDF within a day or two of the report being finalized. Not every agency participates, but coverage has expanded significantly over the past few years.
 
-**In-person requests** at the records division still work everywhere, and sometimes they're faster if you happen to catch the report the day it's filed. Bring a photo ID and your case number if you have it. Most records windows I've visited are open weekday mornings only, 8 a.m. to noon being a very common window, call ahead.
+**In-person requests** at the records division still work everywhere, and sometimes they're faster if you happen to catch the report the day it's filed. Bring a photo ID and your case number if you have it. Records window hours vary, and some are open only on weekday mornings or for limited hours, so call ahead to confirm the hours and whether you need an appointment.
 
 **Mail requests** are slow (add 1-2 weeks on top of the normal processing time) but necessary when an agency has no online option and you can't get there in person.
 

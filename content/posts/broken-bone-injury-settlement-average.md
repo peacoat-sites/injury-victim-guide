@@ -12,7 +12,7 @@ faqs:
  - q: "How long does a broken bone settlement typically take?"
    a: "It varies widely. A straightforward claim with clear liability and a fully healed injury might resolve in three to six months. Complex cases, especially those involving surgery, disputed liability, or ongoing medical treatment, often take one to three years, and sometimes longer if litigation is necessary. One important principle: don't settle before you've reached 'maximum medical improvement' (MMI). That's the point at which your doctor says you've healed as much as you're likely to. Settling before MMI means you might not know the full extent of your damages yet."
  - q: "Should I accept the first offer from the insurance company?"
-   a: "Almost never. First offers from insurance adjusters are typically low, sometimes significantly so. They're testing whether you know your claim's value. That's not cynicism, it's how the system works. I've watched adjusters triple their initial offers when a claimant came back with organized documentation and a clear demand. Always respond with a written counteroffer supported by your documented damages."
+   a: "Almost never. First offers from insurance adjusters are typically low, sometimes significantly so. They're testing whether you know your claim's value. That's not cynicism, it's how the system works. Claimants who come back with organized documentation and a clear demand are in a much stronger position to push an initial offer up. Always respond with a written counteroffer supported by your documented damages."
  - q: "Does my health insurance affect my settlement?"
    a: "Yes, and this is something a lot of people don't realize until late in the process. If your health insurance paid for treatment related to the injury, they often have a right of subrogation, meaning they can seek reimbursement from your settlement. This is especially common with employer-sponsored insurance and Medicare/Medicaid. An attorney can sometimes negotiate these liens down, which affects your net recovery."
  - q: "What if I have a pre-existing condition in the same bone that was fractured?"
@@ -57,9 +57,9 @@ Let me walk you through what actually moves the needle on a broken bone claim. T
 
 ## How Insurance Companies Actually Value Your Claim
 
-I want to pull back the curtain here, because understanding how adjusters think changed how I work with injury victims.
+Understanding how adjusters think puts you in a far better position to evaluate any offer, so it helps to see how the process works behind the scenes.
 
-Large insurers use software, with names like Colossus and Claims Outcome Advisor, to generate recommended settlement ranges. These programs weigh the factors above, but they're calibrated to minimize payouts. They're not neutral. I worked with these systems for over a decade.
+Large insurers use software, with names like Colossus and Claims Outcome Advisor, to generate recommended settlement ranges. These programs weigh the factors above, but they're calibrated to minimize payouts. They're not neutral. Ask the adjuster what documents and records they relied on to reach their number, because those inputs are what you can challenge.
 
 The software doesn't know that the injury derailed your marathon training or that you can no longer lift your granddaughter. It sees codes. ICD codes for your diagnosis, CPT codes for your procedures, and date ranges. Human context has to be forced into the equation through documentation, demand letters, and sometimes litigation pressure.
 
@@ -75,7 +75,7 @@ If you're in the middle of this right now, here's what you should be doing in ro
 
 3. **Get a medical records organizer.** You'll be collecting records from multiple providers: the ER, your orthopedic surgeon, physical therapy, your primary care physician. Keeping them organized in one place prevents gaps that opposing counsel will exploit. A dedicated medical records organizer can make this manageable. *(This site may earn a small commission.)*
 
-4. **Never give a recorded statement to the other party's insurance company without legal advice.** This is the single most common mistake I see. Their adjuster sounds friendly. That's the job. A recorded statement is a permanent record they will use to limit your claim.
+4. **Never give a recorded statement to the other party's insurance company without legal advice.** This is one of the most common mistakes injured people make. Their adjuster sounds friendly. That's the job. A recorded statement is a permanent record they can use to limit your claim.
 
 5. **Calculate your economic damages precisely.** Add up every medical bill, prescription, medical equipment purchase, and transportation cost to appointments. Add your lost income with documentation. This number, your "special damages," forms the foundation of any offer.
 

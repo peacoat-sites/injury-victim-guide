@@ -35,7 +35,7 @@ So let me walk you through this the way I would if you were sitting across from 
 
 Most people don't think about evidence in the immediate aftermath of an accident. You're in shock. You're worried about your physical condition. You might be at the hospital. That's completely understandable.
 
-But here's what I tell people who call me after an accident: the first 48 hours are when your strongest evidence exists, and much of it disappears fast. Skid marks get washed away by rain. Bruising that peaks at day three starts fading by day seven. Witnesses forget, or they go home to another state, or they simply stop answering calls.
+Here is the key point about timing: the first 48 hours are when your strongest evidence exists, and much of it disappears fast. Skid marks get washed away by rain. Bruising that peaks at day three starts fading by day seven. Witnesses forget, or they go home to another state, or they simply stop answering calls. If you cannot collect evidence yourself, ask a friend or family member to photograph the scene and gather witness details for you.
 
 If you're physically able to do any of the following at the scene, do them:
 
@@ -45,7 +45,7 @@ Get witness contact information before you leave. Full name, phone number, email
 
 Call 911 and make sure a police report is filed. This sounds obvious but people skip this at fender benders or slip-and-falls because they feel fine in the moment. Whiplash symptoms often don't appear until 24 to 72 hours later. A police report or an incident report (for falls on business property) creates an official, timestamped record that you cannot recreate afterward.
 
-Then go to the doctor. Even if you think you're fine. "I felt okay so I didn't see a doctor until two weeks later" is one of the most damaging things you can say to an insurance adjuster. They will use that gap to argue that your injuries weren't caused by the accident, or weren't serious. I watched adjusters do this every week for over a decade.
+Then go to the doctor. Even if you think you're fine. "I felt okay so I didn't see a doctor until two weeks later" is one of the most damaging things you can say to an insurance adjuster. They will use that gap to argue that your injuries weren't caused by the accident, or weren't serious. Gaps in treatment are one of the most common arguments adjusters use to reduce a claim, so book the visit now and keep every follow-up appointment.
 
 ## Medical Records: The Core of Your Case
 

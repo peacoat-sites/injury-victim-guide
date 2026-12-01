@@ -28,11 +28,11 @@ lastmod: 2026-11-16T16:00:00Z
 
 Most people take three photos at an accident scene. A shot of the cars, a shot of the other driver's license plate, maybe one more. Then they put their phone away, convinced they've handled it.
 
-They haven't. And I know this because I spent over a decade on the other side of these claims, reviewing exactly those three photos and watching them fail to tell the story that actually mattered.
+They haven't. Those three photos rarely tell the story that actually matters. An adjuster reviewing them sees damage and a plate, but nothing about where the cars were in the lane, how the crash happened, or what the road and signals looked like. A useful test: if someone who was not there could not work out who did what from your photos alone, you need more.
 
 Incomplete accident scene documentation often defaults to the official version of events: the [police report](/police-report-personal-injury-claim/), the other driver's statement, and whatever the insurance company already suspects about how the crash happened. A few photos of vehicle damage alone may not shift this narrative.
 
-What surprised me, after switching sides and working with injury victims, was how many people think the police will document everything for them. Police officers are there to manage a chaotic scene, redirect traffic, and write a report. They are not building your personal injury case. Their photos, if they take any, serve the investigation. A good officer might snap a dozen pictures. A busy one might take two. You cannot count on it.
+Many people assume the police will document everything for them. They won't. Police officers are there to manage a chaotic scene, redirect traffic, and write a report. They are not building your personal injury case. Their photos, if they take any, serve the investigation. A good officer might snap a dozen pictures. A busy one might take two. You cannot count on it, so treat your own photos as the record and take them even if an officer is photographing the scene.
 
 Here's what thorough documentation actually looks like.
 

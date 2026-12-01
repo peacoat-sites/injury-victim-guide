@@ -26,7 +26,7 @@ faqs:
     a: "Your state attorney general's website or your state legislature's statute database will have the controlling law. You can also check resources like Justia or Enjuris, which maintain reasonably current state-by-state comparisons. When in doubt, a 30-minute consultation with a personal injury attorney in your state is the most reliable answer, and most offer free initial consultations."
 ---
 
-The phone call I remember most wasn't from a client. It was from my own sister, three days after a fender-bender in Richmond, Virginia. She'd been rear-ended at a stoplight, but because she'd rolled forward a few inches before impact (long story involving a manual transmission and a hill), the other driver's insurance company told her she was "partially at fault" and that Virginia law meant she'd get nothing. Zero. She called me furious, confused, and honestly kind of devastated. And she wasn't wrong to be. Virginia is one of only a handful of states still using contributory negligence, and it's as brutal as it sounds.
+Picture a common scenario in Richmond, Virginia. A driver is rear-ended at a stoplight, but because the car rolled forward a few inches before impact, the other driver's insurance company says she is "partially at fault" and that Virginia law means she gets nothing. Zero. Confusion and anger are a normal reaction, and the adjuster is not entirely bluffing about the rule. Virginia is one of only a handful of states still using contributory negligence, and it's as brutal as it sounds.
 
 The state where your accident happens isn't just a detail on the [police report](/police-report-personal-injury-claim/). It can be the single biggest factor determining whether you walk away with a settlement or walk away with nothing. Adjusters use state law strategically to their advantage. Understanding how this works is essential.
 
@@ -60,7 +60,7 @@ There's also a third variant called **slight/gross negligence**, used only in So
 
 ## What the System Looks Like by State
 
-This is the table I wish someone had handed my sister before she made that call to the insurance company.
+Check this table before you speak with any insurance company, because the rule in your state shapes what a fault argument against you is worth.
 
 | State | System | Fault Threshold | Your Recovery if 40% at Fault | Recovery if 55% at Fault |
 |---|---|---|---|---|
@@ -76,19 +76,19 @@ This is the table I wish someone had handed my sister before she made that call 
 
 *Note: "Recovery" percentages above are illustrative of how the math works, not guaranteed outcomes. Actual settlements depend on documented damages, liability evidence, and negotiation.*
 
-As of August 2026, Florida is pure comparative, but worth noting that Florida made significant tort reform changes in 2023 that shifted it from a pure to a modified system and then back, so if you're in Florida, verify the current rule with an attorney because I've genuinely seen lawyers get this wrong in the transition period.
+As of August 2026, Florida is pure comparative, but Florida made significant tort reform changes in 2023 that shifted it from a pure to a modified system and then back, so if you're in Florida, verify the current rule with an attorney. Rules that change in transition periods are easy to misstate, even for professionals.
 
 ## How Adjusters Actually Use This
 
-I want to spend a minute here because this is where my former-adjuster self has something specific to say that most articles skip.
+It helps to understand how adjusters actually use these rules, because most articles skip this part.
 
-When I was working claims in a contributory negligence state, we had an internal term for it: "finding the hook." The hook was any fact, however small, that could place even a trace of fault on the claimant. A cracked taillight. A pedestrian who was on their phone. A driver who couldn't confirm they checked their mirror. You didn't need to prove they were 20% at fault. You just needed enough to argue the point, because in a contributory state, the burden then shifts to them to disprove it, and most people don't know that.
+In a contributory negligence state, adjusters commonly look for what could be called a "hook." The hook is any fact, however small, that could place even a trace of fault on the claimant. A cracked taillight. A pedestrian who was on their phone. A driver who couldn't confirm they checked their mirror. The adjuster doesn't need to prove you were 20% at fault. They only need enough to argue the point, because in a contributory state even a trace of fault can defeat the claim. Ask yourself what hook could be raised against you, and gather evidence that answers it before you give any statement.
 
-In comparative negligence states, adjusters still do this, they just use it to inflate your fault percentage toward that 50 or 51% threshold. I've sat in claim reviews where the adjuster's explicit goal was to "get them over 50." It's legal. It's standard industry practice. And it works on claimants who don't know what system their state uses.
+In comparative negligence states, adjusters still look for hooks, they just use them to inflate your fault percentage toward that 50 or 51% threshold. An adjuster's goal may be to push you over 50. It's legal, and it works on claimants who don't know what system their state uses. Ask for the fault percentage in writing, along with the reasons behind it, and don't accept it without checking it against your evidence.
 
 The [CDC's injury data](https://www.cdc.gov/injury/wisqars/) consistently shows millions of Americans sustain injuries in motor vehicle accidents each year. A significant portion of those people will talk to an insurance adjuster before they talk to an attorney. That sequence is almost always a mistake.
 
-Worked example: A personal injury attorney in Chicago (who I know from a conference in 2024) shared a case where her client, hit at an intersection, was initially assigned 48% fault by the adjuster. Illinois uses the 51% bar. At 48%, the client still recovered 52% of damages. But the adjuster's opening position was 52% fault, which would have zeroed the claim. Her attorney pushed back with cell phone records and traffic camera timestamps, got it down to 32%, and the client recovered 68 cents on every dollar of documented damages. The difference: $47,000.
+Worked example (hypothetical): Say a client is hit at an intersection in Illinois, which uses the 51% bar. The adjuster's opening position is 52% fault, which would zero the claim. The client's attorney pushes back with cell phone records and traffic camera timestamps and gets the figure down to 32%. If documented damages are $100,000 (an example figure), the client recovers 68% of that, or $68,000, instead of nothing. Even a 48% finding would leave the client with only $52,000, so the difference between 48% and 32% is $16,000 on those same damages. Every percentage point of fault moves real money, and evidence is how you move it.
 
 ## A Few Things People Always Get Wrong
 

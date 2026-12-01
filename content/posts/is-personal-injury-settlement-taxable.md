@@ -27,7 +27,7 @@ lastmod: 2026-07-08
 ---
 Most people think a personal injury settlement is basically free money. Walk away with $200,000, keep $200,000. That assumption is mostly right. But the "mostly" part? That's where people get blindsided.
 
-I spent over a decade on the insurance side, reviewing claims and cutting checks. I watched claimants walk away with settlements and, more than once, get hit with an IRS bill a year later for something they thought was theirs clean. The tax rules here aren't complicated once you understand the logic, but nobody explains them clearly. Attorneys are focused on winning the case, not on what happens at tax time.
+Claimants sometimes walk away from a settlement and get hit with an IRS bill a year later for money they thought was theirs clean. The tax rules here aren't complicated once you understand the logic, but few people explain them clearly. Attorneys are focused on winning the case, not on what happens at tax time, so ask early whether your lawyer or a tax professional will review how the settlement will be taxed.
 
 So let's actually go through this.
 
@@ -37,7 +37,7 @@ The IRS operates under a simple principle. Compensation meant to make you whole 
 
 Here's what that means in practice: you were in a car accident, broke your arm, and settled for $150,000 covering your medical bills, lost wages during recovery, and pain and suffering. That entire amount is generally not taxable. The IRS sees it this way: you're not wealthier, you're restored. You were injured, you lost money and suffered, and the settlement puts you back to approximately where you were. No gain. No tax.
 
-What surprised me digging into this was how broad that exclusion actually is. Pain and suffering, emotional distress directly caused by the physical injury, medical expenses you've already paid, medical expenses for future treatment, even loss of consortium if it flows from the physical injury claim. All of it generally excluded.
+The exclusion is broader than most people expect. Pain and suffering, emotional distress directly caused by the physical injury, medical expenses you've already paid, medical expenses for future treatment, even loss of consortium if it flows from the physical injury claim. All of it generally excluded.
 
 The key phrase is "on account of." As long as the money traces back to a physical injury, you're usually in good shape.
 
@@ -68,7 +68,7 @@ Here's where people make expensive mistakes.
 
 ## The Employment and Discrimination Case Problem
 
-I want to focus here because this is where I see the most confusion, and where the stakes are highest.
+This section deserves extra attention because employment cases are where the confusion is greatest, and where the stakes are highest.
 
 Employment cases involving discrimination, harassment, or wrongful termination typically don't involve physical injuries. The claims are for lost wages, emotional distress, damage to reputation. Under IRS rules, most of that settlement money is taxable. The back pay is taxable. The front pay (estimated future earnings) is taxable. The emotional distress damages, because they don't stem from physical injury, are taxable.
 

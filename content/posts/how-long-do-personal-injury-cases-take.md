@@ -37,7 +37,7 @@ The factors that genuinely control timing include:
 
 - **How serious your injuries are.** This one matters more than anything else. Settling before you've reached "maximum medical improvement" (MMI) is one of the costliest mistakes an injury victim can make. MMI is the point at which your doctor says your condition has stabilized, whether you're fully recovered or not. Until you hit that point, nobody, not you, not a lawyer, not an adjuster, knows the true value of your claim. Rushing to settle before MMI is like selling a house before knowing if the foundation needs work.
 - **Whether liability is clear.** If you were rear-ended at a red light and there's a police report confirming it, liability is usually straightforward. If a slip-and-fall happened at a poorly lit property and the owner is claiming you were careless too, expect a fight.
-- **How cooperative the insurance company is.** Some carriers process claims efficiently and make reasonable offers. Others are trained to delay, dispute, and wear you down. I spent over a decade on the adjusting side, and I can tell you: slow responses aren't always accidents.
+- **How cooperative the insurance company is.** Some carriers process claims efficiently and make reasonable offers. Others are trained to delay, dispute, and wear you down. Slow responses aren't always accidents. If weeks pass with no reply, put your follow-ups in writing, note the dates, and keep an eye on your state's filing deadline, because a delay tactic can run out your clock.
 - **Whether a lawsuit is filed.** Pre-litigation settlements can happen in weeks or months. Once a lawsuit is filed, you're stepping into a formal legal process with its own calendar, and that calendar rarely moves fast.
 
 ## The Pre-Litigation Phase: Weeks to About a Year
@@ -110,7 +110,7 @@ Cases that drag on unnecessarily often share a few common patterns. Recognizing 
 
 ## Should You Settle Faster or Hold Out Longer?
 
-This is the question I get asked most often, and there's no universal right answer. But there are a few principles worth carrying.
+This is one of the most common questions injury victims ask, and there's no universal right answer. But there are a few principles worth carrying.
 
 Settling quickly is smart when your injuries are fully resolved, liability is clear, the offer fairly compensates your medical bills, lost wages, and pain and suffering, and the cost and stress of continued litigation aren't worth the potential upside.
 

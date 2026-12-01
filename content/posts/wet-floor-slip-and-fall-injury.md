@@ -74,7 +74,7 @@ One concept worth understanding is **comparative negligence**, because the insur
 
 ## Dealing With the Insurance Company
 
-At some point, you're going to hear from an insurance adjuster. I was one for 12 years, so I want to be honest with you about how this process works.
+At some point, you're going to hear from an insurance adjuster. It helps to know how this process works before that call comes, so here is the honest version.
 
 The adjuster's job is not to make sure you get what you deserve. Their job is to close claims efficiently, which often means minimizing what the insurance company pays out. The American Bar Association's guidance on dealing with insurance companies after an injury is clear: you are not required to give a recorded statement, and you should be cautious about doing so before you fully understand your injuries and your rights.
 
@@ -89,7 +89,7 @@ The Insurance Information Institute notes that slip and fall claims are among th
 
 ## When to Talk to a Personal Injury Attorney
 
-You might be wondering whether your situation is even worth consulting an attorney about. Here's what I tell people: a consultation is almost always worth it, and most personal injury attorneys offer free ones. You're not committing to anything by having a conversation.
+You might be wondering whether your situation is even worth consulting an attorney about. A consultation is almost always worth it, and most personal injury attorneys offer free ones. You're not committing to anything by having a conversation. Before you go, bring your incident report number, photos, medical records, and any adjuster correspondence, and ask how fees are handled and what deadlines apply in your state.
 
 That said, certain situations make professional legal guidance especially important:
 

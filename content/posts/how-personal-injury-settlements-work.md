@@ -10,7 +10,7 @@ slug: "how-personal-injury-settlements-work"
 affiliate_disclosure: true
 faqs:
  - q: "How long does a personal injury settlement take?"
-   a: "It varies enormously. A straightforward case where liability is clear and injuries are resolved might settle in three to six months. A complex case involving disputed fault, severe injuries, or litigation can take two to four years. The single biggest factor in timeline is how long it takes to reach maximum medical improvement. Settling too early to get money faster is one of the most common and costly mistakes I've seen."
+   a: "It varies enormously. A straightforward case where liability is clear and injuries are resolved might settle in three to six months. A complex case involving disputed fault, severe injuries, or litigation can take two to four years. The single biggest factor in timeline is how long it takes to reach maximum medical improvement. Settling too early to get money faster is one of the most common and costly mistakes injury victims make, because the release usually closes the case even if you later need more treatment. Before you accept any offer, ask your doctor whether your treatment is finished and whether any future care is likely."
  - q: "Will I have to go to court?"
    a: "Probably not. As mentioned, around 95 percent of personal injury cases settle before trial. However, filing a lawsuit doesn't automatically mean you'll see a courtroom. A lawsuit is often a negotiating tool that signals you're serious. Many cases settle during the discovery phase or at mediation, which is a structured negotiation session with a neutral third party."
  - q: "Is my settlement taxable?"

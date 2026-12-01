@@ -48,7 +48,7 @@ People stop treatment for completely understandable reasons. No health insurance
 
 Every single one of those reasons makes sense to a human being. None of them automatically make sense in a claims file.
 
-This is the part that frustrates people most when I explain it: the adjuster isn't evaluating your life circumstances. They're comparing your medical records to a timeline. If the records show a gap, the gap is there whether your reasons were good or not. The burden falls on you, or your attorney, to explain it and connect the dots.
+This is the part that frustrates people most: the adjuster isn't evaluating your life circumstances. They're comparing your medical records to a timeline. If the records show a gap, the gap is there whether your reasons were good or not. The burden falls on you, or your attorney, to explain it and connect the dots. A practical step is to list every gap in your records and write a one-line, honest reason beside each, then ask your provider to note that reason in your chart at your next visit.
 
 That said, some gaps are more defensible than others.
 

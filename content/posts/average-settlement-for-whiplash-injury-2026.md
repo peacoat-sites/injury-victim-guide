@@ -53,7 +53,7 @@ Here's where I'll give you something more useful than a dollar range.
 
 **The severity and duration of your treatment.** Insurance companies calculate something called a "multiplier," typically between 1.5 and 5, applied to your medical bills (your "specials") to arrive at a [pain and suffering estimate](/pain-and-suffering-calculation-formula/). The longer you treat, and the more specialized your treatment, the higher the multiplier tends to go. Physical therapy for twelve weeks reads differently than one urgent care visit and three ibuprofen.
 
-**Whether you have documented wage loss.** Missed time from work needs proof. Pay stubs, employer letters, tax returns for self-employed people. Without documentation, adjusters don't give wage loss claims much weight. I can tell you from experience they don't.
+**Whether you have documented wage loss.** Missed time from work needs proof. Pay stubs, employer letters, tax returns for self-employed people. Without documentation, adjusters don't give wage loss claims much weight. Ask your employer for a short letter that states your pay rate, the dates you missed, and that a doctor's restriction or the injury caused the absence.
 
 **Pre-existing conditions.** If you had neck issues before the crash, the insurance company will find out. They always do, through medical record requests and sometimes surveillance. This doesn't kill your claim, but it complicates it. You're generally entitled to recover for the "aggravation" of a pre-existing condition, not just brand-new injuries. An attorney who understands that distinction will present it correctly. One who doesn't may undervalue you, or an adjuster who senses you don't know the rule may low-ball you on purpose.
 
@@ -85,7 +85,7 @@ One more thing about timing: settlements almost always happen after you reach wh
 
 ---
 
-What I keep telling people is this: the insurance company across the table from you does this every single day. They know the system. They know the software. They know what pressure points make injured people settle early. Knowing how they think is the closest thing to an equalizer you have. You don't have to be cynical about it. Just don't walk into that negotiation blind.
+The insurance company across the table from you handles claims like yours every single day. They know the system. They know the software. They know what pressure points make injured people settle early. Knowing how they think is the closest thing to an equalizer you have. You don't have to be cynical about it. Before any negotiation, get your medical records, bills, and wage proof in order, and do not accept a first offer until you have reached maximum medical improvement or a doctor has told you what future treatment you may need.
 
 ---
 

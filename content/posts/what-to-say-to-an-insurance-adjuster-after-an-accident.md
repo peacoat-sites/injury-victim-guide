@@ -28,9 +28,9 @@ faqs:
 
 Most people assume the insurance adjuster who calls after your accident is there to help you. Here's what's actually happening on that call.
 
-When an adjuster calls you, usually within 24 to 48 hours of a claim being filed, they're not your enemy, exactly. But they're not your advocate either. They work for the insurance company, their performance is often measured against how efficiently they close claims, and the recorded statement they're asking you to give? It's going to be reviewed by someone whose job is to find reasons to pay you less. That's not cynicism. That's how the system works, and I watched it work that way for over a decade.
+When an adjuster calls you, usually within 24 to 48 hours of a claim being filed, they're not your enemy, exactly. But they're not your advocate either. They work for the insurance company, their performance is often measured against how efficiently they close claims, and the recorded statement they're asking you to give? It's going to be reviewed by someone whose job is to find reasons to pay you less. That's not cynicism. That's how the system works, so treat the call as part of the claim itself, not a friendly check-in.
 
-So when readers ask me what to say to an insurance adjuster after an accident, my honest answer is: less than you think, and more carefully than you'd expect.
+So if you're wondering what to say to an insurance adjuster after an accident, the honest answer is: less than you think, and more carefully than you'd expect.
 
 ## The Call You're Not Ready For
 
@@ -62,7 +62,7 @@ As of July 2026, every state still has some version of the cooperation clause in
 
 ## The Specific Phrases That Will Hurt You
 
-I want to go here specifically because this is where I saw people damage their own claims the most. Not through lying, not through anything malicious. Just through normal, well-intentioned human communication.
+It helps to look at specific phrases, because this is where people most often damage their own claims. Not through lying, not through anything malicious. Just through normal, well-intentioned human communication.
 
 **"I'm fine" or "I feel okay."** Don't say this. Ever. You might not know yet. Say: "I'm still being evaluated by my doctor."
 

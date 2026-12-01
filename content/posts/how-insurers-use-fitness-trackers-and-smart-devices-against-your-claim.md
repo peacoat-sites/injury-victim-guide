@@ -52,7 +52,7 @@ That table isn't meant to scare you into paralysis. It's meant to help you under
 
 ## The Trap Nobody Tells You About: Deleting Anything
 
-This one keeps me up at night when I think about how many people walk into it without knowing. The instinct when you learn that insurers are watching is to clean up your profiles. Delete the photos, deactivate the account, clear the posts. It feels like the reasonable, self-protective thing to do.
+Many people walk into this one without knowing it. The instinct when you learn that insurers are watching is to clean up your profiles. Delete the photos, deactivate the account, clear the posts. It feels like the reasonable, self-protective thing to do.
 
 It can be one of the worst mistakes you make.
 

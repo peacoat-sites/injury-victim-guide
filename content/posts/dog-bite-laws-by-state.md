@@ -30,7 +30,7 @@ Most articles about dog bite laws spend three paragraphs explaining that "laws v
 
 Many legitimate bite claims get denied or drastically reduced because victims don't understand the legal framework governing their state. The adjuster typically knows the rules; the victim often doesn't. That asymmetry creates a real disadvantage.
 
-The single biggest misconception I see repeated everywhere: that there's some unified "[dog bite](/how-to-file-a-dog-bite-injury-claim/) law" in the United States. There isn't. There are at least three distinct legal theories operating across 50 states, and knowing which one applies where you got hurt changes everything about how you build your case.
+The single biggest misconception about dog bite claims is that there's some unified "[dog bite](/how-to-file-a-dog-bite-injury-claim/) law" in the United States. There isn't. There are at least three distinct legal theories operating across 50 states, and knowing which one applies where you got hurt changes everything about how you build your case.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">35+ states have strict liability dog bite statutes, the owner is liable even if the dog never bit before.</li><li style="margin:5px 0">"One bite rule" states (roughly 15, including Virginia and Texas) require proof the owner knew the dog was dangerous.</li><li style="margin:5px 0">Negligence claims are available almost everywhere as a fallback, but they're harder to win.</li><li style="margin:5px 0">Contributory negligence laws in a handful of states (including Maryland and Alabama) can completely bar your recovery if you were even 1% at fault.</li><li style="margin:5px 0">Statutes of limitations range from 1 year (Kentucky) to 6 years (Maine), missing the deadline ends your case, full stop.</li></ul></div>
 
@@ -65,7 +65,7 @@ Current as of August 2026, this is the most useful breakdown I can give you with
 | Kentucky | Strict liability | Short statute of limitations, 1 year, catches people off guard constantly | 1 year |
 | Maine | Negligence | Long 6-year window but harder to win without proving prior knowledge | 6 years |
 
-New York deserves a special callout because its "mixed" system confuses people (including, initially, me). Under New York law, strict liability only covers your [medical bills](/medical-bills-personal-injury-settlement/). If you want compensation for pain, suffering, lost wages, or any non-medical loss, you have to prove the owner knew the dog was dangerous. That's a genuinely strange split, and it means your New York bite claim is essentially two separate legal theories running parallel.
+New York deserves a special callout because its "mixed" system confuses many people. Under New York law, strict liability only covers your [medical bills](/medical-bills-personal-injury-settlement/). If you want compensation for pain, suffering, lost wages, or any non-medical loss, you have to prove the owner knew the dog was dangerous. That's a genuinely strange split, and it means your New York bite claim is essentially two separate legal theories running parallel.
 
 ## Defenses Owners Raise (and Which Ones Actually Work)
 
@@ -89,7 +89,7 @@ Fifth: write down everything you remember while it's fresh. [A dedicated injury 
 
 Scenario: A mail carrier in Columbus, Ohio, was bitten by a Labrador while delivering a package in 2023. Ohio has one of the strongest strict liability statutes in the country. She documented the injury immediately, filed an animal control report that same afternoon, and sought medical care within two hours. Her attorney filed within the 6-year window with a complete paper trail. Result: settlement covering medical bills, lost wages during recovery, and pain and suffering, without litigation.
 
-Contrast that with a situation I heard about secondhand from a colleague: a man in Kentucky was bitten by a neighbor's dog, waited to "see how it healed," never filed an animal control report, and sought legal help 14 months later. Kentucky's statute of limitations is one year. Case over before it started.
+Now picture the opposite outcome, as a hypothetical example: a man in Kentucky is bitten by a neighbor's dog, waits to "see how it healed," never files an animal control report, and seeks legal help 14 months later. Kentucky's statute of limitations is one year. Case over before it started.
 
 ## The Landlord Question Nobody Thinks to Ask
 

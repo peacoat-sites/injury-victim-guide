@@ -18,7 +18,7 @@ faqs:
   - q: "Do I have to pay back Medicare from my settlement?"
     a: "Yes. Medicare's right to recovery under federal law is not optional, and ignoring it can result in serious legal consequences for both you and your attorney. That said, the amount Medicare claims can sometimes be reduced, particularly if the settlement is less than the full value of your losses. Your attorney should be handling this directly with Medicare."
   - q: "Does taking a settlement mean I can't get more money later if my injuries get worse?"
-    a: "In almost every case, yes. When you sign a settlement release, you're releasing all future claims related to that injury, even if your condition worsens unexpectedly. This is why it's so important not to settle before your doctors have a clear picture of your long-term prognosis. Settling too early is one of the most common and most costly mistakes I see."
+    a: "In almost every case, yes. When you sign a settlement release, you're releasing all future claims related to that injury, even if your condition worsens unexpectedly. This is why it's so important not to settle before your doctors have a clear picture of your long-term prognosis. Settling too early is one of the most common and most costly mistakes injured people make. Before you sign, ask your doctor whether you have reached maximum medical improvement, meaning your condition has stabilized, and whether any future treatment, surgery, or ongoing care is likely."
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
 author_title: "Medical Documentation"

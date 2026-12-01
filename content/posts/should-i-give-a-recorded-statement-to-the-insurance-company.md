@@ -27,7 +27,7 @@ lastmod: 2026-07-08
 ---
 You got a call from an insurance adjuster asking for a recorded statement. Maybe it came the same day as the accident, maybe a week later. Either way, you're probably sitting with that uneasy feeling of not knowing whether saying yes is the right move, and whether saying no will make you look guilty of something.
 
-Here's what I tell people in that moment: slow down. That call is not an emergency. And that adjuster, however friendly they sound, is not your advocate.
+When that call comes, slow down. It is not an emergency. And that adjuster, however friendly they sound, is not your advocate.
 
 Adjusters ask for recorded statements quickly for specific reasons, and they listen for particular details. A single offhand comment can quietly undo a legitimate injury claim months later. Here's what's actually happening when that request comes in, and what your real options are.
 
@@ -44,7 +44,7 @@ What they're specifically hunting for:
 - Statements that minimize your injuries, especially if you made them before getting a full diagnosis
 - Gaps in your account that can be used to question your credibility
 
-I once reviewed a claim where a woman said on her recorded statement, three days after a rear-end collision, that her neck "felt a little stiff but not terrible." Six weeks later she was diagnosed with a herniated disc. The adjuster's notes referenced that recorded statement in every single negotiation that followed. Her honest, early description of mild symptoms became a weapon against her. That's standard practice, not a rare case.
+Here is how it plays out. Say that three days after a rear-end collision, you tell an adjuster on a recorded statement that your neck "felt a little stiff but not terrible." Six weeks later, an MRI shows a herniated disc. The adjuster's notes can then cite that early statement in every negotiation that follows, and your honest description of mild symptoms becomes an argument that the injury is not as serious as you now claim. This is standard practice, not a rare case. If you are asked about symptoms early, say they are still developing and that you have not yet been fully evaluated.
 
 ## Are You Actually Required to Give One?
 
@@ -82,7 +82,7 @@ For keeping your own records organized in the meantime, a dedicated claims journ
 
 ## "But Won't Refusing Make Me Look Guilty?"
 
-I hear this every time. And I understand the instinct, in most situations, refusing to talk does look suspicious. But a personal injury claim is not a criminal investigation. There's no Fifth Amendment territory here, and no one is treating you as a suspect. The adjuster will not think less of you as a person for declining. They will, however, have less material to work with.
+Many people worry that declining will look suspicious. In most situations, refusing to talk does look that way. But a personal injury claim is not a criminal investigation. There's no Fifth Amendment territory here, and no one is treating you as a suspect. The adjuster will not think less of you as a person for declining. They will, however, have less material to work with.
 
 Adjusters field these requests all day. They know that represented claimants never give recorded statements. They know that many unrepresented claimants politely decline too. It's not unusual. It's not suspicious. It's a claim, not a courtroom.
 

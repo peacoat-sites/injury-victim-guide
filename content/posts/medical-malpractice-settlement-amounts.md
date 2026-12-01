@@ -26,9 +26,9 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most people assume a "good" medical malpractice settlement is whatever their lawyer tells them is fair. After 12 years on the insurance side, watching adjusters work cases, I can tell you that assumption costs victims real money.
+Most people assume a "good" medical malpractice settlement is whatever their lawyer tells them is fair. That assumption can cost victims real money, because insurance adjusters value these cases with a formula, and you can only judge an offer if you understand what goes into it.
 
-I'll be honest: I went back through my old case notes and talked to several plaintiffs' attorneys before writing this, because I wanted to understand not just what settlements look like, but *why* they land where they do. What surprised me was how consistently the same four or five variables show up in every case that results in a meaningful payout versus a lowball offer that a desperate family accepts at the worst possible moment.
+This guide looks at not just what settlements look like, but *why* they land where they do. The same four or five variables show up again and again: how severe and permanent the injury is, how clear the liability is, the state and venue, how well the damages are documented, and whether the provider has a history of similar errors. Those variables separate a meaningful payout from a lowball offer that a desperate family accepts at the worst possible moment.
 
 Medical malpractice settlements are not random. They're calculated. And the more you understand that calculation, the less likely you are to be on the wrong end of it.
 
@@ -86,13 +86,13 @@ This is expensive. Legitimate expert witnesses charge $400 to $1,500 per hour fo
 
 This cost asymmetry shapes which cases get filed. Attorneys who take malpractice cases on contingency (meaning they advance the costs and take a percentage of the recovery, typically 33 to 40 percent, sometimes more in complex cases) are essentially investing their own capital in your case. They won't do that unless the expected settlement or verdict justifies the investment. Which means cases with genuine harm but lower damages are harder to place with a good attorney. It's a painful reality. A $50,000 malpractice case that requires $40,000 in expert costs and 200 hours of attorney time is economically unworkable even if the malpractice is obvious.
 
-This is one reason I tell people: don't interpret an attorney's reluctance to take your case as a sign that nothing wrong happened. It may mean the damages aren't large enough to support the costs of litigation. Frustrating? Absolutely. But that's the actual landscape.
+Don't interpret an attorney's reluctance to take your case as a sign that nothing wrong happened. It may mean the damages aren't large enough to support the costs of litigation. If one attorney declines, ask why. Find out whether the issue is the strength of the liability case or the size of the damages, and consider getting a second opinion from a lawyer who handles malpractice cases in your state. Frustrating? Absolutely. But that's the economic reality of these cases.
 
 ---
 
 ## Factors That Specifically Move Settlement Amounts Up or Down
 
-Rather than a vague list, let me tell you what I've actually watched affect numbers in real cases:
+Rather than a vague list, here are the factors that most often affect settlement numbers in real cases:
 
 **Severity and permanence of injury.** Permanent disability, permanent disfigurement, and reduced life expectancy all increase both economic and non-economic damages substantially. Cases involving children carry higher economic damages because the period of projected loss is longer.
 
@@ -100,7 +100,7 @@ Rather than a vague list, let me tell you what I've actually watched affect numb
 
 **Venue.** Defense attorneys call certain counties "nuclear verdict" jurisdictions because juries there historically award very large verdicts. Insurers price cases filed in those venues higher even before trial. Plaintiff's attorneys know this and sometimes file where they're permitted to in order to benefit from it.
 
-**Documentation quality.** Patients who kept a detailed record of their symptoms, what they were told by whom, and how the injury affected their daily life give their attorney much better material to work with. I've recommended before that injured patients keep a journal or use something like a [personal health tracker](https://www.amazon.com/s?k=medical+journal+health+tracker) to document daily impacts on function and quality of life (this site may earn a commission on purchases made through affiliate links). It sounds minor. It isn't.
+**Documentation quality.** Patients who kept a detailed record of their symptoms, what they were told by whom, and how the injury affected their daily life give their attorney much better material to work with. Keep a journal or use something like a [personal health tracker](https://www.amazon.com/s?k=medical+journal+health+tracker) to document daily impacts on function and quality of life (this site may earn a commission on purchases made through affiliate links). Date each entry and note things like missed work, tasks you needed help with, and pain levels. It sounds minor. It isn't.
 
 **Whether there's a prior adverse event.** If the same physician had a prior malpractice claim, prior disciplinary action from the state medical board, or internal hospital incident reports documenting similar errors, that evidence can dramatically affect settlement posture.
 

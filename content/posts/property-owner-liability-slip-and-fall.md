@@ -88,7 +88,7 @@ The actions you take in the first 48 hours shape the entire trajectory of your c
 
 ## The Comparative Negligence Problem Nobody Warns You About
 
-Here's something I watched trip up clients repeatedly during my years adjusting claims: people assume that if the property was dangerous, they automatically win. Comparative negligence can cut your recovery significantly, and insurers know exactly how to build a case for it.
+Here's a mistake that trips up many injured people: they assume that if the property was dangerous, they automatically win. They don't. Comparative negligence can cut your recovery significantly, and insurers know exactly how to build a case for it. Before you talk to anyone about the fall, ask yourself what an adjuster could point to: Were you on your phone? Wearing unsuitable shoes? Walking past a warning sign? Knowing the answers early lets you and your attorney plan for them.
 
 Say your claim is worth $80,000 in damages. If a jury finds you were 30% at fault (you were distracted, the hazard was partially visible), you receive $56,000 in a comparative fault state. That's a meaningful difference.
 

@@ -23,7 +23,7 @@ faqs:
   - q: "Will going to the doctor affect my insurance rates?"
     a: "Seeking medical care after an accident doesn't directly raise your rates. What affects rates is typically the at-fault determination and claim payouts. Your health and the integrity of your injury record are worth protecting regardless of rate implications."
   - q: "What should I tell the doctor at my first visit?"
-    a: "Tell them everything: the date, the mechanism (how the crash happened physically), what direction the impact came from, whether you hit anything, and every symptom you've noticed, however small. Underreporting in the exam room is the single biggest documentation mistake I see injury victims make. Write your symptoms down before you go."
+    a: "Tell them everything: the date, the mechanism (how the crash happened physically), what direction the impact came from, whether you hit anything, and every symptom you have noticed, however small. Underreporting in the exam room is one of the most damaging documentation mistakes after a crash, because a visit note that reads patient reports no complaints does nothing to support a later injury claim. Write your symptoms down before you go, and read the list aloud to the provider so each item ends up in the chart."
 ---
 
 Nearly 40% of people injured in car accidents have no pain at the scene. Zero. They walk away, maybe shake hands with the other driver, and go home thinking they got lucky.

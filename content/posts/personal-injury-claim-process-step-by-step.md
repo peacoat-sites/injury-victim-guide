@@ -25,7 +25,7 @@ author_title: "Medical Documentation"
 author_bio: "Rachel Thompson is the byline used at Injury Victim Guide for articles on medical treatment, documentation and recovery after an injury. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You wake up in a hospital bed after a car accident that wasn't your fault. A nurse hands you paperwork. Your phone has fourteen missed calls. Somewhere across town, an insurance adjuster is already opening a new claim file with your name on it. That adjuster's job, and I say this having done it for twelve years, is to close your file for as little money as possible. Your job is to understand what comes next before you make a single move that could hurt you.
+You wake up in a hospital bed after a car accident that wasn't your fault. A nurse hands you paperwork. Your phone has fourteen missed calls. Somewhere across town, an insurance adjuster is already opening a new claim file with your name on it. That adjuster works for the insurer, and the company's financial interest is to close your file for as little money as possible. Your job is to understand what comes next before you make a single move that could hurt you.
 
 The personal injury claim process isn't complicated, but it is unforgiving if you stumble at the wrong moment. Let's walk through it together.
 
@@ -41,7 +41,7 @@ At the scene, if you're physically able, document everything. Take photos of veh
 
 Notify your own insurance company about the accident, even if the other driver was at fault. Most policies require prompt notification. This doesn't mean you have to give a detailed recorded statement immediately, just alert them that an incident occurred.
 
-One practical tool I recommend to clients: keep a daily injury journal from day one. Write down your pain levels, what activities you couldn't do, how the injury is affecting your sleep and work and relationships. Courts and insurance companies both respond to specific, documented details. A general statement like "my back hurt" is far less compelling than "I was unable to lift my 3-year-old daughter for six weeks." A simple notebook works fine, or you can use a [dedicated injury documentation journal](https://www.amazon.com/s?k=injury+documentation+journal) designed specifically for tracking medical and personal records during a claim. The site may earn a commission on purchases made through that link.
+One practical tool is a daily injury journal, started on day one. Write down your pain levels, what activities you couldn't do, and how the injury is affecting your sleep, work, and relationships. Courts and insurance companies both respond to specific, documented details. A general statement like "my back hurt" is far less compelling than "I was unable to lift my 3-year-old daughter for six weeks." (That line is just an example of the level of detail to aim for.) A simple notebook works fine, or you can use a [dedicated injury documentation journal](https://www.amazon.com/s?k=injury+documentation+journal) designed specifically for tracking medical and personal records during a claim. The site may earn a commission on purchases made through that link.
 
 ---
 

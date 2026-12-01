@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most people who get hurt by a defective product assume their biggest problem is proving the product was dangerous. In reality, that's rarely where cases actually fall apart. The real problems are the ones nobody warns you about before you throw out the broken blender or accept that first phone call from the manufacturer's insurance rep.
 
-Let me tell you what I actually saw happen, repeatedly, in that adjuster's chair.
+Here is what tends to happen in these claims, again and again: the evidence problems start in the first days after the injury, long before anyone talks about liability.
 
 A product hurts someone. They go to the ER. They come home, feel relieved to be alive, and then they do three things that quietly gut their claim: they throw away the product, they talk to the company's claims team before they've talked to anyone else, and they wait too long to document anything. By the time they understand what they had, it's gone.
 
@@ -52,7 +52,7 @@ Product liability law recognizes three distinct theories for holding manufacture
 
 **Design defects** are trickier and usually harder to win. The whole product line is flawed, not just yours. Think of the Ford Pinto's fuel tank location in the 1970s, or certain power tool models where the blade guard design left fingers exposed predictably. Winning a design defect claim typically requires proving there was a safer, economically practical alternative that the manufacturer chose not to use. That means expert witnesses, engineering reports, and serious pre-suit investigation.
 
-**Failure to warn** is the third type, and what surprised me moving to the plaintiff's side is how often it's actually the strongest angle. If a product has known risks that aren't obvious to ordinary users, manufacturers must disclose them. Prescription drug cases run on this constantly. So do cases involving industrial chemicals without proper safety data sheets, or consumer products with instructions that ignore predictable misuse. "Predictable misuse" is a real legal concept. If a company knows people will use their product in a certain way, they may need to warn against it even if that isn't technically correct use.
+**Failure to warn** is the third type, and it is often the strongest angle. If a product has known risks that aren't obvious to ordinary users, manufacturers must disclose them. Prescription drug cases run on this constantly. So do cases involving industrial chemicals without proper safety data sheets, or consumer products with instructions that ignore predictable misuse. "Predictable misuse" is a real legal concept. If a company knows people will use their product in a certain way, they may need to warn against it even if that isn't technically correct use.
 
 Knowing which theory fits your situation shapes everything: what evidence to preserve, which experts you might need, what your attorney will investigate. Worth thinking through before that first consultation.
 
@@ -60,13 +60,13 @@ Knowing which theory fits your situation shapes everything: what evidence to pre
 
 ## The Evidence Problem (This Is Where Claims Actually Die)
 
-I watched this happen repeatedly. The injured person had a legitimately strong case. And then the evidence vanished.
+This is the pattern that sinks otherwise strong cases: the injured person has a legitimately strong claim, and then the evidence vanishes.
 
 **The product itself is exhibit A.** Don't throw it away. Don't clean it up. Don't send it back to the manufacturer, no matter how nicely they ask. The moment that product leaves your control, the most important physical evidence is gone. Store it somewhere safe, photograph it from every angle in its post-incident condition, and if possible, photograph it next to something for scale. A ruler works.
 
 Same with packaging, the manual, any inserts from the box, and the receipt. Keep everything.
 
-Photographs of your injuries matter more than most people realize, and not just on day one. Bruises peak at 48 to 72 hours. Burns and cuts change appearance for days. Scars photograph differently over weeks. Date-stamped photos over time create visual evidence that's often more persuasive to a jury than medical records alone. A reader contacted me last year after a kitchen appliance fire burned her arm. She had photos from day one through day 45. Her attorney said it was some of the best documentation he'd seen from any client.
+Photographs of your injuries matter more than most people realize, and not just on day one. Bruises peak at 48 to 72 hours. Burns and cuts change appearance for days. Scars photograph differently over weeks. Date-stamped photos over time create visual evidence that's often more persuasive to a jury than medical records alone. For example, say a kitchen appliance fire burns your arm. If you take photos on day one and keep taking them every few days through day 45, you give your attorney a clear visual record of how the injury progressed. Set a phone reminder so the habit doesn't lapse.
 
 If there were witnesses, get their names and contact info now, while they remember and before they disappear.
 
@@ -80,7 +80,7 @@ A structured claim documentation journal can help. [This type of organized workb
 
 This part doesn't get said enough. When a major manufacturer's product injures someone, the company's legal and claims response isn't improvised. These companies have product liability teams, established defense firm relationships, and years of experience handling exactly this. Their goal is not to be fair. Their goal is closing the claim as cheaply as possible.
 
-That early call from their insurance adjuster or claims rep sounds helpful. "We just want to understand what happened." And I say this as someone who made those calls for twelve years: the information you provide will be used to figure out how to minimize what they owe you. That's not cynicism. That's the job.
+That early call from their insurance adjuster or claims rep sounds helpful. "We just want to understand what happened." But the information you provide will be used to figure out how to minimize what they owe you. That's not cynicism. That's the job. Before any call, ask who they represent, whether it is recorded, and politely decline to give a statement until you have talked with your own attorney.
 
 You have no legal obligation to give a recorded statement to the defendant's insurer. No obligation to sign medical authorizations they send before talking with your own attorney. No obligation to accept any early settlement before understanding your injuries' full scope, including future medical costs.
 

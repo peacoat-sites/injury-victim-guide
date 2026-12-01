@@ -18,7 +18,7 @@ faqs:
   - q: "Should I give a recorded statement to the other party's insurance company?"
     a: "Generally, no. You're typically required to cooperate with your own insurance company. You are not required to give a recorded statement to the at-fault party's insurer, and I strongly recommend against it before you've spoken with an attorney. Adjusters are trained to ask questions in ways that elicit statements they can use to reduce or deny your claim. A polite 'I'll have my attorney be in touch' is a complete and appropriate response."
   - q: "What documents should I keep from the very beginning?"
-    a: "Keep everything: the incident report, photos of the scene and your injuries, medical records and bills, prescription receipts, correspondence with the property owner or their insurer, records of missed work, and any written statements from witnesses. A medical records organizer, available at office supply stores or on Amazon (this site may earn a commission), can help you keep everything in one place from day one. Organization isn't glamorous, but I've watched well-documented cases settle for multiples of what poorly documented cases of similar severity received."
+    a: "Keep everything: the incident report, photos of the scene and your injuries, medical records and bills, prescription receipts, correspondence with the property owner or their insurer, records of missed work, and any written statements from witnesses. A medical records organizer, available at office supply stores or on Amazon (this site may earn a commission), can help you keep everything in one place from day one. Organization isn't glamorous, but documentation is what lets you prove each part of your losses, and a claim with clear records is much harder for an insurer to discount than one that relies on memory."
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"
@@ -80,7 +80,7 @@ Most slip and fall claims don't go to trial. The vast majority settle, often bef
 4. **Negotiation.** The insurer responds, usually with a lower counteroffer. Multiple rounds of negotiation are normal. This is where documentation quality and legal representation make the biggest difference.
 5. **Settlement or lawsuit.** If negotiations stall, filing suit often prompts more serious settlement discussions. Many cases settle during the litigation process, before trial.
 
-One thing I always tell people: don't accept a settlement before you fully understand your future medical needs. Once you sign a release, that's typically final. No going back if your knee needs surgery six months later.
+Do not accept a settlement before you fully understand your future medical needs. Once you sign a release, that's typically final. There is no going back if your knee needs surgery six months later. Before you sign, ask your doctor whether you have reached maximum medical improvement and whether any future treatment is likely, and make sure the offer accounts for it.
 
 ## The Practical Role of an Attorney and What It Costs You
 
