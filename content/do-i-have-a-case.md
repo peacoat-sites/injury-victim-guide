@@ -63,7 +63,7 @@ Regardless of your result, there are steps that will protect your claim:
 
 **Know your deadlines.** Statutes of limitations are strict. Miss the deadline and your claim is barred, even if liability is crystal clear. Government entity claims often require a notice of claim within 30 to 90 days.
 
-## Frequently Asked Questions
+## More Common Questions
 
 **What if I feel fine right now but might develop symptoms later?**
 

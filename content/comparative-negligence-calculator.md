@@ -57,7 +57,7 @@ This tool is intentionally simplified. Real personal injury cases involve factor
 
 These factors make attorney consultation not just helpful but often essential. Most personal injury attorneys offer **free initial consultations** and only get paid if you recover, so there is no financial risk in getting a professional opinion.
 
-## Frequently Asked Questions
+## More Common Questions
 
 **Can I still sue if I was partly at fault?**
 
