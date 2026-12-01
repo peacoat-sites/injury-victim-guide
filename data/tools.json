@@ -51,6 +51,7 @@
   {
     "label": "Car Accident Deaths by State",
     "url": "/car-accident-deaths-by-state/",
+    "spotlight": true,
     "icon": "📊",
     "match": [
       "car accident",
