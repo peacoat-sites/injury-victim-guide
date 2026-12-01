@@ -47,5 +47,19 @@
       "settlement"
     ],
     "desc": "Get a ballpark range for what your injury claim might be worth."
+  },
+  {
+    "label": "Car Accident Deaths by State",
+    "url": "/car-accident-deaths-by-state/",
+    "icon": "📊",
+    "match": [
+      "car accident",
+      "crash",
+      "pedestrian",
+      "motorcycle",
+      "drunk driver",
+      "truck accident"
+    ],
+    "desc": "Traffic death rates in your state, with speeding, drinking and pedestrian shares."
   }
 ]

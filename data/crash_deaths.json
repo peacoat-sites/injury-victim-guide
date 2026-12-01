@@ -1,0 +1,682 @@
+{
+ "title": "Traffic Deaths by State, 2024",
+ "as_of": "NHTSA FARS 2024 and 2023 data files, retrieved 2026-11-30",
+ "source": "NHTSA Fatality Analysis Reporting System (FARS)",
+ "source_url": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars",
+ "findings": [
+  "39,254 people died in U.S. traffic crashes in 2024, down 4.3% from 41,025 in 2023. That is 11.5 deaths per 100,000 residents.",
+  "Highest death rates per 100,000 residents: Mississippi (25.5), Arkansas (19.5), New Mexico (19.2). Lowest: Rhode Island (4.7), Massachusetts (5.1), New York (5.5).",
+  "29% of deaths happened in crashes where police reported a speeding driver, and 25% in crashes where police reported a driver had been drinking.",
+  "Pedestrians and cyclists made up 21% of deaths, and motorcycle riders 16%.",
+  "41% of traffic deaths happened on rural roads."
+ ],
+ "bars": {
+  "title": "Highest traffic death rates per 100,000 residents, 2024",
+  "items": [
+   {
+    "label": "Mississippi",
+    "value": 25.5,
+    "display": "25.5"
+   },
+   {
+    "label": "Arkansas",
+    "value": 19.5,
+    "display": "19.5"
+   },
+   {
+    "label": "New Mexico",
+    "value": 19.2,
+    "display": "19.2"
+   },
+   {
+    "label": "South Carolina",
+    "value": 18.9,
+    "display": "18.9"
+   },
+   {
+    "label": "Alabama",
+    "value": 18.6,
+    "display": "18.6"
+   },
+   {
+    "label": "Wyoming",
+    "value": 18.2,
+    "display": "18.2"
+   },
+   {
+    "label": "Montana",
+    "value": 18.1,
+    "display": "18.1"
+   },
+   {
+    "label": "Tennessee",
+    "value": 16.5,
+    "display": "16.5"
+   },
+   {
+    "label": "Louisiana",
+    "value": 16.3,
+    "display": "16.3"
+   },
+   {
+    "label": "Arizona",
+    "value": 16.3,
+    "display": "16.3"
+   },
+   {
+    "label": "South Dakota",
+    "value": 15.7,
+    "display": "15.7"
+   },
+   {
+    "label": "Oklahoma",
+    "value": 15.7,
+    "display": "15.7"
+   }
+  ]
+ },
+ "note": "Deaths = fatalities in crashes on public roads recorded in FARS. Rate uses Census Bureau population estimates for the same year. Speeding and drinking columns are the share of deaths in crashes where police reported at least one speeding driver or a driver who had been drinking; they are not NHTSA's blood-alcohol-based impaired-driving estimates. Pedestrians and cyclists, motorcyclists and rural shares are shares of all traffic deaths in the state. The latest FARS year can be revised by NHTSA.",
+ "search_placeholder": "Search your state\u2026",
+ "columns": [
+  {
+   "key": "state",
+   "label": "State",
+   "primary": true
+  },
+  {
+   "key": "deaths",
+   "label": "Deaths 2024"
+  },
+  {
+   "key": "chg",
+   "label": "vs 2023"
+  },
+  {
+   "key": "rate",
+   "label": "Per 100k residents"
+  },
+  {
+   "key": "speed",
+   "label": "Speeding"
+  },
+  {
+   "key": "drink",
+   "label": "Drinking driver"
+  },
+  {
+   "key": "ped",
+   "label": "Pedestrians & cyclists"
+  },
+  {
+   "key": "moto",
+   "label": "Motorcyclists"
+  },
+  {
+   "key": "rural",
+   "label": "Rural roads"
+  }
+ ],
+ "rows": [
+  {
+   "state": "Mississippi",
+   "deaths": "753",
+   "chg": "+3%",
+   "rate": "25.5",
+   "speed": "17%",
+   "drink": "19%",
+   "ped": "15%",
+   "moto": "7%",
+   "rural": "67%"
+  },
+  {
+   "state": "Arkansas",
+   "deaths": "603",
+   "chg": "+1%",
+   "rate": "19.5",
+   "speed": "23%",
+   "drink": "27%",
+   "ped": "12%",
+   "moto": "12%",
+   "rural": "68%"
+  },
+  {
+   "state": "New Mexico",
+   "deaths": "409",
+   "chg": "-7%",
+   "rate": "19.2",
+   "speed": "36%",
+   "drink": "17%",
+   "ped": "23%",
+   "moto": "12%",
+   "rural": "64%"
+  },
+  {
+   "state": "South Carolina",
+   "deaths": "1,038",
+   "chg": "-1%",
+   "rate": "18.9",
+   "speed": "38%",
+   "drink": "33%",
+   "ped": "18%",
+   "moto": "15%",
+   "rural": "46%"
+  },
+  {
+   "state": "Alabama",
+   "deaths": "962",
+   "chg": "-1%",
+   "rate": "18.6",
+   "speed": "29%",
+   "drink": "27%",
+   "ped": "14%",
+   "moto": "13%",
+   "rural": "59%"
+  },
+  {
+   "state": "Wyoming",
+   "deaths": "107",
+   "chg": "-26%",
+   "rate": "18.2",
+   "speed": "39%",
+   "drink": "28%",
+   "ped": "5%",
+   "moto": "22%",
+   "rural": "75%"
+  },
+  {
+   "state": "Montana",
+   "deaths": "206",
+   "chg": "-1%",
+   "rate": "18.1",
+   "speed": "43%",
+   "drink": "45%",
+   "ped": "6%",
+   "moto": "18%",
+   "rural": "79%"
+  },
+  {
+   "state": "Tennessee",
+   "deaths": "1,197",
+   "chg": "-10%",
+   "rate": "16.5",
+   "speed": "19%",
+   "drink": "26%",
+   "ped": "14%",
+   "moto": "16%",
+   "rural": "40%"
+  },
+  {
+   "state": "Louisiana",
+   "deaths": "752",
+   "chg": "-7%",
+   "rate": "16.3",
+   "speed": "28%",
+   "drink": "29%",
+   "ped": "27%",
+   "moto": "9%",
+   "rural": "45%"
+  },
+  {
+   "state": "Arizona",
+   "deaths": "1,229",
+   "chg": "-6%",
+   "rate": "16.3",
+   "speed": "36%",
+   "drink": "23%",
+   "ped": "24%",
+   "moto": "18%",
+   "rural": "30%"
+  },
+  {
+   "state": "South Dakota",
+   "deaths": "146",
+   "chg": "+4%",
+   "rate": "15.7",
+   "speed": "23%",
+   "drink": "38%",
+   "ped": "9%",
+   "moto": "23%",
+   "rural": "80%"
+  },
+  {
+   "state": "Oklahoma",
+   "deaths": "645",
+   "chg": "-9%",
+   "rate": "15.7",
+   "speed": "37%",
+   "drink": "25%",
+   "ped": "14%",
+   "moto": "16%",
+   "rural": "58%"
+  },
+  {
+   "state": "Kentucky",
+   "deaths": "707",
+   "chg": "-13%",
+   "rate": "15.4",
+   "speed": "13%",
+   "drink": "26%",
+   "ped": "15%",
+   "moto": "17%",
+   "rural": "62%"
+  },
+  {
+   "state": "Missouri",
+   "deaths": "955",
+   "chg": "-4%",
+   "rate": "15.3",
+   "speed": "33%",
+   "drink": "26%",
+   "ped": "16%",
+   "moto": "15%",
+   "rural": "47%"
+  },
+  {
+   "state": "North Carolina",
+   "deaths": "1,619",
+   "chg": "+3%",
+   "rate": "14.6",
+   "speed": "42%",
+   "drink": "21%",
+   "ped": "19%",
+   "moto": "13%",
+   "rural": "62%"
+  },
+  {
+   "state": "West Virginia",
+   "deaths": "256",
+   "chg": "-2%",
+   "rate": "14.5",
+   "speed": "30%",
+   "drink": "30%",
+   "ped": "11%",
+   "moto": "15%",
+   "rural": "56%"
+  },
+  {
+   "state": "Florida",
+   "deaths": "3,138",
+   "chg": "-7%",
+   "rate": "13.5",
+   "speed": "11%",
+   "drink": "17%",
+   "ped": "28%",
+   "moto": "20%",
+   "rural": "21%"
+  },
+  {
+   "state": "Texas",
+   "deaths": "4,160",
+   "chg": "-3%",
+   "rate": "13.3",
+   "speed": "36%",
+   "drink": "25%",
+   "ped": "20%",
+   "moto": "14%",
+   "rural": "36%"
+  },
+  {
+   "state": "Nevada",
+   "deaths": "417",
+   "chg": "+3%",
+   "rate": "12.8",
+   "speed": "33%",
+   "drink": "27%",
+   "ped": "29%",
+   "moto": "21%",
+   "rural": "25%"
+  },
+  {
+   "state": "Oregon",
+   "deaths": "538",
+   "chg": "-8%",
+   "rate": "12.6",
+   "speed": "30%",
+   "drink": "29%",
+   "ped": "20%",
+   "moto": "16%",
+   "rural": "54%"
+  },
+  {
+   "state": "Maine",
+   "deaths": "177",
+   "chg": "+31%",
+   "rate": "12.6",
+   "speed": "24%",
+   "drink": "35%",
+   "ped": "8%",
+   "moto": "20%",
+   "rural": "80%"
+  },
+  {
+   "state": "Georgia",
+   "deaths": "1,403",
+   "chg": "-13%",
+   "rate": "12.5",
+   "speed": "24%",
+   "drink": "17%",
+   "ped": "22%",
+   "moto": "13%",
+   "rural": "35%"
+  },
+  {
+   "state": "Nebraska",
+   "deaths": "251",
+   "chg": "+11%",
+   "rate": "12.5",
+   "speed": "27%",
+   "drink": "36%",
+   "ped": "9%",
+   "moto": "13%",
+   "rural": "65%"
+  },
+  {
+   "state": "Delaware",
+   "deaths": "126",
+   "chg": "-7%",
+   "rate": "12.0",
+   "speed": "25%",
+   "drink": "23%",
+   "ped": "25%",
+   "moto": "17%",
+   "rural": "40%"
+  },
+  {
+   "state": "Indiana",
+   "deaths": "832",
+   "chg": "-8%",
+   "rate": "12.0",
+   "speed": "26%",
+   "drink": "22%",
+   "ped": "15%",
+   "moto": "16%",
+   "rural": "59%"
+  },
+  {
+   "state": "Idaho",
+   "deaths": "238",
+   "chg": "-13%",
+   "rate": "11.9",
+   "speed": "24%",
+   "drink": "35%",
+   "ped": "7%",
+   "moto": "20%",
+   "rural": "75%"
+  },
+  {
+   "state": "Colorado",
+   "deaths": "689",
+   "chg": "-4%",
+   "rate": "11.5",
+   "speed": "34%",
+   "drink": "32%",
+   "ped": "18%",
+   "moto": "24%",
+   "rural": "34%"
+  },
+  {
+   "state": "Kansas",
+   "deaths": "339",
+   "chg": "-12%",
+   "rate": "11.4",
+   "speed": "21%",
+   "drink": "35%",
+   "ped": "12%",
+   "moto": "17%",
+   "rural": "55%"
+  },
+  {
+   "state": "North Dakota",
+   "deaths": "90",
+   "chg": "-15%",
+   "rate": "11.3",
+   "speed": "22%",
+   "drink": "31%",
+   "ped": "7%",
+   "moto": "19%",
+   "rural": "81%"
+  },
+  {
+   "state": "Iowa",
+   "deaths": "356",
+   "chg": "-6%",
+   "rate": "11.0",
+   "speed": "20%",
+   "drink": "22%",
+   "ped": "10%",
+   "moto": "18%",
+   "rural": "64%"
+  },
+  {
+   "state": "Michigan",
+   "deaths": "1,098",
+   "chg": "+0%",
+   "rate": "10.9",
+   "speed": "25%",
+   "drink": "27%",
+   "ped": "16%",
+   "moto": "17%",
+   "rural": "41%"
+  },
+  {
+   "state": "Virginia",
+   "deaths": "917",
+   "chg": "+0%",
+   "rate": "10.4",
+   "speed": "31%",
+   "drink": "29%",
+   "ped": "16%",
+   "moto": "13%",
+   "rural": "50%"
+  },
+  {
+   "state": "Wisconsin",
+   "deaths": "595",
+   "chg": "+2%",
+   "rate": "10.0",
+   "speed": "32%",
+   "drink": "34%",
+   "ped": "11%",
+   "moto": "18%",
+   "rural": "57%"
+  },
+  {
+   "state": "California",
+   "deaths": "3,876",
+   "chg": "-7%",
+   "rate": "9.8",
+   "speed": "29%",
+   "drink": "28%",
+   "ped": "32%",
+   "moto": "13%",
+   "rural": "27%"
+  },
+  {
+   "state": "Ohio",
+   "deaths": "1,157",
+   "chg": "-7%",
+   "rate": "9.8",
+   "speed": "17%",
+   "drink": "30%",
+   "ped": "13%",
+   "moto": "19%",
+   "rural": "43%"
+  },
+  {
+   "state": "Alaska",
+   "deaths": "70",
+   "chg": "+15%",
+   "rate": "9.5",
+   "speed": "50%",
+   "drink": "20%",
+   "ped": "23%",
+   "moto": "14%",
+   "rural": "53%"
+  },
+  {
+   "state": "New Hampshire",
+   "deaths": "133",
+   "chg": "+5%",
+   "rate": "9.4",
+   "speed": "29%",
+   "drink": "34%",
+   "ped": "11%",
+   "moto": "26%",
+   "rural": "56%"
+  },
+  {
+   "state": "Illinois",
+   "deaths": "1,177",
+   "chg": "-5%",
+   "rate": "9.3",
+   "speed": "36%",
+   "drink": "24%",
+   "ped": "21%",
+   "moto": "13%",
+   "rural": "32%"
+  },
+  {
+   "state": "Maryland",
+   "deaths": "578",
+   "chg": "-7%",
+   "rate": "9.3",
+   "speed": "20%",
+   "drink": "28%",
+   "ped": "28%",
+   "moto": "16%",
+   "rural": "18%"
+  },
+  {
+   "state": "Washington",
+   "deaths": "730",
+   "chg": "-10%",
+   "rate": "9.2",
+   "speed": "34%",
+   "drink": "28%",
+   "ped": "22%",
+   "moto": "15%",
+   "rural": "40%"
+  },
+  {
+   "state": "Vermont",
+   "deaths": "59",
+   "chg": "-14%",
+   "rate": "9.1",
+   "speed": "54%",
+   "drink": "42%",
+   "ped": "14%",
+   "moto": "12%",
+   "rural": "71%"
+  },
+  {
+   "state": "Pennsylvania",
+   "deaths": "1,127",
+   "chg": "-7%",
+   "rate": "8.6",
+   "speed": "39%",
+   "drink": "24%",
+   "ped": "17%",
+   "moto": "19%",
+   "rural": "39%"
+  },
+  {
+   "state": "Connecticut",
+   "deaths": "310",
+   "chg": "+1%",
+   "rate": "8.4",
+   "speed": "41%",
+   "drink": "35%",
+   "ped": "21%",
+   "moto": "24%",
+   "rural": "13%"
+  },
+  {
+   "state": "Minnesota",
+   "deaths": "477",
+   "chg": "+19%",
+   "rate": "8.2",
+   "speed": "29%",
+   "drink": "27%",
+   "ped": "13%",
+   "moto": "16%",
+   "rural": "58%"
+  },
+  {
+   "state": "Utah",
+   "deaths": "277",
+   "chg": "-1%",
+   "rate": "7.9",
+   "speed": "30%",
+   "drink": "35%",
+   "ped": "18%",
+   "moto": "19%",
+   "rural": "49%"
+  },
+  {
+   "state": "Hawaii",
+   "deaths": "102",
+   "chg": "+10%",
+   "rate": "7.1",
+   "speed": "42%",
+   "drink": "30%",
+   "ped": "41%",
+   "moto": "25%",
+   "rural": "13%"
+  },
+  {
+   "state": "New Jersey",
+   "deaths": "670",
+   "chg": "+11%",
+   "rate": "7.0",
+   "speed": "23%",
+   "drink": "21%",
+   "ped": "35%",
+   "moto": "17%",
+   "rural": "15%"
+  },
+  {
+   "state": "District of Columbia",
+   "deaths": "47",
+   "chg": "+7%",
+   "rate": "6.8",
+   "speed": "38%",
+   "drink": "15%",
+   "ped": "40%",
+   "moto": "17%",
+   "rural": "0%"
+  },
+  {
+   "state": "New York",
+   "deaths": "1,101",
+   "chg": "-1%",
+   "rate": "5.5",
+   "speed": "33%",
+   "drink": "14%",
+   "ped": "30%",
+   "moto": "19%",
+   "rural": "26%"
+  },
+  {
+   "state": "Massachusetts",
+   "deaths": "363",
+   "chg": "+6%",
+   "rate": "5.1",
+   "speed": "29%",
+   "drink": "27%",
+   "ped": "24%",
+   "moto": "19%",
+   "rural": "8%"
+  },
+  {
+   "state": "Rhode Island",
+   "deaths": "52",
+   "chg": "-27%",
+   "rate": "4.7",
+   "speed": "31%",
+   "drink": "38%",
+   "ped": "33%",
+   "moto": "15%",
+   "rural": "13%"
+  }
+ ]
+}

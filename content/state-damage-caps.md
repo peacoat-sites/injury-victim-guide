@@ -4,7 +4,7 @@ slug: "state-damage-caps"
 date: 2026-06-10
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
-author_title: "Former Claims Adjuster & Legal Researcher"
+author_title: "Claims Process"
 description: "A searchable, state-by-state reference table of non-economic damage caps in personal injury and medical malpractice cases. Understand your state's limits before settling."
 categories: ["Settlement Values"]
 faqs:
