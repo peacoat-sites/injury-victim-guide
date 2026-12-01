@@ -174,3 +174,10 @@
   calc();
 })();
 </script>
+<style>/* dark-mode: light widget boxes re-tinted from the dark surface */
+@media (prefers-color-scheme: dark) {
+  :root body .sc-disclaimer { background: color-mix(in srgb,#9b1c1c 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .sc-callout { background: color-mix(in srgb,var(--accent,#c2410c) 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .sc-big-disclaimer { background: color-mix(in srgb,#9b1c1c 8%, var(--surface)) !important; border-color: var(--border); }
+}
+</style>

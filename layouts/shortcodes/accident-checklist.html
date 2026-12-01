@@ -1,142 +1,182 @@
-<div class="accident-checklist-wrap" id="accident-checklist-wrap">
 <style>
-.accident-checklist-wrap{margin:30px 0;border:1px solid var(--border,rgba(0,0,0,.1));border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums}
-.acw-header{padding:15px 20px;background:var(--surface2,#f5f2ec);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
-.acw-title{font-weight:800;font-size:1.1rem;color:var(--text,#1a1a18)}
-.acw-actions{display:flex;gap:8px}
-.acw-btn{padding:7px 14px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:8px;background:var(--surface,#fff);cursor:pointer;font-size:.8rem;font-family:inherit;color:var(--text,#1a1a18);font-weight:600;transition:background .15s}
-.acw-btn:hover{background:var(--surface2,#f5f2ec)}
-.acw-body{padding:20px}
-.acw-disclaimer{margin-bottom:16px;padding:12px 16px;border-radius:10px;background:color-mix(in srgb,#f59e0b 10%,#fff);border:1px solid color-mix(in srgb,#f59e0b 35%,transparent);font-size:.85rem;color:#92400e;line-height:1.5}
-.acw-progress-bar{height:6px;background:var(--border,rgba(0,0,0,.1));border-radius:3px;margin-bottom:18px;overflow:hidden}
-.acw-progress-fill{height:100%;background:var(--accent,#c2410c);border-radius:3px;transition:width .3s}
-.acw-progress-text{font-size:12px;color:var(--stone,#a09c94);margin-bottom:10px}
-.acw-section{margin-bottom:24px}
-.acw-section-title{font-size:.8rem;text-transform:uppercase;letter-spacing:.07em;font-weight:800;color:var(--accent,#c2410c);margin-bottom:12px;padding-bottom:6px;border-bottom:2px solid color-mix(in srgb,var(--accent,#c2410c) 20%,transparent)}
-.acw-item{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid var(--border,rgba(0,0,0,.07))}
-.acw-item:last-child{border-bottom:none}
-.acw-cb{width:20px;height:20px;min-width:20px;border:2px solid var(--border-strong,rgba(0,0,0,.14));border-radius:5px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .15s,border-color .15s;margin-top:1px}
-.acw-cb.checked{background:var(--accent,#c2410c);border-color:var(--accent,#c2410c)}
-.acw-cb.checked::after{content:'✓';color:#fff;font-size:13px;font-weight:800;line-height:1}
-.acw-label{font-size:.92rem;color:var(--text,#1a1a18);line-height:1.5;cursor:pointer}
-.acw-label.checked{color:var(--stone,#a09c94);text-decoration:line-through}
-.acw-urgent{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:10px;background:color-mix(in srgb,#ef4444 15%,#fff);border:1px solid color-mix(in srgb,#ef4444 35%,transparent);font-size:.7rem;font-weight:700;color:#b91c1c;vertical-align:middle;text-decoration:none!important}
-@media print{.acw-actions{display:none}.accident-checklist-wrap{border:1px solid #ccc}}
+.sc{margin:30px 0;border:1px solid var(--border,rgba(0,0,0,.1));border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums}
+.sc-head{padding:15px 20px;background:var(--surface2,#f5f2ec);font-weight:800;font-size:1.1rem}
+.sc-body{padding:20px}
+.sc-disclaimer{padding:14px 18px;border-radius:12px;background:color-mix(in srgb,#9b1c1c 10%,#fff);border:1px solid color-mix(in srgb,#9b1c1c 35%,transparent);font-size:.9rem;line-height:1.5;margin-bottom:18px}
+.sc-disclaimer b{color:#9b1c1c}
+.sc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px;margin-bottom:16px}
+.sc-label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted,#6b6860)}
+.sc-input,.sc-select{width:100%;padding:12px 13px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:10px;font-size:16px;color:var(--text,#1a1a18);background:var(--surface,#fff);box-sizing:border-box;font-family:inherit;transition:border-color .15s,box-shadow .15s}
+.sc-input:focus,.sc-select:focus{outline:none;border-color:var(--accent,#c2410c);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent,#c2410c) 20%,transparent)}
+.sc-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px}
+.rc{background:var(--surface2,#f5f2ec);border-radius:12px;padding:14px 16px;text-align:center}
+.rl{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted,#6b6860)}
+.rv{display:block;font-size:1.7rem;font-weight:800;color:var(--accent,#c2410c);line-height:1.15;margin:2px 0}
+.rs{display:block;font-size:11.5px;color:var(--muted,#6b6860)}
+.sc-callout{margin-top:16px;padding:14px 18px;border-radius:12px;background:color-mix(in srgb,var(--accent,#c2410c) 10%,#fff);border:1px solid color-mix(in srgb,var(--accent,#c2410c) 35%,transparent);font-size:.95rem;line-height:1.5}
+.sc-callout b{color:var(--accent,#c2410c)}
+.sc-note{margin:16px 0 0;font-size:12px;color:var(--stone,#a09c94);line-height:1.5}
+.sc-big-disclaimer{margin-top:18px;padding:14px 18px;border-radius:12px;background:color-mix(in srgb,#9b1c1c 8%,#fff);border:1px solid color-mix(in srgb,#9b1c1c 30%,transparent);font-size:.88rem;font-weight:700;text-align:center;color:#9b1c1c}
+@media(max-width:560px){.rv{font-size:1.4rem}}
 </style>
-<div class="acw-header">
-  <div class="acw-title">Post-Accident Evidence Checklist</div>
-  <div class="acw-actions">
-    <button class="acw-btn" onclick="acwReset()">Reset</button>
-    <button class="acw-btn" onclick="window.print()">Print</button>
+
+<div class="sc">
+  <div class="sc-head">Personal Injury Settlement Range Estimator</div>
+  <div class="sc-body">
+    <div class="sc-disclaimer">
+      <b>Important disclaimer:</b> This tool provides rough educational estimates only. It is NOT legal advice. Actual settlement values depend on jurisdiction, evidence, jury demographics, insurance policy limits, attorney skill, and many other factors. The ONLY reliable way to estimate your case value is to consult a licensed personal injury attorney — most offer free consultations.
+    </div>
+
+    <div class="sc-grid">
+      <label class="sc-label">
+        Medical Bills (Special Damages)
+        <input class="sc-input" type="number" id="sc-med" min="0" value="0" placeholder="0">
+        <span style="font-size:11px;color:var(--stone,#a09c94)">Total past medical expenses ($)</span>
+      </label>
+      <label class="sc-label">
+        Lost Wages
+        <input class="sc-input" type="number" id="sc-wages" min="0" value="0" placeholder="0">
+        <span style="font-size:11px;color:var(--stone,#a09c94)">Income lost due to injury ($)</span>
+      </label>
+      <label class="sc-label">
+        Future Medical Costs
+        <input class="sc-input" type="number" id="sc-future" min="0" value="0" placeholder="0">
+        <span style="font-size:11px;color:var(--stone,#a09c94)">Estimated ongoing treatment ($, 0 if none)</span>
+      </label>
+      <label class="sc-label">
+        Injury Severity
+        <select class="sc-select" id="sc-severity">
+          <option value="minor">Minor — soft tissue / whiplash</option>
+          <option value="moderate">Moderate — fracture or surgery</option>
+          <option value="severe">Severe — permanent impairment</option>
+          <option value="catastrophic">Catastrophic — disability / TBI</option>
+        </select>
+        <span style="font-size:11px;color:var(--stone,#a09c94)">Affects pain &amp; suffering multiplier</span>
+      </label>
+      <label class="sc-label">
+        Your Fault Percentage (%)
+        <input class="sc-input" type="number" id="sc-fault" min="0" max="100" value="0" placeholder="0">
+        <span style="font-size:11px;color:var(--stone,#a09c94)">Comparative negligence (0 = not your fault)</span>
+      </label>
+    </div>
+
+    <div class="sc-results" id="sc-results" style="display:none">
+      <div class="rc">
+        <span class="rl">Economic Damages</span>
+        <span class="rv" id="sc-econ">$0</span>
+        <span class="rs">Bills + wages + future medical</span>
+      </div>
+      <div class="rc">
+        <span class="rl">Gross Settlement Range</span>
+        <span class="rv" id="sc-gross">$0 – $0</span>
+        <span class="rs">Incl. pain &amp; suffering estimate</span>
+      </div>
+      <div class="rc">
+        <span class="rl">After Fault Reduction</span>
+        <span class="rv" id="sc-net">$0 – $0</span>
+        <span class="rs" id="sc-fault-note">No reduction applied</span>
+      </div>
+      <div class="rc">
+        <span class="rl">Attorney Fee Est. (33%)</span>
+        <span class="rv" id="sc-atty">$0 – $0</span>
+        <span class="rs">Typical contingency fee</span>
+      </div>
+      <div class="rc">
+        <span class="rl">Estimated Net to You</span>
+        <span class="rv" id="sc-toyou">$0 – $0</span>
+        <span class="rs">After fees &amp; fault reduction</span>
+      </div>
+    </div>
+
+    <div class="sc-callout" id="sc-multiplier-note" style="display:none">
+      <b>Pain &amp; suffering multiplier applied:</b> <span id="sc-mult-range"></span> — based on <span id="sc-sev-label"></span> classification. Actual multipliers vary significantly by case specifics.
+    </div>
+
+    <div class="sc-big-disclaimer" id="sc-big-disc" style="display:none">
+      These are rough estimates for educational purposes only. Consult a licensed personal injury attorney to evaluate your actual case value.
+    </div>
+
+    <p class="sc-note">
+      Multiplier ranges used: Minor 1.0–2.5×, Moderate 2.5–5.0×, Severe 5.0–10.0×, Catastrophic 10.0–20.0×. These are general industry reference ranges; real cases vary widely. Attorney fees are estimated at 33% (standard contingency); your agreement may differ. This calculator does not account for punitive damages, property damage, or non-economic caps that some states impose.
+    </p>
   </div>
 </div>
-<div class="acw-body">
-  <div class="acw-disclaimer">&#9888; This checklist is for general informational purposes only. It is <strong>not legal advice</strong>. Contact a personal injury attorney for guidance on your specific situation. Many offer free consultations.</div>
-  <div class="acw-progress-text" id="acw-pt">0 of 28 items completed</div>
-  <div class="acw-progress-bar"><div class="acw-progress-fill" id="acw-pf" style="width:0%"></div></div>
-  <div id="acw-list"></div>
-</div>
-</div>
+
 <script>
 (function(){
-var STORAGE_KEY='accident-checklist-v1';
-var SECTIONS=[
-  {title:'At the Scene (do immediately if safe)',items:[
-    {t:'Call 911 — get police to the scene',urgent:true},
-    {t:'Check for injuries — call ambulance if needed',urgent:true},
-    {t:'Move to safety if possible (only if vehicle is blocking traffic)'},
-    {t:'Do NOT admit fault or apologize — say as little as possible',urgent:true},
-    {t:'Exchange info: name, insurance, license plate, driver\'s license'},
-    {t:'Get names and contact info of all witnesses'},
-    {t:'Take photos: all vehicles (all angles), license plates, damage, scene, road conditions, skid marks, traffic signs, injuries',urgent:true},
-    {t:'Note weather, lighting, and time of day'},
-    {t:'Note any nearby cameras (traffic cams, business security cameras)'}
-  ]},
-  {title:'After Leaving the Scene',items:[
-    {t:'Seek medical attention SAME DAY even if you feel fine (adrenaline masks pain; delayed treatment hurts your claim)',urgent:true},
-    {t:'Keep ALL medical records, bills, and receipts'},
-    {t:'File a police report if not done at the scene'},
-    {t:'Notify your own insurance company'},
-    {t:'Do NOT post about the accident on social media',urgent:true},
-    {t:'Document your injuries with photos (daily if injuries are visible)'},
-    {t:'Start a pain and symptom journal — write daily entries'},
-    {t:'Save all communications with insurance companies (emails, letters, notes from calls)'},
-    {t:'Do NOT give a recorded statement to the other driver\'s insurer without speaking to an attorney first',urgent:true}
-  ]},
-  {title:'Documents to Gather',items:[
-    {t:'Police report number and a copy of the full report'},
-    {t:'All medical records and bills from every provider'},
-    {t:'Proof of lost wages (pay stubs, employer letter if you missed work)'},
-    {t:'Receipts for any accident-related expenses (transportation, medications, etc.)'},
-    {t:'Vehicle repair estimates or total loss paperwork'},
-    {t:'Your own insurance policy (declarations page and full policy)'},
-    {t:'Photos and videos backed up to cloud storage (Google Photos, iCloud, etc.)'}
-  ]},
-  {title:'Attorney Consultation (Strongly Recommended)',items:[
-    {t:'Contact a personal injury attorney for a free consultation — most offer them'},
-    {t:'Note: most personal injury attorneys work on contingency (no fee unless you win)'},
-    {t:'Ask about the statute of limitations in your state — typically 2–3 years but varies. Do not delay.'},
-    {t:'Bring all gathered documents to your consultation'}
-  ]}
-];
+  var MULT = {
+    minor:       {low:1.0,  high:2.5,  label:'Minor (soft tissue)'},
+    moderate:    {low:2.5,  high:5.0,  label:'Moderate (fracture/surgery)'},
+    severe:      {low:5.0,  high:10.0, label:'Severe (permanent impairment)'},
+    catastrophic:{low:10.0, high:20.0, label:'Catastrophic (disability/TBI)'}
+  };
 
-var totalItems=0;
-SECTIONS.forEach(function(s){totalItems+=s.items.length;});
-
-var checked=JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}');
-
-function save(){localStorage.setItem(STORAGE_KEY,JSON.stringify(checked));}
-function updateProgress(){
-  var done=Object.values(checked).filter(Boolean).length;
-  document.getElementById('acw-pt').textContent=done+' of '+totalItems+' items completed';
-  document.getElementById('acw-pf').style.width=Math.round(done/totalItems*100)+'%';
-}
-function render(){
-  var list=document.getElementById('acw-list');
-  list.innerHTML='';
-  var idx=0;
-  SECTIONS.forEach(function(sec){
-    var sd=document.createElement('div');
-    sd.className='acw-section';
-    var st=document.createElement('div');
-    st.className='acw-section-title';
-    st.textContent=sec.title;
-    sd.appendChild(st);
-    sec.items.forEach(function(item){
-      var id='acw-'+idx;
-      var row=document.createElement('div');
-      row.className='acw-item';
-      var cb=document.createElement('div');
-      cb.className='acw-cb'+(checked[id]?' checked':'');
-      cb.id=id+'-cb';
-      var lbl=document.createElement('div');
-      lbl.className='acw-label'+(checked[id]?' checked':'');
-      lbl.id=id+'-lbl';
-      lbl.innerHTML=item.t+(item.urgent?'<span class="acw-urgent">URGENT</span>':'');
-      function toggle(iid,icb,ilbl){
-        return function(){
-          checked[iid]=!checked[iid];
-          icb.className='acw-cb'+(checked[iid]?' checked':'');
-          ilbl.className='acw-label'+(checked[iid]?' checked':'');
-          save();updateProgress();
-        };
-      }
-      var fn=toggle(id,cb,lbl);
-      cb.onclick=fn;lbl.onclick=fn;
-      row.appendChild(cb);row.appendChild(lbl);
-      sd.appendChild(row);
-      idx++;
-    });
-    list.appendChild(sd);
-  });
-  updateProgress();
-}
-function acwReset(){
-  if(confirm('Reset all items? This will clear your progress.')){
-    checked={};save();render();
+  function fmt(n){
+    if(n>=1000000) return '$'+Math.round(n/1000)/1000+'M';
+    return '$'+Math.round(n).toLocaleString();
   }
-}
-window.acwReset=acwReset;
-render();
+  function fmtRange(lo,hi){return fmt(lo)+' – '+fmt(hi);}
+
+  function calc(){
+    var med    = Math.max(0, parseFloat(document.getElementById('sc-med').value)||0);
+    var wages  = Math.max(0, parseFloat(document.getElementById('sc-wages').value)||0);
+    var future = Math.max(0, parseFloat(document.getElementById('sc-future').value)||0);
+    var sev    = document.getElementById('sc-severity').value;
+    var fault  = Math.min(100, Math.max(0, parseFloat(document.getElementById('sc-fault').value)||0));
+
+    var econ = med + wages + future;
+    var m = MULT[sev] || MULT.minor;
+
+    var psLow  = econ * m.low;
+    var psHigh = econ * m.high;
+    var grossLow  = econ + psLow;
+    var grossHigh = econ + psHigh;
+
+    var reduction = 1 - fault/100;
+    var netLow  = grossLow  * reduction;
+    var netHigh = grossHigh * reduction;
+
+    var attyLow  = netLow  * 0.33;
+    var attyHigh = netHigh * 0.33;
+
+    var toYouLow  = netLow  * 0.67;
+    var toYouHigh = netHigh * 0.67;
+
+    var hasData = (econ > 0);
+
+    document.getElementById('sc-results').style.display = hasData ? '' : 'none';
+    document.getElementById('sc-multiplier-note').style.display = hasData ? '' : 'none';
+    document.getElementById('sc-big-disc').style.display = hasData ? '' : 'none';
+
+    if(!hasData) return;
+
+    document.getElementById('sc-econ').textContent    = fmt(econ);
+    document.getElementById('sc-gross').textContent   = fmtRange(grossLow, grossHigh);
+    document.getElementById('sc-net').textContent     = fmtRange(netLow, netHigh);
+    document.getElementById('sc-atty').textContent    = fmtRange(attyLow, attyHigh);
+    document.getElementById('sc-toyou').textContent   = fmtRange(toYouLow, toYouHigh);
+
+    var faultNote = fault > 0
+      ? fault+'% fault reduction applied'
+      : 'No fault reduction applied';
+    document.getElementById('sc-fault-note').textContent = faultNote;
+
+    document.getElementById('sc-mult-range').textContent = m.low+'x – '+m.high+'x';
+    document.getElementById('sc-sev-label').textContent  = m.label;
+  }
+
+  var ids = ['sc-med','sc-wages','sc-future','sc-severity','sc-fault'];
+  ids.forEach(function(id){
+    var el = document.getElementById(id);
+    if(el){ el.addEventListener('input', calc); el.addEventListener('change', calc); }
+  });
+
+  calc();
 })();
 </script>
+<style>/* dark-mode: light widget boxes re-tinted from the dark surface */
+@media (prefers-color-scheme: dark) {
+  :root body .acw-disclaimer { background: color-mix(in srgb,#f59e0b 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .acw-urgent { background: color-mix(in srgb,#ef4444 15%, var(--surface)) !important; border-color: var(--border); }
+}
+</style>
