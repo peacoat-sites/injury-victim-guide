@@ -1,8 +1,8 @@
 ---
-title: "Slip and Fall Claim Calculator: Estimate Your Settlement"
+title: "Slip and Fall Settlement Calculators: How the Math Works"
 date: 2026-12-08T00:36:09.094812+00:00
 draft: false
-description: "Use our slip and fall claim calculator to estimate your potential settlement based on injury type, medical costs, and liability factors."
+description: "How slip and fall settlement calculators estimate a claim, where the multiplier method misleads, and why proving the owner was at fault matters more than any formula."
 image: "/img/heroes/32594477.jpg"
 categories: ["Slip and Fall"]
 tags: ["slip", "fall", "claim", "calculator"]
