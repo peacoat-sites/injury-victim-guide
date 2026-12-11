@@ -111,7 +111,6 @@ Depositions often shift settlement talks. A solid, consistent performance can ra
 - [Federal Rules of Civil Procedure, Rule 30](https://www.law.cornell.edu/rules/frcp/rule_30): the federal rule governing depositions by oral examination (state rules vary).
 - [Legal Information Institute, Cornell Law School](https://www.law.cornell.edu/): plain-language explanations of discovery and deposition terms.
 - [Insurance Information Institute](https://www.iii.org/): consumer background on how insurance claims work.
-- Your state court system's website: local rules on deposition length, notice, and transcript review deadlines.
 
 
 *Photo: [August de Richelieu](https://www.pexels.com/@august-de-richelieu) via Pexels*

@@ -109,8 +109,7 @@ If you want a rough sense of the compensatory side first, the [settlement calcul
 
 - [Nolo, Personal Injury Law Resources](https://www.nolo.com/legal-encyclopedia/personal-injury): plain-language explanations of compensatory versus punitive damages.
 - [Insurance Information Institute](https://www.iii.org/): background on liability insurance and policy limits.
-- Your state legislature's website and civil code: find your state's statute on punitive damages by searching its official legislative site.
-- U.S. Supreme Court, *State Farm v. Campbell* and *BMW v. Gore*: decisions addressing constitutional limits on punitive damage ratios.
+- [State Farm Mut. Automobile Ins. Co. v. Campbell, 538 U.S. 408 (2003)](https://caselaw.findlaw.com/court/us-supreme-court/538/408.html): decisions addressing constitutional limits on punitive damage ratios.
 
 
 *Photo: [KATRIN  BOLOVTSOVA](https://www.pexels.com/@ekaterina-bolovtsova) via Pexels*

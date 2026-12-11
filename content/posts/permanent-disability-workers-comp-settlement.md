@@ -103,8 +103,6 @@ You've been through something serious, and the settlement process can feel desig
 
 ---
 
-## Sources
-
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
 
 ---
