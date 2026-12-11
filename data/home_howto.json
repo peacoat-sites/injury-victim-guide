@@ -1,0 +1,31 @@
+{
+ "title": "How to file a car accident injury claim",
+ "steps": [
+  {
+   "icon": "ambulance",
+   "title": "Get medical care",
+   "text": "Call 911, get medical attention even if you feel fine, and see an emergency room or urgent care within 24 hours."
+  },
+  {
+   "icon": "camera",
+   "title": "Collect information and evidence",
+   "text": "Gather the other driver's details, witness contacts, and photos of damage and injuries, and avoid saying it was your fault."
+  },
+  {
+   "icon": "folder-open",
+   "title": "Document everything",
+   "text": "Keep medical records, bills, pay stubs, repair estimates, correspondence, and a daily injury journal to support your claim."
+  },
+  {
+   "icon": "phone",
+   "title": "Notify insurers",
+   "text": "Tell your own insurer about the accident, confirm the at-fault driver's coverage, and decline the recorded statement."
+  },
+  {
+   "icon": "handshake",
+   "title": "Negotiate and review offers",
+   "text": "Send a demand letter after treatment, negotiate or have an attorney do it, and weigh any offer carefully before signing."
+  }
+ ],
+ "url": "/how-to-file-car-accident-injury-claim/"
+}
