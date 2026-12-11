@@ -1,8 +1,8 @@
 [
   {
-    "label": "Comparative Negligence",
+    "label": "Comparative Negligence Calculator",
     "url": "/comparative-negligence-calculator/",
-    "icon": "🧮",
+    "icon": "⚖️",
     "match": [
       "comparative",
       "negligence"
@@ -12,16 +12,16 @@
   {
     "label": "Do I Have a Case?",
     "url": "/do-i-have-a-case/",
-    "icon": "🧮",
+    "icon": "🧭",
     "match": [
       "case"
     ],
     "desc": "Answer a few questions to see if you may have a valid claim."
   },
   {
-    "label": "Statute Limitations",
+    "label": "Filing Deadlines by State",
     "url": "/personal-injury-statute-of-limitations-by-state/",
-    "icon": "🧮",
+    "icon": "⏳",
     "match": [
       "statute",
       "limitations",
@@ -30,7 +30,7 @@
     "desc": "Check the deadline to file an injury claim in your state."
   },
   {
-    "label": "Post Accident",
+    "label": "Post-Accident Checklist",
     "url": "/post-accident-checklist/",
     "icon": "✅",
     "match": [
@@ -40,7 +40,7 @@
     "desc": "Follow the steps to protect your health and your claim after a crash."
   },
   {
-    "label": "Settlement Calc",
+    "label": "Settlement Calculator",
     "url": "/personal-injury-settlement-calculator/",
     "icon": "🧮",
     "match": [
