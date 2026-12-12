@@ -2,7 +2,7 @@
 title: "Statute of Limitations vs. Repose: When Legal Claims Expire"
 date: 2026-12-11T04:29:38.589812+00:00
 draft: false
-description: "Understand the critical difference between statute of limitations and statute of repose—and how each deadline affects your legal claim."
+description: "Understand the critical difference between statute of limitations and statute of repose, and how each deadline affects your legal claim."
 image: "/img/heroes/9988769.jpg"
 categories: ["Personal Injury Basics"]
 tags: ["statute", "limitations", "statute", "repose"]

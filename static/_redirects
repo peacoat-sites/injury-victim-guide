@@ -149,3 +149,6 @@
 /tags/fall/page/2 / 301
 /tags/injury/page/10/ / 301
 /tags/injury/page/10 / 301
+# 2026-12-12: old URLs still requested (GA4 404 report)
+/contacts/ /contact/ 301
+/contacts /contact/ 301
