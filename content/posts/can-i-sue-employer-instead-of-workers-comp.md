@@ -1,5 +1,5 @@
 ---
-title: "Can You Sue Your Employer Instead of Filing Workers Comp"
+title: "Can You Sue Your Employer Instead of Filing Workers Comp?"
 date: 2026-07-10T13:22:38.118327+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false

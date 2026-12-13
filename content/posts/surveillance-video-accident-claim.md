@@ -1,5 +1,5 @@
 ---
-title: "72 Hours to File: Surveillance Video Accident Claims"
+title: "72 Hours to File: Surveillance Video in Accident Claims"
 date: 2026-11-21T17:58:31.214126+00:00
 draft: false
 description: "Learn critical deadlines and procedures for accident claims involving surveillance footage. Expert guidance on evidence preservation and insurance filing requir"

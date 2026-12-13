@@ -1,5 +1,5 @@
 ---
-title: "What Happens at Deposition: The Complete Process Explained"
+title: "What Happens at a Deposition: The Complete Process Explained"
 date: 2026-12-06T19:21:01.066956+00:00
 draft: false
 description: "Learn what to expect at a deposition, from questioning techniques to rules of conduct. Essential guide for witnesses and defendants."

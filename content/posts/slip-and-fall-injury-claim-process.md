@@ -1,5 +1,5 @@
 ---
-title: "How To Win Your Slip And Fall Injury Claim"
+title: "How to Win Your Slip and Fall Injury Claim"
 date: 2026-05-19T05:16:42.628664+00:00
 draft: false
 description: "Learn how to file a slip and fall injury claim, what steps to follow, and how to maximize your compensation with our clear, easy-to-understand guide."

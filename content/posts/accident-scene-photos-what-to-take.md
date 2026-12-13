@@ -1,5 +1,5 @@
 ---
-title: "Photos Needed for Car Accident Claims That Hold Up"
+title: "Photos You Need for Car Accident Claims That Hold Up"
 date: 2026-06-27T12:22:06.429883+00:00
 draft: false
 description: "Learn exactly which accident scene photos to take after a crash to protect your claim and document damage, injuries, and road conditions effectively."

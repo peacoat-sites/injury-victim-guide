@@ -1,5 +1,5 @@
 ---
-title: "What to Do After a Rear End Collision Not at Fault"
+title: "What to Do After a Rear End Collision That Isn't Your Fault"
 date: 2026-06-17T14:30:23.842441+00:00
 draft: false
 description: "Learn exactly what steps to take after a rear end collision that wasn't your fault, from documenting the scene to filing your insurance claim."

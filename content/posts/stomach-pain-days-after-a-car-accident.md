@@ -1,5 +1,5 @@
 ---
-title: "Stomach Pain 48 Hours After Car Accident: When to Seek Help"
+title: "Stomach Pain 48 Hours After a Car Accident: When to Seek Help"
 date: 2026-11-16T16:02:06.517534+00:00
 draft: false
 description: "Delayed stomach pain after a car accident may signal internal injuries. Learn warning signs and when emergency care is critical for your safety."

@@ -1,5 +1,5 @@
 ---
-title: "Personal Injury Free Consultation: What to Expect and Prepare"
+title: "Personal Injury Free Consultation: What to Expect and Bring"
 date: 2026-06-12T14:16:36.672705+00:00
 draft: false
 description: "Learn what to expect during a free personal injury attorney consultation, including case evaluation, legal options, fees, and key questions to ask your lawyer."

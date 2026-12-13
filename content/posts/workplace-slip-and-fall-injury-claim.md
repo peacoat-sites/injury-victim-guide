@@ -1,5 +1,5 @@
 ---
-title: "Slip And Fall At Work: Your Claim Rights Explained"
+title: "Slip and Fall at Work: Your Claim Rights Explained"
 date: 2026-05-22T11:52:57.844470+00:00
 draft: false
 description: "Injured in a workplace slip and fall? Learn how to file a successful injury claim, understand your legal rights, and get the compensation you deserve."

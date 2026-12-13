@@ -1,5 +1,5 @@
 ---
-title: "Lump Sum vs. Structured: Which Settlement Pays More"
+title: "Lump Sum vs. Structured Settlement: Which Pays More"
 date: 2026-06-05T12:21:41.493884+00:00
 draft: false
 description: "Unsure whether to choose a structured settlement or lump sum after an injury? Compare both options to find which payment method best suits your financial needs."
