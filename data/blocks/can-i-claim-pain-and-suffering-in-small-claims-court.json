@@ -1,0 +1,18 @@
+{
+ "steps": {
+  "title": "File a small claims injury case",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "1": "What can go wrong: asking for more than the cap (the excess is forfeited), missing a deadline, or skipping service rules.",
+   "5": "Each can end the case regardless of how strong it is."
+  }
+ }
+}
