@@ -1,0 +1,116 @@
+{
+  "kicker": "Plan it with Claude",
+  "title": "Get a step-by-step plan for your injury claim",
+  "intro": "Pick a goal, add a few details, and open a ready-made prompt in Claude. You get a plan built around your situation, laid out the way an experienced claims advocate would explain it in plain English.",
+  "note": "This plan is a starting point, so check it with a licensed personal injury attorney in your state, your state insurance department for insurer conduct, and a tax professional for tax questions.",
+  "plans": [
+    {
+      "key": "lowball",
+      "label": "Respond to a lowball offer",
+      "fields": [
+        {
+          "k": "offer",
+          "l": "The offer and what it covers",
+          "ph": "$6,500 from the at-fault driver's insurer, after a rear-end crash"
+        },
+        {
+          "k": "loss",
+          "l": "Your injuries and costs so far",
+          "ph": "Neck strain, $14,000 in bills, 6 weeks off work"
+        },
+        {
+          "k": "stage",
+          "l": "Where things stand",
+          "ph": "Adjuster called twice, no lawyer, nothing signed"
+        },
+        {
+          "k": "state",
+          "l": "State",
+          "ph": "Ohio"
+        }
+      ],
+      "prompt": "Act as an experienced personal injury claims advocate who helps people respond to low settlement offers. You are not my lawyer and you should say so.\n\nAbout my situation:\n- The offer and what it covers: {offer}\n- My injuries and costs so far: {loss}\n- Where things stand: {stage}\n- State: {state}\n\nGive me:\n1. A plain-English explanation of why insurers make early low offers and the tactics I should watch for in this situation (quick offers, recorded statements, broad releases, pressure deadlines).\n2. A checklist of what to do before I answer: what to gather, what not to sign or say, and what I should confirm about my treatment status before I settle.\n3. A way to test whether the offer is reasonable: the categories of loss I should add up (medical, future care, lost income, pain and suffering) and which of my numbers are still missing.\n4. A short script and a draft written response I could send the adjuster to decline or counter, with the supporting documents to attach.\n5. A decision guide on when it makes sense to talk to an attorney, how contingency fees generally work, and 8 questions to ask at a free consultation.\n6. The deadlines and rules in my state that could affect me, described generally, with where to verify each one.\n\nFlag anything that needs a licensed attorney or other professional, and point me to official sources such as my state insurance department and state court website. Ask me up to 3 questions first if something important is missing. Do not invent figures, settlement amounts, prices or legal rules; tell me where to check instead."
+    },
+    {
+      "key": "denied",
+      "label": "Fight a denied insurance claim",
+      "fields": [
+        {
+          "k": "type",
+          "l": "Which insurance and claim",
+          "ph": "Auto injury claim, health insurance, or a store's liability policy"
+        },
+        {
+          "k": "reason",
+          "l": "Reason given for the denial",
+          "ph": "Pre-existing condition, late notice, not medically necessary"
+        },
+        {
+          "k": "status",
+          "l": "What you have received or done",
+          "ph": "Denial letter dated last week, no appeal filed yet"
+        },
+        {
+          "k": "state",
+          "l": "State",
+          "ph": "Texas"
+        }
+      ],
+      "prompt": "Act as an experienced insurance claims advocate who helps people respond to denied claims. You are not my lawyer and you should say so.\n\nAbout my situation:\n- Insurance and claim: {type}\n- Reason given for the denial: {reason}\n- What I have received or done: {status}\n- State: {state}\n\nGive me:\n1. A plain-English reading of the denial reason: what it usually means, what the insurer has to show, and the questions I should ask to test whether the denial holds up.\n2. A first-48-hours checklist: documents to request (the full claim file, the policy, the denial letter, medical records), what to keep in writing, and what not to say on the phone.\n3. A step-by-step appeal plan with the order of internal appeal, outside review, and complaint options, and how to find the deadline for each in my situation.\n4. A draft appeal or reconsideration letter I can adapt, with a list of evidence that would answer this specific denial reason.\n5. How to file a complaint with my state insurance department, what to include, and when a complaint helps and when it does not.\n6. Signs that I should hire an attorney now, and 6 questions to ask when I call one.\n\nFlag anything that needs a licensed attorney or other professional, and point me to official sources such as my state insurance department, the policy itself, and my state's court or agency websites. Ask me up to 3 questions first if something important is missing. Do not invent figures, deadlines, prices or legal rules; tell me where to check instead."
+    },
+    {
+      "key": "worth",
+      "label": "Decide if my case is worth pursuing",
+      "fields": [
+        {
+          "k": "event",
+          "l": "What happened",
+          "ph": "Hit by a driver who ran a red light, or a dog bite at a neighbor's home"
+        },
+        {
+          "k": "harm",
+          "l": "Injuries and treatment",
+          "ph": "Broken wrist, surgery, 3 months of therapy"
+        },
+        {
+          "k": "other",
+          "l": "The other party and their insurance",
+          "ph": "Uninsured driver, or underinsured with minimum coverage, or unknown"
+        },
+        {
+          "k": "when",
+          "l": "State and date of the injury",
+          "ph": "Florida, 2 months ago"
+        }
+      ],
+      "prompt": "Act as an experienced personal injury case screener who helps people decide whether to pursue a claim. You are not my lawyer and you should say so.\n\nAbout my situation:\n- What happened: {event}\n- Injuries and treatment: {harm}\n- The other party and their insurance: {other}\n- State and date of the injury: {when}\n\nGive me:\n1. A plain-English walkthrough of the elements I would need to show (duty, breach, causation, damages) applied to my facts, and where my case looks strong or weak.\n2. A list of the other ways I might recover money, such as my own uninsured or underinsured motorist coverage, med-pay, health insurance, or other responsible parties, with what to look up in my own policy.\n3. A practical cost-versus-benefit check: what pursuing this could cost in time, fees and stress, what could reduce my recovery (shared fault, collectability of the other party, policy limits), and what facts I still need.\n4. An evidence checklist for the next 14 days (photos, reports, witnesses, medical records, a written account of my injuries), with tips for describing injuries clearly.\n5. The time limits that may apply to me, explained generally, including how the statute of limitations works, with where to verify my state's rule.\n6. Whether I likely need a lawyer, small claims or neither, and 8 questions to ask at a free consultation.\n\nFlag anything that needs a licensed attorney or other professional, and point me to official sources such as my state court website, state bar referral service and state insurance department. Ask me up to 3 questions first if something important is missing. Do not invent figures, deadlines, prices or legal rules; tell me where to check instead."
+    },
+    {
+      "key": "value",
+      "label": "Estimate what my claim could be worth",
+      "fields": [
+        {
+          "k": "injury",
+          "l": "Your injury",
+          "ph": "Ankle ligament tear from a car accident"
+        },
+        {
+          "k": "costs",
+          "l": "Costs and losses so far",
+          "ph": "$18,000 in bills, 5 weeks of missed work, ongoing therapy"
+        },
+        {
+          "k": "recovery",
+          "l": "Recovery status",
+          "ph": "Still in PT, doctor expects 3 more months, possible lasting stiffness"
+        },
+        {
+          "k": "state",
+          "l": "State and any fault issues",
+          "ph": "Georgia, insurer says I was partly at fault"
+        }
+      ],
+      "prompt": "Act as an experienced personal injury claims analyst who explains how claims are valued. You are not my lawyer and you should say so.\n\nAbout my situation:\n- Injury: {injury}\n- Costs and losses so far: {costs}\n- Recovery status: {recovery}\n- State and fault issues: {state}\n\nGive me:\n1. A plain-English explanation of how insurers and attorneys generally value a claim like mine: economic damages, non-economic damages such as pain and suffering, and how common methods like multipliers and per-diem are used and why they are only rough tools.\n2. A worksheet I can fill in with every category of loss that applies to me (past and future medical, lost wages and lost earning capacity, out-of-pocket costs, pain and suffering), noting which numbers I still need and who can supply each one.\n3. The factors that can raise or lower my value in this situation, including recovery status, documentation, fault sharing rules, policy limits and gaps in treatment.\n4. Why I should not settle before I reach maximum medical improvement, and the questions to ask my doctor about future care and permanent effects.\n5. A general explanation of how settlements are usually taxed, including what is often treated differently (such as pain and suffering tied to physical injury versus lost wages or punitive damages), and the questions to bring to a tax professional.\n6. A short plan for negotiating once I have my numbers, including how liens and medical bill reductions can change what I actually keep.\n\nFlag anything that needs a licensed attorney, tax professional or other professional, and point me to official sources such as the IRS, my state insurance department and my state court website. Ask me up to 3 questions first if something important is missing. Do not invent settlement ranges, averages, figures or legal rules; tell me where to check instead."
+    }
+  ]
+}
