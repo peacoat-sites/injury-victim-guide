@@ -5,7 +5,7 @@ draft: false
 description: "When a Minor Crash Becomes a $5,000 Repair: ADAS and Your Claim. Learn how advanced driver assistance systems increase repair costs and affect insurance claims."
 image: "/img/heroes/3807517.jpg"
 categories: ["trending"]
-tags: ["when", "minor", "crash", "becomes", "$5,000"]
+tags: ["car accident", "insurance adjuster"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

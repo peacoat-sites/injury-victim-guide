@@ -5,7 +5,7 @@ draft: false
 description: "Learn the common insurance adjuster tactics used to minimize your claim payout and how to protect yourself during the settlement process."
 image: "/img/heroes/474.jpg"
 categories: ["Insurance Tactics"]
-tags: ["insurance", "adjuster", "tactics", "watch"]
+tags: ["insurance adjuster", "insurance tactics", "settlement negotiation"]
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
 author_title: "Medical Documentation"

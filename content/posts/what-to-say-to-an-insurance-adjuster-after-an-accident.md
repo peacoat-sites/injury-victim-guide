@@ -6,7 +6,7 @@ draft: false
 description: "Talking to an insurance adjuster after an accident? Know exactly what to say, what to avoid, and how to protect your claim from the start."
 image: "/img/heroes/967139.jpg"
 categories: ["Evidence and Documentation"]
-tags: ["what", "insurance", "adjuster", "after", "accident"]
+tags: ["insurance adjuster", "insurance tactics"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

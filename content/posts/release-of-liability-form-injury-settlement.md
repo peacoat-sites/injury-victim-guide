@@ -6,7 +6,7 @@ draft: false
 description: "Understand what release of liability forms mean for your injury settlement, what you're signing away, and how they protect defendants."
 image: "/img/heroes/8730998.jpg"
 categories: ["Case Outcomes"]
-tags: ["release", "liability", "form", "injury", "settlement"]
+tags: ["settlement payments", "insurance tactics"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

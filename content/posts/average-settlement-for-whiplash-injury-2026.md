@@ -5,7 +5,7 @@ draft: false
 description: "Discover average whiplash injury settlement amounts in 2026, what factors affect compensation, and how to maximize your personal injury claim payout."
 image: "/img/heroes/15755740.jpg"
 categories: ["Settlement Values"]
-tags: ["average", "settlement", "whiplash", "injury", "2026"]
+tags: ["whiplash", "settlement amounts"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

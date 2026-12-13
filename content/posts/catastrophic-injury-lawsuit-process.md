@@ -5,7 +5,7 @@ draft: false
 description: "Learn how catastrophic injury lawsuits work, from filing a claim to settlement or trial. Understand your legal rights and steps to pursue maximum compensation."
 image: "/img/heroes/6129152.jpg"
 categories: ["Serious Injuries"]
-tags: ["catastrophic", "injury", "lawsuit", "process"]
+tags: ["catastrophic injury", "lawsuit process"]
 slug: "catastrophic-injury-lawsuit-process"
 affiliate_disclosure: true
 faqs:

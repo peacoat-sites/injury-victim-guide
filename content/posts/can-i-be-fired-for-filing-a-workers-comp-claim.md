@@ -5,7 +5,7 @@ draft: false
 description: "Filing a workers comp claim is legally protected. Learn your rights, what retaliation looks like, and what to do if your employer fires you for claiming benefit"
 image: "/img/heroes/5196821.jpg"
 categories: ["Workers Compensation"]
-tags: ["fired", "filing", "workers", "comp", "claim"]
+tags: ["workers comp", "lost wages"]
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
 author_title: "Medical Documentation"

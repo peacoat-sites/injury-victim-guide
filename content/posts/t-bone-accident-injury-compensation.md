@@ -5,7 +5,7 @@ draft: false
 description: "Get expert guidance on T-bone accident injury compensation. Learn what affects your claim, how much you could receive, and how to maximise your payout today."
 image: "/img/heroes/35431407.jpg"
 categories: ["Car Accidents"]
-tags: ["T-bone", "accident", "injury", "compensation"]
+tags: ["car accident", "settlement amounts"]
 slug: "t-bone-accident-injury-compensation"
 affiliate_disclosure: true
 faqs:

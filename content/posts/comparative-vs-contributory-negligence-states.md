@@ -6,7 +6,7 @@ draft: false
 description: "Understand how comparative and contributory negligence rules differ by state and affect your personal injury claim outcomes."
 image: "/img/heroes/6077356.jpg"
 categories: ["Personal Injury Basics"]
-tags: ["comparative", "contributory", "negligence", "states"]
+tags: ["negligence laws"]
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
 author_title: "Medical Documentation"

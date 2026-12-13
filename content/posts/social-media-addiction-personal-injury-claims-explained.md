@@ -5,7 +5,7 @@ draft: false
 description: "Discover how social media addiction can lead to personal injury claims. Learn your legal rights, who may be liable, and how to seek compensation for harm caused"
 image: "/img/heroes/36729377.jpg"
 categories: ["trending"]
-tags: ["social", "media", "addiction", "personal", "injury"]
+tags: ["social media", "product liability"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

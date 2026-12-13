@@ -6,7 +6,7 @@ draft: false
 description: "Learn realistic whiplash recovery timelines, from initial injury through full healing. Understand what affects recovery speed and when to seek help."
 image: "/img/heroes/4506214.jpg"
 categories: ["Serious Injuries"]
-tags: ["long", "does", "whiplash", "take", "heal"]
+tags: ["whiplash", "delayed symptoms"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

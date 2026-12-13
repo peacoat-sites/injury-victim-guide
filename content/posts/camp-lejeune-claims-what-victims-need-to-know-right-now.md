@@ -6,7 +6,7 @@ draft: false
 description: "Camp Lejeune water contamination victims can file claims for health issues. Learn eligibility requirements, deadlines, and how to pursue compensation now."
 image: "/img/heroes/33972284.jpg"
 categories: ["trending"]
-tags: ["camp", "lejeune", "claims:", "what", "victims"]
+tags: ["statute of limitations", "negligence laws"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

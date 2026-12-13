@@ -6,7 +6,7 @@ draft: false
 description: "Learn how bicycle accident injury settlements work, what damages you can recover, and how to value your claim after a bike crash."
 image: "/img/heroes/14300718.jpg"
 categories: ["Other Injury Types"]
-tags: ["bicycle", "accident", "injury", "settlement"]
+tags: ["bicycle accident", "settlement amounts"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

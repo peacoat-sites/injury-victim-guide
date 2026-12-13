@@ -5,7 +5,7 @@ draft: false
 description: "Avoid costly social media mistakes after an injury claim. Learn what not to post and how your online activity can hurt your settlement."
 image: "/img/heroes/1542252.jpg"
 categories: ["Evidence and Documentation"]
-tags: ["social", "media", "injury", "claim", "mistakes"]
+tags: ["social media", "settlement negotiation"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

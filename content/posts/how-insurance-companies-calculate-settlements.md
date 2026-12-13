@@ -5,7 +5,7 @@ draft: false
 description: "Find out how insurance companies calculate settlements, including the key factors that affect your payout, from medical costs to liability and negotiation tacti"
 image: "/img/heroes/17065743.jpg"
 categories: ["Settlement Values"]
-tags: ["insurance", "companies", "calculate", "settlements"]
+tags: ["settlement amounts", "insurance tactics", "medical bills"]
 slug: "how-insurance-companies-calculate-settlements"
 affiliate_disclosure: true
 faqs:

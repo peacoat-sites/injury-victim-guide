@@ -5,7 +5,7 @@ draft: false
 description: "Learn how medical bills are handled in personal injury settlements, who pays them, and how to maximize your compensation to cover all healthcare costs effective"
 image: "/img/heroes/5900070.jpg"
 categories: ["Evidence and Documentation"]
-tags: ["medical", "bills", "personal", "injury", "settlement"]
+tags: ["medical bills", "settlement payments"]
 slug: "medical-bills-personal-injury-settlement"
 affiliate_disclosure: true
 faqs:

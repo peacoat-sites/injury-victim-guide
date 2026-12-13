@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to file a workers compensation claim step by step. Understand your rights, deadlines, and what to expect throughout the entire claims process."
 image: "/img/heroes/7088834.jpg"
 categories: ["Workers Compensation"]
-tags: ["workers", "compensation", "claim", "process"]
+tags: ["workers comp", "statute of limitations"]
 slug: "workers-compensation-claim-process"
 affiliate_disclosure: true
 faqs:

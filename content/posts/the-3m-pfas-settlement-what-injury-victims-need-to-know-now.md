@@ -5,7 +5,7 @@ draft: false
 description: "3M PFAS Settlement: Learn what injury victims need to know about compensation, eligibility, and next steps in this major legal resolution affecting thousands."
 image: "/img/heroes/19487945.jpg"
 categories: ["trending"]
-tags: ["pfas", "settlement:", "what", "injury", "victims"]
+tags: ["product liability", "settlement payments"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

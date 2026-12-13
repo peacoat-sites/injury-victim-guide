@@ -6,7 +6,7 @@ draft: false
 description: "Understand why back pain develops days or weeks after a car accident and what you should do about delayed injuries."
 image: "/img/heroes/7298634.jpg"
 categories: ["Injury Symptoms"]
-tags: ["back", "pain", "weeks", "after", "accident"]
+tags: ["delayed symptoms", "car accident", "spinal injury"]
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
 author_title: "Medical Documentation"

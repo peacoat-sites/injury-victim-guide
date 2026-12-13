@@ -5,7 +5,7 @@ draft: false
 description: "Discover what a herniated disc settlement is worth. Learn key factors that affect compensation and what victims typically receive in personal injury cases."
 image: "/img/heroes/30769192.jpg"
 categories: ["Settlement Values"]
-tags: ["much", "herniated", "disc", "settlement", "worth"]
+tags: ["spinal injury", "settlement amounts"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

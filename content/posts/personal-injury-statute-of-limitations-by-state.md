@@ -5,7 +5,7 @@ draft: false
 description: "The personal injury filing deadline and comparative fault rule for all 50 states plus DC in one searchable table, with the recent Florida and Louisiana changes explained."
 image: "/img/heroes/8730785.jpg"
 categories: ["Personal Injury Basics"]
-tags: ["personal", "injury", "statute", "limitations", "state"]
+tags: ["statute of limitations", "negligence laws"]
 slug: "personal-injury-statute-of-limitations-by-state"
 affiliate_disclosure: true
 faqs:

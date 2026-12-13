@@ -5,7 +5,7 @@ draft: false
 description: "Understand workers compensation benefit timelines, including temporary disability, permanent benefits, and maximum coverage periods by state."
 image: "/img/heroes/6519914.jpg"
 categories: ["Workers Compensation"]
-tags: ["long", "workers", "comp", "benefits", "last"]
+tags: ["workers comp", "lost wages"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

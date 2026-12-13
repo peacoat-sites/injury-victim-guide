@@ -6,7 +6,7 @@ draft: false
 description: "Learn which 24 types of photos insurance adjusters need to see for slip and fall accident evidence. Documentation tips that support your case."
 image: "/img/heroes/8949852.jpg"
 categories: ["Slip and Fall"]
-tags: ["photos", "evidence", "slip", "fall", "accident"]
+tags: ["slip and fall", "insurance adjuster"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

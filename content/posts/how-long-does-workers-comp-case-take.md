@@ -5,7 +5,7 @@ draft: false
 description: "Most workers comp cases close in weeks, but complex claims take years. Learn what drives the timeline and how to speed up your settlement."
 image: "https://images.pexels.com/photos/8369254/pexels-photo-8369254.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 categories: ["Workers Compensation"]
-tags: ["long", "does", "workers", "comp", "case"]
+tags: ["workers comp", "settlement negotiation"]
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
 author_title: "Medical Documentation"

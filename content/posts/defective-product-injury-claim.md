@@ -5,7 +5,7 @@ draft: false
 description: "Injured by a defective product? Learn how to file a product liability claim, who is liable, and how to get the compensation you deserve for your injuries."
 image: "/img/heroes/18275926.jpg"
 categories: ["Other Injury Types"]
-tags: ["defective", "product", "injury", "claim"]
+tags: ["product liability", "lawsuit process"]
 slug: "defective-product-injury-claim"
 affiliate_disclosure: true
 faqs:

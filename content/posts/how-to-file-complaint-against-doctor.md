@@ -5,7 +5,7 @@ draft: false
 description: "Learn the process for filing a formal complaint against a doctor, including which agencies to contact and what documentation you'll need to submit."
 image: "/img/heroes/265024.jpg"
 categories: ["Other Injury Types"]
-tags: ["file", "complaint", "against", "doctor"]
+tags: ["medical malpractice", "medical records"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

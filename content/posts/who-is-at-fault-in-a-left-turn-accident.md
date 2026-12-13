@@ -5,7 +5,7 @@ draft: false
 description: "Learn who is legally liable in left turn accidents. Understand traffic laws, fault determination, and what evidence matters in these common collisions."
 image: "/img/heroes/9513110.jpg"
 categories: ["Car Accidents"]
-tags: ["fault", "left", "turn", "accident"]
+tags: ["car accident", "negligence laws"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

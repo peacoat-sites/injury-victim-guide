@@ -6,7 +6,7 @@ draft: false
 description: "Learn proven strategies to shield settlement money from creditor claims. Discover legal protection methods that preserve your financial recovery."
 image: "/img/heroes/7876092.jpg"
 categories: ["Case Outcomes"]
-tags: ["protecting", "settlement", "from", "creditors"]
+tags: ["settlement payments", "medical bills"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

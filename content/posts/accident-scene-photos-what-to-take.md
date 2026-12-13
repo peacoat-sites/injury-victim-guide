@@ -5,7 +5,7 @@ draft: false
 description: "Learn exactly which accident scene photos to take after a crash to protect your claim and document damage, injuries, and road conditions effectively."
 image: "/img/heroes/35162427.jpg"
 categories: ["Evidence and Documentation"]
-tags: ["accident", "scene", "photos", "what", "take"]
+tags: ["car accident", "insurance adjuster"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

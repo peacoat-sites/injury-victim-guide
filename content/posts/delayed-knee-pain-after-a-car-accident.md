@@ -6,7 +6,7 @@ draft: false
 description: "Why knee pain appears days after a car accident and what you should do about it. Understand injuries, treatment options, and when to seek help."
 image: "/img/heroes/8798736.jpg"
 categories: ["Injury Symptoms"]
-tags: ["delayed", "knee", "pain", "after", "accident"]
+tags: ["delayed symptoms", "car accident"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

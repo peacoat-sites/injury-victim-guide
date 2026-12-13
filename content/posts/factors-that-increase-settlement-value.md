@@ -5,7 +5,7 @@ draft: false
 description: "Factors that increase settlement value include injury severity, medical expenses, lost wages, liability clarity, and expert testimony. Learn what impacts your c"
 image: "/img/heroes/8815872.jpg"
 categories: ["Settlement Values"]
-tags: ["factors", "that", "increase", "settlement", "value"]
+tags: ["settlement amounts", "settlement negotiation"]
 slug: "factors-that-increase-settlement-value"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Find out how long personal injury cases typically take to settle or go to trial, what factors affect timelines, and how to speed up your claim process."
 image: "/img/heroes/6077356.jpg"
 categories: ["Personal Injury Basics"]
-tags: ["long", "personal", "injury", "cases", "take"]
+tags: ["lawsuit process", "settlement negotiation"]
 slug: "how-long-do-personal-injury-cases-take"
 affiliate_disclosure: true
 faqs:

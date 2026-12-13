@@ -5,7 +5,7 @@ draft: false
 description: "Discover the essential questions to ask a personal injury attorney before hiring one, so you can find the best legal representation and maximize your compensati"
 image: "/img/heroes/7876308.jpg"
 categories: ["Finding an Attorney"]
-tags: ["questions", "personal", "injury", "attorney"]
+tags: ["choosing a lawyer", "lawsuit process"]
 slug: "questions-to-ask-personal-injury-attorney"
 affiliate_disclosure: true
 faqs:

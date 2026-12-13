@@ -6,7 +6,7 @@ draft: false
 description: "Learn why lower back pain develops after rear-end collisions and discover evidence-based relief strategies to manage symptoms and prevent long-term injury."
 image: "/img/heroes/5544753.jpg"
 categories: ["Injury Symptoms"]
-tags: ["lower", "back", "pain", "after", "rear"]
+tags: ["car accident", "delayed symptoms"]
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
 author_title: "Medical Documentation"

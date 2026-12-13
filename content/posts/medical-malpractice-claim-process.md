@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to file a medical malpractice claim step by step, from gathering evidence to working with attorneys and navigating the legal process."
 image: "/img/heroes/34816945.jpg"
 categories: ["Other Injury Types"]
-tags: ["medical", "malpractice", "claim", "process"]
+tags: ["medical malpractice", "lawsuit process"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

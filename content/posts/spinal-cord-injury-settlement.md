@@ -6,7 +6,7 @@ draft: false
 description: "Learn what spinal cord injury settlements typically award. Real case outcomes and compensation factors explained."
 image: "/img/heroes/7289670.jpg"
 categories: ["Serious Injuries"]
-tags: ["spinal", "cord", "injury", "settlement"]
+tags: ["spinal injury", "settlement amounts"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

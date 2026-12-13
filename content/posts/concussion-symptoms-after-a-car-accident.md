@@ -6,7 +6,7 @@ draft: false
 description: "Learn about concussion symptoms after car accidents, including delayed signs, recovery timelines, and when to seek medical attention for head injuries."
 image: "/img/heroes/35784044.jpg"
 categories: ["Injury Symptoms"]
-tags: ["concussion", "symptoms", "after", "accident"]
+tags: ["brain injury", "car accident", "delayed symptoms"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

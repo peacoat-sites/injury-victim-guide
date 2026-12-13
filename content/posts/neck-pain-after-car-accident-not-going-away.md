@@ -6,7 +6,7 @@ draft: false
 description: "Neck pain lingering weeks after a car accident? Learn why it happens, red flag symptoms, and treatment options to finally get relief."
 image: "/img/heroes/4506165.jpg"
 categories: ["Injury Symptoms"]
-tags: ["neck", "pain", "after", "accident", "going"]
+tags: ["whiplash", "car accident", "delayed symptoms"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to file a slip and fall injury claim, what steps to follow, and how to maximize your compensation with our clear, easy-to-understand guide."
 image: "/img/heroes/7671671.jpg"
 categories: ["Slip and Fall"]
-tags: ["slip", "fall", "injury", "claim", "process"]
+tags: ["slip and fall", "settlement amounts"]
 slug: "slip-and-fall-injury-claim-process"
 affiliate_disclosure: true
 faqs:

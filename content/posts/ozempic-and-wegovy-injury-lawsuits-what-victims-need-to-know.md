@@ -5,7 +5,7 @@ draft: false
 description: "Injured by Ozempic or Wegovy? Learn about ongoing lawsuits, common side effects, your legal rights, and how to pursue compensation for serious harm caused by th"
 image: "/img/heroes/5750475.jpg"
 categories: ["trending"]
-tags: ["ozempic", "wegovy", "injury", "lawsuits:", "what"]
+tags: ["product liability", "delayed symptoms"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

@@ -5,7 +5,7 @@ draft: false
 description: "Get an idea of typical back injury settlement amounts after a car accident. Learn what factors affect your compensation and how to maximize your claim."
 image: "/img/heroes/6520067.jpg"
 categories: ["Settlement Values"]
-tags: ["back", "injury", "settlement", "amounts", "accident"]
+tags: ["spinal injury", "car accident", "settlement amounts"]
 slug: "back-injury-settlement-amounts-car-accident"
 affiliate_disclosure: true
 faqs:

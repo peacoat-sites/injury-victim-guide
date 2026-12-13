@@ -6,7 +6,7 @@ draft: false
 description: "Discover warning signs of incompetent personal injury lawyers. Learn how to spot underperforming representation before it costs you money."
 image: "/img/heroes/8382255.jpg"
 categories: ["Finding an Attorney"]
-tags: ["signs", "personal", "injury", "lawyer"]
+tags: ["choosing a lawyer"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

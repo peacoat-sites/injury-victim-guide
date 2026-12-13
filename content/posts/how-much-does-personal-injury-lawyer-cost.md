@@ -5,7 +5,7 @@ draft: false
 description: "Learn what personal injury lawyers charge, including contingency fees, hourly rates, and hidden costs, so you can budget confidently before hiring."
 image: "/img/heroes/4427500.jpg"
 categories: ["Finding an Attorney"]
-tags: ["much", "does", "personal", "injury", "lawyer"]
+tags: ["choosing a lawyer", "settlement payments"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

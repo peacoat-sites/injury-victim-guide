@@ -5,7 +5,7 @@ draft: false
 description: "Learn how pre-existing injuries affect personal injury claims, what compensation you may still receive, and how to protect your rights after an accident."
 image: "/img/heroes/7876300.jpg"
 categories: ["Evidence and Documentation"]
-tags: ["pre-existing", "injury", "personal", "injury", "claim"]
+tags: ["insurance tactics", "medical records"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

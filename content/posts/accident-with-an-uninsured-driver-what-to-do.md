@@ -6,7 +6,7 @@ draft: false
 description: "Involved in an accident with an uninsured driver? Learn the essential steps to document the incident, protect your rights, and recover damages."
 image: "/img/heroes/15534817.jpg"
 categories: ["Car Accidents"]
-tags: ["accident", "with", "uninsured", "driver", "what"]
+tags: ["uninsured motorist", "car accident"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

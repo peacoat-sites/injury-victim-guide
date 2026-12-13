@@ -5,7 +5,7 @@ draft: false
 description: "Injured in a parking lot slip and fall? Learn about your legal rights, who may be liable, and how to pursue compensation for your injuries. Free case review ava"
 image: "/img/heroes/5231181.jpg"
 categories: ["Slip and Fall"]
-tags: ["parking", "slip", "fall", "injury"]
+tags: ["slip and fall", "negligence laws"]
 slug: "parking-lot-slip-and-fall-injury"
 affiliate_disclosure: true
 faqs:

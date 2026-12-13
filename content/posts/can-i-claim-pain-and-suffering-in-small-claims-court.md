@@ -5,7 +5,7 @@ draft: false
 description: "Learn whether you can claim pain and suffering damages in small claims court and what limits apply to your claim."
 image: "/img/heroes/34817076.jpg"
 categories: ["Personal Injury Basics"]
-tags: ["claim", "pain", "suffering", "small", "claims"]
+tags: ["pain and suffering", "lawsuit process"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

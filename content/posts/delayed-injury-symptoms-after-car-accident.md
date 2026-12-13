@@ -5,7 +5,7 @@ draft: false
 description: "Learn why car accident injuries like whiplash and concussions often appear days later, and why seeking immediate medical attention protects your health and lega"
 image: "/img/heroes/29271763.jpg"
 categories: ["Car Accidents"]
-tags: ["delayed", "injury", "symptoms", "after", "accident"]
+tags: ["delayed symptoms", "car accident", "whiplash"]
 slug: "delayed-injury-symptoms-after-car-accident"
 affiliate_disclosure: true
 faqs:

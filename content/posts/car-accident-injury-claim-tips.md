@@ -5,7 +5,7 @@ draft: false
 description: "Car accident injury claims can be complex. Learn essential tips for documenting evidence, dealing with insurance, and maximizing your compensation settlement."
 image: "/img/heroes/2265634.jpg"
 categories: ["Car Accidents"]
-tags: ["accident", "injury", "claim", "tips"]
+tags: ["car accident", "settlement negotiation", "insurance adjuster"]
 slug: "car-accident-injury-claim-tips"
 affiliate_disclosure: true
 faqs:

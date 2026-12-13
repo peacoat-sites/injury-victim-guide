@@ -5,7 +5,7 @@ draft: false
 description: "Learn what soft tissue injury settlement amounts typically look like, what factors affect your payout, and how to maximize compensation for your claim."
 image: "/img/heroes/5888062.jpg"
 categories: ["Settlement Values"]
-tags: ["soft", "tissue", "injury", "settlement", "amounts"]
+tags: ["settlement amounts", "pain and suffering"]
 slug: "soft-tissue-injury-settlement-amounts"
 affiliate_disclosure: true
 faqs:

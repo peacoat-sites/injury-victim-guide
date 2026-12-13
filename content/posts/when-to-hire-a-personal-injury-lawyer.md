@@ -5,7 +5,7 @@ draft: false
 description: "Unsure if you need legal help after an accident? Learn the key signs that tell you when to hire a personal injury lawyer to protect your rights."
 image: "/img/heroes/7876047.jpg"
 categories: ["Finding an Attorney"]
-tags: ["when", "hire", "personal", "injury", "lawyer"]
+tags: ["choosing a lawyer", "lawsuit process"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

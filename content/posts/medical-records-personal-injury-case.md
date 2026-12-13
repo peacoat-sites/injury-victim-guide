@@ -5,7 +5,7 @@ draft: false
 description: "Learn how medical records support your personal injury case, what to request, and how attorneys use them to prove damages and strengthen your claim."
 image: "/img/heroes/6129194.jpg"
 categories: ["Evidence and Documentation"]
-tags: ["medical", "records", "personal", "injury", "case"]
+tags: ["medical records", "lawsuit process"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

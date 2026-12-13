@@ -5,7 +5,7 @@ draft: false
 description: "Find out the average settlement for broken bone injuries. Learn what factors affect compensation and how to maximize your claim with expert legal guidance."
 image: "/img/heroes/8376305.jpg"
 categories: ["Settlement Values"]
-tags: ["broken", "bone", "injury", "settlement", "average"]
+tags: ["settlement amounts", "pain and suffering"]
 slug: "broken-bone-injury-settlement-average"
 affiliate_disclosure: true
 faqs:

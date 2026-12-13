@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to document injuries for an insurance claim with our step-by-step guide. Maximize your compensation with proper photos, records, and evidence."
 image: "/img/heroes/10341357.jpg"
 categories: ["Evidence and Documentation"]
-tags: ["document", "injury", "insurance", "claim"]
+tags: ["medical records", "insurance adjuster"]
 slug: "how-to-document-injury-for-insurance-claim"
 affiliate_disclosure: true
 faqs:

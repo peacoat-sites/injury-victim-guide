@@ -6,7 +6,7 @@ draft: false
 description: "Not all post-accident headaches are minor. Learn which symptoms signal a serious injury and when you need emergency medical care right away."
 image: "/img/heroes/7298469.jpg"
 categories: ["Injury Symptoms"]
-tags: ["headaches", "after", "accident", "when", "worry"]
+tags: ["car accident", "brain injury", "delayed symptoms"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

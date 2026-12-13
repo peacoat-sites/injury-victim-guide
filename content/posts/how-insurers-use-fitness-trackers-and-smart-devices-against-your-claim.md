@@ -5,7 +5,7 @@ draft: false
 description: "Discover how insurers use fitness tracker and smart device data to challenge or deny your claim, and what steps you can take to protect yourself."
 image: "https://images.pexels.com/photos/36698348/pexels-photo-36698348.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 categories: ["trending"]
-tags: ["insurers", "fitness", "trackers", "smart", "devices"]
+tags: ["insurance tactics", "insurance adjuster"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

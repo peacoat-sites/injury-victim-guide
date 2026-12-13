@@ -5,7 +5,7 @@ draft: false
 description: "Discover average traumatic brain injury settlement amounts in 2026, key factors affecting compensation, and how to maximize your TBI claim with expert legal gui"
 image: "/img/heroes/4226123.jpg"
 categories: ["Serious Injuries"]
-tags: ["average", "settlement", "traumatic", "brain", "injury"]
+tags: ["brain injury", "settlement amounts", "pain and suffering"]
 slug: "average-settlement-for-traumatic-brain-injury"
 affiliate_disclosure: true
 faqs:

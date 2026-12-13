@@ -6,7 +6,7 @@ draft: false
 description: "Discover what the Supreme Court's landmark Roundup ruling means for cancer victims, Bayer's liability, and the future of glyphosate litigation across the United"
 image: "/img/heroes/32276528.jpg"
 categories: ["trending"]
-tags: ["roundup", "ruling:", "what", "supreme", "court"]
+tags: ["product liability", "lawsuit process"]
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
 author_title: "Medical Documentation"

@@ -5,7 +5,7 @@ draft: false
 description: "Injured in a motorcycle accident? Learn how to file a successful injury claim, maximize compensation, and protect your legal rights after a crash."
 image: "/img/heroes/33293499.jpg"
 categories: ["Other Injury Types"]
-tags: ["motorcycle", "accident", "injury", "claim"]
+tags: ["motorcycle accident", "settlement amounts"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

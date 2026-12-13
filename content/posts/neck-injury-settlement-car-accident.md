@@ -5,7 +5,7 @@ draft: false
 description: "Injured your neck in a car accident? Learn what affects settlement amounts, average payouts, and how to maximize your compensation with the right legal steps."
 image: "/img/heroes/47863.jpg"
 categories: ["Settlement Values"]
-tags: ["neck", "injury", "settlement", "accident"]
+tags: ["whiplash", "car accident", "settlement amounts"]
 slug: "neck-injury-settlement-car-accident"
 affiliate_disclosure: true
 faqs:

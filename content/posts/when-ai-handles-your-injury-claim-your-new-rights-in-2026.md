@@ -5,7 +5,7 @@ draft: false
 description: "Discover your legal rights when AI systems process your personal injury claim in 2026. Learn how new regulations protect you and what to do if decisions seem un"
 image: "/img/heroes/8439656.jpg"
 categories: ["trending"]
-tags: ["when", "handles", "your", "injury", "claim:"]
+tags: ["insurance tactics", "insurance adjuster"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

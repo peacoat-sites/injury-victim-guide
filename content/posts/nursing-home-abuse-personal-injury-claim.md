@@ -5,7 +5,7 @@ draft: false
 description: "Discover how to file a nursing home abuse personal injury claim, protect your loved ones, and secure the compensation they deserve with expert legal guidance."
 image: "/img/heroes/339620.jpg"
 categories: ["Other Injury Types"]
-tags: ["nursing", "home", "abuse", "personal", "injury"]
+tags: ["nursing home abuse", "medical records"]
 slug: "nursing-home-abuse-personal-injury-claim"
 affiliate_disclosure: true
 faqs:

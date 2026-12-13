@@ -5,7 +5,7 @@ draft: false
 description: "Learn your legal rights if you've been exposed to lead in a rental property, what damages you can claim, and how to build a strong case."
 image: "/img/heroes/9990266.jpg"
 categories: ["Other Injury Types"]
-tags: ["landlord", "lead", "poisoning"]
+tags: ["negligence laws", "medical bills"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

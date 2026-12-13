@@ -5,7 +5,7 @@ draft: false
 description: "Learn how mediation resolves personal injury cases outside court. Explore the process, costs, and benefits of settling your claim faster."
 image: "/img/heroes/7875987.jpg"
 categories: ["Case Outcomes"]
-tags: ["mediation", "personal", "injury", "case", "explained"]
+tags: ["settlement negotiation", "lawsuit process"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

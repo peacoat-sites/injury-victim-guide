@@ -5,7 +5,7 @@ draft: false
 description: "Delayed stomach pain after a car accident may signal internal injuries. Learn warning signs and when emergency care is critical for your safety."
 image: "/img/heroes/8942050.jpg"
 categories: ["Injury Symptoms"]
-tags: ["stomach", "pain", "days", "after", "accident"]
+tags: ["delayed symptoms", "car accident"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

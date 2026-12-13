@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to find the best personal injury lawyer near you with expert tips on experience, fees, reviews, and consultations to win your case."
 image: "/img/heroes/4427430.jpg"
 categories: ["Finding an Attorney"]
-tags: ["choose", "best", "personal", "injury", "lawyer"]
+tags: ["choosing a lawyer", "lawsuit process"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

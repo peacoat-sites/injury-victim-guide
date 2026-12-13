@@ -5,7 +5,7 @@ draft: false
 description: "Understand the critical difference between statute of limitations and statute of repose, and how each deadline affects your legal claim."
 image: "/img/heroes/9988769.jpg"
 categories: ["Personal Injury Basics"]
-tags: ["statute", "limitations", "statute", "repose"]
+tags: ["statute of limitations", "negligence laws"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

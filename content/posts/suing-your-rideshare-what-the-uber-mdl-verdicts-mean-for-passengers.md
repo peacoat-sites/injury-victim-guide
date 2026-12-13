@@ -6,7 +6,7 @@ draft: false
 description: "Learn how recent Uber MDL verdicts impact passenger rights in sexual assault cases and what legal options you may have if harmed during a rideshare trip."
 image: "/img/heroes/37112131.jpg"
 categories: ["trending"]
-tags: ["suing", "your", "rideshare:", "what", "uber"]
+tags: ["rideshare accident", "lawsuit process"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

@@ -5,7 +5,7 @@ draft: false
 description: "Calculate pain and suffering damages using proven formulas. Learn multiplier methods, per diem calculations, and factors courts consider in personal injury case"
 image: "/img/heroes/7298879.jpg"
 categories: ["Settlement Values"]
-tags: ["pain", "suffering", "calculation", "formula"]
+tags: ["pain and suffering", "settlement amounts", "insurance tactics"]
 slug: "pain-and-suffering-calculation-formula"
 affiliate_disclosure: true
 faqs:

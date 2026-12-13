@@ -5,7 +5,7 @@ draft: false
 description: "Learn how PTSD from accidents strengthens injury claims, what evidence matters, and how to document psychological trauma for maximum compensation."
 image: "/img/heroes/6520111.jpg"
 categories: ["Serious Injuries"]
-tags: ["ptsd", "after", "accident", "personal", "injury"]
+tags: ["pain and suffering", "medical records"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

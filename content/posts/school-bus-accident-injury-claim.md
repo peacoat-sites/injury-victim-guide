@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to file a school bus accident injury claim, what damages you can recover, and how to protect your child's rights after an incident."
 image: "/img/heroes/33809897.jpg"
 categories: ["Other Injury Types"]
-tags: ["school", "accident", "injury", "claim"]
+tags: ["car accident", "negligence laws"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

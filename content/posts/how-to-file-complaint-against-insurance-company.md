@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to file a formal complaint against your insurance company, including what to document, where to submit, and what to expect from regulators."
 image: "/img/heroes/7731332.jpg"
 categories: ["Insurance Tactics"]
-tags: ["file", "complaint", "against", "insurance", "company"]
+tags: ["insurance tactics", "insurance adjuster"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

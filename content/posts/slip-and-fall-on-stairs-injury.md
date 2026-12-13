@@ -5,7 +5,7 @@ draft: false
 description: "Injured in a slip and fall on stairs? Learn your legal rights, common causes, liability factors, and how to pursue compensation for your injuries today."
 image: "/img/heroes/9938263.jpg"
 categories: ["Slip and Fall"]
-tags: ["slip", "fall", "stairs", "injury"]
+tags: ["slip and fall", "negligence laws"]
 slug: "slip-and-fall-on-stairs-injury"
 affiliate_disclosure: true
 faqs:

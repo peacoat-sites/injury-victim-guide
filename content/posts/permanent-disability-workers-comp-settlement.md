@@ -5,7 +5,7 @@ draft: false
 description: "Get the facts on permanent disability workers comp settlements, including how payouts are calculated, what affects your amount, and how to maximize your compens"
 image: "/img/heroes/7821684.jpg"
 categories: ["Workers Compensation"]
-tags: ["permanent", "disability", "workers", "comp", "settlement"]
+tags: ["workers comp", "settlement payments"]
 slug: "permanent-disability-workers-comp-settlement"
 affiliate_disclosure: true
 faqs:

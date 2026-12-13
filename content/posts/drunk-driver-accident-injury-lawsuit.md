@@ -5,7 +5,7 @@ draft: false
 description: "Injured in a drunk driver accident? Learn how to file a lawsuit, prove liability, and recover maximum compensation for your injuries, medical bills, and damages"
 image: "/img/heroes/10480827.jpg"
 categories: ["Car Accidents"]
-tags: ["drunk", "driver", "accident", "injury", "lawsuit"]
+tags: ["car accident", "lawsuit process", "medical bills"]
 slug: "drunk-driver-accident-injury-lawsuit"
 affiliate_disclosure: true
 faqs:

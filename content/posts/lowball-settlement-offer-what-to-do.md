@@ -5,7 +5,7 @@ draft: false
 description: "If you receive a lowball settlement offer, learn your rights and strategic options to negotiate effectively and maximize your compensation recovery."
 image: "/img/heroes/7876049.jpg"
 categories: ["Settlement Values"]
-tags: ["lowball", "settlement", "offer", "what"]
+tags: ["settlement negotiation", "insurance tactics"]
 slug: "lowball-settlement-offer-what-to-do"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Learn what dog bite settlements typically pay out, what factors affect compensation, and how to maximize your claim after a dog attack injury."
 image: "/img/heroes/1696591.jpg"
 categories: ["Other Injury Types"]
-tags: ["bite", "settlement", "amounts"]
+tags: ["dog bite", "settlement amounts"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

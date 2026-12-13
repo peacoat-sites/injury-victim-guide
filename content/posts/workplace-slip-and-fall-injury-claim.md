@@ -5,7 +5,7 @@ draft: false
 description: "Injured in a workplace slip and fall? Learn how to file a successful injury claim, understand your legal rights, and get the compensation you deserve."
 image: "/img/heroes/6520057.jpg"
 categories: ["Slip and Fall"]
-tags: ["workplace", "slip", "fall", "injury", "claim"]
+tags: ["workers comp", "slip and fall"]
 slug: "workplace-slip-and-fall-injury-claim"
 affiliate_disclosure: true
 faqs:

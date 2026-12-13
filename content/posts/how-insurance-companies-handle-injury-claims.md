@@ -5,7 +5,7 @@ draft: false
 description: "Learn how insurance companies evaluate injury claims, what adjusters look for, and steps to protect your settlement when filing a personal injury claim."
 image: "/img/heroes/8867364.jpg"
 categories: ["Insurance Tactics"]
-tags: ["insurance", "companies", "handle", "injury", "claims"]
+tags: ["insurance adjuster", "insurance tactics", "settlement negotiation"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

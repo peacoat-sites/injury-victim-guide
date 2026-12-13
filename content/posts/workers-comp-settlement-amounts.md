@@ -6,7 +6,7 @@ draft: false
 description: "Learn how workers compensation settlements are calculated, what factors affect your payout, and how to maximize your claim amount."
 image: "/img/heroes/955389.jpg"
 categories: ["Workers Compensation"]
-tags: ["workers", "comp", "settlement", "amounts"]
+tags: ["workers comp", "settlement amounts"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

@@ -5,7 +5,7 @@ draft: false
 description: "Discover average medical malpractice settlement amounts, what factors affect payouts, and how victims can maximize compensation after negligence."
 image: "/img/heroes/8112131.jpg"
 categories: ["Other Injury Types"]
-tags: ["medical", "malpractice", "settlement", "amounts"]
+tags: ["medical malpractice", "settlement amounts"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

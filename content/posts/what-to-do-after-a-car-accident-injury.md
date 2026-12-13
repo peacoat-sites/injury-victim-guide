@@ -5,7 +5,7 @@ draft: false
 description: "Discover essential steps to take after a car accident injury, from seeking medical care to documenting evidence and filing insurance claims for compensation."
 image: "/img/heroes/11985980.jpg"
 categories: ["Car Accidents"]
-tags: ["what", "after", "accident", "injury"]
+tags: ["car accident", "medical bills"]
 slug: "what-to-do-after-a-car-accident-injury"
 affiliate_disclosure: true
 faqs:

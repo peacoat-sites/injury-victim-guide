@@ -5,7 +5,7 @@ draft: true
 description: "Discover how the implied undertaking now applies at NSW Personal Injury Commission, affecting disclosure obligations and legal proceedings in personal injury cl"
 image: "/img/heroes/8112153.jpg"
 categories: ["trending"]
-tags: ["implied", "undertaking", "applies", "personal", "injury"]
+tags: ["lawsuit process", "medical records"]
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
 author_title: "Medical Documentation"

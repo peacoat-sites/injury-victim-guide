@@ -5,7 +5,7 @@ draft: false
 description: "Discover how new auto parts tariffs are raising repair costs and affecting your accident claim value. Learn what you can do to protect your settlement today."
 image: "/img/heroes/9065483.jpg"
 categories: ["trending"]
-tags: ["auto", "parts", "tariffs", "changing", "your"]
+tags: ["settlement amounts", "car accident"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

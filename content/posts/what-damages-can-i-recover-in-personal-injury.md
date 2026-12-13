@@ -5,7 +5,7 @@ draft: false
 description: "Injured due to someone else's negligence? Learn what damages you may recover in a personal injury claim, including medical bills, lost wages, and pain and suffe"
 image: "/img/heroes/7876195.jpg"
 categories: ["Personal Injury Basics"]
-tags: ["what", "damages", "recover", "personal", "injury"]
+tags: ["pain and suffering", "lost wages", "medical bills"]
 slug: "what-damages-can-i-recover-in-personal-injury"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Discover proven strategies to negotiate a higher personal injury settlement. Learn how to value your claim, counter lowball offers, and maximize your compensati"
 image: "/img/heroes/7841462.jpg"
 categories: ["Settlement Values"]
-tags: ["negotiate", "higher", "personal", "injury", "settlement"]
+tags: ["settlement negotiation", "settlement amounts"]
 slug: "how-to-negotiate-higher-personal-injury-settlement"
 affiliate_disclosure: true
 faqs:

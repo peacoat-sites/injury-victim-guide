@@ -5,7 +5,7 @@ draft: false
 description: "Learn what compensation is available for ankle ligament injuries, including settlement ranges, insurance claims, and factors that affect your payout."
 image: "/img/heroes/7992185.jpg"
 categories: ["Settlement Values"]
-tags: ["much", "compensation", "ankle", "ligament", "damage"]
+tags: ["settlement amounts", "pain and suffering"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

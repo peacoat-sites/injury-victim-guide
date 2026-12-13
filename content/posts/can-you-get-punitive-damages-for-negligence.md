@@ -5,7 +5,7 @@ draft: false
 description: "Learn when negligence cases qualify for punitive damages beyond compensation, what courts require, and how to strengthen your claim."
 image: "/img/heroes/6077326.jpg"
 categories: ["Personal Injury Basics"]
-tags: ["punitive", "damages", "negligence"]
+tags: ["negligence laws", "lawsuit process"]
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
 author_title: "Medical Documentation"

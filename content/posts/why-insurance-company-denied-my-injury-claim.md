@@ -5,7 +5,7 @@ draft: false
 description: "Discover the top reasons insurance companies deny injury claims and learn what steps you can take to appeal the decision and get the compensation you deserve."
 image: "/img/heroes/3760067.jpg"
 categories: ["Insurance Tactics"]
-tags: ["insurance", "company", "denied", "injury", "claim"]
+tags: ["insurance tactics", "insurance adjuster"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

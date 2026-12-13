@@ -5,7 +5,7 @@ draft: false
 description: "Georgia's tort reform law is transforming injury claims with new caps and stricter filing rules. Learn how these changes affect your legal rights today."
 image: "/img/heroes/5673498.jpg"
 categories: ["trending"]
-tags: ["georgia's", "tort", "reform", "changing", "injury"]
+tags: ["negligence laws", "settlement amounts"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

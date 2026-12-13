@@ -5,7 +5,7 @@ draft: false
 description: "Discover what factors affect amputation injury settlement amounts, including medical costs, lost wages, and pain and suffering, to understand your potential com"
 image: "/img/heroes/8436864.jpg"
 categories: ["Serious Injuries"]
-tags: ["amputation", "injury", "settlement", "amount"]
+tags: ["settlement amounts", "catastrophic injury", "pain and suffering"]
 slug: "amputation-injury-settlement-amount"
 affiliate_disclosure: true
 faqs:

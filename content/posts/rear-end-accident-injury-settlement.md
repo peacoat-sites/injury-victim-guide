@@ -5,7 +5,7 @@ draft: false
 description: "Get the compensation you deserve after a rear end accident. Learn what factors affect your injury settlement amount and how to maximize your claim today."
 image: "/img/heroes/33749906.jpg"
 categories: ["Car Accidents"]
-tags: ["rear", "accident", "injury", "settlement"]
+tags: ["car accident", "settlement amounts"]
 slug: "rear-end-accident-injury-settlement"
 affiliate_disclosure: true
 faqs:

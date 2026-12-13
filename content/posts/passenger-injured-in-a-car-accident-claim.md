@@ -5,7 +5,7 @@ draft: false
 description: "Learn how passenger injury claims work, what compensation you may be entitled to, and steps to take after a car accident."
 image: "/img/heroes/11985224.jpg"
 categories: ["Car Accidents"]
-tags: ["passenger", "injured", "accident", "claim"]
+tags: ["car accident", "negligence laws"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

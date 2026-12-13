@@ -5,7 +5,7 @@ draft: false
 description: "Find out when property owners are legally liable for slip and fall accidents, what victims must prove, and how to protect your rights after an injury."
 image: "/img/heroes/32842044.jpg"
 categories: ["Slip and Fall"]
-tags: ["property", "owner", "liability", "slip", "fall"]
+tags: ["slip and fall", "negligence laws"]
 slug: "property-owner-liability-slip-and-fall"
 affiliate_disclosure: true
 faqs:

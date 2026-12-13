@@ -6,7 +6,7 @@ draft: false
 description: "Understand dog bite liability laws, one-bite rules, and strict liability laws that vary by state. Know your rights and responsibilities."
 image: "/img/heroes/4085452.jpg"
 categories: ["Other Injury Types"]
-tags: ["bite", "laws", "state"]
+tags: ["dog bite", "negligence laws"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

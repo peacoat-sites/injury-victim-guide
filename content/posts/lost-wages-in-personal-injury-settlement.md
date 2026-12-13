@@ -5,7 +5,7 @@ draft: false
 description: "Recover your lost wages in a personal injury settlement. Learn how to calculate income loss, negotiate fair compensation, and what damages you can claim."
 image: "/img/heroes/7111954.jpg"
 categories: ["Settlement Values"]
-tags: ["lost", "wages", "personal", "injury", "settlement"]
+tags: ["lost wages", "settlement amounts"]
 slug: "lost-wages-in-personal-injury-settlement"
 affiliate_disclosure: true
 faqs:

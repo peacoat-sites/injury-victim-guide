@@ -6,7 +6,7 @@ draft: false
 description: "Understand the personal injury trial timeline, from filing to verdict. Learn what happens at each stage and why cases take months or years to resolve."
 image: "/img/heroes/34816941.jpg"
 categories: ["Case Outcomes"]
-tags: ["personal", "injury", "trial", "what", "expect"]
+tags: ["lawsuit process", "settlement negotiation"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

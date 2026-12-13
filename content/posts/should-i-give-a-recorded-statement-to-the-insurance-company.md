@@ -5,7 +5,7 @@ draft: false
 description: "Before giving a recorded statement to an insurance company, learn your rights, the risks involved, and how it could impact your claim settlement."
 image: "/img/heroes/4344878.jpg"
 categories: ["Insurance Tactics"]
-tags: ["should", "give", "recorded", "statement", "insurance"]
+tags: ["insurance adjuster", "insurance tactics"]
 slug: "should-i-give-a-recorded-statement-to-the-insurance-company"
 affiliate_disclosure: true
 faqs:

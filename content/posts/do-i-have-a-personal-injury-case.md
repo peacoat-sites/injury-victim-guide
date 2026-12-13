@@ -5,7 +5,7 @@ draft: false
 description: "Find out if you have a personal injury case. Learn the key factors that determine eligibility, from proving negligence to documenting damages, and protect your "
 image: "/img/heroes/8371706.jpg"
 categories: ["Personal Injury Basics"]
-tags: ["have", "personal", "injury", "case"]
+tags: ["negligence laws", "lawsuit process"]
 slug: "do-i-have-a-personal-injury-case"
 affiliate_disclosure: false
 faqs:

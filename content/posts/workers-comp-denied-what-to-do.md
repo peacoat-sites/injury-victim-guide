@@ -5,7 +5,7 @@ draft: false
 description: "Find out what to do when your workers comp claim is denied. Learn your rights, how to appeal the decision, and when to hire a workers compensation attorney."
 image: "/img/heroes/6694481.jpg"
 categories: ["Workers Compensation"]
-tags: ["workers", "comp", "denied", "what"]
+tags: ["workers comp", "choosing a lawyer"]
 slug: "workers-comp-denied-what-to-do"
 affiliate_disclosure: true
 faqs:

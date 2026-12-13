@@ -6,7 +6,7 @@ draft: false
 description: "Workers comp isn't always your only option. Learn when you can sue your employer directly for a workplace injury and what it takes to win."
 image: "/img/heroes/8112105.jpg"
 categories: ["Workers Compensation"]
-tags: ["employer", "instead", "workers", "comp"]
+tags: ["workers comp", "negligence laws"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

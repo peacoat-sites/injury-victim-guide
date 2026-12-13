@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to file a wrongful death personal injury claim, understand your legal rights, and find out what compensation you may be entitled to after losing a lov"
 image: "/img/heroes/6907779.jpg"
 categories: ["Serious Injuries"]
-tags: ["wrongful", "death", "personal", "injury", "claim"]
+tags: ["wrongful death", "lawsuit process"]
 slug: "wrongful-death-personal-injury-claim"
 affiliate_disclosure: true
 faqs:

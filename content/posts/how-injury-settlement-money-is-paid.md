@@ -6,7 +6,7 @@ draft: false
 description: "Learn the different ways injury settlement funds are distributed, from lump sums to structured payments, and what to expect after settlement approval."
 image: "/img/heroes/4968396.jpg"
 categories: ["Case Outcomes"]
-tags: ["injury", "settlement", "money", "paid"]
+tags: ["settlement payments", "settlement amounts"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

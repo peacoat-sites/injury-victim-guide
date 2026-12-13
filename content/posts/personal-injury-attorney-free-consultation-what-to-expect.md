@@ -5,7 +5,7 @@ draft: false
 description: "Learn what to expect during a free personal injury attorney consultation, including case evaluation, legal options, fees, and key questions to ask your lawyer."
 image: "/img/heroes/8112231.jpg"
 categories: ["Finding an Attorney"]
-tags: ["personal", "injury", "attorney", "free", "consultation"]
+tags: ["choosing a lawyer", "lawsuit process"]
 slug: "personal-injury-attorney-free-consultation-what-to-expect"
 affiliate_disclosure: true
 faqs:

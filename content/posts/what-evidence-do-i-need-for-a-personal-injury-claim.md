@@ -5,7 +5,7 @@ draft: false
 description: "Discover what evidence you need for a personal injury claim, including medical records, photos, witness statements and more, to strengthen your case and secure "
 image: "/img/heroes/6077431.jpg"
 categories: ["Evidence and Documentation"]
-tags: ["what", "evidence", "need", "personal", "injury"]
+tags: ["medical records", "lawsuit process"]
 slug: "what-evidence-do-i-need-for-a-personal-injury-claim"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Injured in a supermarket slip and fall? Learn how to file a lawsuit, prove negligence, and recover compensation for medical bills, lost wages, and pain and suff"
 image: "/img/heroes/12761354.jpg"
 categories: ["Slip and Fall"]
-tags: ["supermarket", "slip", "fall", "lawsuit"]
+tags: ["slip and fall", "negligence laws", "medical bills"]
 slug: "supermarket-slip-and-fall-lawsuit"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: false
 description: "Injured on a construction site? Learn how 66% of cases settle, what $58.6M verdicts reveal, and how to protect your rights after an accident."
 image: "/img/heroes/12008095.jpg"
 categories: ["Other Injury Types"]
-tags: ["construction", "accident", "injury", "lawsuit"]
+tags: ["lawsuit process", "settlement amounts"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

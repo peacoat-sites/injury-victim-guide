@@ -5,7 +5,7 @@ draft: false
 description: "Uninsured motorist claims help protect you financially when hit by a driver without insurance. Learn the step-by-step process, required documentation, and tips."
 image: "/img/heroes/7821935.jpg"
 categories: ["Car Accidents"]
-tags: ["uninsured", "motorist", "claim", "process"]
+tags: ["uninsured motorist", "car accident"]
 slug: "uninsured-motorist-claim-process"
 affiliate_disclosure: true
 faqs:

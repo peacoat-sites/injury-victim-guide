@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to request and obtain a copy of your accident police report. Find out where to request it, required documents, and typical processing times."
 image: "/img/heroes/6069508.jpg"
 categories: ["Evidence and Documentation"]
-tags: ["copy", "your", "accident", "police", "report"]
+tags: ["car accident", "medical records"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

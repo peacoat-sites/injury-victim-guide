@@ -5,7 +5,7 @@ draft: false
 description: "Learn what compensation LA wildfire victims may recover for injuries, property loss, and trauma. Understand your legal rights and how to pursue a personal injur"
 image: "/img/heroes/4271908.jpg"
 categories: ["trending"]
-tags: ["wildfire", "personal", "injury", "claims:", "what"]
+tags: ["negligence laws", "pain and suffering"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

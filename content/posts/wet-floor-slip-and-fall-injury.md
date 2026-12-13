@@ -5,7 +5,7 @@ draft: false
 description: "Slipped on a wet floor? Learn about your legal rights, how to prove negligence, and how to pursue compensation for your slip and fall injury today."
 image: "/img/heroes/36129782.jpg"
 categories: ["Slip and Fall"]
-tags: ["floor", "slip", "fall", "injury"]
+tags: ["slip and fall", "negligence laws"]
 slug: "wet-floor-slip-and-fall-injury"
 affiliate_disclosure: true
 faqs:

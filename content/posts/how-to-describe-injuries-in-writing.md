@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to describe injuries in fiction with anatomical accuracy, emotional impact, and sensory detail that feels authentic to readers."
 image: "/img/heroes/11748826.jpg"
 categories: ["Evidence and Documentation"]
-tags: ["describe", "injuries", "writing"]
+tags: ["pain and suffering", "catastrophic injury"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

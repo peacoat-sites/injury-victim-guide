@@ -5,7 +5,7 @@ draft: false
 description: "Learn how a gap in medical treatment can hurt your injury claim and what steps to take to protect your right to fair compensation."
 image: "/img/heroes/8413332.jpg"
 categories: ["Evidence and Documentation"]
-tags: ["medical", "treatment", "injury", "claim", "effect"]
+tags: ["medical records", "insurance tactics"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

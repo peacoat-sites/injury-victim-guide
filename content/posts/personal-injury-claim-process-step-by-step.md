@@ -5,7 +5,7 @@ draft: false
 description: "Learn how the personal injury claim process works step by step, from gathering evidence and filing your claim to negotiating a settlement or taking your case to"
 image: "/img/heroes/37726678.jpg"
 categories: ["Personal Injury Basics"]
-tags: ["personal", "injury", "claim", "process", "step"]
+tags: ["lawsuit process", "settlement negotiation"]
 slug: "personal-injury-claim-process-step-by-step"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to document and claim compensation for chronic pain resulting from accident injuries, including what insurers consider and settlement factors."
 image: "/img/heroes/7298435.jpg"
 categories: ["Serious Injuries"]
-tags: ["chronic", "pain", "after", "accident", "injury"]
+tags: ["pain and suffering", "medical records"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

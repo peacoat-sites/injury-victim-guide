@@ -5,7 +5,7 @@ draft: false
 description: "Find out typical car accident settlement amounts by injury type, including whiplash, broken bones, TBI, and more, to understand what your claim may be worth."
 image: "/img/heroes/32437422.jpg"
 categories: ["Settlement Values"]
-tags: ["accident", "settlement", "amounts", "injury", "type"]
+tags: ["settlement amounts", "car accident", "whiplash"]
 slug: "car-accident-settlement-amounts-by-injury-type"
 affiliate_disclosure: true
 faqs:

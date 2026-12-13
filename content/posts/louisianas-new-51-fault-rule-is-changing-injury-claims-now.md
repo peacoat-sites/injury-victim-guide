@@ -5,7 +5,7 @@ draft: false
 description: "Louisiana's new 51% fault rule now bars injury victims from recovering damages if they're more than half at fault. Learn how this law impacts your claim today."
 image: "/img/heroes/31474037.jpg"
 categories: ["trending"]
-tags: ["louisiana's", "fault", "rule", "changing", "injury"]
+tags: ["negligence laws", "lawsuit process"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn the critical steps that occur after a settlement agreement is reached, including timelines, documentation, and what to expect during the finalization proc"
 image: "/img/heroes/5387258.jpg"
 categories: ["Case Outcomes"]
-tags: ["what", "happens", "after", "settlement", "reached"]
+tags: ["settlement payments", "settlement negotiation"]
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
 author_title: "Medical Documentation"

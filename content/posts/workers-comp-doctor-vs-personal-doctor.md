@@ -6,7 +6,7 @@ draft: false
 description: "Workers' comp doctor vs. personal doctor: who picks your doctor, who pays, what gets shared with the insurer, and how to protect your claim in your state."
 image: "/img/heroes/5998452.jpg"
 categories: ["Workers Compensation"]
-tags: ["workers", "comp", "doctor", "personal", "doctor"]
+tags: ["workers comp", "medical records"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

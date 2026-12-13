@@ -5,7 +5,7 @@ draft: false
 description: "Hit and run accident injuries can be devastating. Learn how to file a claim, gather evidence, and protect your legal rights with our expert guide."
 image: "/img/heroes/9195143.jpg"
 categories: ["Car Accidents"]
-tags: ["accident", "injury", "claim"]
+tags: ["uninsured motorist", "car accident"]
 slug: "hit-and-run-accident-injury-claim"
 affiliate_disclosure: true
 faqs:

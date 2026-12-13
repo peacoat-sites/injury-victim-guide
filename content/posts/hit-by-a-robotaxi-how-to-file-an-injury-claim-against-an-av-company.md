@@ -5,7 +5,7 @@ draft: false
 description: "Hit by a robotaxi? Learn how to file an injury claim against autonomous vehicle companies, understand liability laws, and protect your legal rights."
 image: "/img/heroes/38600239.jpg"
 categories: ["trending"]
-tags: ["robotaxi?", "file", "injury", "claim", "against"]
+tags: ["car accident", "product liability"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

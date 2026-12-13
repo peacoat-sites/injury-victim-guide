@@ -5,7 +5,7 @@ draft: false
 description: "Injured in an ice or snow slip and fall accident? Find out how to make a successful compensation claim and what evidence you need to support your case."
 image: "/img/heroes/19245568.jpg"
 categories: ["Slip and Fall"]
-tags: ["snow", "slip", "fall", "claim"]
+tags: ["slip and fall", "negligence laws"]
 slug: "ice-and-snow-slip-and-fall-claim"
 affiliate_disclosure: true
 faqs:

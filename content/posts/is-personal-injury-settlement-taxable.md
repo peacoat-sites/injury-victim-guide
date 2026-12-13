@@ -5,7 +5,7 @@ draft: false
 description: "Find out if your personal injury settlement is taxable. Learn which compensation is tax-free, what the IRS rules say, and when you may owe taxes on your award."
 image: "/img/heroes/6863259.jpg"
 categories: ["Case Outcomes"]
-tags: ["personal", "injury", "settlement", "taxable"]
+tags: ["settlement payments", "lost wages"]
 slug: "is-personal-injury-settlement-taxable"
 affiliate_disclosure: true
 faqs:

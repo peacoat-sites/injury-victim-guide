@@ -6,7 +6,7 @@ draft: false
 description: "Understand how bodily injury and personal injury claims differ in scope, coverage, and legal implications. Learn which applies to your situation."
 image: "/img/heroes/9486084.jpg"
 categories: ["Personal Injury Basics"]
-tags: ["difference", "between", "bodily", "injury", "personal"]
+tags: ["negligence laws", "lawsuit process"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

@@ -5,7 +5,7 @@ draft: false
 description: "Unsure whether to choose a structured settlement or lump sum after an injury? Compare both options to find which payment method best suits your financial needs."
 image: "/img/heroes/6289028.jpg"
 categories: ["Case Outcomes"]
-tags: ["structured", "settlement", "lump", "injury"]
+tags: ["settlement payments", "settlement negotiation"]
 slug: "structured-settlement-vs-lump-sum-injury"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Unsure whether to file a personal injury lawsuit or accept a settlement? Learn the key differences, pros, cons, and how to decide which option is right for you."
 image: "/img/heroes/37732188.jpg"
 categories: ["Personal Injury Basics"]
-tags: ["personal", "injury", "lawsuit", "settlement"]
+tags: ["settlement negotiation", "lawsuit process"]
 slug: "personal-injury-lawsuit-vs-settlement"
 affiliate_disclosure: true
 faqs:

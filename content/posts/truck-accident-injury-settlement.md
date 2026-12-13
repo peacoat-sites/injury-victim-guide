@@ -5,7 +5,7 @@ draft: false
 description: "Injured in a truck accident? Learn what factors affect your settlement amount, how to maximize compensation, and what steps to take after a crash."
 image: "/img/heroes/36206297.jpg"
 categories: ["Car Accidents"]
-tags: ["truck", "accident", "injury", "settlement"]
+tags: ["truck accident", "settlement amounts"]
 slug: "truck-accident-injury-settlement"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Get help with your rideshare accident injury claim against Uber or Lyft. Learn your rights, how liability works, and how to maximize your compensation today."
 image: "/img/heroes/1230677.jpg"
 categories: ["Car Accidents"]
-tags: ["rideshare", "accident", "injury", "claim", "Uber"]
+tags: ["rideshare accident", "settlement amounts"]
 slug: "rideshare-accident-injury-claim-uber-lyft"
 affiliate_disclosure: true
 faqs:

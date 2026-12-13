@@ -5,7 +5,7 @@ draft: false
 description: "Learn how personal injury settlements work, from filing a claim to negotiating compensation. Discover what factors affect your payout and how long the process t"
 image: "/img/heroes/14646107.jpg"
 categories: ["Personal Injury Basics"]
-tags: ["personal", "injury", "settlements", "work"]
+tags: ["settlement negotiation", "settlement amounts", "lawsuit process"]
 slug: "how-personal-injury-settlements-work"
 affiliate_disclosure: true
 faqs:

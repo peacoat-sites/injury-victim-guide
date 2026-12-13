@@ -5,7 +5,7 @@ draft: false
 description: "Find out what factors determine the value of your personal injury case, including medical bills, lost wages, pain and suffering, and how insurers calculate sett"
 image: "/img/heroes/37732186.jpg"
 categories: ["Settlement Values"]
-tags: ["much", "personal", "injury", "case", "worth"]
+tags: ["settlement amounts", "pain and suffering", "medical bills", "lost wages"]
 slug: "how-much-is-my-personal-injury-case-worth"
 affiliate_disclosure: true
 faqs:

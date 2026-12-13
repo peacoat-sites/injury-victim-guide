@@ -5,7 +5,7 @@ draft: false
 description: "Find out what slip and fall settlement amounts look like, what factors affect your payout, and how to maximize compensation after an accident on someone else's "
 image: "/img/heroes/7925892.jpg"
 categories: ["Slip and Fall"]
-tags: ["slip", "fall", "settlement", "amounts"]
+tags: ["slip and fall", "settlement amounts"]
 slug: "slip-and-fall-settlement-amounts"
 affiliate_disclosure: true
 faqs:

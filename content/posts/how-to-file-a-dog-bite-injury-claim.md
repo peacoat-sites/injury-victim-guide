@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to file a dog bite injury claim step by step. Discover what evidence to gather, how to negotiate with insurers, and maximize your compensation."
 image: "/img/heroes/10509894.jpg"
 categories: ["Other Injury Types"]
-tags: ["file", "bite", "injury", "claim"]
+tags: ["dog bite", "settlement negotiation"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

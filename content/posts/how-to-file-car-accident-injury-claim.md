@@ -5,7 +5,7 @@ draft: false
 description: "File a car accident injury claim by documenting the scene, collecting evidence, notifying your insurer promptly, and seeking legal advice if needed for maximum "
 image: "/img/heroes/5351114.jpg"
 categories: ["Car Accidents"]
-tags: ["file", "accident", "injury", "claim"]
+tags: ["car accident", "insurance adjuster"]
 slug: "how-to-file-car-accident-injury-claim"
 affiliate_disclosure: true
 faqs:

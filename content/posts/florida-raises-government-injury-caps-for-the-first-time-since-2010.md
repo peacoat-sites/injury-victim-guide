@@ -5,7 +5,7 @@ draft: false
 description: "Florida has raised government injury liability caps for the first time since 2010. Learn how these changes may affect your personal injury claim and legal right"
 image: "/img/heroes/28123710.jpg"
 categories: ["trending"]
-tags: ["florida", "raises", "government", "injury", "caps"]
+tags: ["negligence laws", "settlement amounts"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

@@ -6,7 +6,7 @@ draft: false
 description: "Nuclear Verdicts Are Rising: What Injury Victims Need to Know. Learn why jury awards are increasing, how they impact defendants, and your rights in litigation."
 image: "/img/heroes/37726687.jpg"
 categories: ["trending"]
-tags: ["nuclear", "verdicts", "rising:", "what", "injury"]
+tags: ["lawsuit process", "settlement amounts"]
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
 author_title: "Medical Documentation"

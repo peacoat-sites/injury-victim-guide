@@ -5,7 +5,7 @@ draft: false
 description: "New York's updated car accident laws now limit pain and suffering claims. Learn how these changes affect victims' compensation and your legal rights."
 image: "/img/heroes/35225983.jpg"
 categories: ["trending"]
-tags: ["york's", "accident", "rules", "what", "they"]
+tags: ["car accident", "pain and suffering", "negligence laws"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

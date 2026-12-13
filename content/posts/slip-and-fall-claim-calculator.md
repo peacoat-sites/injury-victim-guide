@@ -5,7 +5,7 @@ draft: false
 description: "How slip and fall settlement calculators estimate a claim, where the multiplier method misleads, and why proving the owner was at fault matters more than any formula."
 image: "/img/heroes/32594477.jpg"
 categories: ["Slip and Fall"]
-tags: ["slip", "fall", "claim", "calculator"]
+tags: ["slip and fall", "settlement amounts"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to make a pedestrian accident injury claim, what compensation you may be entitled to, and the key steps to take after being injured on the road."
 image: "/img/heroes/35841793.jpg"
 categories: ["Other Injury Types"]
-tags: ["pedestrian", "accident", "injury", "claim"]
+tags: ["pedestrian accident", "settlement amounts"]
 slug: "pedestrian-accident-injury-claim"
 affiliate_disclosure: true
 faqs:

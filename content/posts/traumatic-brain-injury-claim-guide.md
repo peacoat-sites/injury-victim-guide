@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to make a traumatic brain injury claim, understand your legal rights, and maximise your compensation with our expert step-by-step guide."
 image: "/img/heroes/7089622.jpg"
 categories: ["Serious Injuries"]
-tags: ["traumatic", "brain", "injury", "claim", "guide"]
+tags: ["brain injury", "lawsuit process"]
 slug: "traumatic-brain-injury-claim-guide"
 affiliate_disclosure: true
 author: "Jennifer Harris"

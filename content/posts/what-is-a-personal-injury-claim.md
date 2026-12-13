@@ -5,7 +5,7 @@ draft: false
 description: "Find out what a personal injury claim is, how the process works, and what compensation you could be entitled to if you've been injured due to someone else's neg"
 image: "/img/heroes/6077114.jpg"
 categories: ["Personal Injury Basics"]
-tags: ["what", "personal", "injury", "claim"]
+tags: ["lawsuit process", "negligence laws", "settlement amounts"]
 slug: "what-is-a-personal-injury-claim"
 affiliate_disclosure: false
 faqs:

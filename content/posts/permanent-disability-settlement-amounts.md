@@ -5,7 +5,7 @@ draft: false
 description: "Permanent Disability Settlement Amounts: Learn how settlements are calculated, typical award ranges, and factors affecting your claim payout."
 image: "/img/heroes/11074333.jpg"
 categories: ["Settlement Values"]
-tags: ["permanent", "disability", "settlement", "amounts"]
+tags: ["settlement amounts", "settlement payments"]
 slug: "permanent-disability-settlement-amounts"
 affiliate_disclosure: true
 faqs:

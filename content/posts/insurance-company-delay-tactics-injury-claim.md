@@ -5,7 +5,7 @@ draft: false
 description: "Learn how insurance companies use delay tactics to stall injury claims, and discover proven strategies to fight back and secure the compensation you deserve fas"
 image: "/img/heroes/164572.jpg"
 categories: ["Insurance Tactics"]
-tags: ["insurance", "company", "delay", "tactics", "injury"]
+tags: ["insurance tactics", "insurance adjuster"]
 slug: "insurance-company-delay-tactics-injury-claim"
 affiliate_disclosure: true
 faqs:

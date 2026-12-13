@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to prove a slip and fall case with key evidence, witness statements, and legal strategies to strengthen your claim and maximize your compensation."
 image: "/img/heroes/12755550.jpg"
 categories: ["Slip and Fall"]
-tags: ["prove", "slip", "fall", "case"]
+tags: ["slip and fall", "negligence laws"]
 slug: "how-to-prove-slip-and-fall-case"
 affiliate_disclosure: true
 faqs:

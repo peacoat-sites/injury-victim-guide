@@ -5,7 +5,7 @@ image: "/img/heroes/15068316.jpg"
 description: "A free 7-question self-reflection quiz to explore whether your situation has the hallmarks of a personal injury claim. General education only, not legal advice."
 slug: "could-you-have-a-personal-injury-claim"
 date: 2026-05-27T10:00:00+00:00
-tags: ["personal injury", "injury claims", "self-assessment quiz", "accident recovery", "legal education"]
+tags: ["negligence laws", "lawsuit process"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

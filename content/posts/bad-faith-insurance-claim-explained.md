@@ -5,7 +5,7 @@ draft: false
 description: "Learn what bad faith insurance claims are, how to identify unfair insurer tactics, your legal rights, and the steps you can take to fight back and get fair comp"
 image: "/img/heroes/261679.jpg"
 categories: ["Insurance Tactics"]
-tags: ["faith", "insurance", "claim", "explained"]
+tags: ["insurance tactics", "insurance adjuster"]
 slug: "bad-faith-insurance-claim-explained"
 affiliate_disclosure: true
 faqs:

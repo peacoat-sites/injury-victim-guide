@@ -5,7 +5,7 @@ draft: false
 description: "Learn critical deadlines and procedures for accident claims involving surveillance footage. Expert guidance on evidence preservation and insurance filing requir"
 image: "/img/heroes/19782580.jpg"
 categories: ["Evidence and Documentation"]
-tags: ["surveillance", "video", "accident", "claim"]
+tags: ["car accident", "statute of limitations"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

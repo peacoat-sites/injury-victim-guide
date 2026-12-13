@@ -6,7 +6,7 @@ draft: false
 description: "Learn what maximum medical improvement means for injury claims, how it affects benefits, and timelines for reaching MMI status."
 image: "/img/heroes/7659869.jpg"
 categories: ["Case Outcomes"]
-tags: ["what", "maximum", "medical", "improvement", "injury"]
+tags: ["medical records", "delayed symptoms"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

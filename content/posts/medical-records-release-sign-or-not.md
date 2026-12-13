@@ -5,7 +5,7 @@ draft: false
 description: "Learn when to sign a medical records release form, what your rights are, and how to protect your privacy before authorizing access to your health information."
 image: "/img/heroes/8413294.jpg"
 categories: ["Insurance Tactics"]
-tags: ["medical", "records", "release", "sign"]
+tags: ["medical records", "insurance tactics"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

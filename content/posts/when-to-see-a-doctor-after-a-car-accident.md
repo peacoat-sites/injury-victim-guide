@@ -6,7 +6,7 @@ draft: false
 description: "Learn when to seek medical care after a car accident. Many injuries appear within 24-72 hours. Know the warning signs that require immediate attention."
 image: "/img/heroes/5458450.jpg"
 categories: ["Injury Symptoms"]
-tags: ["when", "doctor", "after", "accident"]
+tags: ["delayed symptoms", "car accident"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

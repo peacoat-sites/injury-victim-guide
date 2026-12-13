@@ -6,7 +6,7 @@ draft: false
 description: "Learn the deadline for filing injury claims after a car accident, state limits, and why acting quickly protects your case."
 image: "/img/heroes/35784044.jpg"
 categories: ["Car Accidents"]
-tags: ["long", "after", "accident", "claim", "injury"]
+tags: ["statute of limitations", "car accident"]
 author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"

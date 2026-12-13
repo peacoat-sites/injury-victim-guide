@@ -5,7 +5,7 @@ draft: false
 description: "Learn what to expect at a deposition, from questioning techniques to rules of conduct. Essential guide for witnesses and defendants."
 image: "/img/heroes/4427498.jpg"
 categories: ["Case Outcomes"]
-tags: ["what", "happens", "deposition"]
+tags: ["lawsuit process", "choosing a lawyer"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"

@@ -6,7 +6,7 @@ draft: false
 description: "Learn which states require no-fault insurance, how claims work, and what coverage protects you in these jurisdictions."
 image: "/img/heroes/968881.jpg"
 categories: ["Case Outcomes"]
-tags: ["fault", "insurance", "states", "explained"]
+tags: ["car accident", "negligence laws"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

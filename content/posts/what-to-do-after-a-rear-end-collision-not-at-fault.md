@@ -5,7 +5,7 @@ draft: false
 description: "Learn exactly what steps to take after a rear end collision that wasn't your fault, from documenting the scene to filing your insurance claim."
 image: "/img/heroes/1007330.jpg"
 categories: ["Car Accidents"]
-tags: ["what", "after", "rear", "collision", "fault"]
+tags: ["car accident", "insurance adjuster"]
 author: "Denise Wallace"
 author_slug: "denise-wallace"
 author_title: "Workplace Injuries"

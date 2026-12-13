@@ -5,7 +5,7 @@ draft: false
 description: "Learn how a police report strengthens your personal injury claim, what information it contains, and how to obtain a copy to support your case."
 image: "/img/heroes/8370964.jpg"
 categories: ["Evidence and Documentation"]
-tags: ["police", "report", "personal", "injury", "claim"]
+tags: ["insurance adjuster", "medical records"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

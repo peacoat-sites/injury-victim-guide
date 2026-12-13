@@ -5,7 +5,7 @@ draft: false
 description: "Learn what happens when you're at fault for a car accident, including insurance liability, legal consequences, and steps to take after the collision."
 image: "/img/heroes/11985249.jpg"
 categories: ["Car Accidents"]
-tags: ["what", "happens", "your", "fault", "accident"]
+tags: ["car accident", "negligence laws"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"

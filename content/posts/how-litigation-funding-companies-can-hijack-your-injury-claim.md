@@ -5,7 +5,7 @@ draft: false
 description: "Discover how litigation funding companies can take control of your injury claim, drain your settlement, and leave you with less than you deserve. Know your righ"
 image: "/img/heroes/4968659.jpg"
 categories: ["trending"]
-tags: ["litigation", "funding", "companies", "hijack", "your"]
+tags: ["insurance tactics", "settlement payments", "lawsuit process"]
 author: "Maya Rivera"
 author_slug: "maya-rivera"
 author_title: "Settlements"
