@@ -1,0 +1,18 @@
+{
+ "steps": {
+  "title": "Respond to a denial",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "4": "Where this goes wrong: people skip step 4 because the denial made them give up, and by the time they reconsider, the video is gone."
+  }
+ }
+}
