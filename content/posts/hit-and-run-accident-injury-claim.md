@@ -1,8 +1,8 @@
 ---
-title: "Hit and Run Injury Claims: Know Your Rights"
+title: "How a Hit and Run Insurance Claim Works When the Driver Flees"
 date: 2026-05-20T21:01:11.822548+00:00
 draft: false
-description: "Hit and run accident injuries can be devastating. Learn how to file a claim, gather evidence, and protect your legal rights with our expert guide."
+description: "A hit and run insurance claim usually goes through your own uninsured motorist coverage. Learn what to document, what pays, and when to call a lawyer."
 image: "/img/heroes/9195143.jpg"
 categories: ["Car Accidents"]
 tags: ["uninsured motorist", "car accident"]
@@ -23,9 +23,11 @@ author: "Jennifer Harris"
 author_slug: "jennifer-harris"
 author_title: "Claims Process"
 author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-07-08
+lastmod: 2026-12-14T16:00:00Z
 ---
-You're standing on the side of the road. Your car is crumpled. Your hands are shaking. And the driver who hit you is gone, nothing but a fading set of tail lights in the distance. Every year, roughly 737,100 hit-and-run crashes occur in the United States, according to the AAA Foundation for Traffic Safety. That's about one every 43 seconds. If you're reading this from a hospital waiting room or your kitchen table after one of those crashes, here's what you need to know: you are not automatically out of luck just because the other driver ran.
+**A hit and run insurance claim is usually paid through your own uninsured motorist (UM) coverage, but whether it applies depends on your policy and your state's rules, including whether the vehicles must have made physical contact.** A police report is often required before the insurer opens the claim. Collision coverage can repair the car, and MedPay, PIP or health insurance can pay medical bills, while UM payouts are capped at your policy limits.
+
+The rest of this article covers the first steps after a crash, which coverages pay for what, what changes if the driver is found, what affects claim value, and when to hire a lawyer.
 
 ---
 

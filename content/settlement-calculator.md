@@ -1,11 +1,11 @@
 ---
-title: "Personal Injury Settlement Calculator: Estimate Case Value"
+title: "Personal Injury Settlement Calculator to Estimate Case Value"
 hide_title: true
 slug: "personal-injury-settlement-calculator"
 date: 2026-06-10
 author: "Rachel Thompson"
 author_slug: "rachel-thompson"
-description: "A free personal injury settlement calculator that gives a rough case value range, covering how settlements are calculated and comparative negligence."
+description: "A personal injury settlement calculator estimates case value by multiplying economic damages by a severity factor, then adjusting for your share of fault."
 categories: ["Settlement Values"]
 image: ""
 faqs:
@@ -17,11 +17,12 @@ faqs:
     a: "Yes. In states with comparative negligence rules, your recovery is reduced by your share of fault. If a jury finds you 20% at fault, your total damages are reduced by 20%."
   - q: "How much do personal injury lawyers charge?"
     a: "Most personal injury attorneys work on contingency, meaning they take a percentage of your recovery, typically 33% if settled before trial, rising to 40% if the case goes to court."
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-Understanding what your personal injury claim might be worth is one of the first questions injury victims ask. While no calculator can replace the judgment of an experienced attorney who knows your case inside and out, an estimate based on common valuation methods can help you understand the range of outcomes and have a more informed conversation with a lawyer.
+**A personal injury settlement calculator estimates case value by multiplying economic damages (medical bills, lost wages) by a factor tied to injury severity, then adding the result to those damages.** The multiplier runs from 1.0 to 2.5 for minor injuries up to 10.0 to 20.0 or more for catastrophic ones. Most states reduce the total by your share of fault, and some cap non-economic damages, so the result is only a rough range.
 
-**Important: This calculator is a general educational tool, not legal advice.** Personal injury case values vary enormously based on state law, insurance policy limits, the strength of your evidence, the jurisdiction's jury tendencies, and the skill of your attorney. The estimates below are illustrative ranges only.
+Below, the article explains economic and non-economic damages, the multiplier ranges by injury type, and how comparative negligence cuts recovery. It also covers the calculator and why policy limits, evidence, and jurisdiction can change the outcome.
 
 ## How Personal Injury Settlements Are Calculated
 

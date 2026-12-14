@@ -1,8 +1,8 @@
 ---
-title: "What Personal Injury Lawyers Really Charge"
+title: "How Much Does a Personal Injury Lawyer Cost to Hire?"
 date: 2026-07-04T12:18:17.353248+00:00
 draft: false
-description: "Learn what personal injury lawyers charge, including contingency fees, hourly rates, and hidden costs, so you can budget confidently before hiring."
+description: "Most personal injury lawyers charge a contingency fee of 33% to 40% and nothing upfront. See how case costs, hourly rates, and state caps change what you pay."
 image: "/img/heroes/4427500.jpg"
 categories: ["Finding an Attorney"]
 tags: ["choosing a lawyer", "settlement payments"]
@@ -23,14 +23,12 @@ faqs:
     a: "Most personal injury firms advertise free consultations and no upfront costs, and that's generally accurate for the attorney fee itself. Case costs (experts, filing fees, records retrieval) are usually advanced by the firm and recouped from settlement. A small number of firms do charge for costs as they arise, so confirm this before hiring anyone."
   - q: "How long does it take to get paid after a settlement?"
     a: "Once a settlement is signed, the insurer typically has 30 days to issue payment, though this varies by state. After the check arrives at the firm, there's a brief period to process any medical liens or subrogation claims before your net proceeds are disbursed. Realistically, plan for 4-6 weeks from signed settlement to money in your account, sometimes faster, occasionally slower if liens are complicated."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-Most people come to this question a little embarrassed that they don't already know the answer. You've just been through something hard, maybe a car accident, a bad fall, a workplace injury, and now you're staring down a pile of medical bills and wondering if you can even afford to ask for help. Let me put that worry to rest right up front.
+**Most personal injury lawyers charge a contingency fee, usually 33% to 40% of your settlement or award, and you owe no fee unless the case recovers money.** The rate is typically about one-third when a case settles before trial and often rises to 40% or more if it goes to litigation. Case costs, such as filing fees and expert witnesses, are separate. Firms usually advance them and deduct them from your recovery.
 
-You almost certainly can afford it. And here's the part that surprises most people: in the majority of personal injury cases, you don't pay a lawyer anything unless you win.
-
-I know that sounds too good to be true. Stick with me.
+What you pay depends on your state and the type of case. Workers' compensation fees, for example, are often capped by state law. The rest of this article covers how case costs are deducted, when hourly billing applies, how fees differ by case type, worked examples, and what to check in a fee agreement.
 
 ---
 

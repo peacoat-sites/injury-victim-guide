@@ -1,8 +1,8 @@
 ---
-title: "Average Medical Malpractice Settlement: What Cases Are Worth"
+title: "Average Medical Malpractice Settlement and What Drives It"
 date: 2026-06-25T13:30:10.579416+00:00
 draft: false
-description: "Discover average medical malpractice settlement amounts, what factors affect payouts, and how victims can maximize compensation after negligence."
+description: "The average medical malpractice settlement is often reported at $300,000 to $400,000, but payouts vary by injury severity, state damage caps, and liability."
 image: "/img/heroes/8112131.jpg"
 categories: ["Other Injury Types"]
 tags: ["medical malpractice", "settlement amounts"]
@@ -23,14 +23,12 @@ faqs:
    a: "Most physicians carry between $1 million and $5 million in coverage, and large verdicts can exceed policy limits. In those situations, you may be able to pursue the physician's personal assets (difficult in practice) or argue bad faith against the insurer for failing to settle within policy limits when it had the chance. This is where an experienced attorney becomes non-negotiable."
  - q: "Is a settlement taxable?"
    a: "Generally, compensation for physical injury is not subject to federal income tax under current IRS rules, but punitive damages (awarded to punish particularly egregious conduct) are taxable, and interest on a settlement can be taxable. Tax situations are individual, and it's worth asking a CPA or tax attorney about your specific case."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-Most people assume a "good" medical malpractice settlement is whatever their lawyer tells them is fair. That assumption can cost victims real money, because insurance adjusters value these cases with a formula, and you can only judge an offer if you understand what goes into it.
+**The commonly reported average medical malpractice settlement is $300,000 to $400,000, but no single number is reliable because payouts depend mainly on injury severity and the state where the case is filed.** A minor missed-diagnosis case with no permanent harm might settle for $50,000 to $150,000, while a birth injury requiring lifelong care can reach well into the millions. Many states also cap non-economic damages, which changes what a case is worth.
 
-This guide looks at not just what settlements look like, but *why* they land where they do. The same four or five variables show up again and again: how severe and permanent the injury is, how clear the liability is, the state and venue, how well the damages are documented, and whether the provider has a history of similar errors. Those variables separate a meaningful payout from a lowball offer that a desperate family accepts at the worst possible moment.
-
-Medical malpractice settlements are not random. They're calculated. And the more you understand that calculation, the less likely you are to be on the wrong end of it.
+The rest of this article covers how economic and non-economic damages are calculated, how state caps work, why most cases settle instead of going to trial, what expert witnesses cost, and the factors that push offers up or down.
 
 ---
 

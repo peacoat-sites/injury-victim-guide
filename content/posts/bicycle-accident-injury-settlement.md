@@ -1,9 +1,9 @@
 ---
-title: "Bicycle Accident Injury Settlements: What You Can Claim"
+title: "How a Bicycle Accident Settlement Is Valued and Paid"
 date: 2026-07-15T12:43:20.114456+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Learn how bicycle accident injury settlements work, what damages you can recover, and how to value your claim after a bike crash."
+description: "A bicycle accident settlement depends on injury severity and state fault rules. See what damages you can claim, how fault is assigned, and how long it takes."
 image: "/img/heroes/14300718.jpg"
 categories: ["Other Injury Types"]
 tags: ["bicycle accident", "settlement amounts"]
@@ -26,11 +26,9 @@ faqs:
     a: "Almost never. First offers are routinely low, sometimes dramatically so. Insurance companies know that injured people are under financial pressure and that many will accept the first number they hear. Counter-offer in writing, with documentation supporting your number, and be prepared for at least two or three rounds of negotiation before reaching a fair figure."
 ---
 
-Most cyclists assume that if a driver hits them and it's clearly the driver's fault, a fair settlement will follow naturally. This assumption is often wrong. Insurance companies think about bicycle accident cases differently than cyclists expect.
+**A bicycle accident settlement depends mainly on how severe and permanent the injuries are, and on how much fault is assigned to the cyclist under state law.** No formula sets a number, but compensation typically covers medical expenses (past and future), lost wages, reduced earning capacity, damage to the bike and gear, and pain and suffering. Fault rules differ by state: a few, including Virginia, can bar recovery over even 1% fault, while most reduce the payout by the cyclist's percentage of fault.
 
-Bicycle injury claims differ from car accident claims in ways that typically disadvantage cyclists. Adjusters are trained to look for contributory negligence, and cyclists present easy targets for this scrutiny. Common questions include whether you wore a helmet, had lights, carried a bell, or stayed in a bike lane versus taking the lane. Adjusters often reduce offers by 20-30% based on the absence of a helmet alone, even in states where adult helmets aren't legally required.
-
-Understanding how the other side thinks is the only way to fight back effectively.
+The rest of this article explains how each part of a claim is valued, what to document after a crash, how fault is assigned, how long settlements take, and when to bring in a personal injury attorney.
 
 ## What Your Claim Is Actually Worth
 

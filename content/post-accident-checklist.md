@@ -1,19 +1,18 @@
 ---
-title: "Post-Accident Evidence Checklist: What to Do After a Car Accident"
+title: "Personal Injury Checklist for What to Do After a Car Accident"
 date: 2026-06-10
-description: "A comprehensive, printable checklist of evidence to gather and steps to take after a car accident, organized by time, with localStorage so you can save your progress."
+description: "A personal injury checklist starts with medical care, scene evidence in the first 24 to 48 hours, and no recorded statement to the other insurer."
 categories: ["Evidence and Documentation"]
 author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 slug: "post-accident-checklist"
 image: "https://images.pexels.com/photos/11627918/pexels-photo-11627918.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-The moments and days immediately after a car accident are chaotic. Adrenaline is high, injuries may not be immediately apparent, and insurance companies begin working on their defense the moment they learn of a crash. What you do in this window can significantly affect your ability to recover compensation for your injuries, vehicle damage, and other losses.
+**After a car accident, get medical care right away, document the scene within the first 24 to 48 hours, and decline a recorded statement to the other driver's insurer until you have spoken with an attorney.** Business security footage can be overwritten within 24 to 72 hours, and a gap in treatment lets insurers argue the injuries were not serious. Filing deadlines vary by state, generally 2 to 3 years, and are shorter for claims against government entities.
 
-This checklist is organized by timing, what to do at the scene, what to do in the days after, what documents to gather, and when to consult an attorney. Check off items as you go; your progress saves automatically in your browser.
-
-> **Disclaimer:** This checklist is for general informational purposes only. It is not legal advice. Contact a personal injury attorney for guidance on your specific situation. Many offer free initial consultations with no obligation.
+Below, an interactive checklist saves your progress and can be printed, followed by guidance on what to say at the scene, the statute of limitations, and working with an attorney. This is general information, not legal advice.
 
 ## Why Evidence Matters So Much
 

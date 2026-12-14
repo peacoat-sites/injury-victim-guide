@@ -1,8 +1,8 @@
 ---
-title: "Wet Floor Slip and Fall: Your Legal Rights Explained"
+title: "Slipped on a Wet Floor? Who Is Liable and What to Do Next"
 date: 2026-05-26T01:42:15.046367+00:00
 draft: false
-description: "Slipped on a wet floor? Learn about your legal rights, how to prove negligence, and how to pursue compensation for your slip and fall injury today."
+description: "Slipped on a wet floor? Whether you can recover depends on if the owner knew or should have known about the hazard. Learn the steps to take and deadlines."
 image: "/img/heroes/36129782.jpg"
 categories: ["Slip and Fall"]
 tags: ["slip and fall", "negligence laws"]
@@ -23,9 +23,11 @@ author: "Lisa Anderson"
 author_slug: "lisa-anderson"
 author_title: "Car Accidents"
 author_bio: "Lisa Anderson is the byline used at Injury Victim Guide for articles on car accident claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-You were just trying to get from point A to point B. Maybe it was a grocery store aisle, a hotel lobby, or a restaurant bathroom. One second you were upright, and the next you were on the floor, confused, in pain, and probably embarrassed. If that sounds familiar, you're not alone. The Centers for Disease Control and Prevention reports that slip and fall accidents are the leading cause of emergency room visits in the United States, and wet floors are one of the most common culprits. What happens in the days and weeks after that fall matters enormously, and most people have no idea where to start.
+**Whether you can recover after slipping on a wet floor depends on whether the property owner knew, or should have known, about the hazard and failed to fix it or warn visitors within a reasonable time.** A spill that appeared 30 seconds before the fall is treated very differently from a leak that puddled for two hours while employees walked past. Your own conduct and your state's fault rules can reduce what you recover, and filing deadlines vary by state.
+
+This article covers what to do in the first 24 hours, what negligence means in a slip and fall case, how to handle insurance adjusters, and when to talk to a personal injury attorney.
 
 ## What You're Probably Feeling Right Now (And Why It Matters Legally)
 
