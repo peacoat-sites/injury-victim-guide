@@ -152,3 +152,6 @@
 # 2026-12-12: old URLs still requested (GA4 404 report)
 /contacts/ /contact/ 301
 /contacts /contact/ 301
+# 2026-12-15: old URLs still requested (GA4 404 report)
+/tags/small/ / 301
+/tags/small / 301
