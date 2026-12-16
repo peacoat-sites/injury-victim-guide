@@ -1,0 +1,18 @@
+{
+ "steps": {
+  "title": "Check your options before giving up on a claim",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "3": "Filing deadlines still run, so don't wait while you investigate.",
+   "5": "Many policies require the other insurer's consent or specific steps before you settle, so read your policy before accepting anything."
+  }
+ }
+}
