@@ -19,10 +19,10 @@ faqs:
    a: "Personal injury claims generally allow for economic damages, which are things with a clear dollar value like medical bills, lost wages, and future treatment costs, and non-economic damages, which cover pain and suffering, emotional distress, and loss of enjoyment of life. In some cases involving extreme negligence, punitive damages are possible. The realistic value of your specific claim depends on the severity of your injuries, the clarity of liability, the available insurance coverage, and your jurisdiction."
  - q: "Should I post about my accident on social media?"
    a: "Please don't. Anything you post publicly can be found by insurance adjusters and defense attorneys. A photo of you smiling at a birthday party three weeks after claiming serious back pain will be used against you, even if your pain is completely real and the smile was genuine. Keep your accident, your injuries, and your claim off all social platforms for the duration of the process."
-author: "Maya Rivera"
-author_slug: "maya-rivera"
-author_title: "Settlements"
-author_bio: "Maya Rivera is the byline used at Injury Victim Guide for articles on how injury claims are valued and negotiated. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You heard the scrape before you felt it. One moment you were driving normally, and then a vehicle drifted into your lane, metal grinding against metal, and suddenly everything changed. Sideswipe accidents feel almost minor in the moment, especially if both cars kept moving. But here's what surprises people: these collisions are far more dangerous than they look. According to the [Insurance Information Institute](https://www.iii.org/), lane-change and sideswipe crashes rank among the most common causes of multi-vehicle fatalities on highways. The injuries they cause, from soft tissue damage to serious spinal trauma, often surface days after the crash when the adrenaline has worn off.

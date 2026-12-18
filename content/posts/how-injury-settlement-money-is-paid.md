@@ -7,10 +7,10 @@ description: "Learn the different ways injury settlement funds are distributed, 
 image: "/img/heroes/4968396.jpg"
 categories: ["Case Outcomes"]
 tags: ["settlement payments", "settlement amounts"]
-author: "Lisa Anderson"
-author_slug: "lisa-anderson"
-author_title: "Car Accidents"
-author_bio: "Lisa Anderson is the byline used at Injury Victim Guide for articles on car accident claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-injury-settlement-money-is-paid"
 affiliate_disclosure: true
 faqs:

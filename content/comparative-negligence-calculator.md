@@ -6,8 +6,8 @@ lastmod: 2026-11-26
 slug: "comparative-negligence-calculator"
 description: "Use our free comparative negligence calculator to estimate how much you could recover after a personal injury, based on your state's fault rules."
 categories: ["Personal Injury Basics"]
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
 faqs:
   - q: "What is comparative negligence?"
     a: "Comparative negligence is a legal doctrine that reduces your injury compensation by the percentage you were at fault for the accident. Most states use some form of comparative negligence, though a few still use the harsher contributory negligence rule."

@@ -7,10 +7,10 @@ description: "No-fault insurance states are 12 states plus Puerto Rico where you
 image: "/img/heroes/968881.jpg"
 categories: ["Case Outcomes"]
 tags: ["car accident", "negligence laws"]
-author: "Denise Wallace"
-author_slug: "denise-wallace"
-author_title: "Workplace Injuries"
-author_bio: "Denise Wallace is the byline used at Injury Victim Guide for articles on workers' compensation and workplace injury claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "no-fault-car-insurance-states-explained"
 affiliate_disclosure: true
 faqs:

@@ -19,10 +19,10 @@ faqs:
    a: "If your settlement closes the medical portion of your claim, you'll lose the right to future injury-related treatment through workers' comp. That means your regular health insurance (or Medicare/Medicaid) will need to cover ongoing care. Plan for this before you sign. If you need continued treatment, a structured settlement that preserves future medical benefits may be worth more than a larger lump sum."
  - q: "Can my workers' comp settlement affect my Social Security Disability benefits?"
    a: "Yes, it can. The Social Security Administration applies what's called a 'workers' comp offset' that can reduce your SSDI payments if your combined workers' comp and SSDI benefits exceed 80% of your pre-injury average earnings. How your settlement is structured, paid all at once versus spread over time, can affect the size of this offset. An attorney or a benefits counselor who understands both systems should review this before you finalize your settlement."
-author: "Lisa Anderson"
-author_slug: "lisa-anderson"
-author_title: "Car Accidents"
-author_bio: "Lisa Anderson is the byline used at Injury Victim Guide for articles on car accident claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 If you've just been told your work injury is now "permanent disability," you're probably overwhelmed. A stack of paperwork you don't fully understand. A settlement number that sounds big but somehow feels wrong. Maybe the insurance company has gone silent and you have no idea what that means. Here's what matters before anything else: a permanent disability workers' comp settlement is one of the biggest financial decisions you'll ever make. The difference between fair and terrible often comes down to whether you understood the process before you signed.

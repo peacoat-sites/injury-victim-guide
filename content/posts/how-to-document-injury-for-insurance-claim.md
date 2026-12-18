@@ -19,10 +19,10 @@ faqs:
    a: "Yes, and badly. Photos of you at a birthday party two weeks after claiming you can't walk will get screenshotted and used against you. Insurance companies routinely check social media. This doesn't mean you have to disappear online, but be thoughtful. Avoid posts that contradict your injury claims, and don't discuss your case publicly."
  - q: "Should I hire an attorney to help with documentation?"
    a: "An attorney can't document your daily experience for you, but they can tell you exactly what evidence will matter most for your specific claim, help you avoid common documentation mistakes, and make sure you're not signing away rights accidentally. Most personal injury attorneys work on contingency (meaning they only get paid if you win) and offer free initial consultations. There's little downside to talking to one early."
-author: "Rachel Thompson"
-author_slug: "rachel-thompson"
-author_title: "Medical Documentation"
-author_bio: "Rachel Thompson is the byline used at Injury Victim Guide for articles on medical treatment, documentation and recovery after an injury. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people think heading to the hospital after an accident wraps things up. The insurance company collects the records. Doctors document what they see. The claim sorts itself out.

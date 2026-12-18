@@ -19,10 +19,10 @@ faqs:
    a: "It makes the case harder, but not necessarily unwinnable. Your medical records, photographs, and your own detailed written account of the fall still carry weight. Physical evidence of the hazardous condition, if it still exists and can be documented, matters a lot here."
  - q: "Can I still make a claim if I was partially at fault?"
    a: "In most states, yes. Under comparative negligence rules, your compensation is reduced by your percentage of fault, but you can often still recover something. A handful of states still use contributory negligence, which can bar recovery if you're found even slightly at fault. An attorney familiar with your state's rules can tell you where you stand."
-author: "Denise Wallace"
-author_slug: "denise-wallace"
-author_title: "Workplace Injuries"
-author_bio: "Denise Wallace is the byline used at Injury Victim Guide for articles on workers' compensation and workplace injury claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Stair falls often happen near the bottom, when people think they are almost clear of the stairs and stop paying attention. Whatever step you fell on, the details of where and how you fell will matter to your claim, so note the exact step as soon as you can.

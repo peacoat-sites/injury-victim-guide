@@ -19,10 +19,10 @@ faqs:
    a: "I won't give you a number, because the honest answer is: it depends on too many factors to generalize. The severity and permanence of your injuries, your lost income, the strength of your evidence, your share of fault, and the policy limits of the property owner's insurance all play a role. Anyone who quotes you a specific dollar figure before reviewing your actual medical records and case details is guessing."
  - q: "Do I really need a lawyer for a slip and fall case?"
    a: "For minor injuries where you've fully recovered, you might handle a small claim yourself. But for anything involving significant medical treatment, time off work, or lasting effects, an attorney almost always improves your outcome. Studies consistently show that represented claimants receive higher settlements on average, even after attorney fees. Most personal injury attorneys work on contingency, so there's no upfront cost."
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
-author_title: "Claims Process"
-author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people who slip and fall on someone else's property assume they've got an easy case. The floor was wet. No warning sign. They fell. Simple, right? What catches them off guard, often weeks later when they're locked in a fight with an insurance adjuster, is that "I fell" and "someone is legally responsible for my fall" are two entirely different claims. The difference between these two claims determines whether an injured person recovers anything. A legitimately injured person can walk away with nothing if they can't prove the property owner was legally responsible. Conversely, a case that looks weak initially can turn into a solid settlement if the injured person establishes the right elements.

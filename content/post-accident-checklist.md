@@ -3,8 +3,8 @@ title: "Personal Injury Checklist for What to Do After a Car Accident"
 date: 2026-06-10
 description: "A personal injury checklist starts with medical care, scene evidence in the first 24 to 48 hours, and no recorded statement to the other insurer."
 categories: ["Evidence and Documentation"]
-author: "Lisa Anderson"
-author_slug: "lisa-anderson"
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
 slug: "post-accident-checklist"
 image: "https://images.pexels.com/photos/11627918/pexels-photo-11627918.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
 lastmod: 2026-12-14T16:00:00Z

@@ -19,10 +19,10 @@ faqs:
    a: "Possibly. Your own auto insurance policy may include medical payments coverage (MedPay) or personal injury protection (PIP) depending on your state. These coverages can help pay medical bills while your claim against the trucking company is being resolved. Uninsured/underinsured motorist coverage may also be relevant in some circumstances. Check your policy or call your own insurer (separate from giving any statement to the other party's insurer) to understand what's available to you."
  - q: "What if I was partly at fault for the accident?"
    a: "Most states use some version of comparative negligence, which means your compensation can be reduced by your percentage of fault but you may still be able to recover something. A few states still follow contributory negligence rules, which can bar recovery entirely if you're found even slightly at fault. The trucking company's insurer will almost certainly try to assign some fault to you, which is another reason having legal representation to push back on those arguments matters."
-author: "Rachel Thompson"
-author_slug: "rachel-thompson"
-author_title: "Medical Documentation"
-author_bio: "Rachel Thompson is the byline used at Injury Victim Guide for articles on medical treatment, documentation and recovery after an injury. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people figure a truck accident settlement works just like a car accident settlement. Same process, bigger numbers. In practice, that belief is one of the most expensive mistakes an injured person can make. Truck accident cases operate in an entirely different legal and regulatory universe. The gap between what an uninformed claimant accepts and what someone who's prepared recovers can be staggering.

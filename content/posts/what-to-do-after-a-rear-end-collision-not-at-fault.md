@@ -6,10 +6,10 @@ description: "Learn exactly what steps to take after a rear end collision that w
 image: "/img/heroes/1007330.jpg"
 categories: ["Car Accidents"]
 tags: ["car accident", "insurance adjuster"]
-author: "Denise Wallace"
-author_slug: "denise-wallace"
-author_title: "Workplace Injuries"
-author_bio: "Denise Wallace is the byline used at Injury Victim Guide for articles on workers' compensation and workplace injury claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "what-to-do-after-a-rear-end-collision-not-at-fault"
 affiliate_disclosure: true
 faqs:

@@ -19,10 +19,10 @@ faqs:
    a: "This doesn't automatically eliminate your claim. Most states use comparative fault rules, meaning your compensation is reduced by your percentage of fault. If you were 20% at fault and your damages are $100,000, you might recover $80,000. A smaller number of states use contributory negligence, which can bar recovery if you're even slightly at fault. Knowing your state's rule matters enormously. Don't assume you have no case because you weren't in a crosswalk."
  - q: "How long does a pedestrian accident claim typically take to resolve?"
    a: "It depends heavily on the severity of injuries, how quickly you reach maximum medical improvement, and how cooperative the insurer is. Minor claims with clear liability can resolve in a few months. Cases involving serious injuries, disputed fault, or litigation can take one to three years or longer. The pressure you'll feel to settle quickly is real, and it's almost always in the insurer's interest, not yours, to close the claim fast."
-author: "Rachel Thompson"
-author_slug: "rachel-thompson"
-author_title: "Medical Documentation"
-author_bio: "Rachel Thompson is the byline used at Injury Victim Guide for articles on medical treatment, documentation and recovery after an injury. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 For example, suppose you're hit by a driver while crossing legally at a marked crosswalk. The driver apologizes and suggests their insurance will cover everything. Three weeks later you have a fractured ankle, mounting medical bills, and an insurance adjuster offering $1,800 to sign away all your rights. This scenario plays out thousands of times every year.

@@ -19,10 +19,10 @@ faqs:
    a: "Not necessarily, and don't let an adjuster convince you it does. The legal standard in most states is the 'eggshell plaintiff' rule: defendants must take you as they find you. If you had a prior neck injury and the accident aggravated or accelerated that condition, you're entitled to compensation for the aggravation. The challenge is documenting the difference between your baseline before the accident and your condition after, which is another reason medical records from before and after the incident matter so much."
  - q: "Will my claim be worth less if I didn't go to the hospital right away?"
    a: "It makes things harder, but it doesn't necessarily destroy your claim. You'll need a compelling explanation for the gap, and it should be honest. Many people genuinely don't feel hurt immediately after an accident. What matters is what you do once symptoms appear: seek treatment promptly, be consistent, and document everything from that point forward."
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
-author_title: "Claims Process"
-author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You walked away from the accident feeling fine. Maybe a little shaken, a little stiff. By morning your neck ached, your shoulder was screaming, and you couldn't turn your head to check your blind spot. The ER diagnosed you with a cervical strain, which is just a medical way of saying your neck's soft tissues got wrenched. No broken bones, no visible damage on the X-ray. And right there is the problem: insurance adjusters know that "nothing broke" is an easy story to tell a jury, which is exactly why soft tissue injury claims are among the most fought-over in personal injury law.

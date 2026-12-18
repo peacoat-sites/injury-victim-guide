@@ -19,10 +19,10 @@ faqs:
     a: "It's a start, but nowhere near enough on its own. Businesses often write their own incident reports in ways that minimize their liability. Get your own copy if possible, and supplement it with everything else: photos, witness information, your written account, and medical records. Don't rely on the business to tell your story accurately."
   - q: "What kinds of compensation can I potentially recover?"
     a: "Slip and fall claims can include compensation for medical expenses (current and future), lost income, reduced earning capacity if your injuries affect your ability to work, and pain and suffering. In some cases involving especially reckless conduct, punitive damages are possible, though rare. The range of outcomes varies enormously based on the severity of injuries, the strength of evidence, the jurisdiction, and whether the case settles or goes to trial. Anyone who promises you a specific dollar figure before reviewing your full case is not being straight with you."
-author: "Lisa Anderson"
-author_slug: "lisa-anderson"
-author_title: "Car Accidents"
-author_bio: "Lisa Anderson is the byline used at Injury Victim Guide for articles on car accident claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Whether you can recover after slipping on a wet floor depends on whether the property owner knew, or should have known, about the hazard and failed to fix it or warn visitors within a reasonable time.** A spill that appeared 30 seconds before the fall is treated very differently from a leak that puddled for two hours while employees walked past. Your own conduct and your state's fault rules can reduce what you recover, and filing deadlines vary by state.

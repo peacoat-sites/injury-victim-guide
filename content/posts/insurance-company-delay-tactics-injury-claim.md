@@ -19,10 +19,10 @@ faqs:
    a: "Pre-existing conditions complicate claims but don't automatically disqualify them. The legal concept that applies is called the 'eggshell plaintiff' rule, which holds that a defendant takes the victim as they find them. If an accident aggravated or worsened a pre-existing condition, that aggravation is generally compensable. The insurer will try to minimize this. Your treating physician's documentation of how the injury changed your condition from your baseline is your best counter to this argument."
  - q: "What is a demand letter and should I send one?"
    a: "A demand letter is a written communication to the insurance company stating the facts of your claim, summarizing your damages, and naming a specific dollar amount you'll accept to settle. It's often the first formal step before litigation. You can write one yourself, but an attorney-drafted demand letter carries more weight and is less likely to inadvertently weaken your position. If your claim is relatively minor and straightforward, Nolo's personal injury resources have guidance on how to write one effectively on your own."
-author: "Rachel Thompson"
-author_slug: "rachel-thompson"
-author_title: "Medical Documentation"
-author_bio: "Rachel Thompson is the byline used at Injury Victim Guide for articles on medical treatment, documentation and recovery after an injury. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You filed the claim weeks ago. The adjuster seemed friendly on the phone, promised to "get back to you soon," and then... nothing. You call again. They're "still reviewing your file." Your medical bills are stacking up, you're missing work, and the insurance company keeps dangling the possibility of a settlement just far enough out of reach to keep you waiting. Sound familiar?

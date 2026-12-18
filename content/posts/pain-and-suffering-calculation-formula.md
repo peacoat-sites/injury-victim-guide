@@ -19,10 +19,10 @@ faqs:
    a: "If you're found partially at fault, most states reduce your total damages by your percentage of fault. In a pure comparative negligence state, you can recover even if you're 99% at fault (though your recovery is minimal). In a modified comparative negligence state, you're typically barred from recovery if you're 50% or 51% or more at fault, depending on the state. Check your state's specific rules."
  - q: "What if the insurance company uses software to calculate my damages?"
    a: "Many large insurers use programs like Colossus to generate settlement ranges. These systems weigh coded inputs from your medical records and apply internal multipliers. The problem is that the output is only as good as the data entered, and adjusters often enter conservative values. An attorney familiar with these systems can identify when a software-generated offer undervalues your claim."
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
-author_title: "Claims Process"
-author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Pain and suffering is usually calculated by multiplying your economic damages (medical bills, lost wages, and out-of-pocket costs) by a number between 1.5 and 5, or by assigning a daily dollar amount and multiplying it by the days you were affected.** No universal law sets the method, so it varies by state, insurer, and attorney. Minor soft tissue injuries tend to fall near 1.5 to 2, while serious injuries with permanent limitations can reach 4 or 5, and sometimes higher.

@@ -19,10 +19,10 @@ faqs:
    a: "It depends on injury complexity, liability disputes, and whether your case settles or goes to litigation. Minor claims can resolve in a few months. Cases involving serious injuries, surgery, or disputed liability can take one to three years or longer. For a realistic breakdown, our piece on how long personal injury cases take covers the typical timeline and what affects it."
  - q: "Do I need a lawyer for a minor car accident claim?"
    a: "Not always. If your injuries were genuinely minor, you fully recovered quickly, liability is clear, and the insurer is treating you fairly, you may be able to handle the claim yourself. But 'minor' is worth scrutinizing carefully. Soft tissue injuries that seem minor can have lasting effects. If you're unsure whether you even have a viable claim, start with our overview of what it takes to have a personal injury case."
-author: "Lisa Anderson"
-author_slug: "lisa-anderson"
-author_title: "Car Accidents"
-author_bio: "Lisa Anderson is the byline used at Injury Victim Guide for articles on car accident claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You walk away from a car accident feeling shaken but okay. You decline the ambulance. You figure it's just some stiffness. Three days later you can't turn your neck, your back is in spasms, and your doctor is talking about an MRI. Now the other driver's insurance company is calling you twice a day, friendly as can be, asking you to give a recorded statement. That adjuster isn't your friend. Their job is to settle the claim for as little as legally defensible, and a friendly tone is part of how they do it.

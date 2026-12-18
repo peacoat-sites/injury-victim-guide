@@ -19,10 +19,10 @@ faqs:
    a: "This depends on your state's statute of limitations, the legal deadline for filing a personal injury lawsuit. In most states it's between one and three years from the date of the accident, but some exceptions (like claims against government entities) have much shorter deadlines. Don't wait. Evidence fades, witnesses move, memories dim. Start documenting now and consult an attorney soon."
  - q: "What if the other party is trying to destroy or hide evidence?"
    a: "This is called spoliation and it's a serious issue. If you have reason to believe relevant evidence is being tampered with or destroyed, an attorney can file for an emergency preservation order. Do not handle this one yourself. This is exactly the situation where having legal representation makes a concrete, practical difference."
-author: "Maya Rivera"
-author_slug: "maya-rivera"
-author_title: "Settlements"
-author_bio: "Maya Rivera is the byline used at Injury Victim Guide for articles on how injury claims are valued and negotiated. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 If you're reading this, you probably just went through something scary. Maybe a few days ago, maybe a few weeks. You're dealing with pain, medical appointments, missed work, and now someone's telling you that you need to gather "evidence" for your claim, and you have no idea where to start or what that even means in practice.

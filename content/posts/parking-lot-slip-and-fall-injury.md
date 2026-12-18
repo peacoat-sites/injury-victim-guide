@@ -19,10 +19,10 @@ faqs:
     a: "This is genuinely harder, but not necessarily hopeless. Your own detailed account, written close to the time of the incident, carries more weight than people expect. Physical evidence like your clothing, your shoes, photos of the scene, and medical records documenting the injury all help establish the narrative. Weather records, maintenance logs obtained through discovery, and prior complaint records about the same hazard can also support your case."
   - q: "Can I still file a claim if I signed an incident report that said I wasn't injured?"
     a: "Sometimes in the shock and adrenaline of a fall, people say they're fine when they're not. That initial statement can create a complication, but it's not automatically the end of the road. Courts and juries understand that injury symptoms often emerge or worsen hours or days later. What matters is seeking medical care promptly once symptoms develop and being honest and consistent about your account of events going forward."
-author: "Maya Rivera"
-author_slug: "maya-rivera"
-author_title: "Settlements"
-author_bio: "Maya Rivera is the byline used at Injury Victim Guide for articles on how injury claims are valued and negotiated. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You stepped out of your car, arms full of groceries, and the next thing you remember is staring up at the sky with your hip screaming. Or maybe you slipped on a patch of black ice near the shopping cart return, or tripped over a pothole that had been there long enough to grow weeds. Parking lot slip and fall injuries happen to thousands of people every year, and what surprises most of them isn't the fall itself. It's what happens after. The store manager hands you an incident report, the security footage "malfunctions," and suddenly you're left wondering whether any of this was even someone else's fault. Understanding both sides of this equation helps clarify what injured parties are really up against.

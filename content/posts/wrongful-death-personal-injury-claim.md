@@ -19,10 +19,10 @@ faqs:
    a: "Almost all personal injury and wrongful death attorneys work on contingency, meaning they take a percentage of whatever you recover (typically 33% before trial, sometimes more if it goes to trial or appeal). You pay nothing upfront. If the case doesn't recover anything, you don't owe attorney fees. You might still owe case expenses depending on your agreement, so read that contingency agreement carefully."
  - q: "Does it matter if my loved one was also partially at fault?"
    a: "It can, significantly. Depending on your state's fault rules, shared liability can reduce your recovery or in rare cases eliminate it. But 'partial fault' arguments are also frequently used by insurance companies to lowball settlements, sometimes unfairly. Don't accept a fault determination from an insurer as the final word before getting an independent assessment."
-author: "Denise Wallace"
-author_slug: "denise-wallace"
-author_title: "Workplace Injuries"
-author_bio: "Denise Wallace is the byline used at Injury Victim Guide for articles on workers' compensation and workplace injury claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Someone you loved died because of another person's negligence. You're probably exhausted, you might be deep in grief, and somewhere in the middle of all that, someone told you that you might have a "wrongful death claim." And now you're sitting here trying to figure out what that even means while also trying to hold everything else together.

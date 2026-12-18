@@ -19,10 +19,10 @@ faqs:
    a: "Almost always, no. First offers are typically low. Insurers know that many injured people are under financial pressure from medical bills and lost wages, and early offers are often made precisely because the insurer hopes you'll take less than your claim is worth before you fully understand your damages. Don't sign anything until you know the full extent of your injuries and have consulted with an attorney."
  - q: "How long do I have to file a claim?"
    a: "The statute of limitations varies by state, typically ranging from one to three years from the date of the accident for a personal injury lawsuit. Separate deadlines can apply if a government entity is involved, and those can be as short as 60 to 180 days for filing a formal notice. Filing the insurance claim itself is a different deadline, governed by your policy. Don't wait. Consult an attorney early so you understand every deadline that applies to your situation."
-author: "Denise Wallace"
-author_slug: "denise-wallace"
-author_title: "Workplace Injuries"
-author_bio: "Denise Wallace is the byline used at Injury Victim Guide for articles on workers' compensation and workplace injury claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You're sitting in your car, or maybe you're already home, and everything happened so fast. One moment you're moving through an intersection, and the next there's an impact you didn't even see coming, a wall of force hitting the side of your door. T-bone collisions, where one vehicle strikes the side of another at roughly a perpendicular angle, are among the most violent crashes on the road. The [CDC's injury data](https://www.cdc.gov/injury/wisqars/) consistently shows that side-impact crashes account for a disproportionate share of serious injuries and fatalities compared to other crash types, largely because the door panel offers far less protection than the front or rear of a vehicle. If you're reading this, you might be wondering what your injuries are actually worth, who's responsible, and how to avoid making a costly mistake in the days ahead. I'll walk you through all of it.

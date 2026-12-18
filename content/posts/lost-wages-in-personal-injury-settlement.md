@@ -19,10 +19,10 @@ faqs:
    a: "It depends heavily on your income, the severity of your injury, and how long you were unable to work. For some people it's a few hundred dollars. For others, especially those with serious long-term injuries, it can represent the largest part of their claim. If you're trying to get a sense of the overall picture, reading about how much your personal injury case might be worth can help frame your expectations."
  - q: "Should I hire an attorney to recover lost wages?"
    a: "For minor injuries with a few days of missed work, you may be able to handle it yourself with proper documentation. For anything involving extended recovery, self-employment income, or potential lost earning capacity, an attorney with personal injury experience can make a substantial difference. Most personal injury attorneys work on contingency, meaning you pay nothing unless you recover money. The consultation is almost always free."
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
-author_title: "Claims Process"
-author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You got hurt. You're on the couch, your car's at the body shop, and your boss just texted asking when you're coming back. The answer: you don't know. Every day you're not working is money you're not making, and that's the part that keeps you awake at 3 a.m. What most injury victims don't realize until it's almost too late is that those lost paychecks aren't just a personal hardship. They're a compensable loss, meaning the person or company responsible for your injury may owe you that money back. Lost wages are one of the most undervalued parts of a personal injury claim, and insurance adjusters know exactly how to lowball them.

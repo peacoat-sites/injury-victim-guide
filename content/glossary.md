@@ -3,8 +3,8 @@ title: "Personal Injury Glossary: 43 Terms Explained in Plain English"
 date: 2026-07-15
 slug: "glossary"
 description: "Every personal injury term you keep running into, defined in plain English. 43 definitions, alphabetical, written for beginners."
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
 lastmod: 2026-07-16
 ---
 

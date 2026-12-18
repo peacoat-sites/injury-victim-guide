@@ -6,10 +6,10 @@ description: "A free 7-question self-reflection quiz to explore whether your sit
 slug: "could-you-have-a-personal-injury-claim"
 date: 2026-05-27T10:00:00+00:00
 tags: ["negligence laws", "lawsuit process"]
-author: "Lisa Anderson"
-author_slug: "lisa-anderson"
-author_title: "Car Accidents"
-author_bio: "Lisa Anderson is the byline used at Injury Victim Guide for articles on car accident claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
 ---
 After an [accident or injury](/accident-scene-photos-what-to-take/), you're left wondering: was this just bad luck, or do I actually have a case? The questions pile up. Did someone else cause this? Did I wait too long to act? Is any of this worth pursuing?

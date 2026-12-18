@@ -19,10 +19,10 @@ faqs:
    a: "Significantly. An attorney can object to questions outside the proper scope, prevent the paraphrase trap, advise you on what not to answer, and ensure the statement is taken fairly. If your own insurer requires a recorded statement, asking to have counsel present is a reasonable request they generally have to accommodate."
  - q: "What should I never say in a recorded statement, even if I think it's harmless?"
    a: "Avoid any speculation about fault ('I might have been going too fast'), any minimizing of your symptoms ('it's not that bad'), any reference to prior injuries without legal guidance, and any agreement with the adjuster's summary of what you said. Stick to direct observations: what you saw, what you felt, what happened step by step. If you don't know or don't remember, say exactly that."
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
-author_title: "Claims Process"
-author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You got a call from an insurance adjuster asking for a recorded statement. Maybe it came the same day as the accident, maybe a week later. Either way, you're probably sitting with that uneasy feeling of not knowing whether saying yes is the right move, and whether saying no will make you look guilty of something.

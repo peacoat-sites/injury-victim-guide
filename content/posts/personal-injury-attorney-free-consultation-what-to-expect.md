@@ -19,10 +19,10 @@ faqs:
    a: "In most personal injury contingency agreements, you owe no attorney fees if you lose. However, some firms charge for hard costs like court filing fees or expert reports regardless of outcome. Ask specifically about this before signing, and get the answer in writing."
  - q: "Can I consult more than one attorney before deciding?"
    a: "Yes, absolutely. There's no obligation created by attending a free consultation, and comparing two or three attorneys before committing is smart. Just be mindful of your state's statute of limitations so the process doesn't eat up time you don't have."
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
-author_title: "Claims Process"
-author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most articles about free consultations with personal injury attorneys spend 800 words telling you to "gather your documents and be honest." That's not useless advice, but it misses the part that actually matters: the consultation is a two-way interview, and most injured people walk in not realizing they're the ones doing the hiring.

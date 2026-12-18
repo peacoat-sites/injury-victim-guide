@@ -19,10 +19,10 @@ faqs:
    a: "This is recoverable. Don't spiral. What matters now is that you get medical care, document your symptoms thoroughly, and stop having unrecorded conversations with the adjuster. Anything you say can be noted in your claim file. You have the right to say: 'I've developed symptoms I need to address and I'll be in touch.' That's it. Then get to a doctor and consider speaking with an attorney before your next call with the insurer."
  - q: "How do I know if I need a personal injury attorney?"
    a: "If your symptoms required any medical treatment, caused missed work, or are ongoing, at minimum you should have a free consultation with a personal injury attorney. This is especially true if the other driver was at fault and their insurance is involved. Attorneys who specialize in personal injury cases know how to document delayed injuries, handle insurer negotiations, and calculate damages you might not think to include, like future treatment costs or loss of earning capacity. You don't have to commit to anything in a consultation."
-author: "Maya Rivera"
-author_slug: "maya-rivera"
-author_title: "Settlements"
-author_bio: "Maya Rivera is the byline used at Injury Victim Guide for articles on how injury claims are valued and negotiated. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You walked away from the fender-bender feeling shaken but okay. The other driver exchanged insurance info, a police officer filed a report, and you told everyone on the scene that you were fine. Three days later you wake up and can't turn your head. By day five, you're having headaches so severe you're calling out of work. Sound familiar? Many people in this situation think: "I feel stupid. I told them I wasn't hurt." You're not stupid. You're human. And what happened to your body is backed by real biology.

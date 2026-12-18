@@ -19,10 +19,10 @@ faqs:
    a: "Read it very carefully before you sign anything. You're generally fine signing a report that accurately documents the basic facts of the fall, where it happened, when, and that you reported it. You should not sign anything that includes language releasing the business from liability, accepting any fault, or characterizing your injuries as minor. If anything feels off, politely decline to sign until you've had a chance to review it."
  - q: "Do I need an attorney for a slip and fall claim?"
    a: "Not always, but often the answer is yes, especially if your injuries required medical treatment beyond a basic ER visit, if you missed work, or if liability is disputed. Personal injury attorneys in these cases typically work on a contingency fee, meaning they only get paid if you recover compensation. The initial consultation is almost always free. A claim that seems straightforward can get complicated quickly, and having someone who understands how insurers operate on your side is worth the conversation."
-author: "Maya Rivera"
-author_slug: "maya-rivera"
-author_title: "Settlements"
-author_bio: "Maya Rivera is the byline used at Injury Victim Guide for articles on how injury claims are valued and negotiated. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You walked across that parking lot a hundred times before. Then one morning, under a thin glaze of ice that looked like nothing more than wet pavement, your feet went out and the ground came up fast. Maybe you grabbed for something that wasn't there. Maybe you don't even remember the fall itself, just the sudden shock of cold pavement and the slow realization that something was wrong. If that's where you are right now, or if it happened recently and you're still sorting out what to do, you're in the right place. According to [the CDC's injury data](https://www.cdc.gov/injury/wisqars/), falls are the leading cause of nonfatal injuries treated in emergency rooms in the United States, and winter slips on ice and snow account for a significant portion of those visits every single year. That number isn't abstract when you're the one who fell.

@@ -19,10 +19,10 @@ faqs:
    a: "Two separate deadlines apply here. The workers' comp reporting deadline (notifying your employer) is typically 30 to 90 days from the injury, depending on the state. The statute of limitations for filing a workers' comp claim or a personal injury lawsuit is separate, typically one to three years from the date of injury, again depending on jurisdiction. Missing either deadline can be fatal to your claim. Don't let the workers' comp process lull you into thinking the civil lawsuit clock isn't also running."
  - q: "What if my employer says I don't qualify for workers' comp because I'm an independent contractor?"
    a: "This is a real and growing issue, particularly in gig economy and construction contexts. Employers sometimes misclassify workers as independent contractors to avoid workers' comp obligations. The legal test for worker classification isn't what your contract says. It's how the work relationship actually functions, including who controls how you work, whether you use the employer's equipment, and whether this work is central to the employer's business. If you suspect misclassification, a workers' comp attorney or your state's labor department can help you challenge it."
-author: "Rachel Thompson"
-author_slug: "rachel-thompson"
-author_title: "Medical Documentation"
-author_bio: "Rachel Thompson is the byline used at Injury Victim Guide for articles on medical treatment, documentation and recovery after an injury. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You slipped on a wet floor at work, hit the ground hard, and now you're lying there wondering whether this counts as a workers' comp claim or a personal injury lawsuit. The answer is: it depends on who owns that wet floor. Most articles skip right past that distinction and cost people real money.

@@ -19,10 +19,10 @@ faqs:
    a: "That depends on your state's fault rules. States use either 'contributory negligence' (where any fault on your part bars recovery, which only a handful of states still use), 'pure comparative negligence' (you recover minus your percentage of fault), or 'modified comparative negligence' (you recover as long as you're less than 50% or 51% at fault, depending on the state). Even if you bear some responsibility, you may still have a viable claim."
  - q: "Should I accept the first settlement offer?"
    a: "Almost never. First offers from insurance companies are almost always lower than what a fully documented claim is worth. Before accepting anything, you should have a clear understanding of your total damages, including future medical costs and non-economic losses. Have an attorney review any offer before you sign a release."
-author: "Denise Wallace"
-author_slug: "denise-wallace"
-author_title: "Workplace Injuries"
-author_bio: "Denise Wallace is the byline used at Injury Victim Guide for articles on workers' compensation and workplace injury claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You survived the crash. The other driver failed a field sobriety test at the scene, blew a 0.14 on the breathalyzer, and is currently sitting in a jail cell. You'd think that makes your injury claim straightforward. It doesn't. A DUI arrest doesn't automatically win you a civil lawsuit, and the insurance company representing that drunk driver is already working to limit what they pay you. Here's what that process actually looks like, and what you can do about it.

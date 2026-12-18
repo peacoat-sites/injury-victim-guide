@@ -6,10 +6,10 @@ description: "Understand why insurers deny slip and fall claims and what evidenc
 image: "/img/heroes/11113156.jpg"
 categories: ["Slip and Fall"]
 tags: ["slip and fall", "insurance tactics", "settlement negotiation"]
-author: "Rachel Thompson"
-author_slug: "rachel-thompson"
-author_title: "Medical Documentation"
-author_bio: "Rachel Thompson is the byline used at Injury Victim Guide for articles on medical treatment, documentation and recovery after an injury. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "slip-and-fall-claim-denied"
 affiliate_disclosure: true
 faqs:

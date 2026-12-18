@@ -21,10 +21,10 @@ faqs:
    a: "Receiving a partial payment or signing certain documents with an insurer might affect your claim depending on the language, but it does not automatically stop the statute of limitations clock. Some release forms, if you signed one, might actually have waived your right to sue for additional damages. Get a lawyer to review anything you signed before assuming you're still free to file."
  - q: "What if the accident was partly my fault?"
    a: "It depends entirely on your state's fault rule. In the five contributory-negligence jurisdictions (Alabama, Maryland, North Carolina, Virginia, and DC), any share of fault can bar recovery completely. In pure comparative states you recover something at any fault level, minus your percentage. Most states fall in the middle: your award shrinks by your fault share and disappears once you hit 50% or 51%. This is why insurers work so hard to pin a fault percentage on you."
-author: "Lisa Anderson"
-author_slug: "lisa-anderson"
-author_title: "Car Accidents"
-author_bio: "Lisa Anderson is the byline used at Injury Victim Guide for articles on car accident claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You filed a police report. You saw a doctor. You kept every receipt. And then life happened, the way it always does, and you put the folder in a drawer and told yourself you'd deal with it soon. Fourteen months later, you pull that folder out and start looking for a lawyer. That's when you hear the words that can hollow out your stomach: "I'm sorry, but the statute of limitations on your case may have already expired." In some states, that means your right to sue is completely gone, no matter how legitimate your claim, no matter how serious your injuries. Understanding deadlines before they become a crisis is the single most important thing you can do to protect yourself after an injury.

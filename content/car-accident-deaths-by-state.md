@@ -2,9 +2,9 @@
 title: "Car Accident Deaths by State: 2024 Federal Crash Data"
 slug: "car-accident-deaths-by-state"
 date: 2026-11-30
-author: "Lisa Anderson"
-author_slug: "lisa-anderson"
-author_title: "Car Accidents"
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 description: "Traffic deaths and death rates for every state in 2024, with the share tied to speeding, drinking drivers, pedestrians, motorcycles and rural roads, from NHTSA's FARS data."
 categories: ["Car Accidents"]
 featured_depth: true

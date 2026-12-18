@@ -3,8 +3,8 @@ title: "Personal Injury Settlement Calculator to Estimate Case Value"
 hide_title: true
 slug: "personal-injury-settlement-calculator"
 date: 2026-06-10
-author: "Rachel Thompson"
-author_slug: "rachel-thompson"
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
 description: "A personal injury settlement calculator estimates case value by multiplying economic damages by a severity factor, then adjusting for your share of fault."
 categories: ["Settlement Values"]
 image: ""

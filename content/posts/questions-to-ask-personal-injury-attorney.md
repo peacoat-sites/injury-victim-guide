@@ -19,10 +19,10 @@ faqs:
    a: "Yes. You always have the right to change representation. The complication is that your original attorney may place a lien on your eventual settlement for the work they performed. Before switching, talk to the new attorney about how that lien would be handled."
  - q: "What should I bring to a first consultation with a personal injury attorney?"
    a: "Bring everything you have: police or accident reports, medical records and bills, photos of injuries and the accident scene, insurance correspondence, your own written account of what happened, and any documentation of lost wages. The more a lawyer can see upfront, the more useful their assessment will be."
-author: "Maya Rivera"
-author_slug: "maya-rivera"
-author_title: "Settlements"
-author_bio: "Maya Rivera is the byline used at Injury Victim Guide for articles on how injury claims are valued and negotiated. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most people walk into a first consultation with a personal injury attorney and ask exactly one useful question: "Do I have a case?" That's not enough. Not even close.

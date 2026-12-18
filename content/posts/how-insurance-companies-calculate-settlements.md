@@ -19,10 +19,10 @@ faqs:
    a: "No. Pre-existing conditions are a complication, not a disqualifier. Under a legal doctrine called the 'eggshell plaintiff' rule, defendants are required to take injured people as they find them. If you had a degenerative disc condition that was asymptomatic before the accident, and the accident caused that condition to become painful and debilitating, you're entitled to compensation for the aggravation. The key is thorough documentation showing the difference between your baseline health before the accident and your condition afterward."
  - q: "Should I give a recorded statement to the insurance company?"
    a: "Be very careful here. You're typically required to cooperate with your own insurer under the terms of your policy, but you're generally not legally obligated to give a recorded statement to the other driver's insurance company. Adjusters are trained interviewers, and they ask questions designed to elicit statements that can later reduce your claim. Phrases like 'I'm doing okay' or 'I didn't see them coming' can be used against you. If you're represented by an attorney, all communications typically go through them. If you're not yet represented and the other insurer is pushing for a recorded st"
-author: "Maya Rivera"
-author_slug: "maya-rivera"
-author_title: "Settlements"
-author_bio: "Maya Rivera is the byline used at Injury Victim Guide for articles on how injury claims are valued and negotiated. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You filed a claim after a rear-end collision left you with whiplash, a totaled car, and three weeks of missed work. The other driver was clearly at fault. So why did the insurance company just offer you $4,200 when your medical bills alone are $6,800? That gap isn't an accident. It's math, and it's deliberate. Understanding the formula behind that offer is the first step to knowing whether you should take it, negotiate it, or get a lawyer involved.

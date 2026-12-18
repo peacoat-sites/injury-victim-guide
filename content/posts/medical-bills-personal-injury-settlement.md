@@ -19,10 +19,10 @@ faqs:
     a: "Yes. Medicare's right to recovery under federal law is not optional, and ignoring it can result in serious legal consequences for both you and your attorney. That said, the amount Medicare claims can sometimes be reduced, particularly if the settlement is less than the full value of your losses. Your attorney should be handling this directly with Medicare."
   - q: "Does taking a settlement mean I can't get more money later if my injuries get worse?"
     a: "In almost every case, yes. When you sign a settlement release, you're releasing all future claims related to that injury, even if your condition worsens unexpectedly. This is why it's so important not to settle before your doctors have a clear picture of your long-term prognosis. Settling too early is one of the most common and most costly mistakes injured people make. Before you sign, ask your doctor whether you have reached maximum medical improvement, meaning your condition has stabilized, and whether any future treatment, surgery, or ongoing care is likely."
-author: "Rachel Thompson"
-author_slug: "rachel-thompson"
-author_title: "Medical Documentation"
-author_bio: "Rachel Thompson is the byline used at Injury Victim Guide for articles on medical treatment, documentation and recovery after an injury. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're probably staring at a stack of medical bills right now, wondering whether the settlement check you're waiting on is actually going to cover any of it. Maybe you've already gotten the check and you're not sure why there's less money than you expected. Both situations are incredibly common, and both come with a confusion that nobody warned you about when this whole thing started.

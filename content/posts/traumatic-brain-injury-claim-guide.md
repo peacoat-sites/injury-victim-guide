@@ -8,10 +8,10 @@ categories: ["Serious Injuries"]
 tags: ["brain injury", "lawsuit process"]
 slug: "traumatic-brain-injury-claim-guide"
 affiliate_disclosure: true
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
-author_title: "Claims Process"
-author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Something most people don't realize: a traumatic brain injury can look completely invisible on a CT scan and still turn your life inside out. This happens to claimants all the time. The scan comes back "unremarkable." The adjuster notes it. And suddenly, a person who can't drive anymore, can't work a full day, can't sit in a room with noise without a migraine, is being told their injury is soft or minor or unverifiable. If that is happening to you, know that a clean scan is not the end of the question, and the rest of this guide explains how to document what the scan can't show.

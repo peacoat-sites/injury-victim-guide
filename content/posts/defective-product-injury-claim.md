@@ -19,10 +19,10 @@ faqs:
    a: "You're not required to, but it can help. The Consumer Product Safety Commission (CPSC) maintains a database of product injury reports at SaferProducts.gov, and filing there creates a public record that can surface similar incidents involving the same product. For food, drugs, and medical devices, the FDA has its own reporting systems. These filings support your claim indirectly by building evidence of a pattern."
  - q: "How long do product liability cases typically take?"
    a: "Honestly, this varies so much that specific timelines can be misleading. Straightforward cases that settle without litigation can resolve in months. Complex cases involving major manufacturers, multiple defendants, and significant injuries can take two to four years or longer if they go to trial. The CDC's injury data shows just how common product-related injuries are nationally, which also means courts and insurers have well-worn processes for handling them, for better and worse."
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
-author_title: "Claims Process"
-author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people who get hurt by a defective product assume their biggest problem is proving the product was dangerous. In reality, that's rarely where cases actually fall apart. The real problems are the ones nobody warns you about before you throw out the broken blender or accept that first phone call from the manufacturer's insurance rep.

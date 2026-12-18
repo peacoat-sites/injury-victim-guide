@@ -19,10 +19,10 @@ faqs:
    a: "Mediation is a structured negotiation session with a neutral third party, usually a retired judge or experienced attorney, who helps both sides find common ground. It's not binding, you don't have to accept anything. It's genuinely effective: success rates in civil personal injury mediation run around 70-80%, meaning most cases that reach mediation resolve there rather than proceeding to trial."
  - q: "If I turn down a settlement and lose at trial, do I owe money?"
    a: "Typically, you won't owe the defendant's legal fees just for losing, the U.S. system generally doesn't shift attorney fees to the losing party the way some countries do. However, you will be responsible for your own side's litigation costs, which your attorney may have advanced. If your attorney worked on contingency, review your fee agreement carefully to understand who bears litigation expenses in a zero verdict."
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
-author_title: "Claims Process"
-author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people who file personal injury claims picture a dramatic courtroom showdown. They imagine cross-examining the other driver, watching a jury deliberate, hearing a verdict read aloud. It almost never happens that way.

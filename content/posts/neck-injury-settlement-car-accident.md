@@ -19,10 +19,10 @@ faqs:
    a: "A release is a legal document you sign when you accept a settlement. It permanently closes your claim. Once signed, you cannot ask for more money if your injury worsens, requires additional surgery, or causes problems years later. Never sign a release before you fully understand your diagnosis, prognosis, and the total value of your damages."
  - q: "Does fault matter if I live in a no-fault state?"
    a: "Yes, but differently. No-fault states require you to go through your own insurer for medical expenses and lost wages up to your policy's PIP (Personal Injury Protection) limits, regardless of who caused the crash. However, most no-fault states still allow you to step outside the no-fault system and sue the at-fault driver when your injuries meet a certain threshold of severity. If you're in a no-fault state, understanding your PIP coverage and that threshold is essential."
-author: "Denise Wallace"
-author_slug: "denise-wallace"
-author_title: "Workplace Injuries"
-author_bio: "Denise Wallace is the byline used at Injury Victim Guide for articles on workers' compensation and workplace injury claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting in a parking lot, heart still racing, and the back of your neck is already starting to tighten. The other driver is apologetic. You feel mostly okay, so you wave it off, exchange insurance information, and drive home. Three days later, you can't turn your head without a sharp, shooting pain that wakes you up at 2 a.m. What happens next? And what is that injury actually worth to an insurance company? Those are the two questions this article is really about.

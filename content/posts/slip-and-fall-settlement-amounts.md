@@ -19,10 +19,10 @@ faqs:
     a: "Generally, no. You're typically required to cooperate with your own insurance company. You are not required to give a recorded statement to the at-fault party's insurer, and I strongly recommend against it before you've spoken with an attorney. Adjusters are trained to ask questions in ways that elicit statements they can use to reduce or deny your claim. A polite 'I'll have my attorney be in touch' is a complete and appropriate response."
   - q: "What documents should I keep from the very beginning?"
     a: "Keep everything: the incident report, photos of the scene and your injuries, medical records and bills, prescription receipts, correspondence with the property owner or their insurer, records of missed work, and any written statements from witnesses. A medical records organizer, available at office supply stores or on Amazon (this site may earn a commission), can help you keep everything in one place from day one. Organization isn't glamorous, but documentation is what lets you prove each part of your losses, and a claim with clear records is much harder for an insurer to discount than one that relies on memory."
-author: "Lisa Anderson"
-author_slug: "lisa-anderson"
-author_title: "Car Accidents"
-author_bio: "Lisa Anderson is the byline used at Injury Victim Guide for articles on car accident claims. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 When a broken drainage pipe causes a slip and fall, you might find yourself soaking wet with a throbbing ankle and an incident report form in hand, already wondering what your claim is worth. Settlement amounts vary widely, and understanding why matters for getting fair compensation. The number that shows up on a settlement check varies wildly, and understanding why is the most useful thing you can do right now.

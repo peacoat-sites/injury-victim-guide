@@ -19,10 +19,10 @@ faqs:
    a: "It depends on your state and your policy. In many states, UM claims are treated as 'not-at-fault' claims and can't be used to raise your rates. But this isn't universal. Ask your insurer directly, and read your policy. Going in informed is always better than a surprise at renewal time."
  - q: "Should I accept the first settlement offer from my insurance company?"
    a: "Almost never. First offers on UM claims are typically lower than what you may be entitled to. Once you accept a settlement and sign a release, that's usually final. You can't go back for more if your injuries worsen or you discover additional costs. Have an attorney review any offer before you sign anything."
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
-author_title: "Claims Process"
-author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **A hit and run insurance claim is usually paid through your own uninsured motorist (UM) coverage, but whether it applies depends on your policy and your state's rules, including whether the vehicles must have made physical contact.** A police report is often required before the insurer opens the claim. Collision coverage can repair the car, and MedPay, PIP or health insurance can pay medical bills, while UM payouts are capped at your policy limits.

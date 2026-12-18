@@ -19,10 +19,10 @@ faqs:
    a: "A release is the document that formally ends your claim in exchange for the settlement payment. Once you sign it, you cannot go back and ask for more money, even if your injuries turn out to be worse than expected. This is why settling before you've reached maximum medical improvement is so risky. Read any release carefully and make sure you understand every word before you sign."
  - q: "Can I handle my personal injury claim without an attorney?"
    a: "Yes, and for minor claims it may make sense. If your injuries were minor, treatment is complete, and the insurance company is offering what seems fair, you may not need representation. But be realistic about what you don't know. Insurance adjusters handle hundreds of claims a year. Most injured people handle one in a lifetime. For any claim involving significant injury, surgery, disability, lost wages, or disputed liability, having professional representation typically results in a better outcome, even after deducting attorney fees."
-author: "Rachel Thompson"
-author_slug: "rachel-thompson"
-author_title: "Medical Documentation"
-author_bio: "Rachel Thompson is the byline used at Injury Victim Guide for articles on medical treatment, documentation and recovery after an injury. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You wake up in a hospital bed after a car accident that wasn't your fault. A nurse hands you paperwork. Your phone has fourteen missed calls. Somewhere across town, an insurance adjuster is already opening a new claim file with your name on it. That adjuster works for the insurer, and the company's financial interest is to close your file for as little money as possible. Your job is to understand what comes next before you make a single move that could hurt you.

@@ -20,9 +20,9 @@ Articles are not reviewed by an attorney before publication. Use them as backgro
 
 The site owner audits published articles in batches, merging pages that overlap, deleting weak ones and correcting errors.
 
-## Who writes here
+## Who writes here
 
-The bylines on Injury Victim Guide (Denise Wallace, Jennifer Harris, Lisa Anderson, Maya Rivera, Rachel Thompson) are pen names, one for each area of coverage. They are not real individuals, they hold no professional licenses, and their profile images are illustrations, not photographs of real people.
+Every article carries one byline: "Injury Victim Guide Editorial Team". Articles used to appear under pen names, one per area of coverage. Those were retired in December 2026 and replaced with the team byline, so it is clear the articles come from the site rather than from individual named experts. The byline does not represent a licensed professional.
 
 ## Sources we rely on
 

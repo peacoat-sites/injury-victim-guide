@@ -19,10 +19,10 @@ faqs:
    a: "Damages generally fall into two categories. Economic damages are the concrete financial losses: medical bills, future medical costs, lost wages, and out-of-pocket expenses. Non-economic damages cover things like pain and suffering, loss of enjoyment of life, and emotional distress. In rare cases involving gross negligence, punitive damages are sometimes available, though that's uncommon in standard premises liability cases."
  - q: "What if the store manager was very apologetic? Does that mean they admit fault?"
    a: "An expression of sympathy or concern does not constitute a legal admission of liability. The manager saying 'I'm so sorry, are you okay?' is not the same as the store admitting negligence. That said, any statements made by store employees should be documented carefully in your written account, including who said what and when."
-author: "Rachel Thompson"
-author_slug: "rachel-thompson"
-author_title: "Medical Documentation"
-author_bio: "Rachel Thompson is the byline used at Injury Victim Guide for articles on medical treatment, documentation and recovery after an injury. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're walking through the produce section, basket in hand, thinking about what to make for dinner. Then your foot hits a wet patch near the misted vegetable display, and everything happens in less than a second. You're on the floor, your hip is screaming, and a teenage stock clerk is standing over you asking if you're okay. By the time you get home from the urgent care, the soreness has deepened into something that makes you wonder if this is going to be a bigger deal than you first thought.

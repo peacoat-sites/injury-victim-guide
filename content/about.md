@@ -11,15 +11,9 @@ layout: "about-page"
 
 Injury Victim Guide explains what happens after an accident or injury: insurance claims, settlement values, filing deadlines, medical documentation and working with a lawyer.
 
-## Who writes here
+## Who writes here
 
-Articles are published under pen names, each covering one part of the site:
-
-- **[Denise Wallace](/denise-wallace/)**: workers' compensation and workplace injury claims
-- **[Jennifer Harris](/jennifer-harris/)**: the injury claims process and the law behind it
-- **[Lisa Anderson](/lisa-anderson/)**: car accident claims
-- **[Maya Rivera](/maya-rivera/)**: how injury claims are valued and negotiated
-- **[Rachel Thompson](/rachel-thompson/)**: medical treatment, documentation and recovery after an injury
+Every article is published under one byline, the Injury Victim Guide Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 
 ## How we work
 

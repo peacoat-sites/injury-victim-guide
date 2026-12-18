@@ -19,10 +19,10 @@ faqs:
    a: "Every state has a statute of limitations, a deadline by which you must file your lawsuit or lose your right to do so. In most states, this runs between one and three years from the date of injury. But certain circumstances, like injuries involving government entities or claims where you didn't immediately discover the cause of your harm, can change that window. Don't assume you have time. Get advice early."
  - q: "Will I have to go to court to receive compensation?"
    a: "The vast majority of personal injury claims settle before trial. Estimates vary, but most sources suggest roughly 95% of civil cases settle out of court. That said, having an attorney prepared to go to trial often produces significantly better settlement offers. Insurance companies know when the person across the table is willing to walk into a courtroom, and it changes the math."
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
-author_title: "Claims Process"
-author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 
 lastmod: 2026-11-16T16:00:00Z
 ---

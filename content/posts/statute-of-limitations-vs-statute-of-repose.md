@@ -6,10 +6,10 @@ description: "Understand the critical difference between statute of limitations 
 image: "/img/heroes/9988769.jpg"
 categories: ["Personal Injury Basics"]
 tags: ["statute of limitations", "negligence laws"]
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
-author_title: "Claims Process"
-author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "statute-of-limitations-vs-statute-of-repose"
 affiliate_disclosure: true
 faqs:

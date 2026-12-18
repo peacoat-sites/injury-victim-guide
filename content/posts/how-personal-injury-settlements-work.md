@@ -19,10 +19,10 @@ faqs:
    a: "This is where your own policy becomes critical. Uninsured motorist (UM) coverage pays your damages when the at-fault driver has no insurance. Underinsured motorist (UIM) coverage steps in when their policy limits aren't enough to cover your losses. Check your own policy now, before you need it. Many people don't realize they have this coverage, or don't realize they can increase it affordably."
  - q: "Can I reopen a case after settling?"
    a: "With very limited exceptions, no. A signed settlement release is final. The narrow exceptions involve fraud, a mutual mistake about material facts, or in some jurisdictions, situations where injuries that were completely unknown and unknowable at the time later manifest. These exceptions are rare and hard to prove. This is exactly why settling before you've reached maximum medical improvement, and before you understand the full extent of your injuries, is so risky."
-author: "Jennifer Harris"
-author_slug: "jennifer-harris"
-author_title: "Claims Process"
-author_bio: "Jennifer Harris is the byline used at Injury Victim Guide for articles on the injury claims process and the law behind it. It is a pen name, not an attorney; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You rear-end someone at a stoplight, or a wet floor in a grocery store sends you to the ER, and suddenly you're staring at medical bills, a stack of insurance paperwork, and a phone that won't stop ringing with calls from adjusters. Most people have no idea what happens next. According to [the CDC's injury statistics](https://www.cdc.gov/injury/wisqars/), unintentional injuries are the leading cause of death for Americans aged 1 to 44, and millions more are injured seriously enough to miss work, rack up medical debt, and need long-term care. The majority of those people will eventually deal with a personal injury settlement, yet almost no one understands how that process actually works until they're already in the middle of it. Let me walk you through it.

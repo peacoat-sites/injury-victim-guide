@@ -19,10 +19,10 @@ faqs:
     a: "There's no single answer, but most slip and fall claims settle somewhere between a few months and two years from the date of injury. Cases with clear liability, good documentation, and cooperative insurers resolve faster. Cases involving surgery, permanent injury, disputed liability, or litigation take longer. Waiting until you've reached maximum medical improvement before settling is important because once you accept a settlement, you typically can't go back for more money even if your condition worsens."
   - q: "What if I signed an incident report and said I wasn't hurt?"
     a: "This comes up more often than you'd think. People are shaken, they want to minimize the situation, they don't feel the full extent of their injury in the moment. A statement saying you weren't hurt at the scene doesn't permanently bar your claim, but it does create a hurdle. The insurer will use it. The best approach is to be honest going forward, document when symptoms appeared or worsened, and get legal advice sooner rather than later."
-author: "Rachel Thompson"
-author_slug: "rachel-thompson"
-author_title: "Medical Documentation"
-author_bio: "Rachel Thompson is the byline used at Injury Victim Guide for articles on medical treatment, documentation and recovery after an injury. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Injury Victim Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're standing in a grocery store aisle, one moment upright and the next on the floor, stunned, your hip throbbing, a wet produce bag near your hand that nobody bothered to clean up. Or maybe it happened at a neighbor's apartment complex, or a big-box retail store with a freshly mopped floor and no warning sign in sight. However it happened, you're probably reading this from an uncomfortable place, physically and emotionally, wondering whether you even have a case, whether it's worth the trouble, and what on earth you're supposed to do next. That's exactly where we're going to start.
