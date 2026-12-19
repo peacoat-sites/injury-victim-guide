@@ -1,5 +1,5 @@
 ---
-title: "What You Need To Know About Wrongful Death Claims"
+title: "What You Need to Know About Wrongful Death Claims"
 date: 2026-06-06T12:21:38.282995+00:00
 draft: false
 description: "Learn how to file a wrongful death personal injury claim, understand your legal rights, and find out what compensation you may be entitled to after losing a lov"

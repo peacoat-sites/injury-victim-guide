@@ -1,5 +1,5 @@
 ---
-title: "40% of Car Accident Injuries Appear Later: When to See a Doctor"
+title: "When to See a Doctor After a Car Accident"
 date: 2026-07-20T13:20:15.290617+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false

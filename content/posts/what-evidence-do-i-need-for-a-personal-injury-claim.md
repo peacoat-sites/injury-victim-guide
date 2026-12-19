@@ -1,5 +1,5 @@
 ---
-title: "Evidence You Need To Win A Personal Injury Claim"
+title: "Evidence You Need to Win a Personal Injury Claim"
 date: 2026-06-10T14:33:12.907802+00:00
 draft: false
 description: "Discover what evidence you need for a personal injury claim, including medical records, photos, witness statements and more, to strengthen your case and secure "

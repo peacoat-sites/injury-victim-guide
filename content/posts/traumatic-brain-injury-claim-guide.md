@@ -1,5 +1,5 @@
 ---
-title: "How To Win Your Traumatic Brain Injury Claim"
+title: "How to Win Your Traumatic Brain Injury Claim"
 date: 2026-06-12T14:19:11.114572+00:00
 draft: false
 description: "Learn how to make a traumatic brain injury claim, understand your legal rights, and maximise your compensation with our expert step-by-step guide."

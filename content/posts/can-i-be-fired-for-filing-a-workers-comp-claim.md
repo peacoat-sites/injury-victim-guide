@@ -1,5 +1,5 @@
 ---
-title: "Your Right To File A Workers Comp Claim"
+title: "Your Right to File a Workers Comp Claim"
 date: 2026-06-21T13:21:10.430406+00:00
 draft: false
 description: "Filing a workers comp claim is legally protected. Learn your rights, what retaliation looks like, and what to do if your employer fires you for claiming benefit"

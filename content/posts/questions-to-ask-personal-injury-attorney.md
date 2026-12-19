@@ -1,5 +1,5 @@
 ---
-title: "Essential Questions To Ask Your Injury Attorney"
+title: "Essential Questions to Ask Your Injury Attorney"
 date: 2026-06-10T14:30:25.790469+00:00
 draft: false
 description: "Discover the essential questions to ask a personal injury attorney before hiring one, so you can find the best legal representation and maximize your compensati"

@@ -1,5 +1,5 @@
 ---
-title: "How To Win Your Pedestrian Accident Injury Claim"
+title: "How to Win Your Pedestrian Accident Injury Claim"
 date: 2026-06-01T15:35:19.721602+00:00
 draft: false
 description: "Learn how to make a pedestrian accident injury claim, what compensation you may be entitled to, and the key steps to take after being injured on the road."
