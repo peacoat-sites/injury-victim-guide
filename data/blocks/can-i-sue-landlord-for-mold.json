@@ -1,0 +1,19 @@
+{
+ "steps": {
+  "title": "Handle a mold problem with your landlord",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Document before touching anything",
+   "",
+   "See a doctor for symptoms",
+   "",
+   "Consider testing carefully",
+   "Know your remedies first",
+   ""
+  ],
+  "watch": {
+   "6": "Withholding rent improperly can lead to eviction, so check your state's rules first.",
+   "7": "If you're claiming serious health effects, a lawyer is the better call."
+  }
+ }
+}
