@@ -75,9 +75,9 @@ Go after what the other driver can't contradict.
 
 1. **Photos and video of the scene**, including vehicle positions if still there, skid marks, debris, signals, signs, and sightlines. The [Post-Accident Checklist](/post-accident-checklist/) lists what to capture.
 2. **Nearby cameras.** Businesses, doorbell cameras, and city traffic cameras often overwrite footage within days or weeks. Ask fast, and put the request in writing.
-3. **Your dashcam**, if you have one. Even a cheap one ends most "he said, she said" disputes.
+3. **Your dashcam:** If you have one. Even a cheap one ends most "he said, she said" disputes.
 4. **Vehicle data.** Many newer cars record speed, braking, and throttle before an impact in an event data recorder. Preserve the car; don't let it get scrapped or sold until someone has looked at this.
-5. **Witnesses**, even people who saw only part of it. Get names and phone numbers.
+5. **Witnesses:** Even people who saw only part of it. Get names and phone numbers.
 6. **Medical records** that tie your injuries to the impact consistently, which helps with damages even when fault is contested.
 
 An injury journal helps too. Dated notes about symptoms and missed work are more believable than memory a year later. Some people use a simple notebook or a claim organizer (the site may earn a commission if you buy through an Amazon link).

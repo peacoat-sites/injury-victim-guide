@@ -29,7 +29,7 @@ When you win a personal injury lawsuit, damages fall into two broad categories:
 
 **Economic damages** are your documented financial losses, medical bills, lost income, future treatment costs. These are generally uncapped in every state; juries may award whatever the evidence supports.
 
-**Non-economic damages**, pain, suffering, emotional distress, loss of enjoyment of life, disfigurement, are harder to quantify, which is precisely why some state legislatures have imposed caps. The theory is that caps reduce "runaway verdicts" and keep insurance costs down. Critics argue they disproportionately harm severely injured plaintiffs, particularly women and the elderly whose economic damages (lost wages) may be lower.
+**Non-economic damages:** Pain, suffering, emotional distress, loss of enjoyment of life, disfigurement, are harder to quantify, which is precisely why some state legislatures have imposed caps. The theory is that caps reduce "runaway verdicts" and keep insurance costs down. Critics argue they disproportionately harm severely injured plaintiffs, particularly women and the elderly whose economic damages (lost wages) may be lower.
 
 ## Types of Caps
 

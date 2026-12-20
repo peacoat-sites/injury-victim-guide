@@ -40,7 +40,7 @@ The wound not looking bad is almost irrelevant. Dog bites carry a disproportiona
 
 So. Within 24 hours:
 
-1. **Get medical attention**, even if the wound looks minor. This creates a dated record tying the injury to the incident. Walk-in urgent care works fine.
+1. **Get medical attention:** Even if the wound looks minor. This creates a dated record tying the injury to the incident. Walk-in urgent care works fine.
 2. **Call animal control** and file a report. This generates an official incident number, confirms the dog's identity and vaccination history, and documents the owner's identity independently of whatever they told you.
 3. **Photograph everything**: the wound before cleaning, the scene, the property, the dog if safely possible, any torn clothing.
 4. **Get witness contact information**. Neighbors who saw it happen. Anyone who came over after. Anyone the owner talked to.
