@@ -106,13 +106,15 @@
     pure:'Pure Comparative Negligence',
     mod50:'Modified Comparative Negligence (50% Bar)',
     mod51:'Modified Comparative Negligence (51% Bar)',
-    contrib:'Pure Contributory Negligence'
+    contrib:'Pure Contributory Negligence',
+    slight:'Slight/Gross Negligence Comparison'
   };
   var RULE_DESC = {
     pure:'You can recover damages even if you are partly at fault. Your award is reduced by your percentage of fault.',
     mod50:'You can recover damages only if you are less than 50% at fault. If you are 50% or more at fault, you are barred from any recovery.',
     mod51:'You can recover damages only if you are 50% or less at fault. At 51% or more, you are barred from any recovery.',
-    contrib:'Any degree of fault on your part, even 1%, can completely bar your recovery under this traditional rule.'
+    contrib:'Any degree of fault on your part, even 1%, can completely bar your recovery under this traditional rule.',
+    slight:'You recover only if your negligence was slight compared with the other party\'s; if it was, your award is reduced by your share of fault.'
   };
 
   function fmt(n){ return '$'+n.toLocaleString('en-US',{minimumFractionDigits:0,maximumFractionDigits:0}); }
