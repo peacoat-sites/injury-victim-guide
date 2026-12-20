@@ -1,7 +1,7 @@
 ---
 title: "When a Minor Crash Becomes a $5,000 Repair: ADAS and Your Claim"
 date: 2026-08-02T12:16:51.209014+00:00
-draft: false
+draft: true
 description: "When a Minor Crash Becomes a $5,000 Repair: ADAS and Your Claim. Learn how advanced driver assistance systems increase repair costs and affect insurance claims."
 image: "/img/heroes/3807517.jpg"
 categories: ["trending"]
@@ -24,7 +24,7 @@ The dollar amounts are real and they're significant. AAA research puts ADAS-equi
 
 ## Why Insurers Are Contesting These Costs Right Now
 
-I'll be honest: [insurance companies](/how-insurance-companies-calculate-settlements/) have a financial incentive to treat ADAS calibration as optional or excessive. If they can successfully argue that a calibration isn't strictly required by the damage, they can knock a significant dollar amount off a settlement or repair payment. The argument you'll hear from adjusters goes something like this: "The collision only affected the bumper cover, so we're not responsible for a sensor that was already there." That framing sounds logical. It often isn't.
+I'll be honest: [insurance companies](/pain-and-suffering-calculation-formula/) have a financial incentive to treat ADAS calibration as optional or excessive. If they can successfully argue that a calibration isn't strictly required by the damage, they can knock a significant dollar amount off a settlement or repair payment. The argument you'll hear from adjusters goes something like this: "The collision only affected the bumper cover, so we're not responsible for a sensor that was already there." That framing sounds logical. It often isn't.
 
 The Highway Loss Data Institute published findings in March 2026 confirming something important: while ADAS technology does reduce crash frequency, when crashes do happen, collision severity and repair costs go up because the sensors themselves sustain damage and must be replaced or recalibrated. That's not speculation. That's the institute's own conclusion. It matters for your claim because it directly counters the insurer's argument that calibration is somehow separate from the accident. If the crash damaged the sensor, the crash caused the calibration cost. Full stop.
 

@@ -2,7 +2,7 @@
 title: "Uninsured Motorist Accident: How to Protect Yourself"
 date: 2026-07-17T12:23:49.534491+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Involved in an accident with an uninsured driver? Learn the essential steps to document the incident, protect your rights, and recover damages."
 image: "/img/heroes/15534817.jpg"
 categories: ["Car Accidents"]

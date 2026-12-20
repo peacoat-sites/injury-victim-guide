@@ -42,7 +42,7 @@ Here's how insurance settlements actually work, explained clearly and directly.
 
 The biology of your neck works against you in a legal and financial sense. The cervical spine, the seven vertebrae running from the base of your skull down to your upper back, is packed with nerves, discs, and soft tissue. A collision doesn't need to be catastrophic to cause real damage there. Studies have documented cervical injury at impact speeds as low as 5 to 10 mph.
 
-Here's the problem: [soft tissue injuries](/soft-tissue-injury-settlement-amounts/) are largely invisible on standard X-rays. An adjuster reviewing your file sees a normal skeletal X-ray and mentally discounts your claim. This is absolutely standard practice. To counter it, ask your doctor to document your symptoms, range of motion limits, and exam findings in the chart, and keep every follow-up visit so the record shows an injury even when the imaging looks normal.
+Here's the problem: [soft tissue injuries](/average-settlement-for-whiplash-injury-2026/) are largely invisible on standard X-rays. An adjuster reviewing your file sees a normal skeletal X-ray and mentally discounts your claim. This is absolutely standard practice. To counter it, ask your doctor to document your symptoms, range of motion limits, and exam findings in the chart, and keep every follow-up visit so the record shows an injury even when the imaging looks normal.
 
 Delayed onset is the other complicating factor. Whiplash, herniated discs, and cervical strain can all take 24 to 72 hours to fully declare themselves. If you told the responding officer "I'm fine," that statement will appear in the police report and an insurance company will absolutely use it against you. This is why the advice to seek medical attention immediately, before you feel "bad enough," is not paranoia. It's strategic self-protection.
 
@@ -62,7 +62,7 @@ Here are the factors that carry the most weight:
 
 **Medical documentation.** This is the single biggest driver of settlement value. Every diagnosis, every treatment, every prescription, every specialist visit, every physical therapy session builds the foundation of your claim. Gaps in treatment look like evidence that you weren't really hurt. Consistency matters enormously.
 
-**Permanency and prognosis.** A whiplash that resolves in six weeks settles for far less than a [herniated disc at C5-C6](/how-much-is-a-herniated-disc-settlement-worth/) that requires surgery or causes chronic pain. If your doctor documents that your injury is likely permanent or will require future medical care, that changes things significantly. Future medical costs are compensable, and a good demand letter will account for them.
+**Permanency and prognosis.** A whiplash that resolves in six weeks settles for far less than a [herniated disc at C5-C6](/back-injury-settlement-amounts-car-accident/) that requires surgery or causes chronic pain. If your doctor documents that your injury is likely permanent or will require future medical care, that changes things significantly. Future medical costs are compensable, and a good demand letter will account for them.
 
 **Lost wages.** If your neck injury kept you out of work, those lost earnings are part of your damages. Document every day you missed. Get a letter from your employer. Self-employed? You'll need tax records and client records to establish your income loss.
 

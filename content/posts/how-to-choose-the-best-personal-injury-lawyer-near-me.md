@@ -34,7 +34,7 @@ The rest of this article explains when location matters, how contingency fees wo
 
 ## What "Near Me" Actually Means (and When It Doesn't Matter)
 
-Geography matters less than most people assume, but it's not completely irrelevant. Let me explain both halves of that.
+Geography matters less than most people assume, but it's not completely irrelevant. Both halves of that are explained below.
 
 For cases that go to trial, you want an attorney licensed in your state and ideally familiar with the local court system. Judges have personalities. Courtrooms have cultures. A lawyer who regularly appears in the 4th Judicial Circuit in Florida is going to have better instincts about what a local jury responds to than someone flying in from out of state. That's real, and worth factoring in.
 
@@ -94,7 +94,7 @@ Here are a few specific questions worth asking during a consultation, because th
 
 A woman in suburban Atlanta was rear-ended in 2024, suffered a herniated disc at L4-L5, and initially hired a high-volume firm she saw on a billboard. They settled her case for $42,000 after six months. She later consulted a second attorney (too late to undo the settlement), who looked at her MRI findings and said the case had potential value of $150,000 or more given the permanency of the injury. She couldn't recoup the difference. That settlement was final. → Lesson: speed isn't a virtue when you have a serious injury; the biggest cost of the wrong lawyer is invisible.
 
-A man in Houston with a moderate soft-tissue injury hired a boutique firm with strong trial credentials. Liability was clear (he was hit while stopped at a red light), and the insurer offered $18,000 to start. The attorney filed suit immediately, conducted discovery, and the case settled for $67,000 eight months later. The attorney didn't even have to go to trial; filing suit alone changed the math. → Filing suit, or credibly threatening to, is sometimes the entire negotiating move.
+For example, suppose a man in Houston with a moderate soft-tissue injury hired a boutique firm with strong trial credentials. Liability is clear (he was hit while stopped at a red light), and the insurer offers $18,000 to start. The attorney files suit immediately, conducts discovery, and the case settles for $67,000 eight months later. The attorney doesn't even have to go to trial; filing suit alone changes the math. → Filing suit, or credibly threatening to, is sometimes the entire negotiating move.
 
 Say a woman in a small town in rural Tennessee has been calling local attorneys and getting nowhere, because she assumed she needed someone within ten miles. This is a hypothetical example. If she widens her search to the nearest metro area and finds a PI specialist, her case, a premises liability slip-and-fall at a national chain store, may be accepted right away. The "local" attorneys she called may simply not focus on PI, or may have conflicts with the store's insurer. In that situation, distance was never the issue. If local calls go nowhere, search by specialty first and location second.
 

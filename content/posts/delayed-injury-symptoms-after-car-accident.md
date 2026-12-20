@@ -46,7 +46,7 @@ When a car hits you, your system floods with adrenaline and cortisol. These horm
 
 Soft tissue injuries add another layer. Muscles, tendons, ligaments don't always swell or hurt immediately. Inflammation takes time. A strained muscle on day one can be debilitating by day four, after the full inflammatory cascade kicks in.
 
-Whiplash is the classic case. Your head snaps backward and forward during impact, straining the neck. Research shows these symptoms often don't peak until 24 to 48 hours post-crash. Some people don't feel anything until a week later. The same pattern shows up with lower back injuries, shoulder problems, and certain concussions.
+Whiplash is the classic case. Your head snaps backward and forward during impact, straining the neck. These symptoms often don't peak until well after the crash. Some people don't feel anything until a week later. The same pattern shows up with lower back injuries, shoulder problems, and certain concussions.
 
 ---
 

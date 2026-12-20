@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 For example, suppose you're hit by a driver while crossing legally at a marked crosswalk. The driver apologizes and suggests their insurance will cover everything. Three weeks later you have a fractured ankle, mounting medical bills, and an insurance adjuster offering $1,800 to sign away all your rights. This scenario plays out thousands of times every year.
 
-Pedestrians hit by vehicles face longer recoveries and more complex legal battles than passengers in cars. The CDC's data is consistent on this. Yet most people have no idea what their claim is worth, what mistakes tank a case in the first 72 hours, or how insurance companies actually think. Let me explain what you need to know.
+Pedestrians hit by vehicles face longer recoveries and more complex legal battles than passengers in cars. The CDC's data is consistent on this. Yet most people have no idea what their claim is worth, what mistakes tank a case in the first 72 hours, or how insurance companies actually think. Here is what you need to know.
 
 ## Why Pedestrian Claims Are Different From Other Car Accident Cases
 

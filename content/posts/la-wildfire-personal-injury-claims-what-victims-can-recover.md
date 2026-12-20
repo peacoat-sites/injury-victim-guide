@@ -1,7 +1,7 @@
 ---
 title: "LA Wildfire Personal Injury Claims: What Victims Can Recover"
 date: 2026-06-28T12:21:47.302967+00:00
-draft: false
+draft: true
 description: "Learn what compensation LA wildfire victims may recover for injuries, property loss, and trauma. Understand your legal rights and how to pursue a personal injur"
 image: "/img/heroes/4271908.jpg"
 categories: ["trending"]

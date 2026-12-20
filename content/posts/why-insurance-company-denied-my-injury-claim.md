@@ -1,7 +1,7 @@
 ---
 title: "Why Insurance Companies Deny Injury Claims and How to Fight Back"
 date: 2026-06-28T12:23:57.881803+00:00
-draft: false
+draft: true
 description: "Discover the top reasons insurance companies deny injury claims and learn what steps you can take to appeal the decision and get the compensation you deserve."
 image: "/img/heroes/3760067.jpg"
 categories: ["Insurance Tactics"]

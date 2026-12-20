@@ -10,9 +10,9 @@ categories: ["Settlement Values"]
 image: ""
 faqs:
   - q: "How is a personal injury settlement calculated?"
-    a: "Settlements typically add up your economic damages, medical bills, lost wages, future medical costs, then multiply those by a 'pain and suffering' factor ranging from 1x to 20x depending on injury severity. The gross figure is then reduced by your percentage of fault and attorney fees."
+    a: "Settlements typically add up your economic damages, medical bills, lost wages, future medical costs, then multiply those by a 'pain and suffering' factor commonly ranging from 1.5x to 5x depending on injury severity, and higher for catastrophic injuries. The gross figure is then reduced by your percentage of fault and attorney fees."
   - q: "What is a pain and suffering multiplier?"
-    a: "A multiplier is a number applied to your economic damages to estimate pain and suffering (non-economic) compensation. Minor soft-tissue injuries typically use 1–2.5x; catastrophic or permanently disabling injuries can use 10–20x or more."
+    a: "A multiplier is a number applied to your economic damages to estimate pain and suffering (non-economic) compensation. Minor soft-tissue injuries typically use 1.5 to 2x; serious injuries with surgery and lasting limits use 4 to 5x; catastrophic or permanently disabling injuries can go above 5x."
   - q: "Does the at-fault percentage affect my settlement?"
     a: "Yes. In states with comparative negligence rules, your recovery is reduced by your share of fault. If a jury finds you 20% at fault, your total damages are reduced by 20%."
   - q: "How much do personal injury lawyers charge?"
@@ -38,12 +38,12 @@ Most personal injury settlements combine two categories of compensation:
 
 Insurance adjusters and plaintiff attorneys typically estimate non-economic damages by multiplying economic damages by a factor, commonly called the **pain and suffering multiplier**. That multiplier depends heavily on injury severity:
 
-- Minor injuries (soft tissue, whiplash): 1.0 to 2.5 times economic damages
-- Moderate injuries (fractures, surgery): 2.5 to 5.0 times
-- Severe injuries (permanent impairment): 5.0 to 10.0 times
-- Catastrophic injuries (disability, traumatic brain injury): 10.0 to 20.0 times or more
+- Minor injuries (soft tissue, whiplash): 1.5 to 2 times economic damages
+- Moderate injuries (fractures, recovery over a few months): 2.5 to 3.5 times
+- Severe injuries (surgery, permanent limitations): 4 to 5 times
+- Catastrophic injuries (disability, traumatic brain injury): 5 times or more, and highly case-specific
 
-These are general industry reference ranges, not guarantees. Some jurisdictions cap non-economic damages by statute, see our [state damage caps table](/state-damage-caps/) for details.
+These are general rules of thumb, the same ranges explained in our [pain and suffering guide](/pain-and-suffering-calculation-formula/), not guarantees. Some jurisdictions cap non-economic damages by statute. See our [state damage caps table](/state-damage-caps/) for details.
 
 ## Comparative Negligence and Your Recovery
 
@@ -53,7 +53,7 @@ If you were partially at fault for the accident, most states reduce your recover
 
 ## Why You Need an Attorney
 
-The calculator above gives a rough range, actual settlements are shaped by factors no algorithm can weigh:
+The calculator above gives a rough range. Actual settlements are shaped by factors no algorithm can weigh:
 
 - **Policy limits.** An at-fault driver insured for only $25,000 cannot pay you $200,000, no matter how severe your injuries.
 - **Liability disputes.** The other side will argue you were more at fault, or that your injuries were pre-existing.
@@ -67,6 +67,6 @@ If you are unsure where to start, our guide on how personal injury claims work w
 
 ## About These Estimates
 
-This tool uses published industry reference ranges for pain and suffering multipliers. It does not account for punitive damages (rare and reserved for egregious misconduct), property damage, or state-specific non-economic damage caps. Attorney fee estimates assume a standard 33% contingency, your agreement may differ, and fees rise if the case goes to trial.
+This tool uses common rule-of-thumb multiplier ranges, not a formula any court or insurer is bound by. It does not account for punitive damages (rare and reserved for egregious misconduct), property damage, or state-specific non-economic damage caps. Attorney fee estimates assume a standard 33% contingency. Your agreement may differ, and fees rise if the case goes to trial.
 
 *This page is for general educational purposes only. It does not constitute legal advice and does not create an attorney-client relationship. Always consult a licensed personal injury attorney for guidance specific to your situation.*

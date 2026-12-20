@@ -1,7 +1,7 @@
 ---
 title: "Louisiana's New 51% Fault Rule Is Changing Injury Claims Now"
 date: 2026-06-17T14:32:47.834310+00:00
-draft: false
+draft: true
 description: "Louisiana's new 51% fault rule now bars injury victims from recovering damages if they're more than half at fault. Learn how this law impacts your claim today."
 image: "/img/heroes/31474037.jpg"
 categories: ["trending"]

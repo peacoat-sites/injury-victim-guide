@@ -2,7 +2,7 @@
 title: "Whiplash Recovery Timeline: How Long Healing Takes"
 date: 2026-07-18T12:05:06.814097+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Learn realistic whiplash recovery timelines, from initial injury through full healing. Understand what affects recovery speed and when to seek help."
 image: "/img/heroes/4506214.jpg"
 categories: ["Serious Injuries"]
@@ -30,13 +30,13 @@ Nobody tells you it might take a year.
 
 Here's what surprises most people after a rear-[end accident](/rear-end-accident-injury-settlement/). They've got a neck brace, maybe some pain meds, and a doctor who told them to rest for a week or two. The assumption is often, "I just need to get through this week and I'll be fine." Sometimes that's true. For mild whiplash, a few weeks of discomfort and you're back to your life. But for a meaningful chunk of people, whiplash is a far slower, stranger injury than anyone warned them about.
 
-The way [companies calculate](/how-insurance-companies-calculate-settlements/) settlement timelines relies on average recovery curves. But the average hides a lot. Here's the real picture.
+The way [companies calculate](/pain-and-suffering-calculation-formula/) settlement timelines relies on average recovery curves. But the average hides a lot. Here's the real picture.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Mild whiplash typically resolves in 6-12 weeks; moderate-to-severe cases can take 6-24 months.</li><li style="margin:5px 0">About 50% of whiplash patients report some symptoms persisting at one year post-injury.</li><li style="margin:5px 0">Early active movement (not just rest) consistently shows better outcomes than immobilization.</li><li style="margin:5px 0">Delayed symptom onset of 24-48 hours after the crash is completely normal, not a sign you're faking.</li><li style="margin:5px 0">Documenting symptoms daily from day one protects both your health and any potential legal claim.</li></ul></div>
 
 ## What Whiplash Actually Does to Your Neck
 
-The name is almost too casual for what's happening. In a rear-[end collision](/what-to-do-after-a-rear-end-collision-not-at-fault/), your head snaps backward and then forward in roughly 300 milliseconds, faster than any voluntary muscle contraction can protect you. What tears or strains in that moment: the cervical (neck) muscles, the ligaments connecting your vertebrae, sometimes the facet joint capsules, and occasionally the intervertebral discs. The nervous system gets rattled too, which is why headaches, cognitive fog, and even jaw pain show up in people who only have "a sore neck."
+The name is almost too casual for what's happening. In a rear-[end collision](/rear-end-accident-injury-settlement/), your head snaps backward and then forward in roughly 300 milliseconds, faster than any voluntary muscle contraction can protect you. What tears or strains in that moment: the cervical (neck) muscles, the ligaments connecting your vertebrae, sometimes the facet joint capsules, and occasionally the intervertebral discs. The nervous system gets rattled too, which is why headaches, cognitive fog, and even jaw pain show up in people who only have "a sore neck."
 
 A common assumption, shared by many adjusters and patients alike, is that the severity of the crash predicts the severity of the injury. A low-speed fender bender means minor whiplash, the thinking goes. But the research doesn't fully support that. A 2016 study in the journal *Injury* found that crash severity had a surprisingly weak correlation with long-term whiplash outcomes. Individual factors, like age, prior neck problems, pre-existing anxiety, and how quickly someone started appropriate treatment, mattered more. So if your crash was minor but your symptoms are not, don't let anyone talk you out of getting evaluated, and don't assume a small impact means a short recovery.
 

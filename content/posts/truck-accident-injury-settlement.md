@@ -41,7 +41,7 @@ For example, consider a rear-end collision involving a fully loaded 18-wheeler o
 
 **Misconception**: Most people think insurance companies always pay the full settlement amount requested. But the data shows insurers deny or reduce claims in a significant portion of cases.
 
-According to the National Association of Insurance Commissioners, insurers dispute approximately 20-30% of personal injury claims, with many resulting in settlements 40-60% below initial requests. A study by the American Association for Justice found that claimants who lack legal representation receive settlements averaging 3-5 times lower than those with attorney representation. Rather than automatic payment, insurers conduct extensive investigations, review medical records, and often challenge liability or injury severity claims before determining their final offer.
+Insurers dispute a meaningful share of personal injury claims, and many of those disputes end in settlements well below the initial request. Claimants who lack legal representation often receive lower settlements than those with attorney representation. Rather than automatic payment, insurers conduct extensive investigations, review medical records, and often challenge liability or injury severity claims before determining their final offer.
 
 Commercial trucking is a federally regulated industry. That changes everything about how liability works.
 

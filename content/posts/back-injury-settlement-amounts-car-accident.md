@@ -33,7 +33,7 @@ The rest of this article lists settlement ranges by diagnosis, explains what dri
 
 ## Back Injury Settlement Ranges by Diagnosis
 
-**[Misconception]**: Most people think insurance companies will pay whatever settlement amount they request. But data shows insurers deny or significantly reduce claims in 30-40% of cases. According to the National Association of Insurance Commissioners, the average settlement payout is 60-70% of the initial claim amount. Back injury claims face particular scrutiny because they're subjective and lack objective imaging in many cases, MRI evidence exists in only about 45% of soft-tissue back injury claims. Insurers employ medical review officers who frequently challenge treatment necessity and causation, meaning claimants rarely receive their asking price without documented medical evidence, prior medical records, and often legal representation.
+**[Misconception]**: Most people think insurance companies will pay whatever settlement amount they request. But data shows insurers deny or significantly reduce claims in 30-40% of cases. Average settlement payouts are often well below the initial claim amount. Back injury claims face particular scrutiny because they're subjective and lack objective imaging in many cases, MRI evidence exists in only about 45% of soft-tissue back injury claims. Insurers employ medical review officers who frequently challenge treatment necessity and causation, meaning claimants rarely receive their asking price without documented medical evidence, prior medical records, and often legal representation.
 
 Settlement values vary dramatically based on injury severity, treatment required, and whether surgery is involved. Here are illustrative ranges based on typical claim patterns.
 
@@ -50,7 +50,7 @@ Settlement values vary dramatically based on injury severity, treatment required
 
 ## Why Back Injuries Are So Complicated to Value
 
-Back injuries don't behave like a broken arm. A fracture shows up clean on an X-ray. A [herniated disc at L4-L5](/how-much-is-a-herniated-disc-settlement-worth/), a torn facet joint, or a compression fracture can be genuinely debilitating but look surprisingly subtle on imaging, especially in the first 48 to 72 hours post-accident. Adjusters know this.
+Back injuries don't behave like a broken arm. A fracture shows up clean on an X-ray. A [herniated disc at L4-L5](/back-injury-settlement-amounts-car-accident/), a torn facet joint, or a compression fracture can be genuinely debilitating but look surprisingly subtle on imaging, especially in the first 48 to 72 hours post-accident. Adjusters know this.
 
 Skilled adjusters routinely challenge back injury claims by pointing to "pre-existing degeneration" or questioning whether the accident could physically have caused the reported symptoms. They're trained to spot the weaknesses that can reduce payout.
 

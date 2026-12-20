@@ -29,8 +29,6 @@ You filed the report, you iced the injury, and now you're sitting with a stack o
 
 The workers' comp process is more manageable than it looks, but it's also easier to undermine than most people realize. Many legitimately injured workers lose benefits they deserve, not because they are dishonest, but because they don't understand the system they are dealing with. That gap is fixable.
 
-Let me walk you through how this actually works.
-
 ## The First 72 Hours Matter More Than You Think
 
 Report the injury to your employer. I know that sounds obvious, but timing isn't just a formality here. Every state has a deadline by which you must report a workplace injury to keep your claim valid. Some states give you 30 days. California gives you 30 days too, but occupational disease injuries get longer windows. A handful of states will cut you off in as little as a week if you don't give written notice.
@@ -49,7 +47,7 @@ The adjuster will reach out to you, probably within a few business days. They'll
 
 During the investigation period, the carrier is deciding whether to accept or deny your claim. They'll review the incident report, your medical records, any witness statements, and sometimes surveillance (yes, really). They typically have between 14 and 30 days to make an initial decision, depending on the state.
 
-[If your claim is accepted](/permanent-disability-workers-comp-settlement/), you'll start receiving two main types of benefits: coverage for medical treatment related to the injury, and wage replacement if you miss time from work beyond a short waiting period (usually three to seven days). The wage replacement is called "temporary total disability" or TTD, and it's calculated as a percentage of your average weekly wage, typically around 66 percent in most states, subject to a weekly maximum that varies by state.
+[If your claim is accepted](/workers-compensation-claim-process/), you'll start receiving two main types of benefits: coverage for medical treatment related to the injury, and wage replacement if you miss time from work beyond a short waiting period (usually three to seven days). The wage replacement is called "temporary total disability" or TTD, and it's calculated as a percentage of your average weekly wage, typically around 66 percent in most states, subject to a weekly maximum that varies by state.
 
 ## The Part Nobody Reads Until They Need It
 

@@ -1,7 +1,7 @@
 ---
 title: "Personal Injury Mediation: How It Works and What to Expect"
 date: 2026-11-22T18:29:24.556027+00:00
-draft: false
+draft: true
 description: "Learn how mediation resolves personal injury cases outside court. Explore the process, costs, and benefits of settling your claim faster."
 image: "/img/heroes/7875987.jpg"
 categories: ["Case Outcomes"]
@@ -61,7 +61,7 @@ Costs vary widely by region, case complexity, and mediator seniority. Some retir
 
 Going to mediation too early is one of the most common mistakes in personal injury cases. If you haven't reached [maximum medical improvement](/what-is-maximum-medical-improvement-in-an-injury-claim/) (the point where your doctors say your condition has stabilized), you don't yet know your full damages. Settling before that point often means leaving money on the table for future medical care you haven't calculated yet.
 
-The right time is generally after you've completed treatment or reached maximum medical improvement, after all [medical records](/medical-records-release-sign-or-not/) and bills have been gathered, after any expert witnesses have been identified, and after discovery (the formal exchange of evidence) is substantially complete in a litigated case. That's the moment when both sides have enough information to negotiate honestly.
+The right time is generally after you've completed treatment or reached maximum medical improvement, after all [medical records](/how-to-document-injury-for-insurance-claim/) and bills have been gathered, after any expert witnesses have been identified, and after discovery (the formal exchange of evidence) is substantially complete in a litigated case. That's the moment when both sides have enough information to negotiate honestly.
 
 There are exceptions. If liability is crystal clear, the injuries are well-documented but relatively contained, and the insurer has shown good faith, early mediation can work. The calculus shifts case by case.
 

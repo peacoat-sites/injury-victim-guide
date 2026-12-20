@@ -1,7 +1,7 @@
 ---
 title: "Suing Someone With No Money: When It's Worth Pursuing"
 date: 2026-12-16T20:25:53.309878+00:00
-draft: false
+draft: true
 description: "Learn whether pursuing legal action against a broke defendant makes financial sense, what you can recover, and when to walk away."
 image: ""
 categories: ["Personal Injury Basics"]
@@ -33,7 +33,7 @@ So the real question isn't whether the defendant is broke. It's whether there's 
 
 ## Why "no money" usually isn't the right test
 
-[Personal injury claims](/what-is-a-personal-injury-claim/) are mostly insurance claims. When a driver rear-ends you, the question is rarely whether that driver can write a check. It's whether a liability policy sits behind them. Same for a dog bite (homeowner's or renter's policy), a slip and fall at a store (the business's commercial general liability policy), or an injury caused by someone on the job (the employer's policy).
+[Personal injury claims](/personal-injury-claim-process-step-by-step/) are mostly insurance claims. When a driver rear-ends you, the question is rarely whether that driver can write a check. It's whether a liability policy sits behind them. Same for a dog bite (homeowner's or renter's policy), a slip and fall at a store (the business's commercial general liability policy), or an injury caused by someone on the job (the employer's policy).
 
 Insurers have a contractual duty to defend and pay covered claims up to the policy limit. The defendant's personal poverty doesn't reduce that. Adjusters evaluate claims based on the policy and the strength of the case, not on whether the policyholder is wealthy.
 

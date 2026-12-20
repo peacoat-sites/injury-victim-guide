@@ -1,7 +1,7 @@
 ---
 title: "How Medical Records Strengthen Your Injury Claim"
 date: 2026-06-23T13:47:28.141395+00:00
-draft: false
+draft: true
 description: "Learn how medical records support your personal injury case, what to request, and how attorneys use them to prove damages and strengthen your claim."
 image: "/img/heroes/6129194.jpg"
 categories: ["Evidence and Documentation"]

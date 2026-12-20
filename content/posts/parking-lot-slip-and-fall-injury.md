@@ -1,7 +1,7 @@
 ---
 title: "Parking Lot Slip and Fall: Your Legal Rights"
 date: 2026-05-22T05:38:39.373153+00:00
-draft: false
+draft: true
 description: "Injured in a parking lot slip and fall? Learn about your legal rights, who may be liable, and how to pursue compensation for your injuries. Free case review ava"
 image: "/img/heroes/5231181.jpg"
 categories: ["Slip and Fall"]
@@ -33,7 +33,7 @@ A common mistake is assuming the store is responsible because you fell in the st
 
 Parking lot liability is a tangled web of ownership, leases, and maintenance contracts. A grocery store might lease its space from a commercial property management company, which contracts snow removal to a third-party vendor, which subcontracts the actual salting to a seasonal crew. When you fall on an icy surface, you could theoretically have a claim against any one of them, all of them, or in some cases, none of them if the condition was genuinely unforeseeable or existed for only a few minutes.
 
-The legal concept at play is called *[premises liability](/property-owner-liability-slip-and-fall/)*. It means property owners and occupiers have a legal duty to keep their property reasonably safe for people who are there lawfully. "Reasonably safe" does a lot of heavy lifting in that sentence. It doesn't mean perfect. It means the kind of care that a reasonable property manager would exercise given what they knew or should have known about the hazard.
+The legal concept at play is called *[premises liability](/wet-floor-slip-and-fall-injury/)*. It means property owners and occupiers have a legal duty to keep their property reasonably safe for people who are there lawfully. "Reasonably safe" does a lot of heavy lifting in that sentence. It doesn't mean perfect. It means the kind of care that a reasonable property manager would exercise given what they knew or should have known about the hazard.
 
 The outcome depends heavily on the state you're in. Some states follow *contributory negligence* rules, where if you're found even 1% at fault, you can be barred from recovery entirely. Most states now use some version of *comparative negligence*, where your compensation gets reduced by your percentage of fault. Looking down at your phone while walking? That matters. Wearing shoes with no traction in a blizzard? That gets argued too.
 
@@ -43,7 +43,7 @@ Not all parking lot hazards are created equal when it comes to legal viability. 
 
 The hazards that tend to produce the most defensible claims are the ones that were visible, persistent, and known (or should have been known) to the property owner:
 
-**[Ice and snow accumulation](/ice-and-snow-slip-and-fall-claim/)** is the biggest category in northern states. When a store opens for business and fails to salt or sand walkways despite knowing a freeze occurred overnight, that's different from black ice that formed an hour before you arrived.
+**[Ice and snow accumulation](/slip-and-fall-injury-claim-process/)** is the biggest category in northern states. When a store opens for business and fails to salt or sand walkways despite knowing a freeze occurred overnight, that's different from black ice that formed an hour before you arrived.
 
 **Potholes and cracked asphalt** are almost better for claimants in one specific way: they're usually obvious and documented over time. If a pothole has been there for six months and the property owner never repaired it, that history matters enormously.
 

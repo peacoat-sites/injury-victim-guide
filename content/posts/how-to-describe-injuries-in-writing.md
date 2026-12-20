@@ -1,7 +1,7 @@
 ---
 title: "Writing Realistic Injuries: Techniques for Authentic Detail"
 date: 2026-12-04T19:47:41.471527+00:00
-draft: false
+draft: true
 description: "Learn how to describe injuries in fiction with anatomical accuracy, emotional impact, and sensory detail that feels authentic to readers."
 image: "/img/heroes/11748826.jpg"
 categories: ["Evidence and Documentation"]

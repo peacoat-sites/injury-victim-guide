@@ -32,7 +32,7 @@ The law also requires autonomous vehicles to transmit collision data immediately
 
 ## Why "Driver Negligence" Is the Wrong Frame
 
-Every instinct you have from a normal [car accident](/headaches-after-a-car-accident-when-to-worry/) doesn't apply here. There's no driver to blame. No one was texting. No one ran a red light out of impatience.
+Every instinct you have from a normal [car accident](/delayed-injury-symptoms-after-car-accident/) doesn't apply here. There's no driver to blame. No one was texting. No one ran a red light out of impatience.
 
 In a robotaxi crash, liability moves to the manufacturer and the fleet operator under California's strict product liability doctrine. That means you're not trying to prove someone was careless. You're trying to prove the vehicle had a defect, either in design, manufacturing, or software, and that defect caused your injury. That's a different legal claim, and it requires different evidence.
 

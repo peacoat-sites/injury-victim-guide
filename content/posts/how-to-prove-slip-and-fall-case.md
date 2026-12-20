@@ -1,7 +1,7 @@
 ---
 title: "Evidence You Need to Win a Slip and Fall Case"
 date: 2026-05-20T01:34:30.462641+00:00
-draft: false
+draft: true
 description: "Learn how to prove a slip and fall case with key evidence, witness statements, and legal strategies to strengthen your claim and maximize your compensation."
 image: "/img/heroes/12755550.jpg"
 categories: ["Slip and Fall"]

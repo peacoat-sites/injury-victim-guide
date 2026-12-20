@@ -50,7 +50,7 @@ Here's roughly how it unfolds:
 2. **Report the incident.** Notify the at-fault party's insurer and, depending on your policy, your own.
 3. **Treat until MMI.** This could take weeks or many months. Don't let anyone pressure you to skip this step.
 4. **Collect your records.** Medical records, bills, lost wage documentation, property damage estimates. Organizing this is genuinely time-consuming. Some people find a dedicated medical records organizer helpful here. *(Note: this site may earn a small commission if you purchase through our links.)*
-5. **[Send a demand letter](/how-personal-injury-settlements-work/).** You or your attorney sends a formal demand outlining your injuries, treatment, and the compensation you're seeking.
+5. **[Send a demand letter](/personal-injury-claim-process-step-by-step/).** You or your attorney sends a formal demand outlining your injuries, treatment, and the compensation you're seeking.
 6. **Negotiate.** The insurer responds, usually with a lower counteroffer. Back-and-forth negotiation follows.
 7. **Accept, reject, or file suit.** If the insurer offers something fair, you settle. If not, you decide whether to take the case to court.
 

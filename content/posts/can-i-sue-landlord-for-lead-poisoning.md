@@ -1,7 +1,7 @@
 ---
 title: "Can You Sue Your Landlord for Lead Poisoning?"
 date: 2026-11-23T22:36:50.575085+00:00
-draft: false
+draft: true
 description: "Learn your legal rights if you've been exposed to lead in a rental property, what damages you can claim, and how to build a strong case."
 image: "/img/heroes/9990266.jpg"
 categories: ["Other Injury Types"]
@@ -35,7 +35,7 @@ The harder questions are what you need to prove, what your claim might be worth,
 
 Lead paint in residential housing was banned for consumer use in the United States in 1978. Any building constructed before that year may contain lead-based paint, and the older the building, the more likely it is. This isn't controversial or disputed, the U.S. Department of Housing and Urban Development (HUD) and the EPA have documented this for decades.
 
-Federal law requires landlords renting pre-1978 housing to disclose any known lead-based paint or hazards to tenants before the lease is signed. That obligation comes from the Residential Lead-Based Paint Hazard Reduction Act of 1992 (also called Title X), and the EPA and HUD jointly enforce it. Landlords must give tenants the EPA pamphlet "Protect Your Family From Lead in Your Home," disclose what they know, and include specific language in lease agreements. Skipping any of those steps is itself a federal violation, separate from any [personal injury claim](/what-is-a-personal-injury-claim/).
+Federal law requires landlords renting pre-1978 housing to disclose any known lead-based paint or hazards to tenants before the lease is signed. That obligation comes from the Residential Lead-Based Paint Hazard Reduction Act of 1992 (also called Title X), and the EPA and HUD jointly enforce it. Landlords must give tenants the EPA pamphlet "Protect Your Family From Lead in Your Home," disclose what they know, and include specific language in lease agreements. Skipping any of those steps is itself a federal violation, separate from any [personal injury claim](/personal-injury-claim-process-step-by-step/).
 
 Beyond the federal disclosure rules, most states have their own landlord-tenant statutes that require landlords to maintain rental housing in a habitable condition. Lead hazards, especially deteriorating or peeling paint, typically violate those habitability standards. Some states, like New York and Massachusetts, have even more aggressive lead laws that impose affirmative duties to test and remediate lead paint regardless of whether the landlord actually knew about it. If you're in one of those states, your position is considerably stronger.
 

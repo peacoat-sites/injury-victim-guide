@@ -12,7 +12,7 @@ author_title: "Editorial team"
 author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
 ---
-After an [accident or injury](/accident-scene-photos-what-to-take/), you're left wondering: was this just bad luck, or do I actually have a case? The questions pile up. Did someone else cause this? Did I wait too long to act? Is any of this worth pursuing?
+After an [accident or injury](/how-to-document-injury-for-insurance-claim/), you're left wondering: was this just bad luck, or do I actually have a case? The questions pile up. Did someone else cause this? Did I wait too long to act? Is any of this worth pursuing?
 
 This 7-question quiz won't evaluate your case or promise any outcome. What it will do is walk you through the common factors people weigh before calling a lawyer, so you can figure out if that conversation is even worth having.
 

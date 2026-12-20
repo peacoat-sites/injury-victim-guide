@@ -1,7 +1,7 @@
 ---
 title: "How Personal Injury Claims Work: A Claimant's Guide"
 date: 2026-05-20T17:54:18.255842+00:00
-draft: false
+draft: true
 description: "Find out what a personal injury claim is, how the process works, and what compensation you could be entitled to if you've been injured due to someone else's neg"
 image: "/img/heroes/6077114.jpg"
 categories: ["Personal Injury Basics"]

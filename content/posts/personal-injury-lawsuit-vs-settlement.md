@@ -1,7 +1,7 @@
 ---
 title: "Personal Injury Lawsuit vs Settlement: How to Decide"
 date: 2026-05-22T00:41:26.764156+00:00
-draft: false
+draft: true
 description: "Unsure whether to file a personal injury lawsuit or accept a settlement? Learn the key differences, pros, cons, and how to decide which option is right for you."
 image: "/img/heroes/37732188.jpg"
 categories: ["Personal Injury Basics"]

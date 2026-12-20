@@ -1,7 +1,7 @@
 ---
 title: "How Permanent Disability Workers Comp Settlements Work"
 date: 2026-06-02T12:56:25.200077+00:00
-draft: false
+draft: true
 description: "Get the facts on permanent disability workers comp settlements, including how payouts are calculated, what affects your amount, and how to maximize your compens"
 image: "/img/heroes/7821684.jpg"
 categories: ["Workers Compensation"]

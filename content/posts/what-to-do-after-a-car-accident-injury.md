@@ -1,7 +1,7 @@
 ---
 title: "Your First Steps After a Car Accident Injury"
 date: 2026-05-23T22:36:58.703370+00:00
-draft: false
+draft: true
 description: "Discover essential steps to take after a car accident injury, from seeking medical care to documenting evidence and filing insurance claims for compensation."
 image: "/img/heroes/11985980.jpg"
 categories: ["Car Accidents"]
@@ -81,7 +81,7 @@ You are required to report the accident to your own insurance company, usually w
 
 When the other insurer makes an offer, don't accept it without understanding what you're giving up. Accepting a settlement means signing a release, which permanently closes your claim. If your back injury turns out to need surgery six months later, that earlier settlement is gone. The Insurance Information Institute notes that settlements are legally binding agreements, which is exactly why understanding the full scope of your injuries before settling is critical.
 
-To understand how adjusters actually calculate offers, this article on [how insurance companies calculate settlements](/how-insurance-companies-calculate-settlements/) breaks down the math in plain terms.
+To understand how adjusters actually calculate offers, this article on [how insurance companies calculate settlements](/pain-and-suffering-calculation-formula/) breaks down the math in plain terms.
 
 ---
 
@@ -104,14 +104,14 @@ Use this as a checklist.
 
 **Days 6 to 14:**
 - Gather all medical bills and receipts related to the accident
-- Track any lost wages; your employer can provide documentation. Learn more about [lost wages in personal injury settlements](/lost-wages-in-personal-injury-settlement/) because this is money many people leave on the table
+- Track any lost wages; your employer can provide documentation. Learn more about [lost wages in personal injury settlements](/personal-injury-settlement-calculator/) because this is money many people leave on the table
 - Consult with a personal injury attorney, most offer free consultations
 - Do not give a recorded statement to the other driver's insurer without legal guidance
 
 **Days 15 to 30:**
 - Continue medical treatment and documentation
 - Begin compiling a demand package if you're handling the claim yourself, or work with your attorney
-- Research what factors might increase or decrease your claim's value; understanding the [factors that increase settlement value](/factors-that-increase-settlement-value/) can make a real difference in what you ultimately recover
+- Research what factors might increase or decrease your claim's value; understanding the [factors that increase settlement value](/how-to-negotiate-higher-personal-injury-settlement/) can make a real difference in what you ultimately recover
 
 ---
 
@@ -125,7 +125,7 @@ According to Nolo's personal injury resources, claimants who hire attorneys typi
 
 You should also understand that personal injury cases have statutes of limitations, meaning legal deadlines. Miss the deadline and your right to sue is gone forever. In most states that deadline is two to three years from the accident date, but it varies. Don't assume you have unlimited time.
 
-If you're unsure whether your situation qualifies, this resource on [whether you have a personal injury case](/do-i-have-a-personal-injury-case/) can help you think it through.
+If you're unsure whether your situation qualifies, this resource on [whether you have a personal injury case](/do-i-have-a-case/) can help you think it through.
 
 ---
 

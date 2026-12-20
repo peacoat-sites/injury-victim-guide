@@ -1,7 +1,7 @@
 ---
 title: "File a Complaint Against Your Insurance Company: Step-by-Step"
 date: 2026-12-12T04:18:33.412982+00:00
-draft: false
+draft: true
 description: "Learn how to file a formal complaint against your insurance company, including what to document, where to submit, and what to expect from regulators."
 image: "/img/heroes/7731332.jpg"
 categories: ["Insurance Tactics"]

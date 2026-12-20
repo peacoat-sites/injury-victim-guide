@@ -1,7 +1,7 @@
 ---
 title: "What Happens at a Deposition: The Complete Process Explained"
 date: 2026-12-06T19:21:01.066956+00:00
-draft: false
+draft: true
 description: "Learn what to expect at a deposition, from questioning techniques to rules of conduct. Essential guide for witnesses and defendants."
 image: "/img/heroes/4427498.jpg"
 categories: ["Case Outcomes"]
@@ -43,7 +43,7 @@ One note on timing: depositions happen during the "discovery" phase, after a law
 
 ## What they're actually trying to do
 
-The defense lawyer isn't mainly trying to learn facts. They already have your medical records and the [police report](/police-report-personal-injury-claim/). They're trying to lock in your story, find inconsistencies, and see how you'd come across to a jury.
+The defense lawyer isn't mainly trying to learn facts. They already have your medical records and the [police report](/how-to-document-injury-for-insurance-claim/). They're trying to lock in your story, find inconsistencies, and see how you'd come across to a jury.
 
 Expect questions about:
 

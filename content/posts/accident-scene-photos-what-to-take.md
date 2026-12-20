@@ -1,7 +1,7 @@
 ---
 title: "Photos You Need for Car Accident Claims That Hold Up"
 date: 2026-06-27T12:22:06.429883+00:00
-draft: false
+draft: true
 description: "Learn exactly which accident scene photos to take after a crash to protect your claim and document damage, injuries, and road conditions effectively."
 image: "/img/heroes/35162427.jpg"
 categories: ["Evidence and Documentation"]
@@ -30,7 +30,7 @@ Most people take three photos at an accident scene. A shot of the cars, a shot o
 
 They haven't. Those three photos rarely tell the story that actually matters. An adjuster reviewing them sees damage and a plate, but nothing about where the cars were in the lane, how the crash happened, or what the road and signals looked like. A useful test: if someone who was not there could not work out who did what from your photos alone, you need more.
 
-Incomplete accident scene documentation often defaults to the official version of events: the [police report](/police-report-personal-injury-claim/), the other driver's statement, and whatever the insurance company already suspects about how the crash happened. A few photos of vehicle damage alone may not shift this narrative.
+Incomplete accident scene documentation often defaults to the official version of events: the [police report](/how-to-document-injury-for-insurance-claim/), the other driver's statement, and whatever the insurance company already suspects about how the crash happened. A few photos of vehicle damage alone may not shift this narrative.
 
 Many people assume the police will document everything for them. They won't. Police officers are there to manage a chaotic scene, redirect traffic, and write a report. They are not building your personal injury case. Their photos, if they take any, serve the investigation. A good officer might snap a dozen pictures. A busy one might take two. You cannot count on it, so treat your own photos as the record and take them even if an officer is photographing the scene.
 

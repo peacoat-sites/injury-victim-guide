@@ -35,7 +35,7 @@ Most people are stressed, in pain, maybe out of work. They get a check offer and
 
 The Insurance Information Institute [acknowledges that settlement negotiations are expected in personal injury claims](https://www.iii.org/), and that insurers factor in the likelihood of litigation when calculating offers. Translation: if you look like someone who will fight, you'll usually get more.
 
-Understanding [how insurance companies calculate settlements](/how-insurance-companies-calculate-settlements/) is genuinely the first step to countering their math with your own.
+Understanding [how insurance companies calculate settlements](/pain-and-suffering-calculation-formula/) is genuinely the first step to countering their math with your own.
 
 ## Build Your Case Before You Negotiate Anything
 
@@ -52,7 +52,7 @@ Next, build your economic damages file:
 
 Non-economic damages, meaning pain and suffering, are harder to document but equally important. A personal journal tracking your daily pain levels, activities you couldn't do, sleep disruption, and emotional toll is surprisingly powerful evidence. Some attorneys call it a "pain diary." You can keep a simple one in a notebook, but if you want something more structured, an [injury and symptom tracking workbook](https://www.amazon.com/s?k=injury+symptom+journal) from Amazon can help you stay consistent (note: this site may earn a small commission on qualifying purchases).
 
-If you're not sure what damages you can even claim, the guide on [how much your personal injury case is worth](/how-much-is-my-personal-injury-case-worth/) breaks down the categories clearly.
+If you're not sure what damages you can even claim, the guide on [how much your personal injury case is worth](/personal-injury-settlement-calculator/) breaks down the categories clearly.
 
 ## Know Your Numbers: How to Calculate a Counter-Demand
 
@@ -108,7 +108,7 @@ Here's something the industry doesn't advertise: studies consistently show that 
 
 The attorney's involvement alone often shifts the adjuster's posture. It signals litigation is possible, and litigation is expensive for everyone.
 
-If you're still figuring out whether you even have a viable claim, start with this honest breakdown of [whether you have a personal injury case](/do-i-have-a-personal-injury-case/) before investing more time in the process.
+If you're still figuring out whether you even have a viable claim, start with this honest breakdown of [whether you have a personal injury case](/do-i-have-a-case/) before investing more time in the process.
 
 ## Protecting Yourself: Common Mistakes That Kill Settlements
 
@@ -120,7 +120,7 @@ Strong claims often get weakened by avoidable mistakes.
 
 **Giving a recorded statement without preparation.** You may be asked to give a recorded statement to the other driver's insurance company. You're generally not required to do this, and doing so without guidance can seriously hurt your claim. Anything you say will be used to minimize your payout.
 
-**Not tracking lost wages properly.** This is one of the most undervalued damage categories. The full picture of [lost wages in a personal injury settlement](/lost-wages-in-personal-injury-settlement/) includes more than your base salary, and failing to document it completely leaves real money unclaimed.
+**Not tracking lost wages properly.** This is one of the most undervalued damage categories. The full picture of [lost wages in a personal injury settlement](/personal-injury-settlement-calculator/) includes more than your base salary, and failing to document it completely leaves real money unclaimed.
 
 The negotiation process feels unequal because it is, at least at the start. The adjuster does this every day. You're doing it once, while you're hurt and stressed. But information levels the playing field. Know your damages down to the dollar. Document everything. Don't rush. And don't be afraid to bring in a professional when the complexity demands it. You have more leverage than that first offer suggests.
 

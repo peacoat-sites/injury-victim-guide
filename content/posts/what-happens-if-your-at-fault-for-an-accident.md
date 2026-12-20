@@ -1,7 +1,7 @@
 ---
 title: "At-Fault Car Accident: Your Legal and Financial Obligations"
 date: 2026-11-24T21:08:53.297216+00:00
-draft: false
+draft: true
 description: "Learn what happens when you're at fault for a car accident, including insurance liability, legal consequences, and steps to take after the collision."
 image: "/img/heroes/11985249.jpg"
 categories: ["Car Accidents"]
@@ -37,7 +37,7 @@ That's the outline. The details matter a lot more.
 
 Fault in a car accident is a legal conclusion, not just a police officer's opinion. Most states use a negligence standard: someone acted carelessly, that carelessness caused the crash, and someone else was harmed. The at-fault driver is the one whose negligence the evidence points to.
 
-A few things trip people up here. The [police report](/police-report-personal-injury-claim/) does not legally determine fault. It's one piece of evidence, often a significant one, but insurers, attorneys, and courts make their own determinations independently. The adjuster handling the other driver's claim is not on your side. They're gathering evidence to support paying out what they must, while protecting their own company's exposure.
+A few things trip people up here. The [police report](/how-to-document-injury-for-insurance-claim/) does not legally determine fault. It's one piece of evidence, often a significant one, but insurers, attorneys, and courts make their own determinations independently. The adjuster handling the other driver's claim is not on your side. They're gathering evidence to support paying out what they must, while protecting their own company's exposure.
 
 Also worth knowing: comparative fault. Most states don't require one driver to be 100% responsible. Under comparative negligence rules (used in various forms by most states), fault can be split. If you were 70% at fault and the other driver was 30% at fault for not signaling, their recovery from you is reduced accordingly. If your state uses modified comparative negligence, a party more than 50% (or 51%, depending on the state) at fault typically can't recover damages at all. A handful of states still use contributory negligence, where any fault on the other party's part bars their claim entirely. The rules differ enough that your state's specific framework genuinely changes the financial math. If you want to see how shared fault might affect a settlement in your state, the [Comparative Negligence calculator](/comparative-negligence-calculator/) on this site walks through the numbers.
 

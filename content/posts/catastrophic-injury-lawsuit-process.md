@@ -1,7 +1,7 @@
 ---
 title: "Catastrophic Injury Lawsuits: What the Process Looks Like"
 date: 2026-06-02T12:53:59.048680+00:00
-draft: false
+draft: true
 description: "Learn how catastrophic injury lawsuits work, from filing a claim to settlement or trial. Understand your legal rights and steps to pursue maximum compensation."
 image: "/img/heroes/6129152.jpg"
 categories: ["Serious Injuries"]

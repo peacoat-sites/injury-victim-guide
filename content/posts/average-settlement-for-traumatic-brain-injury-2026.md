@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Nobody can tell you what your traumatic brain injury case is worth. Not a personal injury attorney you found at 2 a.m., not a settlement calculator you stumbled across online. What this guide can do is explain why most of what you'll read about "average TBI settlements" is either dangerously misleading or so vague it's useless, and give you a more honest picture of what actually drives value.
 
-Let me start with the number everyone wants: studies and jury verdict databases consistently show TBI settlements ranging from under $100,000 for mild cases to well over $10 million for severe ones. A 2023 analysis by Jury Verdict Research put the median plaintiff verdict in [traumatic brain injury cases](/traumatic-brain-injury-claim-guide/) at roughly $1.2 million. That sounds impressive until you understand what that number actually means, where it comes from, and why it probably tells you almost nothing about your specific situation.
+Let me start with the number everyone wants: studies and jury verdict databases consistently show TBI settlements ranging from under $100,000 for mild cases to well over $10 million for severe ones. A 2023 analysis by Jury Verdict Research put the median plaintiff verdict in [traumatic brain injury cases](/average-settlement-for-traumatic-brain-injury/) at roughly $1.2 million. That sounds impressive until you understand what that number actually means, where it comes from, and why it probably tells you almost nothing about your specific situation.
 
 ---
 

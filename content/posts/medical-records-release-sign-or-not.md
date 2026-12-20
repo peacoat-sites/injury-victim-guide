@@ -1,7 +1,7 @@
 ---
 title: "Should You Sign That Medical Records Release?"
 date: 2026-07-04T12:20:19.186551+00:00
-draft: false
+draft: true
 description: "Learn when to sign a medical records release form, what your rights are, and how to protect your privacy before authorizing access to your health information."
 image: "/img/heroes/8413294.jpg"
 categories: ["Insurance Tactics"]

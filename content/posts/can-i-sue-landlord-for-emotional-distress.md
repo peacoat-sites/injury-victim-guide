@@ -1,7 +1,7 @@
 ---
 title: "Can You Sue a Landlord for Emotional Distress?"
 date: 2026-12-16T05:07:51.426498+00:00
-draft: false
+draft: true
 description: "Learn when emotional distress claims against landlords succeed, what damages you can recover, and how to build your case with legal evidence."
 image: ""
 categories: ["Other Injury Types"]

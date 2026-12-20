@@ -1,7 +1,7 @@
 ---
 title: "Herniated Disc Settlements: What Your Claim Is Worth"
 date: 2026-06-15T16:23:40.472153+00:00
-draft: false
+draft: true
 description: "Discover what a herniated disc settlement is worth. Learn key factors that affect compensation and what victims typically receive in personal injury cases."
 image: "/img/heroes/30769192.jpg"
 categories: ["Settlement Values"]

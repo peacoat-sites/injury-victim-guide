@@ -1,7 +1,7 @@
 ---
 title: "Your Right to File a Workers Comp Claim"
 date: 2026-06-21T13:21:10.430406+00:00
-draft: false
+draft: true
 description: "Filing a workers comp claim is legally protected. Learn your rights, what retaliation looks like, and what to do if your employer fires you for claiming benefit"
 image: "/img/heroes/5196821.jpg"
 categories: ["Workers Compensation"]

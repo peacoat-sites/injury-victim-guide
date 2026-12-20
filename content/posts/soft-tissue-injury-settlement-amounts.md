@@ -1,7 +1,7 @@
 ---
 title: "What Your Soft Tissue Injury Claim Is Really Worth"
 date: 2026-05-23T06:06:08.840762+00:00
-draft: false
+draft: true
 description: "Learn what soft tissue injury settlement amounts typically look like, what factors affect your payout, and how to maximize compensation for your claim."
 image: "/img/heroes/5888062.jpg"
 categories: ["Settlement Values"]

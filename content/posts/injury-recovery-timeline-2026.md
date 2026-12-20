@@ -1,5 +1,6 @@
 ---
 title: "Injury Recovery Timelines & Expectations (Medical Data 2026)"
+draft: true
 image: "/img/heroes/9519544.jpg"
 description: "Medical recovery timelines by injury type. ACL tear 12 months, fractured wrist 8 weeks, ankle sprain 3 weeks. Data from orthopedic research + clinical trials."
 author: "Injury Victim Guide Editorial Team"

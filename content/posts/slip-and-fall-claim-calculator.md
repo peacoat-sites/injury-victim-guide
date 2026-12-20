@@ -1,7 +1,7 @@
 ---
 title: "Slip and Fall Settlement Calculators: How the Math Works"
 date: 2026-12-08T00:36:09.094812+00:00
-draft: false
+draft: true
 description: "How slip and fall settlement calculators estimate a claim, where the multiplier method misleads, and why proving the owner was at fault matters more than any formula."
 image: "/img/heroes/32594477.jpg"
 categories: ["Slip and Fall"]
@@ -57,7 +57,7 @@ Simple. Also quietly misleading, because every input is contestable.
 
 ## Liability decides everything
 
-Slip and fall claims are different from, say, rear-end collisions. In a car crash, someone broke a traffic rule and there's often a [police report](/police-report-personal-injury-claim/). In a fall, the injury alone doesn't make the owner responsible. Falling on someone's property isn't enough.
+Slip and fall claims are different from, say, rear-end collisions. In a car crash, someone broke a traffic rule and there's often a [police report](/how-to-document-injury-for-insurance-claim/). In a fall, the injury alone doesn't make the owner responsible. Falling on someone's property isn't enough.
 
 In general, you need to show the owner or manager created the hazard, knew about it, or should have discovered it through reasonable inspection, and failed to fix it or warn people. Notice is the battleground. A puddle that formed thirty seconds before you stepped in it is a very different claim from a leak that had been dripping for days with no sign posted.
 

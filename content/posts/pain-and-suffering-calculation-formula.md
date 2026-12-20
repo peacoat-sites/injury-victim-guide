@@ -30,7 +30,6 @@ lastmod: 2026-12-14T16:00:00Z
 The rest of this article walks through the multiplier and per diem methods with worked examples, the factors that raise or lower the number, how injury type affects value, and the steps for documenting your claim.
 
 ## What "Pain and Suffering" Actually Means in Legal Terms
-As of June 2026, 
 People use this phrase loosely, but in a personal injury case it has a specific legal meaning. Pain and suffering is a category of "non-economic damages," which simply means losses that don't come with a receipt. Your medical bills are economic damages. Lost wages are economic damages. You can add those up with a calculator.
 
 Non-economic damages cover everything harder to quantify: physical pain, emotional distress, anxiety, depression, loss of enjoyment of life, loss of consortium (the impact on your relationship with a spouse), and the long-term psychological toll of a serious injury. The [CDC's injury data](https://www.cdc.gov/injury/wisqars/) consistently shows that millions of Americans suffer non-fatal injuries each year that cause lasting disability and reduced quality of life. Those real, documented impacts don't disappear just because there's no invoice attached.
@@ -66,7 +65,7 @@ If you suffered significantly for 180 days and the per diem rate is $200, that's
 
 The per diem method works best for injuries with a clear endpoint. For permanent injuries, it becomes harder to apply because you'd be projecting suffering across potentially decades of life. In those situations, attorneys typically combine per diem calculations with life expectancy tables to build a complete picture.
 
-Understanding how adjusters approach these formulas matters. The breakdown of [how insurance companies calculate settlements](/how-insurance-companies-calculate-settlements/) explains the internal logic insurers use, which is often different from what they tell you.
+Understanding how adjusters approach these formulas matters. The breakdown of [how insurance companies calculate settlements](/pain-and-suffering-calculation-formula/) explains the internal logic insurers use, which is often different from what they tell you.
 
 ## Factors That Move the Number Up or Down
 
@@ -128,7 +127,7 @@ Most work on contingency, meaning they only get paid if you win. A 30-minute con
 
 ---
 
-Pain and suffering damages exist because the law recognizes that an injury isn't just a stack of medical bills. It's months of not sleeping through the night. It's declining invitations because you can't stand for more than 20 minutes. It's flinching when you hear brakes squeal behind you. Those things have value. Understanding how that value gets calculated, and what you can do to protect it, puts you in a much stronger position than accepting the first number someone reads off a screen. If you're still early in the process and wondering whether you have a case worth pursuing, starting with [how personal injury settlements work](/how-personal-injury-settlements-work/) can give you a clearer picture of the road ahead.
+Pain and suffering damages exist because the law recognizes that an injury isn't just a stack of medical bills. It's months of not sleeping through the night. It's declining invitations because you can't stand for more than 20 minutes. It's flinching when you hear brakes squeal behind you. Those things have value. Understanding how that value gets calculated, and what you can do to protect it, puts you in a much stronger position than accepting the first number someone reads off a screen. If you're still early in the process and wondering whether you have a case worth pursuing, starting with [how personal injury settlements work](/personal-injury-claim-process-step-by-step/) can give you a clearer picture of the road ahead.
 
 ## Sources & References
 

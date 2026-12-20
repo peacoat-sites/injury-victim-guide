@@ -1,7 +1,7 @@
 ---
 title: "Ozempic and Wegovy Injury Lawsuits: What Victims Need to Know"
 date: 2026-06-25T13:27:47.736826+00:00
-draft: false
+draft: true
 description: "Injured by Ozempic or Wegovy? Learn about ongoing lawsuits, common side effects, your legal rights, and how to pursue compensation for serious harm caused by th"
 image: "/img/heroes/5750475.jpg"
 categories: ["trending"]

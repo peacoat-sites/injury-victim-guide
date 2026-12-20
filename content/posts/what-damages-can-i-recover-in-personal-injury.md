@@ -1,7 +1,7 @@
 ---
 title: "What Damages You Can Actually Recover After Injury"
 date: 2026-05-19T00:53:40.851971+00:00
-draft: false
+draft: true
 description: "Injured due to someone else's negligence? Learn what damages you may recover in a personal injury claim, including medical bills, lost wages, and pain and suffe"
 image: "/img/heroes/7876195.jpg"
 categories: ["Personal Injury Basics"]

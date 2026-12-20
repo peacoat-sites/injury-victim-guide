@@ -2,7 +2,7 @@
 title: "Workers Comp Settlements: What You Can Actually Expect"
 date: 2026-07-24T12:46:01.088063+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Learn how workers compensation settlements are calculated, what factors affect your payout, and how to maximize your claim amount."
 image: "/img/heroes/955389.jpg"
 categories: ["Workers Compensation"]
@@ -36,7 +36,7 @@ Insurance adjusters document their reasoning in claim notes, and certain details
 
 ## What Actually Goes Into the Number
 
-The formula sounds simple until you get into it. Workers' comp settlements are generally calculated around three things: your wage loss, your medical costs, and your [permanent disability](/permanent-disability-workers-comp-settlement/), if any. But each of those has sub-calculations that adjusters spend careers mastering, and most injured workers have never seen them before.
+The formula sounds simple until you get into it. Workers' comp settlements are generally calculated around three things: your wage loss, your medical costs, and your [permanent disability](/workers-compensation-claim-process/), if any. But each of those has sub-calculations that adjusters spend careers mastering, and most injured workers have never seen them before.
 
 Your **average weekly wage (AWW)** is the foundation. In most states, the insurer looks at your earnings for the 52 weeks before your injury, divides by 52, and that's your AWW. Your weekly benefit check is then a percentage of that, typically 66.67% (two-thirds), though some states cap it at a dollar amount. A machine operator earning $58,000 a year has an AWW of roughly $1,115, and a temporary total disability (TTD) rate of about $743 per week. That weekly rate matters enormously because it compounds across months or years of recovery.
 

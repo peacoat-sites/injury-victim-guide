@@ -1,7 +1,7 @@
 ---
 title: "When Insurance Can't Determine Fault: Your Options"
 date: 2026-12-15T08:47:36.597137+00:00
-draft: false
+draft: true
 description: "Learn what happens when insurers can't establish fault in a claim, how comparative negligence rules apply, and what steps to take next."
 image: ""
 categories: ["Car Accidents"]
@@ -37,7 +37,7 @@ This happens more than people expect: no witnesses, conflicting stories, two car
 
 Adjusters don't need certainty. They need a defensible position they can write in the file. When the evidence is balanced, a few things tend to happen.
 
-Some insurers settle on a 50/50 split. It's tidy, it avoids a fight, and each company pays its own customer's side. Others use the [police report](/police-report-personal-injury-claim/) as the tiebreaker, even though a report is the officer's summary of what people said, and in most states it isn't admissible as proof of fault in court. Still, adjusters lean on it hard.
+Some insurers settle on a 50/50 split. It's tidy, it avoids a fight, and each company pays its own customer's side. Others use the [police report](/how-to-document-injury-for-insurance-claim/) as the tiebreaker, even though a report is the officer's summary of what people said, and in most states it isn't admissible as proof of fault in court. Still, adjusters lean on it hard.
 
 Then there's physical evidence: damage location, rest positions, skid marks, whether airbag modules recorded anything. A rear corner dent on one car and a front bumper dent on the other tells a story that two angry drivers can't override.
 

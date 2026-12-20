@@ -29,7 +29,7 @@ You're standing in a grocery store aisle, one moment upright and the next on the
 
 ## What "Slip and Fall" Actually Means Legally
 
-The phrase "slip and fall" sounds casual, but legally it falls under a category called **[premises liability](/property-owner-liability-slip-and-fall/)**. That's just a fancy term for: the owner or controller of a property has a legal responsibility to keep it reasonably safe for people who have a right to be there.
+The phrase "slip and fall" sounds casual, but legally it falls under a category called **[premises liability](/wet-floor-slip-and-fall-injury/)**. That's just a fancy term for: the owner or controller of a property has a legal responsibility to keep it reasonably safe for people who have a right to be there.
 
 The key word is "reasonably." Property owners aren't expected to be perfect. They're expected to be responsible. The legal question won't be "did you fall?" It'll be something more specific: did the property owner know (or should they have known) about the dangerous condition, and did they fail to fix it or warn you in time?
 

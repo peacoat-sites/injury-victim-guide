@@ -32,7 +32,7 @@ The rest of this article explains how each part of a claim is valued, what to do
 
 ## What Your Claim Is Actually Worth
 
-Here's where I'll be honest: there's no magic formula, and anyone who quotes you a settlement number before they've seen your medical records and your state's laws is guessing. That said, the components of a bicycle accident settlement are consistent, and knowing them helps you make sure nothing gets left out.
+There's no magic formula, and anyone who quotes you a settlement number before they've seen your medical records and your state's laws is guessing. That said, the components of a bicycle accident settlement are consistent, and knowing them helps you make sure nothing gets left out.
 
 The standard categories of compensation are medical expenses (past and future), lost wages, reduced earning capacity if your injuries are permanent, property damage to the bike and gear, pain and suffering, and in some states, loss of consortium if a spouse was affected. The tricky one is pain and suffering, because that's where adjusters have the most discretion and where outcomes vary the most. Two people with similar injuries can receive very different figures depending on how well the daily impact is documented.
 
@@ -74,7 +74,7 @@ The third example shows a common and avoidable pattern. Gaps in medical treatmen
 
 ## The Timeline You Should Expect
 
-One of the most frustrating things about bicycle accident settlements is how long they take, and how unpredictable that timeline is. I'll be honest: I don't think anyone can give you an accurate timeline upfront, but here's a general framework.
+One of the most frustrating things about bicycle accident settlements is how long they take, and how unpredictable that timeline is. No one can give an accurate timeline upfront, but here is a general framework.
 
 | Phase | Typical Duration | What Drives It Longer |
 |---|---|---|

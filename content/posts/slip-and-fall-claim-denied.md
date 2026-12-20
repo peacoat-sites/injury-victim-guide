@@ -1,7 +1,7 @@
 ---
 title: "Why Your Slip and Fall Claim Got Denied: Common Reasons"
 date: 2026-12-14T02:35:09.915148+00:00
-draft: false
+draft: true
 description: "Understand why insurers deny slip and fall claims and what evidence you need to fight back and potentially win your case."
 image: "/img/heroes/11113156.jpg"
 categories: ["Slip and Fall"]
@@ -67,7 +67,7 @@ Many people lose a valid claim not because the denial was right but because they
 1. **Get everything in writing.** Save the letter, envelope, emails, and claim number. Note dates of every call.
 2. **Stop giving the insurer new material.** Don't offer a recorded statement or sign broad medical authorizations or a release. Those can be used to narrow your claim.
 3. **Identify the stated reason** and match it to the table above.
-4. **Secure evidence fast.** Businesses overwrite [surveillance video](/surveillance-video-accident-claim/), sometimes within days or weeks. If you haven't sent a written preservation request (sometimes called a spoliation letter) to the property owner, that's a task worth raising with an attorney right away.
+4. **Secure evidence fast.** Businesses overwrite [surveillance video](/how-to-document-injury-for-insurance-claim/), sometimes within days or weeks. If you haven't sent a written preservation request (sometimes called a spoliation letter) to the property owner, that's a task worth raising with an attorney right away.
 5. **Gather your own proof.** Photos of the spot and your footwear, witness names, incident report copy, medical records, and a symptom journal. A simple notebook or a notes app on your phone works fine for tracking symptoms and dates.
 6. **Calendar your deadline.** Work backward from your state's limit.
 7. **Consider a written rebuttal or appeal** if the insurer has an internal review, or move to a consultation with a personal injury attorney.

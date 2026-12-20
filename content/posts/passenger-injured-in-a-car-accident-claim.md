@@ -1,7 +1,7 @@
 ---
 title: "Passenger Injury Claims: Your Rights After a Car Accident"
 date: 2026-11-19T19:28:58.822258+00:00
-draft: false
+draft: true
 description: "Learn how passenger injury claims work, what compensation you may be entitled to, and steps to take after a car accident."
 image: "/img/heroes/11985224.jpg"
 categories: ["Car Accidents"]
@@ -27,7 +27,7 @@ faqs:
 
 If you were a passenger in a car that got into an accident, you're in a stronger legal position than most people realize. You almost certainly didn't cause the crash. That means you can typically file a claim against the at-fault driver's liability insurance, and in many situations, you have multiple potential sources of compensation, not just one.
 
-That flexibility matters, because passengers often get squeezed out of the claims process. The drivers are arguing over fault, the [insurance companies](/how-insurance-companies-calculate-settlements/) are focused on protecting their own policyholders, and nobody is automatically looking out for you. Understanding where you stand changes that.
+That flexibility matters, because passengers often get squeezed out of the claims process. The drivers are arguing over fault, the [insurance companies](/pain-and-suffering-calculation-formula/) are focused on protecting their own policyholders, and nobody is automatically looking out for you. Understanding where you stand changes that.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">As a passenger, you're rarely at fault, which gives you stronger claim standing than either driver.</li><li style="margin:5px 0">You can file against the at-fault driver's liability insurance, your own uninsured/underinsured motorist coverage, or both.</li><li style="margin:5px 0">If multiple parties share fault, you may have multiple insurance policies to claim against simultaneously.</li><li style="margin:5px 0">Personal injury protection (PIP) or MedPay coverage on any vehicle you were in may pay medical bills regardless of fault.</li><li style="margin:5px 0">Statute of limitations for personal injury claims is typically 2-3 years depending on state, but confirm yours early.</li></ul></div>
 
@@ -35,7 +35,7 @@ That flexibility matters, because passengers often get squeezed out of the claim
 
 The short answer: it depends on who caused the crash, what coverage exists, and which state you're in. But let's make it concrete.
 
-If the driver of the car you were riding in was at fault, their [bodily injury](/difference-between-bodily-injury-and-personal-injury-claim/) liability insurance covers your injuries. If the other driver caused the crash, their liability insurance is your primary target. If both drivers share fault, both policies may be on the hook. And if the at-fault driver was uninsured or underinsured, your own auto insurance policy (if you have one) may step in through uninsured/underinsured motorist coverage, often abbreviated UM/UIM.
+If the driver of the car you were riding in was at fault, their [bodily injury](/personal-injury-claim-process-step-by-step/) liability insurance covers your injuries. If the other driver caused the crash, their liability insurance is your primary target. If both drivers share fault, both policies may be on the hook. And if the at-fault driver was uninsured or underinsured, your own auto insurance policy (if you have one) may step in through uninsured/underinsured motorist coverage, often abbreviated UM/UIM.
 
 There's also first-party medical coverage to consider. Personal Injury Protection (PIP) and Medical Payments coverage (MedPay) are both available on some auto policies, and either one can pay your medical bills regardless of who caused the accident. PIP is mandatory in no-fault states; MedPay is optional in most others. The vehicle you were riding in may carry either one, and so might your own policy. Check both.
 

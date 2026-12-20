@@ -2,7 +2,7 @@
 title: "72 Hours After a Rear-End Collision: Lower Back Pain Relief"
 date: 2026-07-16T12:51:41.004377+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Learn why lower back pain develops after rear-end collisions and discover evidence-based relief strategies to manage symptoms and prevent long-term injury."
 image: "/img/heroes/5544753.jpg"
 categories: ["Injury Symptoms"]
@@ -26,7 +26,7 @@ faqs:
     a: "In many states, yes. Most states use some form of comparative negligence, which means your damages are reduced by your percentage of fault rather than eliminated entirely. A few states still use contributory negligence rules, which are much harsher. Where you live matters here, and it's worth understanding the rules in your state before assuming you have no case."
 ---
 
-Sixty-five percent of rear-[end collision](/what-to-do-after-a-rear-end-collision-not-at-fault/) victims develop lower back pain, and the majority of them don't feel it until 24 to 72 hours after the crash. Delayed pain onset often catches people off guard, since they may feel fine immediately after the crash.
+Sixty-five percent of rear-[end collision](/rear-end-accident-injury-settlement/) victims develop lower back pain, and the majority of them don't feel it until 24 to 72 hours after the crash. Delayed pain onset often catches people off guard, since they may feel fine immediately after the crash.
 
 If you're reading this because your back started aching a day or two after someone rear-ended you, and you're wondering whether it's serious or whether you should have said something sooner, take a breath. You're not alone, you didn't do anything wrong, and the timing of your symptoms doesn't make them less real or less valid. Insurance adjusters will sometimes imply otherwise. That's worth knowing upfront.
 
@@ -64,7 +64,7 @@ That chart makes the point plainly. Every day you wait, the number of hoops you'
 
 ## What the Medical Workup Looks Like
 
-Most initial evaluations start with a physical exam and X-rays. X-rays don't show [soft tissue](/soft-tissue-injury-settlement-amounts/), so they're going to miss disc herniations and ligament tears entirely. This is normal. If your symptoms persist or include leg pain, numbness, or weakness, an MRI is the study that actually shows what's going on.
+Most initial evaluations start with a physical exam and X-rays. X-rays don't show [soft tissue](/average-settlement-for-whiplash-injury-2026/), so they're going to miss disc herniations and ligament tears entirely. This is normal. If your symptoms persist or include leg pain, numbness, or weakness, an MRI is the study that actually shows what's going on.
 
 The typical diagnostic pathway, current as of July 2026, looks something like this:
 

@@ -67,7 +67,7 @@ Statute of limitations. That's the legal deadline for filing a lawsuit, and in w
 
 There are some exceptions. The clock might pause (lawyers call this "tolling") if a beneficiary is a minor, or if the death was caused by a government entity, which actually shortens the deadline in many states and adds notice requirements. But counting on an exception is a bad strategy. The general rule is: the sooner you consult with an attorney, the better preserved your options are.
 
-The practical timeline for the case itself, once filed, varies wildly. A straightforward case against a clearly liable driver with good insurance might settle in 12-18 months. A complex case involving a large corporation, a defective product, or disputed liability could take four or five years. That's not a reason to skip pursuing it. It's just something to be honest about.
+The practical timeline for the case itself, once filed, varies wildly. A straightforward case against a clearly liable driver with good insurance might settle in 12-18 months. A complex case involving a large corporation, a defective product, or disputed liability could take four or five years. That's not a reason to skip pursuing it. It's just something to be realistic about.
 
 ## The Insurance Company Is Not on Your Side
 

@@ -1,7 +1,7 @@
 ---
 title: "How to File a Complaint Against a Doctor: Step-by-Step"
 date: 2026-12-05T19:22:23.156276+00:00
-draft: false
+draft: true
 description: "Learn the process for filing a formal complaint against a doctor, including which agencies to contact and what documentation you'll need to submit."
 image: "/img/heroes/265024.jpg"
 categories: ["Other Injury Types"]

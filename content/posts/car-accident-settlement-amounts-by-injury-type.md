@@ -1,7 +1,7 @@
 ---
 title: "Car Accident Settlement Amounts by Injury Type"
 date: 2026-05-21T06:03:55.708726+00:00
-draft: false
+draft: true
 description: "Find out typical car accident settlement amounts by injury type, including whiplash, broken bones, TBI, and more, to understand what your claim may be worth."
 image: "/img/heroes/32437422.jpg"
 categories: ["Settlement Values"]
@@ -59,7 +59,7 @@ Fractures are easier to document than soft tissue injuries, which typically work
 
 Simple fractures, like a clean broken wrist or collarbone that heals without complications, might settle somewhere between $15,000 and $75,000 depending on the factors above. Compound fractures requiring surgical hardware, or fractures involving joints like the knee or hip that increase your long-term arthritis risk, push values considerably higher.
 
-Orthopedic injuries that require surgery carry a specific legal concept worth understanding: "[future medical costs](/factors-that-increase-settlement-value/)." If your doctor says the hardware in your ankle will need revision surgery in 10 years, that projected cost belongs in your settlement demand. Most people don't know to ask for it. Insurers almost never volunteer it.
+Orthopedic injuries that require surgery carry a specific legal concept worth understanding: "[future medical costs](/how-to-negotiate-higher-personal-injury-settlement/)." If your doctor says the hardware in your ankle will need revision surgery in 10 years, that projected cost belongs in your settlement demand. Most people don't know to ask for it. Insurers almost never volunteer it.
 
 A life care planner, a professional who projects your long-term medical needs and costs, can be invaluable in orthopedic cases. Personal injury attorneys often hire them as expert witnesses. If you're handling a claim on your own, ask your orthopedic surgeon directly: "Do you anticipate any future procedures or treatment related to this injury?" Get the answer in writing.
 

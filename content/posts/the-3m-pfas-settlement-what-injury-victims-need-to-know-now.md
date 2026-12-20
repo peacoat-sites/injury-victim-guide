@@ -1,7 +1,7 @@
 ---
 title: "The 3M PFAS Settlement: What Injury Victims Need to Know Now"
 date: 2026-11-16T16:00:15.084659+00:00
-draft: false
+draft: true
 description: "3M PFAS Settlement: Learn what injury victims need to know about compensation, eligibility, and next steps in this major legal resolution affecting thousands."
 image: "/img/heroes/19487945.jpg"
 categories: ["trending"]

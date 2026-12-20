@@ -2,7 +2,7 @@
 title: "24 Essential Photos to Strengthen Your Slip and Fall Claim"
 date: 2026-07-28T13:02:39.597651+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Learn which 24 types of photos insurance adjusters need to see for slip and fall accident evidence. Documentation tips that support your case."
 image: "/img/heroes/8949852.jpg"
 categories: ["Slip and Fall"]
@@ -26,7 +26,7 @@ faqs:
     a: "You don't need a lawyer to gather evidence, and you should start documenting before you've spoken to anyone. But if your injuries are significant, the property owner's insurer is already building a file on the incident using their protocols. An experienced personal injury attorney can tell you whether your documentation is strong enough and what else you might need. Most consultations are free."
 ---
 
-Slip-and-fall victims who photograph their [accident scene](/accident-scene-photos-what-to-take/) within the first hour are in a much stronger position than those who wait even 24 hours. No precise industrywide study pins down an exact number, but the logic is simple: photos taken right away show the hazard as it actually was. People who pull out their phones immediately have proof to put in front of an adjuster. People who wait until they feel better, or assume the store will "do the right thing," often have nothing to show and end up arguing over whose version of events is right.
+Slip-and-fall victims who photograph their [accident scene](/how-to-document-injury-for-insurance-claim/) within the first hour are in a much stronger position than those who wait even 24 hours. No precise industrywide study pins down an exact number, but the logic is simple: photos taken right away show the hazard as it actually was. People who pull out their phones immediately have proof to put in front of an adjuster. People who wait until they feel better, or assume the store will "do the right thing," often have nothing to show and end up arguing over whose version of events is right.
 
 That gap isn't about fault. It's about evidence. And evidence disappears fast.
 
@@ -36,7 +36,7 @@ Scenes change fast after a fall. A [wet floor](/wet-floor-slip-and-fall-injury/)
 
 ## What You're Actually Trying to Prove
 
-In slip-and-fall cases, you don't just need to show you got hurt. You need to show the [property owner](/property-owner-liability-slip-and-fall/) knew about the dangerous condition (or should have known), failed to fix it, and that the hazard caused your specific fall. That's three separate things, and photos speak to all three.
+In slip-and-fall cases, you don't just need to show you got hurt. You need to show the [property owner](/wet-floor-slip-and-fall-injury/) knew about the dangerous condition (or should have known), failed to fix it, and that the hazard caused your specific fall. That's three separate things, and photos speak to all three.
 
 A close-up of a floor drain that's been patched four different times tells a jury this wasn't a one-day problem. The angle of a wet-floor cone placed 12 feet away from the actual spill tells an adjuster that someone was covering their backside without actually addressing the hazard. A photo that shows the lighting in the stairwell was so dim you can barely see the step edge? That's negligence, documented on your phone.
 

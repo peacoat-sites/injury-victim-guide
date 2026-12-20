@@ -39,7 +39,7 @@ If your employer's negligence caused the fall, workers' compensation is almost a
 
 If a third party caused the fall, you may have a personal injury lawsuit on your hands alongside or instead of a workers' comp claim. Third parties include building owners, janitorial contractors, equipment manufacturers, or property management companies that aren't your employer.
 
-Picture this: you're a delivery driver who slips on an unmarked wet floor at a client's warehouse. Your workers' comp kicks in because you were working. But the warehouse owner may also owe you compensation under [premises liability law](/property-owner-liability-slip-and-fall/), because they had a duty to maintain safe conditions for people on their property. That's a separate civil claim, and it can include damages your workers' comp check will never touch. This distinction is the single most important thing you can understand before you do anything else.
+Picture this: you're a delivery driver who slips on an unmarked wet floor at a client's warehouse. Your workers' comp kicks in because you were working. But the warehouse owner may also owe you compensation under [premises liability law](/wet-floor-slip-and-fall-injury/), because they had a duty to maintain safe conditions for people on their property. That's a separate civil claim, and it can include damages your workers' comp check will never touch. This distinction is the single most important thing you can understand before you do anything else.
 
 ---
 

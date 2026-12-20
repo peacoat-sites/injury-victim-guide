@@ -1,7 +1,7 @@
 ---
 title: "What Happens After Settlement: 30 Days to Final Resolution"
 date: 2026-11-18T19:23:59.892320+00:00
-draft: false
+draft: true
 description: "Learn the critical steps that occur after a settlement agreement is reached, including timelines, documentation, and what to expect during the finalization proc"
 image: "/img/heroes/5387258.jpg"
 categories: ["Case Outcomes"]

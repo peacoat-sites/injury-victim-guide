@@ -46,10 +46,10 @@
       <label class="sc-label">
         Injury Severity
         <select class="sc-select" id="sc-severity">
-          <option value="minor">Minor — soft tissue / whiplash</option>
-          <option value="moderate">Moderate — fracture or surgery</option>
-          <option value="severe">Severe — permanent impairment</option>
-          <option value="catastrophic">Catastrophic — disability / TBI</option>
+          <option value="minor">Minor: soft tissue or whiplash</option>
+          <option value="moderate">Moderate: fracture, months to recover</option>
+          <option value="severe">Severe: surgery or permanent limits</option>
+          <option value="catastrophic">Catastrophic: disability or TBI</option>
         </select>
         <span style="font-size:11px;color:var(--stone,#a09c94)">Affects pain &amp; suffering multiplier</span>
       </label>
@@ -105,10 +105,10 @@
 <script>
 (function(){
   var MULT = {
-    minor:       {low:1.0,  high:2.5,  label:'Minor (soft tissue)'},
-    moderate:    {low:2.5,  high:5.0,  label:'Moderate (fracture/surgery)'},
-    severe:      {low:5.0,  high:10.0, label:'Severe (permanent impairment)'},
-    catastrophic:{low:10.0, high:20.0, label:'Catastrophic (disability/TBI)'}
+    minor:       {low:1.5,  high:2.0,  label:'Minor (soft tissue)'},
+    moderate:    {low:2.5,  high:3.5,  label:'Moderate (fracture, months to recover)'},
+    severe:      {low:4.0,  high:5.0,  label:'Severe (surgery, permanent limits)'},
+    catastrophic:{low:5.0,  high:8.0,  label:'Catastrophic (disability/TBI, case-specific)'}
   };
 
   function fmt(n){
@@ -156,8 +156,10 @@
     document.getElementById('sc-atty').textContent    = fmtRange(attyLow, attyHigh);
     document.getElementById('sc-toyou').textContent   = fmtRange(toYouLow, toYouHigh);
 
-    var faultNote = fault > 0
-      ? fault+'% fault reduction applied'
+    var faultNote = fault >= 50
+      ? fault+'% fault reduction applied. Warning: most states bar recovery entirely at 50% or 51% fault, so your real figure may be $0. Check your state on the comparative negligence calculator.'
+      : fault > 0
+      ? fault+'% fault reduction applied. In Alabama, DC, Maryland, North Carolina and Virginia, any fault can bar recovery.'
       : 'No fault reduction applied';
     document.getElementById('sc-fault-note').textContent = faultNote;
 

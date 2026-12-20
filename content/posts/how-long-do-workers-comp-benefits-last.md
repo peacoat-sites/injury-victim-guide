@@ -1,7 +1,7 @@
 ---
 title: "Workers Comp Benefits Duration: How Long Coverage Lasts"
 date: 2026-07-21T12:46:46.126450+00:00
-draft: false
+draft: true
 description: "Understand workers compensation benefit timelines, including temporary disability, permanent benefits, and maximum coverage periods by state."
 image: "/img/heroes/6519914.jpg"
 categories: ["Workers Compensation"]

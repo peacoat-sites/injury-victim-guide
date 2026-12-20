@@ -35,9 +35,9 @@ States are ordered from the highest death rate per 100,000 residents to the lowe
 
 ## What the numbers mean if you were hurt in a crash
 
-The factors in this table are the same ones that come up in injury claims. Police reports of speeding or drinking often become central evidence of fault, which is why getting the crash report early matters. If the other driver had no insurance or not enough of it, our guide to an [accident with an uninsured driver](/accident-with-an-uninsured-driver-what-to-do/) explains your options.
+The factors in this table are the same ones that come up in injury claims. Police reports of speeding or drinking often become central evidence of fault, which is why getting the crash report early matters. If the other driver had no insurance or not enough of it, our guide to an [accident with an uninsured driver](/uninsured-motorist-claim-process/) explains your options.
 
-Injury claims are also shaped by state law: some states cap certain damages, and fault rules decide whether your own share of blame reduces or blocks a recovery. Our [state damage caps](/state-damage-caps/) table and the [comparative negligence calculator](/comparative-negligence-calculator/) show how those rules apply where you live. For what claims typically settle for, see [car accident settlement amounts by injury type](/car-accident-settlement-amounts-by-injury-type/), and for the steps after a crash, our [car accident injury claim tips](/car-accident-injury-claim-tips/).
+Injury claims are also shaped by state law: some states cap certain damages, and fault rules decide whether your own share of blame reduces or blocks a recovery. Our [state damage caps](/state-damage-caps/) table and the [comparative negligence calculator](/comparative-negligence-calculator/) show how those rules apply where you live. For what claims typically settle for, see [car accident settlement amounts by injury type](/personal-injury-settlement-calculator/), and for the steps after a crash, our [car accident injury claim tips](/how-to-negotiate-higher-personal-injury-settlement/).
 
 ## Methodology
 

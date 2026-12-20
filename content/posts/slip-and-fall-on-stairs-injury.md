@@ -1,7 +1,7 @@
 ---
 title: "Slip and Fall on Stairs: Your Rights After an Injury"
 date: 2026-06-07T12:51:19.179603+00:00
-draft: false
+draft: true
 description: "Injured in a slip and fall on stairs? Learn your legal rights, common causes, liability factors, and how to pursue compensation for your injuries today."
 image: "/img/heroes/9938263.jpg"
 categories: ["Slip and Fall"]
@@ -45,7 +45,7 @@ Here's why this matters for your legal case: an adjuster will almost always try 
 
 ## Who's Actually Responsible (This Is Where It Gets Complicated)
 
-Property owners have a legal duty to maintain reasonably safe conditions for people who are lawfully on their property. That's [premises liability](/property-owner-liability-slip-and-fall/), and stairs are one of the most common triggers for those claims. But "the steps were dangerous" is a starting point, not a finished argument.
+Property owners have a legal duty to maintain reasonably safe conditions for people who are lawfully on their property. That's [premises liability](/wet-floor-slip-and-fall-injury/), and stairs are one of the most common triggers for those claims. But "the steps were dangerous" is a starting point, not a finished argument.
 
 To have a viable claim, you generally need to show four things: the property owner controlled the staircase, there was a hazardous condition, the owner knew (or should have known) about it, and that condition caused your fall and injuries. That third element, the knowledge piece, is where cases often fall apart.
 
@@ -53,7 +53,7 @@ What counts as a hazardous condition on stairs? More than just a broken step. Lo
 
 The ownership question gets complicated in apartment buildings, rental properties, commercial spaces, and anywhere that involves multiple parties. Fell on the stairs of a rental unit? Your landlord may be liable. Happened in a retail store? The property owner and the business operating inside might both carry exposure. Government-owned building like a courthouse or post office? You're dealing with a different legal process entirely, usually with shorter deadlines than standard civil claims.
 
-Here's something most people don't realize: [comparative negligence laws](/how-to-prove-slip-and-fall-case/) exist in most states. This means your own percentage of fault can reduce (and in a few states, eliminate) your compensation. You were carrying a large box that blocked your view. You were running. You knew the step was damaged and used it anyway. A defense attorney will say you share the blame. That doesn't mean you have no case. It means you need to be prepared to address it.
+Here's something most people don't realize: [comparative negligence laws](/slip-and-fall-injury-claim-process/) exist in most states. This means your own percentage of fault can reduce (and in a few states, eliminate) your compensation. You were carrying a large box that blocked your view. You were running. You knew the step was damaged and used it anyway. A defense attorney will say you share the blame. That doesn't mean you have no case. It means you need to be prepared to address it.
 
 ---
 

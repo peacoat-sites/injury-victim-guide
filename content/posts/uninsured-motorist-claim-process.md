@@ -70,7 +70,7 @@ After you report the claim, your insurer will assign an adjuster who will:
 - Evaluate liability (assess whether the accident was truly the other driver's fault)
 - Calculate their estimate of your damages
 
-The process looks very similar to what they'd do evaluating a third-party claim against someone else's policy. Understanding [how insurance companies calculate settlements](/how-insurance-companies-calculate-settlements/) gives you a real edge here, because you'll know what numbers they're working with and what factors matter most.
+The process looks very similar to what they'd do evaluating a third-party claim against someone else's policy. Understanding [how insurance companies calculate settlements](/pain-and-suffering-calculation-formula/) gives you a real edge here, because you'll know what numbers they're working with and what factors matter most.
 
 One critical thing: your insurer may try to invoke arbitration to resolve disputes about the amount owed. Many UM policies include mandatory arbitration clauses, which means instead of suing your insurer in court, you'd present your case to a neutral arbitrator. Check your policy. This affects your legal strategy significantly.
 
@@ -92,7 +92,7 @@ What your UM claim can cover generally includes:
 
 The ceiling on your recovery is your UM policy limit, not the other driver's phantom policy. If you have $50,000 in UM bodily injury coverage and your damages exceed that, you're capped at $50,000 unless you have other options available.
 
-For context on what injury claims look like by category, check out [car accident settlement amounts by injury type](/car-accident-settlement-amounts-by-injury-type/) and [back injury settlement amounts after a car accident](/back-injury-settlement-amounts-car-accident/). They won't predict your specific case, but they'll give you a sense of the range.
+For context on what injury claims look like by category, check out [car accident settlement amounts by injury type](/personal-injury-settlement-calculator/) and [back injury settlement amounts after a car accident](/back-injury-settlement-amounts-car-accident/). They won't predict your specific case, but they'll give you a sense of the range.
 
 ---
 
@@ -106,7 +106,7 @@ For context on what injury claims look like by category, check out [car accident
 
 **Not consulting an attorney.** [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury) make clear that UM claims involve legal nuances that can significantly affect your outcome. Most personal injury attorneys offer free consultations and work on contingency, meaning you pay nothing unless you recover money. There's no real downside to getting a professional opinion.
 
-**Failing to explore all coverage sources.** Do you have health insurance that could cover your bills while your UM claim is pending? Were you in a company vehicle? Is there a third party involved, like a municipality responsible for a faulty traffic signal? All of these matter. The article on [factors that increase settlement value](/factors-that-increase-settlement-value/) walks through how these additional elements can affect your overall recovery.
+**Failing to explore all coverage sources.** Do you have health insurance that could cover your bills while your UM claim is pending? Were you in a company vehicle? Is there a third party involved, like a municipality responsible for a faulty traffic signal? All of these matter. The article on [factors that increase settlement value](/how-to-negotiate-higher-personal-injury-settlement/) walks through how these additional elements can affect your overall recovery.
 
 ---
 

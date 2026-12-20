@@ -84,7 +84,7 @@ For the full walk-through on building an evidence file, see the guide on [how to
 
 If the hit-and-run driver is eventually found and has insurance, everything shifts. You'd file against their liability policy. If they have no insurance, UM stays your main tool.
 
-Understanding [how insurance companies calculate settlements](/how-insurance-companies-calculate-settlements/) prepares you for those conversations with realistic expectations and a stronger position.
+Understanding [how insurance companies calculate settlements](/pain-and-suffering-calculation-formula/) prepares you for those conversations with realistic expectations and a stronger position.
 
 ---
 
@@ -114,7 +114,7 @@ These factors matter too:
 - **How fast you got treatment.** Gaps in treatment give adjusters leverage to argue injuries weren't serious.
 - **Comparative fault rules in your state.** Some states reduce your recovery if you were partly at fault (speeding, for instance). Others don't.
 
-For a bigger picture on what moves settlements higher or lower, read [factors that increase settlement value](/factors-that-increase-settlement-value/) before you talk to any adjuster or attorney.
+For a bigger picture on what moves settlements higher or lower, read [factors that increase settlement value](/how-to-negotiate-higher-personal-injury-settlement/) before you talk to any adjuster or attorney.
 
 The [American Bar Association's guidance](https://www.americanbar.org/groups/public_education/) can point you toward a legal consultation if you're unsure whether you need an attorney.
 
@@ -130,7 +130,7 @@ A personal injury attorney can do things you can't. They find coverage sources y
 
 Most personal injury attorneys work on contingency, meaning they only get paid if you win. That's usually around 33% of the settlement, though it varies. That fee model means attorneys are picky about which cases they take. If one takes yours, they think it's winnable.
 
-If you're still figuring out whether you have a claim worth pursuing, [do I have a personal injury case](/do-i-have-a-personal-injury-case/) answers the core questions in plain language.
+If you're still figuring out whether you have a claim worth pursuing, [do I have a personal injury case](/do-i-have-a-case/) answers the core questions in plain language.
 
 ---
 

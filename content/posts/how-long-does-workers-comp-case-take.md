@@ -1,7 +1,7 @@
 ---
 title: "How Long Workers Comp Cases Take to Resolve"
 date: 2026-07-08T12:54:14.153061+00:00
-draft: false
+draft: true
 description: "Most workers comp cases close in weeks, but complex claims take years. Learn what drives the timeline and how to speed up your settlement."
 image: "https://images.pexels.com/photos/8369254/pexels-photo-8369254.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 categories: ["Workers Compensation"]

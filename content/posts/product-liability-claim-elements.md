@@ -1,7 +1,7 @@
 ---
 title: "Product Liability Claims: 4 Essential Elements You Must Prove"
 date: 2026-12-20T16:15:35.477722+00:00
-draft: false
+draft: true
 description: "Learn the four key elements required to win a product liability claim, from defective design to causation and damages."
 image: ""
 categories: ["Other Injury Types"]
@@ -65,7 +65,7 @@ The simplest to explain. The blueprint was fine; the unit that reached you wasn'
 
 ### Design defects
 
-Harder and more expensive. Courts generally use one of two tests, and which applies depends on your state. The consumer expectations test asks whether the product was more dangerous than an ordinary consumer would expect. The risk-utility test weighs the product's benefits against its dangers and asks whether a reasonable alternative design existed. Many states use the second, or a blend, which usually means paying an engineer to testify. Expect that cost to matter when deciding whether a modest-[injury case is worth](/how-much-is-my-personal-injury-case-worth/) pursuing.
+Harder and more expensive. Courts generally use one of two tests, and which applies depends on your state. The consumer expectations test asks whether the product was more dangerous than an ordinary consumer would expect. The risk-utility test weighs the product's benefits against its dangers and asks whether a reasonable alternative design existed. Many states use the second, or a blend, which usually means paying an engineer to testify. Expect that cost to matter when deciding whether a modest-[injury case is worth](/personal-injury-settlement-calculator/) pursuing.
 
 ### Failure to warn
 

@@ -1,7 +1,7 @@
 ---
 title: "How Lost Wages Get Calculated in Injury Settlements"
 date: 2026-05-25T05:03:00.152071+00:00
-draft: false
+draft: true
 description: "Recover your lost wages in a personal injury settlement. Learn how to calculate income loss, negotiate fair compensation, and what damages you can claim."
 image: "/img/heroes/7111954.jpg"
 categories: ["Settlement Values"]
@@ -51,7 +51,7 @@ Lost wages in a personal injury context includes any income you couldn't earn be
 
 ## How Insurance Companies Calculate Lost Wages (and Where They Cheat You)
 
-Want to understand why so many injury victims feel shortchanged? Read this section carefully. Understanding [how insurance companies calculate settlements](/how-insurance-companies-calculate-settlements/) is the single most powerful thing you can do for your claim.
+Want to understand why so many injury victims feel shortchanged? Read this section carefully. Understanding [how insurance companies calculate settlements](/pain-and-suffering-calculation-formula/) is the single most powerful thing you can do for your claim.
 
 For simple wage loss, adjusters typically want:
 

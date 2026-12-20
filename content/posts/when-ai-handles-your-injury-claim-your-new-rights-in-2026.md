@@ -1,7 +1,7 @@
 ---
 title: "When AI Handles Your Injury Claim: Your New Rights in 2026"
 date: 2026-06-29T14:54:24.161099+00:00
-draft: false
+draft: true
 description: "Discover your legal rights when AI systems process your personal injury claim in 2026. Learn how new regulations protect you and what to do if decisions seem un"
 image: "/img/heroes/8439656.jpg"
 categories: ["trending"]

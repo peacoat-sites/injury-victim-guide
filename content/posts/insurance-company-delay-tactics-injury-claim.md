@@ -1,7 +1,7 @@
 ---
 title: "Insurance Delays: How to Fight Back on Your Injury Claim"
 date: 2026-05-30T10:55:37.845015+00:00
-draft: false
+draft: true
 description: "Learn how insurance companies use delay tactics to stall injury claims, and discover proven strategies to fight back and secure the compensation you deserve fas"
 image: "/img/heroes/164572.jpg"
 categories: ["Insurance Tactics"]
@@ -47,7 +47,7 @@ The Insurance Information Institute notes that claims handling practices are reg
 
 I want to name these clearly. Recognizing them is the first step to countering them.
 
-**The Endless Documentation Request.** You send your medical records. They ask for your complete five-year medical history. You send that. Now they want a [recorded statement](/should-i-give-a-recorded-statement-to-the-insurance-company/). Then they need "clarification" on one document. Then they've assigned the file to a new adjuster who needs time to "get up to speed." Each request resets your emotional clock and extends the timeline.
+**The Endless Documentation Request.** You send your medical records. They ask for your complete five-year medical history. You send that. Now they want a [recorded statement](/what-to-say-to-an-insurance-adjuster-after-an-accident/). Then they need "clarification" on one document. Then they've assigned the file to a new adjuster who needs time to "get up to speed." Each request resets your emotional clock and extends the timeline.
 
 **The Sympathetic Stall.** Your adjuster is friendly, empathetic, almost apologetic. "I'm really trying to get this pushed through for you," they say. "My supervisor keeps holding things up." This is frequently a technique. A warm relationship with your adjuster does not mean your claim is being prioritized. Adjusters who are personally friendly may still follow department protocols that stretch claims out for months.
 

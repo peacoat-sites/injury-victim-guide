@@ -2,7 +2,7 @@
 title: "Spinal Cord Injury Settlements: What Victims Actually Receive"
 date: 2026-07-22T12:47:20.851454+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Learn what spinal cord injury settlements typically award. Real case outcomes and compensation factors explained."
 image: "/img/heroes/7289670.jpg"
 categories: ["Serious Injuries"]
@@ -28,7 +28,7 @@ faqs:
 
 Seventeen years after a spinal cord injury, a person's lifetime care costs can exceed $5 million. These numbers illustrate why settlements need to account for ongoing care costs. A person may need a modified van, a ceiling lift, and a pressure-relief mattress that costs $3,000 every two years for the rest of their life.
 
-That's the reality behind spinal cord [injury settlements](/how-personal-injury-settlements-work/). And if you're reading this, you're probably somewhere in the thick of it, either freshly injured or a few months out, staring at a stack of medical bills, maybe talking to an attorney for the first time, and genuinely unsure what fair even looks like. That's not a failure on your part. These cases are genuinely complicated, and the gap between what insurers initially offer and what a serious spinal injury actually costs over a lifetime is often very wide. Before you respond to any offer, ask what future care costs it assumes and whether a life care plan was used to arrive at the number.
+That's the reality behind spinal cord [injury settlements](/personal-injury-claim-process-step-by-step/). And if you're reading this, you're probably somewhere in the thick of it, either freshly injured or a few months out, staring at a stack of medical bills, maybe talking to an attorney for the first time, and genuinely unsure what fair even looks like. That's not a failure on your part. These cases are genuinely complicated, and the gap between what insurers initially offer and what a serious spinal injury actually costs over a lifetime is often very wide. Before you respond to any offer, ask what future care costs it assumes and whether a life care plan was used to arrive at the number.
 
 Let me walk you through what I know.
 

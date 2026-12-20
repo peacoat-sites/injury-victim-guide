@@ -2,7 +2,7 @@
 title: "Bodily Injury vs Personal Injury Claims: Key Legal Differences"
 date: 2026-07-29T13:07:45.130709+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Understand how bodily injury and personal injury claims differ in scope, coverage, and legal implications. Learn which applies to your situation."
 image: "/img/heroes/9486084.jpg"
 categories: ["Personal Injury Basics"]
@@ -40,7 +40,7 @@ Bodily injury liability is a line item on your auto (or homeowners or commercial
 
 The Insurance Information Institute notes that bodily injury liability is legally required in most U.S. states, though the minimum limits vary dramatically. In California, the current minimums are $15,000 per person / $30,000 per accident (as of July 2026, though there's been legislative pressure to raise those floors). In Maine, you're looking at $50,000 per person. These minimums are embarrassingly low compared to what a serious injury actually costs, and adjusters have long had to navigate this reality with claimants.
 
-One thing only someone who's actually worked inside an [insurance company](/should-i-give-a-recorded-statement-to-the-insurance-company/) would tell you: the bodily injury claim you file against the other driver's insurance is evaluated by an adjuster whose job, at least partially, is to resolve that claim for as little as the file will justify. That's not cynicism, that's how reserves work. The adjuster literally has a reserve figure attached to your claim from day one.
+One thing only someone who's actually worked inside an [insurance company](/what-to-say-to-an-insurance-adjuster-after-an-accident/) would tell you: the bodily injury claim you file against the other driver's insurance is evaluated by an adjuster whose job, at least partially, is to resolve that claim for as little as the file will justify. That's not cynicism, that's how reserves work. The adjuster literally has a reserve figure attached to your claim from day one.
 
 A quick note on first-party versus third-party here, because this is where people get lost:
 

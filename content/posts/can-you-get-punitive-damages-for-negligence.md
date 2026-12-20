@@ -1,7 +1,7 @@
 ---
 title: "Punitive Damages for Negligence: When You Can Recover Extra"
 date: 2026-12-08T22:29:26.097941+00:00
-draft: false
+draft: true
 description: "Learn when negligence cases qualify for punitive damages beyond compensation, what courts require, and how to strengthen your claim."
 image: "/img/heroes/6077326.jpg"
 categories: ["Personal Injury Basics"]

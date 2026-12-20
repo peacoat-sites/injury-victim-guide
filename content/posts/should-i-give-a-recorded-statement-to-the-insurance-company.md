@@ -1,7 +1,7 @@
 ---
 title: "Recorded Statement to an Insurance Adjuster: What to Know"
 date: 2026-06-08T14:56:26.388766+00:00
-draft: false
+draft: true
 description: "Before giving a recorded statement to an insurance company, learn your rights, the risks involved, and how it could impact your claim settlement."
 image: "/img/heroes/4344878.jpg"
 categories: ["Insurance Tactics"]

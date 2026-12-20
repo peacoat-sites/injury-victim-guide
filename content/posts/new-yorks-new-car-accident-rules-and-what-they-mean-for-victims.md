@@ -1,7 +1,7 @@
 ---
 title: "New York's New Car Accident Rules and What They Mean for Victims"
 date: 2026-07-20T13:18:00.023939+00:00
-draft: false
+draft: true
 description: "New York's updated car accident laws now limit pain and suffering claims. Learn how these changes affect victims' compensation and your legal rights."
 image: "/img/heroes/35225983.jpg"
 categories: ["trending"]

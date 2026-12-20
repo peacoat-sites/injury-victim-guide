@@ -2,7 +2,7 @@
 title: "When to See a Doctor After a Car Accident"
 date: 2026-07-20T13:20:15.290617+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Learn when to seek medical care after a car accident. Many injuries appear within 24-72 hours. Know the warning signs that require immediate attention."
 image: "/img/heroes/5458450.jpg"
 categories: ["Injury Symptoms"]
@@ -28,7 +28,7 @@ faqs:
 
 Nearly 40% of people injured in car accidents have no pain at the scene. Zero. They walk away, maybe shake hands with the other driver, and go home thinking they got lucky.
 
-That number comes from a 2019 study published in *Pain Reports*, and adjusters frequently encounter claimants who reported feeling fine at the accident site. Then, 72 hours later, those same people were in an emergency room with a [herniated disc](/how-much-is-a-herniated-disc-settlement-worth/) or a cerebral contusion. By that point, the insurance file already had a note in it: "claimant denied injury at scene." That note followed them for months.
+That number comes from a 2019 study published in *Pain Reports*, and adjusters frequently encounter claimants who reported feeling fine at the accident site. Then, 72 hours later, those same people were in an emergency room with a [herniated disc](/back-injury-settlement-amounts-car-accident/) or a cerebral contusion. By that point, the insurance file already had a note in it: "claimant denied injury at scene." That note followed them for months.
 
 This is the issue that causes the most harm to crash victims who are otherwise handling their situations carefully. The decision of when to see a doctor isn't just a health decision. It's a legal and financial one too, and most people get it wrong for the same reason: they feel okay, so they assume they are okay.
 
@@ -40,7 +40,7 @@ Your body is not a reliable injury detector in the first few hours after a crash
 
 When you're in a collision, your adrenal glands dump cortisol and adrenaline into your bloodstream within seconds. That hormonal flood is ancient biology, designed to get you out of danger. It suppresses pain signals, floods your muscles with blood, sharpens your focus. It also completely masks the sensation of injury. The [CDC's injury data](https://www.cdc.gov/injury/wisqars/) consistently shows that motor vehicle crashes are among the leading causes of traumatic brain injury in the United States, and TBIs are notoriously silent in the first 12-24 hours. You can have intracranial bleeding and feel nothing but a mild headache.
 
-Whiplash is the other sneaky one. The [soft tissue](/soft-tissue-injury-settlement-amounts/) in your neck and upper back goes through a violent hyperextension during rear-end collisions, even low-speed ones at 10-15 mph. The inflammatory response that causes pain doesn't peak until 24 to 72 hours post-injury. Claims records frequently show people who went to bed the night of the accident feeling sore, woke up unable to turn their head, and then faced an argument with an adjuster about why they didn't seek care immediately. Adjusters win that argument more often than they should.
+Whiplash is the other sneaky one. The [soft tissue](/average-settlement-for-whiplash-injury-2026/) in your neck and upper back goes through a violent hyperextension during rear-end collisions, even low-speed ones at 10-15 mph. The inflammatory response that causes pain doesn't peak until 24 to 72 hours post-injury. Claims records frequently show people who went to bed the night of the accident feeling sore, woke up unable to turn their head, and then faced an argument with an adjuster about why they didn't seek care immediately. Adjusters win that argument more often than they should.
 
 ## When to Go: A Timeline by Scenario
 

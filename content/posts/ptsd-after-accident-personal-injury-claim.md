@@ -1,7 +1,7 @@
 ---
 title: "PTSD After Accidents: Building Your Personal Injury Claim"
 date: 2026-11-16T20:59:02.870768+00:00
-draft: false
+draft: true
 description: "Learn how PTSD from accidents strengthens injury claims, what evidence matters, and how to document psychological trauma for maximum compensation."
 image: "/img/heroes/6520111.jpg"
 categories: ["Serious Injuries"]

@@ -1,7 +1,7 @@
 ---
 title: "Get Maximum Compensation From Your Car Accident Claim"
 date: 2026-05-29T18:18:27.592077+00:00
-draft: false
+draft: true
 description: "Car accident injury claims can be complex. Learn essential tips for documenting evidence, dealing with insurance, and maximizing your compensation settlement."
 image: "/img/heroes/2265634.jpg"
 categories: ["Car Accidents"]
@@ -82,7 +82,7 @@ A car accident injury claim has two categories of damages: economic and non-econ
 
 **Non-economic damages** cover pain and suffering, emotional distress, loss of enjoyment of life, and the disruption the injury causes to your daily existence. These don't come with a receipt, but they're real and compensable.
 
-How much is your specific case worth? That depends on factors like injury severity, liability clarity, your state's laws, available insurance coverage, and how well you've documented everything. Our piece on [factors that increase settlement value](/factors-that-increase-settlement-value/) breaks down the variables in detail. And if you want a broader sense of ranges, the overview of [average personal injury settlement amounts](/how-much-is-my-personal-injury-case-worth/) provides helpful context, though every case is different and no outcome is guaranteed.
+How much is your specific case worth? That depends on factors like injury severity, liability clarity, your state's laws, available insurance coverage, and how well you've documented everything. Our piece on [factors that increase settlement value](/how-to-negotiate-higher-personal-injury-settlement/) breaks down the variables in detail. And if you want a broader sense of ranges, the overview of [average personal injury settlement amounts](/personal-injury-settlement-calculator/) provides helpful context, though every case is different and no outcome is guaranteed.
 
 One practical thing: keep every receipt. Every co-pay, every prescription, every Uber ride to the physical therapist. Economic damages are easier to recover when they're documented down to the dollar.
 
@@ -100,7 +100,7 @@ Most adjusters use some variation of a formula or software tool to calculate set
 - Whether you treated consistently and followed medical advice
 - The quality and completeness of your documentation
 
-Understanding [how insurance companies calculate settlements](/how-insurance-companies-calculate-settlements/) in more depth can genuinely change how you approach your claim. Knowledge shifts the balance.
+Understanding [how insurance companies calculate settlements](/pain-and-suffering-calculation-formula/) in more depth can genuinely change how you approach your claim. Knowledge shifts the balance.
 
 ### Step-by-Step: Building a Stronger Claim File
 
@@ -129,7 +129,7 @@ You should strongly consider consulting an attorney if:
 - The insurance company is pressuring you to settle quickly
 - Your injuries have affected your ability to work
 
-If you've already received an offer that feels like an insult, our guide on [what to do when you receive a lowball settlement offer](/lowball-settlement-offer-what-to-do/) covers your options step by step.
+If you've already received an offer that feels like an insult, our guide on [what to do when you receive a lowball settlement offer](/how-to-negotiate-higher-personal-injury-settlement/) covers your options step by step.
 
 ---
 

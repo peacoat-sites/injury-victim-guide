@@ -1,7 +1,7 @@
 ---
 title: "How Georgia's Tort Reform Law Is Changing Injury Claims Right Now"
 date: 2026-07-24T12:48:21.236125+00:00
-draft: false
+draft: true
 description: "Georgia's tort reform law is transforming injury claims with new caps and stricter filing rules. Learn how these changes affect your legal rights today."
 image: "/img/heroes/5673498.jpg"
 categories: ["trending"]
@@ -14,7 +14,7 @@ slug: "how-georgias-tort-reform-law-is-changing-injury-claims-right-now"
 affiliate_disclosure: true
 ---
 
-Picture this: you're rear-ended on I-285 in June 2026, you've got a [herniated disc](/how-much-is-a-herniated-disc-settlement-worth/), and your medical bills are climbing toward $80,000. You hire an attorney, feeling reasonably confident because the other driver ran a red light and there's a witness. Then your lawyer sits you down and explains that the rules of the game changed this year, and not in your favor. That's not a hypothetical anymore. That's the reality for injury victims filing claims in Georgia right now.
+Picture this: you're rear-ended on I-285 in June 2026, you've got a [herniated disc](/back-injury-settlement-amounts-car-accident/), and your medical bills are climbing toward $80,000. You hire an attorney, feeling reasonably confident because the other driver ran a red light and there's a witness. Then your lawyer sits you down and explains that the rules of the game changed this year, and not in your favor. That's not a hypothetical anymore. That's the reality for injury victims filing claims in Georgia right now.
 
 Governor Brian Kemp signed SB 68 and SB 69 on April 21, 2025, describing the package as a necessary correction to a litigation environment that was driving up insurance costs and producing "nuclear verdicts" topping $10 million. By January 1, 2026, the full framework was in place. Anyone injured in Georgia and filing a claim today is the first wave of real people to discover what these reforms actually mean in practice, not in legislative debate, but in courtrooms and settlement negotiations. The legal community is still actively sorting this out. Advocacy groups are raising alarms. And if you or someone you love has been hurt, you need to understand what shifted before you make any decisions about your case.
 

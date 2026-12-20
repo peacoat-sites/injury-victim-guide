@@ -76,7 +76,7 @@ Most settlements happen during or right after discovery, the phase where both si
 
 Discovery does something interesting: it removes the information asymmetry. Before discovery, the insurer might be guessing at your future medical costs. You might not know the defendant's surveillance footage exists. Once both sides see everything, valuations tend to converge. The defense's expert says your future care costs $400,000. Your expert says $900,000. Suddenly there's a negotiating range.
 
-Mediation often happens after discovery closes, and this is where a huge percentage of "going to trial" cases actually resolve. A mediator, usually a retired judge or an experienced attorney, sits with both sides and nudges them toward a number. Mediation has about a 70-80% success rate in personal injury cases, according to the American Arbitration Association's data on civil disputes. So even when a case is "on track for trial," it frequently doesn't get there.
+Mediation often happens after discovery closes, and this is where a huge percentage of "going to trial" cases actually resolve. A mediator, usually a retired judge or an experienced attorney, sits with both sides and nudges them toward a number. Mediation succeeds in resolving a large share of personal injury cases. So even when a case is "on track for trial," it frequently doesn't get there.
 
 The cases that make it past mediation tend to be the ones where at least one side has fundamentally different beliefs about what a jury will do, or where there's a legal question that needs a court ruling to clarify. Both are rarer than the headlines suggest.
 

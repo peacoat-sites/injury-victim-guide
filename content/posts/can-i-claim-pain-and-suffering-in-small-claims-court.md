@@ -1,7 +1,7 @@
 ---
 title: "Pain and Suffering in Small Claims Court: What You Can Actually Recover"
 date: 2026-12-13T03:01:20.671654+00:00
-draft: false
+draft: true
 description: "Learn whether you can claim pain and suffering damages in small claims court and what limits apply to your claim."
 image: "/img/heroes/34817076.jpg"
 categories: ["Personal Injury Basics"]
@@ -33,7 +33,7 @@ That cap varies a lot. Many states sit around $5,000 to $10,000, and a few go hi
 
 ## The cap is the whole story
 
-Think of the limit as a ceiling on the entire case. If your court's cap is $10,000 and your medical bills are $7,000, you have $3,000 of room left for everything else. [Lost wages](/lost-wages-in-personal-injury-settlement/), a damaged phone, and pain and suffering all compete for that space.
+Think of the limit as a ceiling on the entire case. If your court's cap is $10,000 and your medical bills are $7,000, you have $3,000 of room left for everything else. [Lost wages](/personal-injury-settlement-calculator/), a damaged phone, and pain and suffering all compete for that space.
 
 And here's the part people miss. When you file in small claims, you're generally agreeing to accept the judgment as full resolution, even if your real losses were bigger. You can't win $10,000 and then sue for the remaining $15,000 later. Some states let the defendant appeal to a higher court for a fresh trial, which adds its own complication. Rules on that differ, so read your court's self-help pages.
 

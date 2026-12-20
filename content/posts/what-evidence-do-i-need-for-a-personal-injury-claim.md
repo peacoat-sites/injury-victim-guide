@@ -1,7 +1,7 @@
 ---
 title: "Evidence You Need to Win a Personal Injury Claim"
 date: 2026-06-10T14:33:12.907802+00:00
-draft: false
+draft: true
 description: "Discover what evidence you need for a personal injury claim, including medical records, photos, witness statements and more, to strengthen your case and secure "
 image: "/img/heroes/6077431.jpg"
 categories: ["Evidence and Documentation"]
@@ -39,7 +39,7 @@ Here is the key point about timing: the first 48 hours are when your strongest e
 
 If you're physically able to do any of the following at the scene, do them:
 
-[Take photographs of everything](/accident-scene-photos-what-to-take/). Your injuries (even if they don't look bad yet), the vehicles involved, the road conditions, any debris, signage, lighting, the other driver's license plate and insurance card. More is always better. Claims can fall apart when the only photo is a blurry shot of a dented bumper that shows nothing about how severe the collision was.
+[Take photographs of everything](/how-to-document-injury-for-insurance-claim/). Your injuries (even if they don't look bad yet), the vehicles involved, the road conditions, any debris, signage, lighting, the other driver's license plate and insurance card. More is always better. Claims can fall apart when the only photo is a blurry shot of a dented bumper that shows nothing about how severe the collision was.
 
 Get witness contact information before you leave. Full name, phone number, email if possible. Don't just hope the police get it. Get it yourself.
 

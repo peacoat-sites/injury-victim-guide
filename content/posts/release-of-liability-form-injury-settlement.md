@@ -2,7 +2,7 @@
 title: "Release of Liability Forms in Injury Settlements"
 date: 2026-08-14T11:57:57.207511+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Understand what release of liability forms mean for your injury settlement, what you're signing away, and how they protect defendants."
 image: "/img/heroes/8730998.jpg"
 categories: ["Case Outcomes"]
@@ -36,7 +36,7 @@ Many people don't realize there are different kinds of releases, with very diffe
 
 ## What the Form Actually Says (and What That Language Means)
 
-The standard release you'll see from an [insurance company](/why-insurance-company-denied-my-injury-claim/) will include phrases like "release, acquit, and forever discharge" along with language about "known and unknown claims." That last part is the one that should make you stop cold.
+The standard release you'll see from an [insurance company](/bad-faith-insurance-claim-explained/) will include phrases like "release, acquit, and forever discharge" along with language about "known and unknown claims." That last part is the one that should make you stop cold.
 
 "Known and unknown claims" means you're giving up the right to sue even for injuries you haven't discovered yet. Some states, California being the clearest example, require you to specifically invoke Civil Code Section 1542 if you want a release to cover unknown claims. If that waiver language appears in your release and you don't negotiate it out (or understand what you're waiving), you've signed away rights to future complications.
 

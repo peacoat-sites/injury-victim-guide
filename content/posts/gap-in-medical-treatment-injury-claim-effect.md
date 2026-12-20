@@ -30,7 +30,7 @@ You treated yourself at home for two weeks after the accident because you figure
 
 That gap just became the insurance adjuster's best friend.
 
-Treatment gaps in [medical records](/medical-records-personal-injury-case/) are a common reason adjusters reduce settlement offers. A six-week silence in treatment documentation can significantly weaken a claim, even when the injury and pain were real. Understanding how gaps affect your case and what to do about them is critical.
+Treatment gaps in [medical records](/how-to-document-injury-for-insurance-claim/) are a common reason adjusters reduce settlement offers. A six-week silence in treatment documentation can significantly weaken a claim, even when the injury and pain were real. Understanding how gaps affect your case and what to do about them is critical.
 
 ## Why Adjusters Care So Much About Treatment Gaps
 As of June 2026, 
@@ -86,7 +86,7 @@ For everything in between, a good attorney and a thorough medical explanation ca
 
 ---
 
-If there's one thing I want you to walk away with, it's this: the gap is a problem you can often manage, but only if you take it seriously and stop hoping the adjuster won't notice. They will notice. Get back into treatment, document everything, and get an attorney in your corner before the conversation with the insurance company happens. Your past self may have created a complication, but your present self can still make smart choices from here.
+The key takeaway is this: the gap is a problem that can often be managed, but only if it is taken seriously and the claimant stops hoping the adjuster won't notice. They will notice. Get back into treatment, document everything, and get an attorney in your corner before the conversation with the insurance company happens. Your past self may have created a complication, but your present self can still make smart choices from here.
 
 ---
 

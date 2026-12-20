@@ -1,7 +1,7 @@
 ---
 title: "What Your Personal Injury Case Is Actually Worth"
 date: 2026-05-25T00:09:49.234083+00:00
-draft: false
+draft: true
 description: "Find out what factors determine the value of your personal injury case, including medical bills, lost wages, pain and suffering, and how insurers calculate sett"
 image: "/img/heroes/37732186.jpg"
 categories: ["Settlement Values"]

@@ -1,7 +1,7 @@
 ---
 title: "Don't Accept That Lowball Settlement Offer Yet"
 date: 2026-05-27T01:13:59.002420+00:00
-draft: false
+draft: true
 description: "If you receive a lowball settlement offer, learn your rights and strategic options to negotiate effectively and maximize your compensation recovery."
 image: "/img/heroes/7876049.jpg"
 categories: ["Settlement Values"]
@@ -61,11 +61,11 @@ Ask yourself these questions:
 
 **Does the offer cover all your bills?** Pull out every statement, every co-pay, every prescription receipt. If the offer is less than your documented medical costs alone, that's a clear signal something is wrong.
 
-**What about your lost income?** Many people don't realize that [lost wages are a compensable part of a personal injury settlement](/lost-wages-in-personal-injury-settlement/), including time off for medical appointments, not just days you couldn't work at all.
+**What about your lost income?** Many people don't realize that [lost wages are a compensable part of a personal injury settlement](/personal-injury-settlement-calculator/), including time off for medical appointments, not just days you couldn't work at all.
 
-**How serious is your injury?** A broken bone or a herniated disc carries a different settlement range than a minor bruise. Understanding [how car accident settlements break down by injury type](/car-accident-settlement-amounts-by-injury-type/) gives you a real baseline for comparison.
+**How serious is your injury?** A broken bone or a herniated disc carries a different settlement range than a minor bruise. Understanding [how car accident settlements break down by injury type](/personal-injury-settlement-calculator/) gives you a real baseline for comparison.
 
-If you're unsure whether your situation even qualifies for more, a good starting point is honestly assessing [whether you have a personal injury case](/do-i-have-a-personal-injury-case/) worth fighting for.
+If you're unsure whether your situation even qualifies for more, a good starting point is honestly assessing [whether you have a personal injury case](/do-i-have-a-case/) worth fighting for.
 
 ## What to Do the Moment You Get a Lowball Offer
 
@@ -99,7 +99,7 @@ Not all claims are equal, and understanding what makes yours stronger gives you 
 | Emotional distress with corroborating evidence | Therapy records, testimony from family, journal entries |
 | Reputable witnesses | Independent eyewitnesses carry real weight |
 
-There's a deeper look at [specific factors that increase your settlement value](/factors-that-increase-settlement-value/) if you want to understand how adjusters weigh these elements internally.
+There's a deeper look at [specific factors that increase your settlement value](/how-to-negotiate-higher-personal-injury-settlement/) if you want to understand how adjusters weigh these elements internally.
 
 On the flip side, insurers will hunt for weaknesses: pre-existing conditions, gaps in care, any social media posts that contradict your claimed limitations, comparative fault arguments. Know these vulnerabilities before you sit down to negotiate.
 

@@ -1,7 +1,7 @@
 ---
 title: "How Police Reports Strengthen Your Injury Claim"
 date: 2026-06-26T13:20:47.449663+00:00
-draft: false
+draft: true
 description: "Learn how a police report strengthens your personal injury claim, what information it contains, and how to obtain a copy to support your case."
 image: "/img/heroes/8370964.jpg"
 categories: ["Evidence and Documentation"]

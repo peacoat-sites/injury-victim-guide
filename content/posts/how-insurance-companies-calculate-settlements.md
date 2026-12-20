@@ -1,7 +1,7 @@
 ---
 title: "What Your Insurance Company Actually Uses to Calculate Your Settlement"
 date: 2026-05-26T08:26:20.576759+00:00
-draft: false
+draft: true
 description: "Find out how insurance companies calculate settlements, including the key factors that affect your payout, from medical costs to liability and negotiation tacti"
 image: "/img/heroes/17065743.jpg"
 categories: ["Settlement Values"]
@@ -53,7 +53,7 @@ Every settlement calculation starts with two buckets of damages: economic damage
 
 The most common approach is called the multiplier method. The adjuster takes your total medical expenses and multiplies them by a number, usually somewhere between 1.5 and 5, depending on how bad the injury is.
 
-A soft tissue injury like mild whiplash might get a multiplier of 1.5 to 2. [A herniated disc requiring surgery](/how-much-is-a-herniated-disc-settlement-worth/) could push that multiplier to 4 or higher. Permanent disability or disfigurement can climb even higher. Then they add your lost wages on top of that final number.
+A soft tissue injury like mild whiplash might get a multiplier of 1.5 to 2. [A herniated disc requiring surgery](/back-injury-settlement-amounts-car-accident/) could push that multiplier to 4 or higher. Permanent disability or disfigurement can climb even higher. Then they add your lost wages on top of that final number.
 
 Here's the catch: the insurance company gets to choose the multiplier. And they'll almost always start low.
 

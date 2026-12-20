@@ -84,7 +84,7 @@ Contact a lawyer well before you think you need to. Even if just to understand w
 
 People push back on hiring a lawyer because they believe the attorney's fee will eat up most of their recovery. I understand why that concern feels logical. It's also, in most cases, wrong.
 
-Research consistently shows that injury victims represented by attorneys recover significantly more on average than those who handle claims themselves, even after the contingency fee (typically 33 percent, though it can vary) is deducted. The insurer isn't sharing their valuation of your claim with you. They're offering what they believe you'll accept, not what they know it's worth. An experienced attorney knows what similar cases have resolved for and negotiates accordingly.
+Injury victims represented by attorneys often recover more than those who handle claims themselves, even after the contingency fee (typically 33 percent, though it can vary) is deducted. The insurer isn't sharing their valuation of your claim with you. They're offering what they believe you'll accept, not what they know it's worth. An experienced attorney knows what similar cases have resolved for and negotiates accordingly.
 
 One more thing I want to say here, and this is the take some people push back on: I don't think you should wait to see how the claim develops before calling a lawyer. I think you should call one as soon as you're dealing with any injury that required medical care. Not because every case needs to be litigated. Because the early stage of your case is where the most consequential decisions get made, and they get made whether you're paying attention or not.
 

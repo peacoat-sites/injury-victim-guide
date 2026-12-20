@@ -1,7 +1,7 @@
 ---
 title: "Ankle Ligament Damage Compensation: What You Can Claim"
 date: 2026-12-10T01:36:35.959663+00:00
-draft: false
+draft: true
 description: "Learn what compensation is available for ankle ligament injuries, including settlement ranges, insurance claims, and factors that affect your payout."
 image: "/img/heroes/7992185.jpg"
 categories: ["Settlement Values"]

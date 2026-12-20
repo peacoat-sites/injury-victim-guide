@@ -112,7 +112,7 @@ The lesson from scenario 2 isn't that delivery drivers always get shorted. It's 
 
 ## When to Hire an Attorney (And When You Might Not Need One)
 
-I'll be honest: for minor bites with clean healing and modest medical bills, many people handle the claim themselves and do fine. The insurance company will make an offer. You negotiate. You settle. Done.
+For minor bites with clean healing and modest medical bills, many people handle the claim themselves and do fine. The insurance company will make an offer. You negotiate. You settle. Done.
 
 The math changes fast when:
 

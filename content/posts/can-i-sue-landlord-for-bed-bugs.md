@@ -1,7 +1,7 @@
 ---
 title: "Can You Sue Your Landlord for Bed Bugs? Your Legal Rights"
 date: 2026-12-17T17:21:45.941891+00:00
-draft: false
+draft: true
 description: "Learn when you can take legal action against your landlord for bed bug infestations, what damages you can claim, and how to document the problem."
 image: ""
 categories: ["Other Injury Types"]

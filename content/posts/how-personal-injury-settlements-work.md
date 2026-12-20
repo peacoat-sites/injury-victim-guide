@@ -1,7 +1,7 @@
 ---
 title: "How Injury Settlements Work and What They Cover"
 date: 2026-05-28T06:48:21.711488+00:00
-draft: false
+draft: true
 description: "Learn how personal injury settlements work, from filing a claim to negotiating compensation. Discover what factors affect your payout and how long the process t"
 image: "/img/heroes/14646107.jpg"
 categories: ["Personal Injury Basics"]

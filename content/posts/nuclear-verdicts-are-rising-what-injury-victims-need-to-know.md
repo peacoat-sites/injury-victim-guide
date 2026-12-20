@@ -2,7 +2,7 @@
 title: "Nuclear Verdicts Are Rising: What Injury Victims Need to Know"
 date: 2026-08-11T11:56:34.850454+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Nuclear Verdicts Are Rising: What Injury Victims Need to Know. Learn why jury awards are increasing, how they impact defendants, and your rights in litigation."
 image: "/img/heroes/37726687.jpg"
 categories: ["trending"]
@@ -17,7 +17,7 @@ affiliate_disclosure: true
 
 Most coverage of nuclear verdicts focuses on outrage, either defending them as righteous accountability or condemning them as runaway jury excess. What's getting far less attention right now is the collision happening in real time: jury awards keep climbing while a wave of new state laws is quietly capping what injured people can actually collect. If you've been seriously hurt, or you're trying to understand what a claim is worth in 2026, that collision is the only thing that matters.
 
-A nuclear verdict is any jury award exceeding $10 million. According to the Institute for Legal Reform's analysis of 1,288 cases, these awards aren't a fluke or a trend that peaked. They've kept rising in frequency and average size through 2025 and into 2026. Meanwhile, [bodily injury](/difference-between-bodily-injury-and-personal-injury-claim/) severity in auto claims rose 9.2% year-over-year as of early 2026, meaning the underlying medical costs, lost wages, and permanent impairments driving those verdicts are genuinely getting worse, not just more litigated.
+A nuclear verdict is any jury award exceeding $10 million. According to the Institute for Legal Reform's analysis of 1,288 cases, these awards aren't a fluke or a trend that peaked. They've kept rising in frequency and average size through 2025 and into 2026. Meanwhile, [bodily injury](/personal-injury-claim-process-step-by-step/) severity in auto claims rose 9.2% year-over-year as of early 2026, meaning the underlying medical costs, lost wages, and permanent impairments driving those verdicts are genuinely getting worse, not just more litigated.
 
 So you have real injuries getting more expensive, juries responding with larger awards, and state legislatures responding to insurance and business lobbying by capping what those juries can award. Pick a side later. First, understand what's actually happening.
 
@@ -44,7 +44,7 @@ Here's where things get practical. The reforms aren't uniform. What's changed in
 | Alabama | Active tort reform legislation in 2026 session | In progress |
 | Indiana | Active tort reform efforts underway | In progress |
 
-West Virginia's trucking cap is the sharpest example of how these laws work in practice. A jury could look at your [medical records](/medical-records-release-sign-or-not/), hear your testimony, calculate your future care needs, and conclude you deserve $18 million. Under the new cap, you collect $5 million on the capped damages. The jury's moral judgment about what your injury is worth becomes legally irrelevant above that line.
+West Virginia's trucking cap is the sharpest example of how these laws work in practice. A jury could look at your [medical records](/how-to-document-injury-for-insurance-claim/), hear your testimony, calculate your future care needs, and conclude you deserve $18 million. Under the new cap, you collect $5 million on the capped damages. The jury's moral judgment about what your injury is worth becomes legally irrelevant above that line.
 
 That's not a hypothetical. That's the law right now for some West Virginia trucking victims.
 

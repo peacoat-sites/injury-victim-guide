@@ -1,7 +1,7 @@
 ---
 title: "How Auto Parts Tariffs Are Changing Your Accident Claim Right Now"
 date: 2026-07-06T14:39:42.490480+00:00
-draft: false
+draft: true
 description: "Discover how new auto parts tariffs are raising repair costs and affecting your accident claim value. Learn what you can do to protect your settlement today."
 image: "/img/heroes/9065483.jpg"
 categories: ["trending"]

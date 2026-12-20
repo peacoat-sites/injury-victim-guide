@@ -1,7 +1,7 @@
 ---
 title: "When Property Owners Are Liable for Slip and Fall Injuries"
 date: 2026-05-24T09:24:26.600976+00:00
-draft: false
+draft: true
 description: "Find out when property owners are legally liable for slip and fall accidents, what victims must prove, and how to protect your rights after an injury."
 image: "/img/heroes/32842044.jpg"
 categories: ["Slip and Fall"]

@@ -65,7 +65,7 @@ Your attorney, or you if you're handling this yourself, will gather several cate
 
 **Economic damages** are straightforward. Medical expenses, lost wages, cost of future treatment, costs of hiring help for things you can no longer do yourself. These come from actual records and bills.
 
-**[Non-economic damages](/what-damages-can-i-recover-in-personal-injury/)** are messier. Pain and suffering, emotional distress, loss of enjoyment of life, loss of consortium (the impact on your relationship with a spouse). No receipts exist for these. Attorneys typically use one of two methods: the multiplier method (multiplying your economic damages by a number, often 1.5 to 5, based on severity) or the per diem method (assigning a daily dollar value to your pain and multiplying by days of suffering). Neither guarantees what you'll receive. They're starting points for negotiation.
+**[Non-economic damages](/personal-injury-settlement-calculator/)** are messier. Pain and suffering, emotional distress, loss of enjoyment of life, loss of consortium (the impact on your relationship with a spouse). No receipts exist for these. Attorneys typically use one of two methods: the multiplier method (multiplying your economic damages by a number, often 1.5 to 5, based on severity) or the per diem method (assigning a daily dollar value to your pain and multiplying by days of suffering). Neither guarantees what you'll receive. They're starting points for negotiation.
 
 Don't settle before you've reached maximum medical improvement, or MMI. MMI means your condition has stabilized and your doctor can give a realistic picture of long-term effects. Settle before MMI and you might be leaving future medical costs on the table. Once you sign a release, that claim is closed forever.
 

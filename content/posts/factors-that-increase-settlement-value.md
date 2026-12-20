@@ -1,7 +1,7 @@
 ---
 title: "How to Increase Your Personal Injury Settlement Value"
 date: 2026-05-20T01:01:33.138143+00:00
-draft: false
+draft: true
 description: "Factors that increase settlement value include injury severity, medical expenses, lost wages, liability clarity, and expert testimony. Learn what impacts your c"
 image: "/img/heroes/8815872.jpg"
 categories: ["Settlement Values"]
@@ -76,7 +76,7 @@ What makes economic damages so powerful is that they're quantifiable and verifia
 
 Future damages are where things get especially significant. If a physician has stated that you'll need lumbar epidural steroid injections every three to six months for the foreseeable future, a life-care planner or economist can project the present value of that cost over your remaining life expectancy. That number can be substantial, and it's a legitimate component of your claim.
 
-For a deeper look at how lost income factors into settlement calculations, this article on [lost wages in personal injury settlements](/lost-wages-in-personal-injury-settlement/) walks through the specifics.
+For a deeper look at how lost income factors into settlement calculations, this article on [lost wages in personal injury settlements](/personal-injury-settlement-calculator/) walks through the specifics.
 
 ---
 
@@ -105,7 +105,7 @@ A few procedural factors that increase settlement value:
 3. **Understanding the statute of limitations**: Missing your state's filing deadline eliminates your claim entirely. Know the clock.
 4. **Having legal representation for serious injuries**: Attorney representation correlates with higher outcomes in significant injury cases. The contingency fee structure means you pay nothing upfront.
 
-Understanding [how insurance companies calculate settlements](/how-insurance-companies-calculate-settlements/) can help you see behind the curtain when you're reviewing any offer you receive.
+Understanding [how insurance companies calculate settlements](/pain-and-suffering-calculation-formula/) can help you see behind the curtain when you're reviewing any offer you receive.
 
 ---
 

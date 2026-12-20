@@ -46,7 +46,7 @@ If you want to understand what your case might be worth, think about it in two c
 A few factors that can significantly increase a settlement:
 
 - Severe or permanent injuries, particularly those involving the spine, head, or joints
-- Clear negligence by the [property owner](/property-owner-liability-slip-and-fall/), especially if they had prior notice of the hazard
+- Clear negligence by the [property owner](/wet-floor-slip-and-fall-injury/), especially if they had prior notice of the hazard
 - Evidence the property owner tried to cover up or ignore the dangerous condition
 - Strong witness testimony or video surveillance footage
 - High pre-injury income or an occupation that requires physical ability

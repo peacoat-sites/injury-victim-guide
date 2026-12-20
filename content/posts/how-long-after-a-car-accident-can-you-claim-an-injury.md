@@ -26,7 +26,7 @@ faqs:
     a: "The statute of limitations applies the same way to passengers as to drivers. You have a claim against the at-fault driver (and potentially your friend's insurer, depending on the policy) and the same deadlines apply. Being a passenger doesn't extend or shorten your window."
 ---
 
-Three years. That's how long a driver with a typical state deadline might have to file an [injury claim](/what-is-a-personal-injury-claim/). Picture someone whose back pain didn't really show up until eight months after the crash. They assume that means they waited too long, and they almost walk away from a legitimate claim worth tens of thousands of dollars. This is a hypothetical example, but the mistake is common. Late-appearing pain does not end your claim, and the deadline usually runs for years, not months.
+Three years. That's how long a driver with a typical state deadline might have to file an [injury claim](/personal-injury-claim-process-step-by-step/). Picture someone whose back pain didn't really show up until eight months after the crash. They assume that means they waited too long, and they almost walk away from a legitimate claim worth tens of thousands of dollars. This is a hypothetical example, but the mistake is common. Late-appearing pain does not end your claim, and the deadline usually runs for years, not months.
 
 Please don't walk away from a claim for that reason.
 

@@ -2,7 +2,7 @@
 title: "How to Get Your Accident Police Report: Step-by-Step"
 date: 2026-08-04T13:09:33.251111+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Learn how to request and obtain a copy of your accident police report. Find out where to request it, required documents, and typical processing times."
 image: "/img/heroes/6069508.jpg"
 categories: ["Evidence and Documentation"]
@@ -36,7 +36,7 @@ The good news: getting your accident report is almost always straightforward. Th
 
 ## Why You Need It (and Why the Clock Matters)
 
-A common mistake is treating the [police report](/police-report-personal-injury-claim/) as mere paperwork. It's often the foundational document your entire claim is built on. The officer's narrative, the diagram, the listed witnesses, the contributing factors box, insurers treat that report as close to objective truth, even when it isn't.
+A common mistake is treating the [police report](/how-to-document-injury-for-insurance-claim/) as mere paperwork. It's often the foundational document your entire claim is built on. The officer's narrative, the diagram, the listed witnesses, the contributing factors box, insurers treat that report as close to objective truth, even when it isn't.
 
 More practically, your state's statute of limitations (the legal deadline to file a personal injury lawsuit) doesn't pause while you're waiting on paperwork. In most states that window is two years from the accident date, though it varies. The report helps establish facts early, while memories are fresh and evidence is intact. Getting it promptly isn't paranoia, it's just smart.
 

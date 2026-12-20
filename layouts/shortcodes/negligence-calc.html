@@ -25,60 +25,62 @@
       Your State
       <select id="nc-state"
         style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
-        <option value="">— Select your state —</option>
+        <option value="">Select your state</option>
         <optgroup label="Pure Comparative (recover at any fault %)">
           <option value="AK">Alaska</option>
           <option value="AZ">Arizona</option>
           <option value="CA">California</option>
-          <option value="FL">Florida</option>
           <option value="KY">Kentucky</option>
-          <option value="LA">Louisiana</option>
           <option value="MS">Mississippi</option>
           <option value="MO">Missouri</option>
           <option value="NM">New Mexico</option>
           <option value="NY">New York</option>
           <option value="RI">Rhode Island</option>
-          <option value="SD">South Dakota</option>
           <option value="WA">Washington</option>
         </optgroup>
-        <optgroup label="Modified Comparative — 50% bar (barred if ≥ 50% at fault)">
+        <optgroup label="Modified Comparative, 50% bar (barred at 50% or more)">
           <option value="AR">Arkansas</option>
           <option value="CO">Colorado</option>
           <option value="GA">Georgia</option>
           <option value="ID">Idaho</option>
           <option value="KS">Kansas</option>
           <option value="ME">Maine</option>
-          <option value="MT">Montana</option>
           <option value="NE">Nebraska</option>
           <option value="ND">North Dakota</option>
-          <option value="OH">Ohio</option>
           <option value="OK">Oklahoma</option>
-          <option value="OR">Oregon</option>
-          <option value="PA">Pennsylvania</option>
-          <option value="SC">South Carolina</option>
           <option value="TN">Tennessee</option>
-          <option value="TX">Texas</option>
           <option value="UT">Utah</option>
-          <option value="VT">Vermont</option>
           <option value="WV">West Virginia</option>
-          <option value="WY">Wyoming</option>
         </optgroup>
-        <optgroup label="Modified Comparative — 51% bar (barred if > 51% at fault)">
+        <optgroup label="Modified Comparative, 51% bar (barred at 51% or more)">
           <option value="CT">Connecticut</option>
           <option value="DE">Delaware</option>
+          <option value="FL">Florida</option>
           <option value="HI">Hawaii</option>
           <option value="IL">Illinois</option>
           <option value="IN">Indiana</option>
           <option value="IA">Iowa</option>
+          <option value="LA">Louisiana</option>
           <option value="MA">Massachusetts</option>
           <option value="MI">Michigan</option>
           <option value="MN">Minnesota</option>
+          <option value="MT">Montana</option>
           <option value="NV">Nevada</option>
           <option value="NH">New Hampshire</option>
           <option value="NJ">New Jersey</option>
+          <option value="OH">Ohio</option>
+          <option value="OR">Oregon</option>
+          <option value="PA">Pennsylvania</option>
+          <option value="SC">South Carolina</option>
+          <option value="TX">Texas</option>
+          <option value="VT">Vermont</option>
           <option value="WI">Wisconsin</option>
+          <option value="WY">Wyoming</option>
         </optgroup>
-        <optgroup label="Pure Contributory — any fault bars recovery (harsh rule)">
+        <optgroup label="Slight/Gross Comparison">
+          <option value="SD">South Dakota</option>
+        </optgroup>
+        <optgroup label="Pure Contributory (any fault can bar recovery)">
           <option value="AL">Alabama</option>
           <option value="DC">District of Columbia</option>
           <option value="MD">Maryland</option>
@@ -99,17 +101,7 @@
 
 <script>
 (function(){
-  var STATE_RULES = {
-    AK:'pure',AZ:'pure',CA:'pure',KY:'pure',LA:'pure',MS:'pure',
-    MO:'pure',NM:'pure',NY:'pure',RI:'pure',SD:'pure',WA:'pure',
-    AR:'mod50',CO:'mod50',GA:'mod50',ID:'mod50',KS:'mod50',ME:'mod50',
-    MT:'mod50',NE:'mod50',ND:'mod50',OH:'mod50',OK:'mod50',OR:'mod50',
-    PA:'mod50',SC:'mod50',TN:'mod50',TX:'mod50',UT:'mod50',VT:'mod50',
-    WV:'mod50',WY:'mod50',
-    CT:'mod51',DE:'mod51',FL:'mod51',HI:'mod51',IL:'mod51',IN:'mod51',IA:'mod51',
-    MA:'mod51',MI:'mod51',MN:'mod51',NV:'mod51',NH:'mod51',NJ:'mod51',WI:'mod51',
-    AL:'contrib',DC:'contrib',MD:'contrib',NC:'contrib',VA:'contrib'
-  };
+  var STATE_RULES = {AK:'pure',AZ:'pure',CA:'pure',KY:'pure',MS:'pure',MO:'pure',NM:'pure',NY:'pure',RI:'pure',WA:'pure',AR:'mod50',CO:'mod50',GA:'mod50',ID:'mod50',KS:'mod50',ME:'mod50',NE:'mod50',ND:'mod50',OK:'mod50',TN:'mod50',UT:'mod50',WV:'mod50',CT:'mod51',DE:'mod51',FL:'mod51',HI:'mod51',IL:'mod51',IN:'mod51',IA:'mod51',LA:'mod51',MA:'mod51',MI:'mod51',MN:'mod51',MT:'mod51',NV:'mod51',NH:'mod51',NJ:'mod51',OH:'mod51',OR:'mod51',PA:'mod51',SC:'mod51',TX:'mod51',VT:'mod51',WI:'mod51',WY:'mod51',AL:'contrib',DC:'contrib',MD:'contrib',NC:'contrib',VA:'contrib',SD:'slight'};
   var RULE_NAMES = {
     pure:'Pure Comparative Negligence',
     mod50:'Modified Comparative Negligence (50% Bar)',
@@ -150,6 +142,9 @@
     } else if(rule==='mod51'){
       if(fault>50){ barred=true; barNote='At '+fault+'% fault, you are more than 50% at fault and are barred from recovery under the '+ruleName+' rule.'; }
       else { recovery = damages * (1 - fault/100); }
+    } else if(rule==='slight'){
+      if(fault>=50){ barred=true; barNote='At '+fault+'% fault, your negligence is unlikely to count as slight compared with the other party\'s, which bars recovery under South Dakota\'s rule.'; }
+      else { recovery = damages * (1 - fault/100); if(fault>20){ barNote='South Dakota bars recovery unless your negligence was slight compared with the other side\'s. At '+fault+'% fault, expect that to be disputed.'; } }
     } else if(rule==='contrib'){
       if(fault>0){ barred=true; barNote='Your state uses the harsh contributory negligence rule: even 1% fault can bar your entire recovery. An experienced attorney may argue exceptions (last clear chance doctrine, etc.). This makes attorney consultation especially critical.'; }
       else { recovery = damages; }

@@ -1,7 +1,7 @@
 ---
 title: "72 Hours to File: Surveillance Video in Accident Claims"
 date: 2026-11-21T17:58:31.214126+00:00
-draft: false
+draft: true
 description: "Learn critical deadlines and procedures for accident claims involving surveillance footage. Expert guidance on evidence preservation and insurance filing requir"
 image: "/img/heroes/19782580.jpg"
 categories: ["Evidence and Documentation"]
@@ -37,7 +37,7 @@ Security systems today are almost all digital, running on DVR or NVR setups (dig
 
 The practical result: if you slip and fall in a grocery store on a Monday and don't send a preservation request until the following Friday, there's a real chance the footage is already gone. This isn't necessarily sinister. It's just how the technology works. But it does mean that delay costs you in a way that nothing else in your case will.
 
-One thing most people don't know is that the business's [insurance company](/insurance-company-delay-tactics-injury-claim/) may already be looking for that footage. Adjusters are trained to investigate claims quickly, and securing video evidence is often their first move. They're not doing it as a favor to you.
+One thing most people don't know is that the business's [insurance company](/insurance-adjuster-tactics-to-watch-out-for/) may already be looking for that footage. Adjusters are trained to investigate claims quickly, and securing video evidence is often their first move. They're not doing it as a favor to you.
 
 ## The Preservation Demand: Your First Move
 

@@ -167,9 +167,9 @@
   {
    "state": "Louisiana",
    "deadline": "2 years",
-   "negligence": "Pure comparative",
-   "fault_detail": "Your award is reduced by your share of fault, but you can recover something even if you were mostly at fault (70% at fault still recovers 30%).",
-   "note": "Deadline doubled from 1 year to 2 for injuries on or after July 1, 2024."
+   "negligence": "Modified comparative (51% bar)",
+   "fault_detail": "Your award is reduced by your share of fault and barred entirely once your share reaches 51%.",
+   "note": "HB 431 (Act 15 of 2025) replaced pure comparative fault with a 51% bar for claims arising on or after January 1, 2026. The deadline doubled from 1 year to 2 for injuries on or after July 1, 2024."
   },
   {
    "state": "Maine",
@@ -201,10 +201,10 @@
   },
   {
    "state": "Minnesota",
-   "deadline": "2 years",
+   "deadline": "6 years",
    "negligence": "Modified comparative (51% bar)",
    "fault_detail": "Your award is reduced by your share of fault and barred entirely once your share passes 50%.",
-   "note": ""
+   "note": "Negligence claims fall under the 6-year limit in Minn. Stat. 541.05; intentional torts such as assault have 2 years, and wrongful death 3."
   },
   {
    "state": "Mississippi",

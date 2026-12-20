@@ -39,7 +39,7 @@ The rest of this article covers the factors that move the number, including trea
 | Permanent impairment | Above $100,000 | Documented by imaging and specialist opinion |
 | Multiplier range | 1.5-5× medical bills | Applied to calculate pain and suffering from medical expenses |
 
-Minor whiplash claims, meaning [soft-tissue neck injuries](/soft-tissue-injury-settlement-amounts/) with no structural damage, no surgery, and a recovery measured in weeks rather than months, tend to settle somewhere between $2,500 and $15,000. That's a wide range, I know. More significant whiplash involving herniated discs, nerve involvement, or injuries that drag on past six months can push settlements into the $30,000 to $100,000 range. Cases with permanent impairment, documented by imaging and specialist opinion, can go higher.
+Minor whiplash claims, meaning [soft-tissue neck injuries](/average-settlement-for-whiplash-injury-2026/) with no structural damage, no surgery, and a recovery measured in weeks rather than months, tend to settle somewhere between $2,500 and $15,000. That's a wide range, I know. More significant whiplash involving herniated discs, nerve involvement, or injuries that drag on past six months can push settlements into the $30,000 to $100,000 range. Cases with permanent impairment, documented by imaging and specialist opinion, can go higher.
 
 Whiplash settlement amounts vary widely based on medical documentation and how the injury is presented to adjusters. Without solid medical records, even serious cases may settle for less; strong documentation of how the injury disrupts daily life can lead to substantially higher settlements. The medical facts matter, but how they're presented matters almost as much.
 

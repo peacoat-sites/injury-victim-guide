@@ -1,7 +1,7 @@
 ---
 title: "Snow and Ice Slip and Fall Claims: Who Is Liable"
 date: 2026-05-21T13:05:44.516246+00:00
-draft: false
+draft: true
 description: "Injured in an ice or snow slip and fall accident? Find out how to make a successful compensation claim and what evidence you need to support your case."
 image: "/img/heroes/19245568.jpg"
 categories: ["Slip and Fall"]
@@ -31,7 +31,7 @@ You walked across that parking lot a hundred times before. Then one morning, und
 
 You might be wondering: if it's obvious that the ice caused my fall, isn't this pretty straightforward? The answer is no. Property owners and their insurance companies have a lot of built-in defenses in these cases, and they use them aggressively.
 
-The central concept you'll hear in almost every one of these cases is **[duty of care](/property-owner-liability-slip-and-fall/)**. A property owner owes you a reasonable duty to keep their premises safe. But what's "reasonable" in winter conditions is exactly where the fights happen. Property owners will argue that the storm was still in progress when you fell, that they had already treated the area, that you weren't paying attention, or that the hazard was so obvious you should have avoided it.
+The central concept you'll hear in almost every one of these cases is **[duty of care](/wet-floor-slip-and-fall-injury/)**. A property owner owes you a reasonable duty to keep their premises safe. But what's "reasonable" in winter conditions is exactly where the fights happen. Property owners will argue that the storm was still in progress when you fell, that they had already treated the area, that you weren't paying attention, or that the hazard was so obvious you should have avoided it.
 
 That last one has a legal name: the **open and obvious doctrine**. It's a real obstacle in many states. The basic idea is that if a hazard would have been apparent to a reasonable person, the property owner may have reduced or even no liability. Ice that's clearly visible and well-known to you could trigger this defense. Black ice, on the other hand, by definition isn't obvious, which is actually one of the reasons those claims tend to be stronger.
 

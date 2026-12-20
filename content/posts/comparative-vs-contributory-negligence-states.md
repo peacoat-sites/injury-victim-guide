@@ -28,7 +28,7 @@ faqs:
 
 Picture a common scenario in Richmond, Virginia. A driver is rear-ended at a stoplight, but because the car rolled forward a few inches before impact, the other driver's insurance company says she is "partially at fault" and that Virginia law means she gets nothing. Zero. Confusion and anger are a normal reaction, and the adjuster is not entirely bluffing about the rule. Virginia is one of only a handful of states still using contributory negligence, and it's as brutal as it sounds.
 
-The state where your accident happens isn't just a detail on the [police report](/police-report-personal-injury-claim/). It can be the single biggest factor determining whether you walk away with a settlement or walk away with nothing. Adjusters use state law strategically to their advantage. Understanding how this works is essential.
+The state where your accident happens isn't just a detail on the [police report](/how-to-document-injury-for-insurance-claim/). It can be the single biggest factor determining whether you walk away with a settlement or walk away with nothing. Adjusters use state law strategically to their advantage. Understanding how this works is essential.
 
 The core issue is how states assign blame when more than one person contributed to an accident. There are two main systems, contributory negligence and comparative negligence, and they produce wildly different outcomes from identical facts.
 
@@ -48,15 +48,13 @@ In a contributory negligence jurisdiction, an insurer might argue that a driver 
 
 Every other state uses some version of comparative negligence, but this is where people get confused, because "comparative negligence" isn't one thing. There are two distinct versions, and the difference matters enormously.
 
-**Pure comparative negligence** means your damages are reduced by your percentage of fault, no matter how high that percentage is. If you're 80% at fault in a car accident and your damages are $100,000, you recover $20,000. Thirteen states use this rule, including California, New York, Florida, and Louisiana.
+**Pure comparative negligence** means your damages are reduced by your percentage of fault, no matter how high that percentage is. If you're 80% at fault in a car accident and your damages are $100,000, you recover $20,000. A minority of states use this rule, including California, New York, and Washington. Florida left it in 2023 and Louisiana in 2026; both now use a 51% bar.
 
 **Modified comparative negligence** says the same thing, but only up to a point. Cross that threshold and you're barred from recovery entirely. Most states have set that cutoff at either 50% or 51%.
 
-The 50% rule (used in states like Colorado, Maine, and Utah) bars recovery if you're 50% or more at fault. The 51% rule (used in Texas, Illinois, Georgia, and many others) bars recovery only if you're more than 50% at fault. One percent makes the difference between recovering something and recovering nothing, and adjusters know this and aim for that threshold when they can.
+The 50% rule (used in states like Colorado, Maine, and Utah) bars recovery if you're 50% or more at fault. The 51% rule (used in Texas, Illinois, Florida, and many others) bars recovery only if you're more than 50% at fault. One percent makes the difference between recovering something and recovering nothing, and adjusters know this and aim for that threshold when they can.
 
 There's also a third variant called **slight/gross negligence**, used only in South Dakota, that compares whether plaintiff's negligence was "slight" versus defendant's "gross." It's genuinely odd and rarely discussed, but if you're in South Dakota, it applies to you.
-
-<style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">States using each negligence system (as of 2026)</div><div class="sc-row"><span class="sc-label">Pure Comparative (13 states)</span><span class="sc-track"><span class="sc-bar" style="width:62%"></span></span><span class="sc-val">13 states</span></div><div class="sc-row"><span class="sc-label">Modified Comparative - 51% bar (21 states)</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">21 states</span></div><div class="sc-row"><span class="sc-label">Modified Comparative - 50% bar (12 states)</span><span class="sc-track"><span class="sc-bar" style="width:57%"></span></span><span class="sc-val">12 states</span></div><div class="sc-row"><span class="sc-label">Contributory Negligence (4 states + D.C.)</span><span class="sc-track"><span class="sc-bar" style="width:24%"></span></span><span class="sc-val">5 states</span></div><div class="sc-src">Source: Enjuris / state statutes survey, 2026</div></div>
 
 ## What the System Looks Like by State
 
@@ -71,12 +69,13 @@ Check this table before you speak with any insurance company, because the rule i
 | Texas | Modified (51% bar) | >50% | 60% of damages | $0 |
 | Illinois | Modified (51% bar) | >50% | 60% of damages | $0 |
 | Colorado | Modified (50% bar) | ≥50% | 60% of damages | $0 |
-| Georgia | Modified (51% bar) | >50% | 60% of damages | $0 |
-| Florida | Pure Comparative | None | 60% of damages | 45% of damages |
+| Georgia | Modified (50% bar) | ≥50% | 60% of damages | $0 |
+| Florida | Modified (51% bar) | >50% | 60% of damages | $0 |
+| Louisiana | Modified (51% bar) | >50% | 60% of damages | $0 |
 
 *Note: "Recovery" percentages above are illustrative of how the math works, not guaranteed outcomes. Actual settlements depend on documented damages, liability evidence, and negotiation.*
 
-As of August 2026, Florida is pure comparative, but Florida made significant tort reform changes in 2023 that shifted it from a pure to a modified system and then back, so if you're in Florida, verify the current rule with an attorney. Rules that change in transition periods are easy to misstate, even for professionals.
+Florida moved from pure comparative fault to a 51% bar for claims arising on or after March 24, 2023, and Louisiana made the same change for claims arising on or after January 1, 2026. If your accident happened before those dates, the older pure comparative rule may still govern your claim.
 
 ## How Adjusters Actually Use This
 

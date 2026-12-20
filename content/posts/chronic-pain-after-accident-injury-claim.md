@@ -1,7 +1,7 @@
 ---
 title: "Chronic Pain After Accident: Claiming Damages for Ongoing Injuries"
 date: 2026-11-22T21:52:05.009565+00:00
-draft: false
+draft: true
 description: "Learn how to document and claim compensation for chronic pain resulting from accident injuries, including what insurers consider and settlement factors."
 image: "/img/heroes/7298435.jpg"
 categories: ["Serious Injuries"]
@@ -27,7 +27,7 @@ faqs:
 
 Chronic pain changes everything about an injury claim. It turns what might have been a straightforward settlement into a long, complicated negotiation, and if you don't understand why, you risk accepting money that runs out long before your pain does. The short answer: chronic pain claims are worth more than acute injury claims, but they're also much harder to prove and much more likely to be disputed by an insurer.
 
-The core problem is that chronic pain is invisible. An X-ray can confirm a broken bone. [Soft tissue](/soft-tissue-injury-settlement-amounts/) damage that persists for years, nerve pain, fibromyalgia triggered by trauma, or the kind of back pain that never quite resolves, these don't always show up cleanly on imaging. Insurers know this, and their adjusters are trained to treat "subjective" complaints with skepticism. That doesn't mean your claim is weak. It means you have to build it differently.
+The core problem is that chronic pain is invisible. An X-ray can confirm a broken bone. [Soft tissue](/average-settlement-for-whiplash-injury-2026/) damage that persists for years, nerve pain, fibromyalgia triggered by trauma, or the kind of back pain that never quite resolves, these don't always show up cleanly on imaging. Insurers know this, and their adjusters are trained to treat "subjective" complaints with skepticism. That doesn't mean your claim is weak. It means you have to build it differently.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Chronic pain after an accident can support a significantly higher settlement than a standard injury claim, but requires consistent medical documentation over time.</li><li style="margin:5px 0">Insurers routinely low-ball early offers before the full scope of ongoing pain is established; settling too soon is the most expensive mistake victims make.</li><li style="margin:5px 0">A "pain and suffering" multiplier (typically 1.5x to 5x your economic losses) is how most adjusters estimate non-economic damages, though severe chronic cases can exceed that range.</li><li style="margin:5px 0">You generally cannot reopen a settled claim if pain worsens, so get a full medical prognosis before signing any release.</li><li style="margin:5px 0">Filing deadlines (statutes of limitations) vary by state and can be as short as one year; missing them ends your claim entirely.</li></ul></div>
 

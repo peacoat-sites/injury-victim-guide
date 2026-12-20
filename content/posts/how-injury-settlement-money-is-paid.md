@@ -2,7 +2,7 @@
 title: "How Injury Settlement Money Gets Paid: Payment Methods Explained"
 date: 2026-08-13T11:59:47.478898+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Learn the different ways injury settlement funds are distributed, from lump sums to structured payments, and what to expect after settlement approval."
 image: "/img/heroes/4968396.jpg"
 categories: ["Case Outcomes"]
@@ -36,7 +36,7 @@ The good news is the process is predictable once you understand it. And knowing 
 
 ## The Moment You Sign Is Not the Moment You Get Paid
 
-When both sides agree on a number, you'll sign a document called a release. That release is essentially a contract saying you won't sue again over this injury. Once you sign it, the defendant (or more accurately, their [insurance company](/should-i-give-a-recorded-statement-to-the-insurance-company/)) has a set period to send the settlement funds. In most states that's somewhere between 14 and 30 days, though a handful of states have specific statutory deadlines. California, for instance, has a 20-day rule for certain claims.
+When both sides agree on a number, you'll sign a document called a release. That release is essentially a contract saying you won't sue again over this injury. Once you sign it, the defendant (or more accurately, their [insurance company](/what-to-say-to-an-insurance-adjuster-after-an-accident/)) has a set period to send the settlement funds. In most states that's somewhere between 14 and 30 days, though a handful of states have specific statutory deadlines. California, for instance, has a 20-day rule for certain claims.
 
 The insurance company wires or mails those funds directly to your attorney's office. Not to you.
 

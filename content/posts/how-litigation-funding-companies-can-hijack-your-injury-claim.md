@@ -1,7 +1,7 @@
 ---
 title: "How Litigation Funding Companies Can Hijack Your Injury Claim"
 date: 2026-06-16T16:04:22.296598+00:00
-draft: false
+draft: true
 description: "Discover how litigation funding companies can take control of your injury claim, drain your settlement, and leave you with less than you deserve. Know your righ"
 image: "/img/heroes/4968659.jpg"
 categories: ["trending"]

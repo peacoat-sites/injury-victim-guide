@@ -1,7 +1,7 @@
 ---
 title: "How Social Media Addiction Can Lead to Personal Injury Claims"
 date: 2026-06-22T16:01:22.072169+00:00
-draft: false
+draft: true
 description: "Discover how social media addiction can lead to personal injury claims. Learn your legal rights, who may be liable, and how to seek compensation for harm caused"
 image: "/img/heroes/36729377.jpg"
 categories: ["trending"]

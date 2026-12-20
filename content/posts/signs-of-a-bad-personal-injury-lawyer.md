@@ -2,7 +2,7 @@
 title: "Why Personal Injury Lawyers Get a Bad Reputation"
 date: 2026-08-15T11:34:30.720606+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Discover warning signs of incompetent personal injury lawyers. Learn how to spot underperforming representation before it costs you money."
 image: "/img/heroes/8382255.jpg"
 categories: ["Finding an Attorney"]

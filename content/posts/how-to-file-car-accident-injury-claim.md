@@ -68,7 +68,7 @@ Learning [how to document injuries after an accident](/how-to-document-injury-fo
 
 - All medical records and bills from every provider you see
 - Prescription receipts
-- Pay stubs or employer letters confirming missed work (your [lost wages claim](/lost-wages-in-personal-injury-settlement/) is a real and recoverable part of your damages)
+- Pay stubs or employer letters confirming missed work (your [lost wages claim](/personal-injury-settlement-calculator/) is a real and recoverable part of your damages)
 - Repair estimates and total loss documentation for your vehicle
 - Your daily injury journal
 - All correspondence with insurance companies, including emails and notes from phone calls with dates and times
@@ -89,7 +89,7 @@ Once you've received medical attention and started documenting, here's the pract
 
 **Step 4: Understand the demand letter process.** Once your medical treatment is complete, or you've reached what's called "maximum medical improvement" (the point where your condition has stabilized), you or your attorney sends a demand letter to the at-fault driver's insurer. This letter outlines your injuries, your medical costs, your lost income, your pain and suffering, and the total amount you're requesting. This formally opens negotiations.
 
-**Step 5: Negotiate, or have an attorney negotiate for you.** The first offer you receive will almost always be lower than what your claim is actually worth. Understanding [how insurance companies calculate settlements](/how-insurance-companies-calculate-settlements/) helps you see why their opening number is a starting point, not a final answer. [Factors that increase settlement value](/factors-that-increase-settlement-value/) include clear liability, documented ongoing treatment, and objective evidence of injury like imaging results.
+**Step 5: Negotiate, or have an attorney negotiate for you.** The first offer you receive will almost always be lower than what your claim is actually worth. Understanding [how insurance companies calculate settlements](/pain-and-suffering-calculation-formula/) helps you see why their opening number is a starting point, not a final answer. [Factors that increase settlement value](/how-to-negotiate-higher-personal-injury-settlement/) include clear liability, documented ongoing treatment, and objective evidence of injury like imaging results.
 
 **Step 6: Evaluate any settlement offer carefully before signing.** A signed release is permanent. Once you accept a settlement and sign the release, you typically cannot go back for additional compensation even if your injuries worsen or new medical problems emerge.
 
@@ -110,7 +110,7 @@ But if any of the following apply to your situation, get a consultation before d
 
 Personal injury attorneys typically work on contingency, meaning they take a percentage of your settlement (often 33% before trial, more if the case goes to litigation) and charge nothing upfront. The real question isn't whether you can handle it yourself; it's whether having professional representation will result in a meaningfully higher outcome even after the attorney's fee.
 
-For more context on what your claim might realistically be worth given your specific injury type, the overview at [car accident settlement amounts by injury type](/car-accident-settlement-amounts-by-injury-type/) gives useful reference points without creating false expectations.
+For more context on what your claim might realistically be worth given your specific injury type, the overview at [car accident settlement amounts by injury type](/personal-injury-settlement-calculator/) gives useful reference points without creating false expectations.
 
 ---
 
