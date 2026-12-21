@@ -27,7 +27,7 @@ author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Publisher (not an attorney)"
 author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
-lastmod: 2026-12-21T18:00:00Z
+lastmod: 2026-12-21T19:00:00Z
 ---
 You're standing in a grocery store aisle, one moment upright and the next on the floor, stunned, your hip throbbing, a wet produce bag near your hand that nobody bothered to clean up. Or maybe it happened at a neighbor's apartment complex, or a big-box retail store with a freshly mopped floor and no warning sign in sight. However it happened, you're probably reading this from an uncomfortable place, physically and emotionally, wondering whether you even have a case, whether it's worth the trouble, and what on earth you're supposed to do next. That's exactly where we're going to start.
 
@@ -83,7 +83,7 @@ Once you've stabilized and documented, the formal claim process begins. Here's w
 
 **Negotiation.** The insurer will almost certainly counter with a lower number. This back-and-forth is normal. Most slip and fall claims are resolved through negotiation before anyone steps into a courtroom.
 
-**Settlement or litigation.** If negotiations stall, you file a personal injury lawsuit. Even then, the majority of cases settle before trial. The American Bar Association's public guidance notes that civil litigation is a last resort in most personal injury matters, and the process encourages resolution before reaching that point.
+**Settlement or litigation.** If negotiations stall, you file a personal injury lawsuit. Even then, the majority of cases settle before trial. [American Bar Association guidance](https://www.americanbar.org/groups/legal_services/milvets/aba_home_front/information_center/working_with_lawyer/fees_and_expenses/) notes that lawyers settle most personal injury cases through negotiations with insurance companies, and that such cases rarely require a trial.
 
 ## What Your Claim Could Be Worth (and What Affects It)
 
@@ -106,7 +106,7 @@ The factors that affect value include the following:
 - Gaps in documentation
 - Inconsistencies in your account of what happened
 
-The Insurance Information Institute reports that liability claims, including slip and fall cases, are among the most commonly litigated personal injury matters in the country. Insurers are experienced at contesting them. That's not meant to discourage you. It just means preparation matters.
+Insurers handle liability claims, including slip and fall cases, as a routine part of their business, and they are experienced at contesting them. That's not meant to discourage you. It just means preparation matters.
 
 ## Should You Hire an Attorney, and When?
 
@@ -114,11 +114,11 @@ The honest answer to whether you need an attorney is that it depends on the seve
 
 For minor injuries with quick recovery and a cooperative property owner, some people handle small claims themselves or negotiate directly with the insurer. That's a legitimate choice.
 
-For anything involving significant medical expenses, missed work, lasting pain, surgery, or any dispute about who was at fault, an attorney changes the outcome in most cases. Represented claimants typically receive higher settlements on average, even after attorney fees are factored in.
+For anything involving significant medical expenses, missed work, lasting pain, surgery, or any dispute about who was at fault, getting legal help is worth serious consideration. An attorney can gather evidence, handle the insurer, and assess what the claim is worth, which matters most when injuries are serious or fault is disputed.
 
-Most personal injury attorneys work on a **contingency fee** basis. They take a percentage of your recovery if you win (typically 25 to 40 percent depending on the case and state) and you owe nothing if they don't recover anything. No upfront cost to consult.
+Most personal injury attorneys work on a **contingency fee** basis. They take a percentage of your recovery if you win ([the American Bar Association describes](https://www.americanbar.org/groups/legal_services/milvets/aba_home_front/information_center/working_with_lawyer/fees_and_expenses/) a fee of often one-third to 40 percent of the recovery) and you owe no attorney fee if they don't recover anything. Ask how case expenses are handled before signing. No upfront cost to consult.
 
-The **statute of limitations** is the deadline to file a lawsuit. It varies by state, typically one to three years from the date of injury. Miss it, and you lose your right to sue. That's one reason not to wait too long before at least consulting with an attorney.
+The **statute of limitations** is the deadline to file a lawsuit. It varies by state, and in some states it is short, so check the deadline that applies where you fell. Miss it, and you lose your right to sue. That's one reason not to wait too long before at least consulting with an attorney.
 
 Nobody expects to need this information until the moment they do. If you're reading this because something just happened to you, take a breath. Focus first on your health, then on documentation, then on understanding your options before making any decisions. You don't have to figure this out alone, and you don't have to rush into anything. A personal injury attorney consultation costs you nothing in most cases and gives you real answers about your specific situation. That's the most useful next step to consider.
 
@@ -150,7 +150,7 @@ A produce section with a misting system, a refrigeration unit that leaks, or a d
 
 ### Inspection logs and footage
 
-The store's side of the file may include floor inspection logs showing when the area was last checked. Surveillance footage may show how the fall happened and how long the hazard was there. Footage can be overwritten on a routine schedule, in some cases within roughly 30 to 90 days. If you left the store without reporting the fall, or never got a copy of the incident report, act quickly. An attorney can send a spoliation letter, which formally asks the store to preserve the footage before it is gone.
+The store's side of the file may include floor inspection logs showing when the area was last checked. Surveillance footage may show how the fall happened and how long the hazard was there. Footage can be overwritten on a routine schedule, sometimes quickly. If you left the store without reporting the fall, or never got a copy of the incident report, act quickly. An attorney can send a spoliation letter, which formally asks the store to preserve the footage before it is gone.
 
 ### Keep your statements consistent
 
@@ -168,7 +168,7 @@ Some situations make professional legal guidance especially important:
 
 ### Government property has special rules
 
-Claims involving government-owned buildings or property often come with their own rules and strict deadlines. Notice requirements can kick in within 30 to 90 days of the incident, which is much shorter than the general statute of limitations. Waiting to see how your recovery goes can cost you the right to bring a claim at all, so anyone hurt on public property should find out the deadline right away.
+Claims involving government-owned buildings or property often come with their own rules and strict deadlines. Notice requirements can kick in much sooner than the general statute of limitations, and the deadline varies by state and by agency. Waiting to see how your recovery goes can cost you the right to bring a claim at all, so anyone hurt on public property should find out the deadline right away.
 
 ### What to bring to a consultation
 
@@ -210,3 +210,4 @@ This guide is grounded in premises-liability and workplace-safety references fro
 - [Cornell Legal Information Institute: Negligence](https://www.law.cornell.edu/wex/negligence)
 - [OSHA: Walking-Working Surfaces](https://www.osha.gov/walking-working-surfaces)
 - [Cornell Legal Information Institute: Damages](https://www.law.cornell.edu/wex/damages)
+- [Fees and Expenses (American Bar Association)](https://www.americanbar.org/groups/legal_services/milvets/aba_home_front/information_center/working_with_lawyer/fees_and_expenses/): Contingent fees often one-third to 40 percent; most injury cases settle by negotiation.

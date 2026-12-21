@@ -59,7 +59,7 @@ Adjusters get trained to separate "subjective complaints" from "objective findin
 
 It's rooted in legitimate medicine. But it gets weaponized constantly. Adjusters often describe whiplash injuries that disable someone for three months as "minor soft tissue" because the MRI looked clean. The CDC's injury data shows soft tissue injuries account for a huge portion of accident injuries. They're real. They hurt. They cost money. But calling something "soft tissue" in insurance language usually means: "we're fighting you on this."
 
-Keep a detailed daily pain journal. It may sound annoying, but written records of how the injury affects sleep, work, and the ability to care for kids change the narrative from "subjective" to documented. [Structured injury documentation journals](https://www.amazon.com/s?k=injury+journal+pain+diary) exist for exactly this (note: this site may earn a commission on qualifying purchases). A $10 notebook can be worth thousands at negotiation time.
+Keep a detailed daily pain journal. It may sound annoying, but written records of how the injury affects sleep, work, and the ability to care for kids change the narrative from "subjective" to documented. A simple notebook can be used for structured injury documentation for exactly this purpose. Written records can be worth thousands at negotiation time.
 
 ## The Sympathy Play (Yes, It Works Both Ways)
 

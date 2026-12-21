@@ -67,7 +67,7 @@ Most of the "your symptoms were going to happen anyway" arguments adjusters make
 
 What tips these cases is the "before and after" picture. Your activities before the accident. Your work performance. Your relationships. What you could do physically. Medical records showing stability. All of that, documented well, tells the story of what the accident actually took from you.
 
-If you want a practical system for tracking this kind of information, a detailed personal injury journal or [a medical records organizer](https://www.amazon.com/s?k=medical+records+organizer) can make a real difference when you're pulling together documentation months later. *(As an Amazon Associate this site earns from qualifying purchases.)*
+If you want a practical system for tracking this kind of information, a detailed personal injury journal or medical records organizer can make a real difference when you're pulling together documentation months later.
 
 ## Building the "Before and After" Picture
 

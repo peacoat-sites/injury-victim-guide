@@ -18,7 +18,7 @@ faqs:
  - q: "What if I have a pre-existing condition in the same bone that was fractured?"
    a: "You're still entitled to compensation. The legal concept that applies here is the 'eggshell plaintiff' rule: defendants take you as they find you. If your bone was weakened by osteoporosis and a fall that might cause a minor injury in a healthier person caused a severe fracture in you, that's still a compensable injury. The challenge is proving causation clearly, which makes medical documentation even more critical."
  - q: "Do I need an attorney for a broken bone claim?"
-   a: "For minor fractures with small medical bills and clear liability, some people successfully handle their own claims. But for anything involving surgery, significant lost wages, permanent hardware, lasting pain, or disputed fault, having legal representation almost always makes financial sense. Personal injury attorneys who handle these cases charge contingency fees, typically 33 percent pre-litigation and higher if the case goes to trial. Even after that fee, represented claimants typically recover more than unrepresented ones on comparable injuries."
+   a: "For minor fractures with small medical bills and clear liability, some people successfully handle their own claims. But for anything involving surgery, significant lost wages, permanent hardware, lasting pain, or disputed fault, having legal representation almost always makes financial sense. Personal injury attorneys who handle these cases charge contingency fees, a percentage of the recovery that is often higher if the case goes to trial. Even after that fee, represented claimants typically recover more than unrepresented ones on comparable injuries."
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Publisher (not an attorney)"
@@ -50,7 +50,7 @@ The following explains what actually moves the needle on a broken bone claim. Th
 
 **Lost income.** A broken leg that costs a construction worker six months of income is a completely different claim than the same injury for someone who works from home and lost two weeks. Both are valid. They're just worth different amounts. Document everything: pay stubs, employer letters, tax returns, contracts.
 
-**Pain and suffering.** This is the component people are most confused by. Insurance companies typically calculate [pain and suffering](/pain-and-suffering-calculation-formula/) using one of two methods: a multiplier (taking your actual economic damages and multiplying by a number, often 1.5 to 5 depending on severity) or a per diem approach (assigning a daily dollar value to your suffering). Neither method is law. They're negotiating starting points.
+**Pain and suffering.** This is the component people are most confused by. Insurance companies typically calculate [pain and suffering](/pain-and-suffering-calculation-formula/) using one of two methods: a multiplier (taking your actual economic damages and multiplying by a number, depending on severity) or a per diem approach (assigning a daily dollar value to your suffering). Neither method is law. They're negotiating starting points.
 
 **Liability and comparative fault.** If you were partly responsible for your own injury, most states will reduce your compensation proportionally. In a few states, being even slightly at fault can bar recovery entirely. Knowing your state's rules matters.
 
@@ -72,7 +72,7 @@ If you're in the middle of this right now, here's what you should be doing in ro
 
 2. **Start a written injury journal today.** Record your pain level each day (1-10), what you can't do that you normally could, how your sleep is affected, and how your mood has changed. This is admissible evidence and extremely persuasive to juries and adjusters alike. A simple notebook works.
 
-3. **Get a medical records organizer.** You'll be collecting records from multiple providers: the ER, your orthopedic surgeon, physical therapy, your primary care physician. Keeping them organized in one place prevents gaps that opposing counsel will exploit. A dedicated medical records organizer can make this manageable. *(This site may earn a small commission.)*
+3. **Get a medical records organizer.** You'll be collecting records from multiple providers: the ER, your orthopedic surgeon, physical therapy, your primary care physician. Keeping them organized in one place prevents gaps that opposing counsel will exploit. A dedicated system for organizing your medical records can make this manageable.
 
 4. **Never give a recorded statement to the other party's insurance company without legal advice.** This is one of the most common mistakes injured people make. Their adjuster sounds friendly. That's the job. A recorded statement is a permanent record they can use to limit your claim.
 

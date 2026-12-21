@@ -66,7 +66,7 @@ For example, a claimant with a documentation gap between the accident and consis
 
 What "continuous care" means practically: don't skip appointments because of a "good week." That may sound counterintuitive and a little cynical, but insurance carriers literally track appointment gaps against pain diary entries. A good week is worth documenting as such, not worth using as a reason to cancel physical therapy.
 
-If you want to build a solid record, a physical pain journal is one of the best low-tech tools available. Something like this [Daily Pain Journal on Amazon](https://www.amazon.com/s?k=pain+journal+diary) (the site may earn a small commission) gives you structured space to log intensity, activities, sleep disruption, and emotional impact. Those specific details matter more than most people realize when a claim goes to negotiation or litigation.
+If you want to build a solid record, a physical pain journal is one of the best low-tech tools available. Keeping a pain journal gives you structured space to log intensity, activities, sleep disruption, and emotional impact. Those specific details matter more than most people realize when a claim goes to negotiation or litigation.
 
 ## What Back Injury Looks Like Across the Timeline
 

@@ -23,7 +23,7 @@ faqs:
    a: "As little as possible about fault. Stick to facts: 'I was turning left,' 'We collided,' 'Here's my contact info.' Don't say 'I didn't see them coming' or 'I probably should have waited.' Those statements will be used against you. If the other driver's insurance calls, you can politely say, 'I'm gathering information and will have a statement ready soon,' then take time to think and get advice before responding."
  - q: "What's the difference between a protected left turn and an unprotected one, and why does it matter?"
    a: "A protected left turn has a green left-turn arrow. You have the right-of-way; oncoming traffic has a red light and must stop. An unprotected left turn has a green light, but no arrow, you can turn, but you must yield to oncoming traffic with the green light. Protected turns almost always favor the left-turning driver in a collision. Unprotected turns usually put fault on the left-turning driver unless the other driver was speeding, running the light, or distracted."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T19:00:00Z
 ---
 
 A left-turning driver and a driver going straight collide. Both drivers swear they had the light. Both their families insist the other person is lying. Dashcam footage can help resolve the dispute, but only when examined frame by frame. The law on this isn't as clean as people think it is. Left-turn rules vary by state and jurisdiction, and even when one driver clearly violated the law, liability doesn't always fall where drivers expect it to.
@@ -48,11 +48,11 @@ The traffic laws in most states require the turning driver to yield to oncoming 
 
 This is the part more people should know before they ever get in an accident.
 
-**You're in a better position than you think if the other driver was speeding.** A lot of adjusters won't volunteer this, but if the oncoming car was doing 45 mph in a 35 zone, that fundamentally changes the math. You might have had a reasonable gap to turn that *would* have been safe at the posted speed limit. The fact that they were going faster changes the analysis. For example, say a woman turns left in front of an SUV that appears to be far enough away, but a traffic reconstruction expert later clocks the SUV at 47 mph in a 30 mph zone. Because the speeding made her gap unsafe through no fault of her own, a fault split of 70/30 in her favor is a realistic outcome. If you suspect speeding, ask early about reconstruction analysis, nearby camera footage, and the other car's event data recorder.
+**You're in a better position than you think if the other driver was speeding.** A lot of adjusters won't volunteer this, but if the oncoming car was doing 45 mph in a 35 zone, that fundamentally changes the math. You might have had a reasonable gap to turn that *would* have been safe at the posted speed limit. The fact that they were going faster changes the analysis. As a hypothetical, say a woman turns left in front of an SUV that appears to be far enough away, but a traffic reconstruction expert later finds the SUV was going far above the posted limit. Because the speeding made her gap unsafe through no fault of her own, a large share of the fault could shift to the SUV driver. If you suspect speeding, ask early about reconstruction analysis, nearby camera footage, and the other car's event data recorder.
 
 **You're also in a better position if the oncoming driver wasn't paying attention.** This is huge. If you have any evidence that the other driver was on their phone, wasn't watching the road, or had obstructed visibility from their own car or from weather/road conditions, that matters. A lot. The oncoming driver has a duty to keep a proper lookout. If they failed that duty, the left-turn doctrine doesn't protect them just because they were going straight.
 
-When you have the data (phone records, dashcam showing someone's hands or head position, a witness who saw them texting), it can shift liability significantly. In one case, a delivery driver's GPS showed they were looking at navigation at the moment of impact. That evidence moved an initial 80/20 settlement offer to 50/50, which meant the other driver's rates did not spike as badly.
+When you have the data (phone records, dashcam showing someone's hands or head position, a witness who saw them texting), it can shift liability significantly. Evidence that the other driver was using navigation or a phone at the moment of impact can change how fault is divided.
 
 **The yellow light matters, but not the way most people think.** If the oncoming traffic light was also yellow when the collision happened, the left-turning driver's position gets better. Both drivers were proceeding with some caution. Neither one was clearly violating a traffic law. Comparative negligence might apply, meaning both drivers bear some responsibility, but the left turner isn't automatically 100% at fault anymore.
 
@@ -64,21 +64,21 @@ Fault gets determined by a few specific factors that adjusters and courts actual
 
 **Comparative speed and visibility.** Could the left-turning driver actually see the oncoming car? Was there glare, rain, or obstructed sightlines? Was the oncoming car visible at the distance where a reasonable driver could have spotted them? For example, if a turning driver's view is blocked by a parked semi-truck three cars back from the intersection, an insurance company might initially claim the turning driver should have seen the oncoming car. But if the sight line from the driver's position made it physically impossible to see, a reconstructionist's diagram of the actual geometry can shift liability.
 
-**Reaction time and stopping distance.** Could the oncoming driver have reasonably stopped? This requires looking at their speed, the road surface, weather, brake condition, and how far away the left-turning car was when they should have first been visible. Most cars at 35 mph need about 100 feet to stop. If the turning car appeared closer than that, and the oncoming driver had no realistic chance to brake, that affects fault analysis. If there was more distance, and they had time to brake but didn't (maybe because they were speeding, or distracted), that goes against them.
+**Reaction time and stopping distance.** Could the oncoming driver have reasonably stopped? This requires looking at their speed, the road surface, weather, brake condition, and how far away the left-turning car was when they should have first been visible. Stopping distance grows quickly as speed increases. If the turning car appeared too close for a safe stop, and the oncoming driver had no realistic chance to brake, that affects fault analysis. If there was more distance, and they had time to brake but didn't (maybe because they were speeding, or distracted), that goes against them.
 
 **Traffic signals and signage.** Was there a protected left turn arrow, or did the driver have to yield to oncoming traffic? This matters enormously. If you had a left-turn arrow, you generally have the right-of-way and aren't required to watch for oncoming traffic in the same way. If you had a green light but no arrow, you have to yield to oncoming traffic. Courts look at this very carefully.
 
-**Witness statements and evidence.** Dashcams, surveillance footage, witness accounts, and police reports all matter. A clear witness statement can sometimes move cases 20-30% in liability. A witness from a nearby location who saw the collision can often be the deciding factor.
+**Witness statements and evidence.** Dashcams, surveillance footage, witness accounts, and police reports all matter. A clear witness statement can carry real weight when the drivers' accounts conflict. A witness from a nearby location who saw the collision can often be the deciding factor.
 
-## Who Actually Gets Blamed: The Numbers
+## Who Actually Gets Blamed
 
-Here's what the claim patterns show. Roughly 65-70% of left-turn accidents involve the left-turning driver bearing primary fault. That's just the statistical reality. But that also means 30-35% *don't*. And if you're in that 30-35%, you need to know it, because your insurance company isn't going to volunteer that information.
+Left-turning drivers are often assigned most or all of the fault, because the law generally requires them to yield. But that is a starting point, not a fixed outcome, and an insurance company is not going to volunteer the ways it can shift. [Virginia's statute](https://codes.findlaw.com/va/title-46-2-motor-vehicles/va-code-sect-46-2-825/) is one example: a left-turning driver must yield to an approaching vehicle close enough to be a hazard, but a driver turning on a separate left-turn signal has the right-of-way over other vehicles approaching the intersection.
 
 The cases that break the pattern usually share a few things in common. The oncoming driver was speeding (that moves the needle). There was distraction on the oncoming side (phones, passengers, fatigue). The turning driver had a protected turn arrow, meaning they had the light and oncoming traffic didn't. Visibility was impaired in a way that was documented.
 
-The cases that stick with 80-100% fault on the turning driver? They usually involve someone who turned without ever looking, or who turned on a red light, or whose timing was so obviously wrong that no expert could find ambiguity.
+The cases where nearly all the fault stays with the turning driver? They usually involve someone who turned without ever looking, or who turned on a red light, or whose timing was so obviously wrong that no expert could find ambiguity.
 
-## Protected vs. Unprotected Turns: Why This Distinction Could Be Worth Tens of Thousands
+## Protected vs. Unprotected Turns: Why This Distinction Matters
 
 This is where the law actually creates a clear advantage, and a lot of people don't realize they have it.
 
@@ -94,7 +94,7 @@ If you're ever in a left-turn collision, the *first* question you should ask (af
 
 The rule to follow is simple: assume you'll need proof. Don't assume the police report is accurate. Don't assume the other driver's insurance will be honest. Gather evidence at the scene if you can do so safely.
 
-Get photos of the traffic signals, the intersection geometry, and the road conditions. If it was raining, take a photo that shows that. If there was glare, note what time of day it was. Dashcam footage is gold, it settles questions about speed, timing, and visibility instantly. If you drive frequently, a dashcam is a practical investment. Video evidence costing $300 to buy and install can save a driver $15,000 in additional liability.
+Get photos of the traffic signals, the intersection geometry, and the road conditions. If it was raining, take a photo that shows that. If there was glare, note what time of day it was. Dashcam footage is gold, it settles questions about speed, timing, and visibility instantly. If you drive frequently, a dashcam is a practical investment. Video evidence is inexpensive compared with the cost of losing a disputed fault finding.
 
 Get witness information at the scene, if there are any. Witnesses who were stationary, rather than in other cars, are often more useful. A person in a nearby building, a pedestrian on the corner, or a business owner on the street has a clearer view than another driver who might be focused on their own driving.
 
@@ -108,11 +108,11 @@ Medical records documenting your injuries also matter for liability in some case
 
 Here's another thing that surprises people. You don't have to be 0% at fault to recover money. Most states use something called *comparative negligence*, which means damages get split based on each party's degree of fault. If you're found 30% at fault and the other driver is found 70% at fault, you recover 70% of your total damages (assuming the other driver is insured and solvent).
 
-Some states use *comparative negligence with a bar*, meaning you can only recover if you're less than 50% at fault. A few use *pure comparative negligence*, which lets you recover even if you're 99% at fault, as long as the other driver has any fault at all.
+Some states use *modified comparative negligence*, meaning you can only recover if your share of fault stays below a threshold that varies by state. A few use *pure comparative negligence*, which lets you recover even if you're 99% at fault, as long as the other driver has any fault at all.
 
-Where you live matters for how this plays out. An accident that would be catastrophic for your claim in a pure comparative negligence state might be more recoverable in a modified comparative negligence state. This is one reason why understanding your state's laws matters before you settle.
+Where you live matters for how this plays out. An accident that would be catastrophic for your claim in a contributory or modified comparative negligence state might be more recoverable in a pure comparative negligence state. This is one reason why understanding your state's laws matters before you settle.
 
-If you were in a left-turn accident that was probably your fault but maybe not entirely, and you're being offered a 0% settlement, that might be worth questioning. You might have a better position than you think.
+If you were in a left-turn accident that was probably your fault but maybe not entirely, and the other insurer is treating you as entirely at fault, that might be worth questioning. You might have a better position than you think.
 
 ## The Dashcam Evidence That Changed Everything
 
@@ -120,9 +120,9 @@ Here is a hypothetical example of how evidence can flip a case.
 
 Then she checked her dashcam footage. The video showed her waiting for oncoming traffic, checking twice, and beginning her turn when the intersection appeared clear. The oncoming sedan appeared in the footage traveling much faster than the posted speed limit, and the driver's head was clearly down, consistent with phone use. By the time the sedan's driver would have seen Sarah's car, there was no distance left to brake. The video reconstruction expert later calculated the sedan was doing 48 mph in a 35 mph zone.
 
-Sarah initially thought the dashcam wouldn't help because the accident was still her fault for turning. It wasn't. The video was the difference between a 90% liability finding and a 40% liability finding. Insurance paid substantially more. The other driver's rates went up instead of hers staying flat or rising.
+Sarah initially thought the dashcam wouldn't help because the accident was still her fault for turning. It wasn't. In this hypothetical, the video changed the liability finding from mostly her fault to a much smaller share. Insurance paid substantially more. The other driver's rates went up instead of hers staying flat or rising.
 
-Sarah had that dashcam because an accident years earlier left her feeling vulnerable. The device cost about $200 installed. The difference it made in this case? Around $18,000 in terms of how much her own insurance paid her vs. what she might have accepted without the footage.
+Sarah had that dashcam because an accident years earlier left her feeling vulnerable. The device was inexpensive compared with what the footage changed about how the claim was valued.
 
 ---
 
@@ -130,7 +130,8 @@ Sarah had that dashcam because an accident years earlier left her feeling vulner
 
 - [CDC Injury Statistics (WISQARS)](https://www.cdc.gov/injury/wisqars/): National injury data tracking fatal and nonfatal injuries by mechanism, including motor vehicle crashes and left-turn collisions.
 - [NHTSA Traffic Safety Facts](https://www.nhtsa.gov/research-data/): Government data on crash types, contributing factors, and accident analysis methodology.
-- [Nolo Personal Injury Resources](https://www.n
+- [Virginia Code § 46.2-825, Left turn traffic to yield right-of-way](https://codes.findlaw.com/va/title-46-2-motor-vehicles/va-code-sect-46-2-825/): Left-turn yield rule and right-of-way on separate left-turn signals.
+- [Litigation, Overview - Contributory Negligence (Bloomberg Law)](https://www.bloomberglaw.com/external/document/XE5QSFN0000000/litigation-overview-contributory-negligence): Lists jurisdictions that still follow contributory negligence.
 
 ---
 

@@ -23,7 +23,7 @@ faqs:
    a: "In most states, yes. The majority of states use some form of comparative negligence, which reduces your recovery by your percentage of fault rather than eliminating it. A few states still use contributory negligence, where any fault on your part bars recovery entirely. Your state's rule matters enormously here, which is one more reason to get a local attorney involved early."
  - q: "My injuries didn't show up right away. Is it too late to file a claim?"
    a: "No, and this is actually common after motorcycle accidents. Adrenaline masks pain. Soft tissue injuries swell over 24 to 48 hours. TBI symptoms can emerge over days or weeks. As long as you're within your state's statute of limitations, delayed symptom onset doesn't disqualify your claim. Document when symptoms appeared and connect them to your treating physician as early as possible."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T19:00:00Z
 ---
 
 Most articles about motorcycle accident claims spend three paragraphs explaining what a personal injury lawsuit is, then bury the one thing you actually need to know: insurers treat motorcyclists differently, and almost none of the general "how to file a claim" advice accounts for that.
@@ -36,11 +36,11 @@ Here's what actually happens, and what you can do about it.
 
 ## Why Motorcycle Claims Are a Different Animal
 
-The moment a rider files a claim, an adjuster's internal framing shifts.  There's a persistent industry assumption that motorcyclists are higher-risk, less sympathetic claimants. Studies on jury behavior bear this out: [the American Bar Association's guidance](https://www.americanbar.org/groups/public_education/) on personal injury litigation notes that juror perception of "assumption of risk" hits motorcycle cases harder than car accidents, even when the rider was legally faultless.
+The moment a rider files a claim, an adjuster's internal framing shifts.  Riders should be prepared for an insurer to treat motorcycling itself as a risk factor, even when the rider did nothing wrong. How hard an adjuster pushes that framing varies.
 
-That assumption shows up early. Adjusters will note whether you were wearing full gear. They'll flag any prior speeding violations. They'll look for any way to argue comparative negligence, which is the legal concept that says if you're partially at fault, your payout gets reduced by that percentage. In a handful of states, if you're found more than 50% at fault, you recover nothing.
+That assumption shows up early. Adjusters will note whether you were wearing full gear. They'll flag any prior speeding violations. They'll look for any way to argue comparative negligence, which is the legal concept that says if you're partially at fault, your payout gets reduced by that percentage. In many states, a rider found too much at fault recovers nothing, and the cutoff differs by state. Tennessee, for example, follows a rule under which [a plaintiff can recover a reduced amount only if less than 50 percent at fault](https://law.justia.com/cases/tennessee/supreme-court/1992/833-s-w-2d-52-2.html).
 
-Concrete example: A rider in Tennessee gets rear-ended at a red light. Clear liability. But the at-fault driver's insurer argues the rider's lane positioning "contributed to the collision." The adjuster assigns 15% comparative fault to the rider. On a $120,000 injury claim, that's $18,000 that just disappears unless challenged.
+Hypothetical example, for illustration only: a rider is rear-ended at a red light and liability looks clear. The at-fault driver's insurer argues the rider's lane positioning contributed to the collision and assigns the rider 15% of the fault. If the claim were valued at $120,000, a 15% reduction would take off $18,000 unless the fault assignment is challenged.
 
 The lesson isn't to panic. It's to understand the game early enough to play it well.
 
@@ -50,7 +50,7 @@ The lesson isn't to panic. It's to understand the game early enough to play it w
 
 Not the whole case. But a lot of it.
 
-The evidence that exists on day one starts vanishing fast. Skid marks. Road debris. Surveillance footage from nearby businesses (most systems overwrite every 48 to 72 hours). Witness memories. Your own physical condition. Every one of these matters, and most injured riders are in the hospital or in shock, which is exactly when they need to be thinking about documentation. That's a cruel irony.
+The evidence that exists on day one starts vanishing fast. Skid marks. Road debris. Surveillance footage from nearby businesses (many systems overwrite recordings on a short cycle). Witness memories. Your own physical condition. Every one of these matters, and most injured riders are in the hospital or in shock, which is exactly when they need to be thinking about documentation. That's a cruel irony.
 
 What to do, in order of importance:
 
@@ -74,19 +74,19 @@ A common misconception is that a solid stack of medical records is all an injury
 
 Medical records prove treatment. They don't prove how that injury affected your ability to work, sleep, ride, parent, or live. That gap is where a lot of claim value gets lost.
 
-Road rash, for instance, is chronically undervalued. Insurers treat it like a scrape. But severe road rash involves multiple debridement procedures, significant infection risk, visible scarring, and weeks of painful wound care. [The CDC's injury data](https://www.cdc.gov/injury/wisqars/) shows motorcycle accidents produce soft-tissue and skin injuries at rates far exceeding passenger vehicle crashes. That data matters when arguing for a realistic settlement.
+Road rash, for instance, is chronically undervalued. Insurers treat it like a scrape. But severe road rash involves multiple debridement procedures, significant infection risk, visible scarring, and weeks of painful wound care. Photos, wound care records, and documentation of scarring matter when arguing for a realistic settlement.
 
 What fills the gap between records and reality is a personal injury journal. Start one the day after the accident. Write down your pain level each morning on a scale of 1 to 10. Note what you couldn't do that day: couldn't grip a steering wheel, couldn't sleep more than two hours, canceled a work commitment, missed your kid's soccer game. A daily log written contemporaneously carries enormous weight because it's hard to fabricate retroactively and it gives a human texture to what the medical records only sketch in clinical terms.
 
-A basic injury documentation journal or medical records organizer (you can find several on Amazon for under $20, and yes, this site may earn a small commission) gives you a structured format so you're not staring at a blank page when you're already exhausted. Not glamorous advice, but it's practical.
+A basic injury documentation journal or medical records organizer gives you a structured format so you're not staring at a blank page when you're already exhausted. Not glamorous advice, but it's practical.
 
-For example, consider a rider with a fractured clavicle and two cracked ribs with medical bills totaling $34,000 but no documentation beyond records; an initial offer might come in around $62,000, while introducing a 14-week daily journal and employer testimony about missed shifts and modified duty could push a final settlement to $118,000 for the same injury with better evidence.
+Consider a rider with a fractured clavicle and cracked ribs. With only medical records, an insurer may value the claim mostly on the bills. A daily journal covering recovery, plus employer documentation of missed shifts and modified duty, gives the claim evidence of how the injury affected work and daily life, which can support a higher valuation for the same injury. The size of any difference depends on the injuries, the evidence, and the state.
 
 ---
 
 ## How Insurers Value Motorcycle Injury Claims (And Where They Lowball)
 
-As of July 2026, most major carriers use software-assisted valuation tools (Colossus is the most well-known, though it goes by different names now) to generate initial settlement ranges. These tools are calibrated toward the insurer's historical payouts, not toward your actual damages. They're a floor, not a ceiling.
+Many insurers use software-assisted valuation tools to help generate initial settlement ranges. The output depends on the data and inputs entered, so it may not reflect your actual damages. Treat it as an opening position in negotiation, not a limit.
 
 The components adjusters are calculating:
 
@@ -102,21 +102,21 @@ Spinal injuries follow a similar pattern. An MRI done six weeks post-accident ca
 
 ## When to Handle It Yourself (And When Not To)
 
-Soft tissue injury, you were wearing gear, clear liability, medical bills under $10,000, no lost wages: those are the conditions under which a self-represented claim has a reasonable shot. Even then, you'll likely leave money on the table, but the legal fees might outweigh the difference.
+Soft tissue injury, you were wearing gear, clear liability, modest medical bills, no lost wages: those are the conditions under which a self-represented claim has a reasonable shot. Even then, you'll likely leave money on the table, but the legal fees might outweigh the difference.
 
 Everything else? Get an attorney involved before you negotiate.
 
-Serious injury cases, TBI, spinal damage, permanent scarring, surgical intervention, disputed liability, multiple parties, a commercial vehicle involved, a government vehicle involved: these are not DIY situations. Personal injury attorneys in motorcycle cases typically work on contingency, meaning no fee unless you win, usually 33% pre-litigation and up to 40% if the case files. That structure means your interests and your attorney's interests align in a way they don't in almost any other professional relationship.
+Serious injury cases, TBI, spinal damage, permanent scarring, surgical intervention, disputed liability, multiple parties, a commercial vehicle involved, a government vehicle involved: these are not DIY situations. Personal injury attorneys in motorcycle cases typically work on contingency, meaning no fee unless you win, with the percentage set out in a written fee agreement that can differ depending on whether the case settles or goes to litigation. Ask about the exact terms before signing. That structure means your interests and your attorney's interests align in a way they don't in almost any other professional relationship.
 
-A word of caution on timing: every state has a statute of limitations on personal injury claims. Most are two to three years from the date of injury, but some are as short as one year, and claims against government entities often require formal notice within 90 to 180 days. Missing that deadline is fatal to your case. Not "reduces your payout." Eliminates it entirely.
+A word of caution on timing: every state has a statute of limitations on personal injury claims. The filing period varies widely by state, and claims against government entities often require formal notice on a much shorter timeline. Check your state's deadlines promptly. Missing that deadline is fatal to your case. Not "reduces your payout." Eliminates it entirely.
 
-For example, if a rider suffers a knee injury requiring ACL reconstruction after being sideswiped and handles the claim without an attorney for seven months before accepting a $40,000 offer, that settlement could easily fall $17,200 or more short once surgical costs, lost wages, and post-surgery physical therapy are accounted for.
+For example, a rider who needs ACL reconstruction after being sideswiped and accepts an early offer without an attorney may find that the settlement falls short once surgical costs, lost wages, and post-surgery physical therapy are accounted for. Because a signed release is permanent, the total of those costs should be known before accepting.
 
 ---
 
 ## Gear, Fault, and the Helmet Defense
 
-Some states have contributory negligence arguments that explicitly factor in whether you were wearing a helmet or appropriate protective gear. Even in states without helmet laws for adults, adjusters will note your gear in the file and use it if they can.
+Some states have contributory negligence arguments that explicitly factor in whether you were wearing a helmet or appropriate protective gear. Even in states that do not [require all adult riders to wear helmets](https://www.iihs.org/research-areas/motorcycles/motorcycle-helmet-laws-table), adjusters will note your gear in the file and use it if they can.
 
 This doesn't mean you lose your case without a helmet. It means the defense will argue your injuries were worse because of your choice, and a portion of your damages may be reduced accordingly. The counterargument is that the other driver's negligence caused the crash regardless of what you were wearing. Both things can be true.
 
@@ -126,11 +126,11 @@ The gear argument is a pressure tactic more than a legal powerhouse, but it work
 
 ## Sources
 
-- [American Bar Association, Public Education](https://www.americanbar.org/groups/public_education/): Guidance on personal injury litigation, jury behavior, and assumption of risk in vehicle accident cases.
-- [CDC Injury Center (WISQARS)](https://www.cdc.gov/injury/wisqars/): National injury data including motorcyclist injury rates, hospitalization patterns, and fatality statistics.
-- [Insurance Research Council](https://www.insurance-research.org/): Industry research on auto injury claim costs, litigation rates, and claimant representation outcomes.
+- [McIntyre v. Balentine (Tenn. 1992), Justia](https://law.justia.com/cases/tennessee/supreme-court/1992/833-s-w-2d-52-2.html): Tennessee Supreme Court decision adopting modified comparative fault.
+- [IIHS, Motorcycle helmet use laws](https://www.iihs.org/research-areas/motorcycles/motorcycle-helmet-laws-table): State-by-state table of who must wear a helmet.
+
 - [National Highway Traffic Safety Administration (NHTSA)](https://www.nhtsa.gov/road-safety/motorcycles): Annual traffic safety data on motorcycle crash causes, injury severity, and fatality trends.
-- [Jury Verdict Research / LexisNexis](https://www.lexisnexis.com/): Aggregated verdict and settlement data used by practitioners to benchmark injury claim values by injury type and jurisdiction.
+
 
 ---
 

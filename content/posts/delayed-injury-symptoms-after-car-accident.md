@@ -88,13 +88,13 @@ Actually do these things. What you do in the first week protects both your body 
 Even if you feel okay. Tell your doctor you were in a car accident. Report everything, including the vague stuff: slight headache, neck tension, feeling "off." Doctors create a paper trail. If you say nothing, nothing gets written down. That missing record becomes ammunition later if symptoms develop and you need to make a claim.
 
 **Keep a daily symptom journal.**
-Start on the day of the crash. Every single day, write down how you're feeling physically and mentally. Use a 1-10 scale for pain. Note what you couldn't do, how you slept, whether you missed work. This isn't being dramatic. This is building a case. A plain notebook works, or a structured [injury documentation journal](https://www.amazon.com/s?k=injury+documentation+journal) keeps you consistent. (The site earns a commission on these purchases.)
+Start on the day of the crash. Every single day, write down how you're feeling physically and mentally. Use a 1-10 scale for pain. Note what you couldn't do, how you slept, whether you missed work. This isn't being dramatic. This is building a case. A plain notebook works, or a structured format keeps you consistent.
 
 **Don't sign anything an insurance company sends you immediately.**
 If the other driver's insurance reaches out asking you to sign a medical release or settle, pause. Once you sign a release, you typically can't go back for symptoms that show up later. Here is how that plays out. Say someone settles for $1,500 on day three and feels good about it, then spends $12,000 on physical therapy for a neck injury that appeared on day six (example numbers). The claim is closed. You're done. Before signing anything, ask whether your symptoms have fully played out and whether a doctor has cleared you.
 
 **Get copies of everything medical.**
-Every doctor visit, imaging result, prescription. Keep originals organized. A [medical records organizer](https://www.amazon.com/s?k=medical+records+organizer) with tabs saves real time if this turns into a legal claim. (Same commission disclosure applies.)
+Every doctor visit, imaging result, prescription. Keep originals organized. A notebook or binder with tabs saves real time if this turns into a legal claim.
 
 **Talk to a personal injury attorney before talking to insurance.**
 Most offer free initial consultations. The [American Bar Association](https://www.americanbar.org/groups/public_education/) has guidance on finding legal help if you're unsure where to start. You don't have to hire anyone. But knowing your rights before an adjuster calls you? That's just smart.

@@ -151,7 +151,7 @@ If you've been injured and aren't sure where you stand, work through these steps
 
 **Step 4: Calculate backward from today.** If you're within six months of your deadline, treat this as urgent. Lawyers need time to investigate, gather records, and prepare. Showing up at an attorney's office two weeks before the deadline makes your case significantly harder to help.
 
-**Step 5: Document everything continuously.** A symptom and impact journal, a medical records organizer, and a claim workbook can make the difference between a well-supported case and one that falls apart. You can find options like [this one on Amazon](https://www.amazon.com/s?k=personal+injury+claim+workbook), and the site may earn a small commission on purchases.
+**Step 5: Document everything continuously.** A symptom and impact journal, a medical records organizer, and a claim workbook can make the difference between a well-supported case and one that falls apart. You can keep a journal to track symptoms and their impact, organize your medical records, and use a workbook to document your claim details.
 
 **Step 6: Consult an attorney before doing anything else.** Many personal injury attorneys offer free consultations. Use them. One hour with a qualified lawyer in your state will tell you more about your specific deadline than any article can.
 

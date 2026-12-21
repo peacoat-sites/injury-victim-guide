@@ -70,7 +70,7 @@ Review your privacy settings on every platform, but understand this doesn't make
 
 Tell the people closest to you. Your family, your close friends, anyone who might post a photo that includes you or tag you somewhere. They need to know not to do it during this period. This is the step most people completely forget, and it's where a lot of cases get derailed. Dana's Instagram post wasn't her own. Her cousin posted it.
 
-Document your actual condition, privately. This is the flip side that doesn't get enough attention. While you're keeping social media quiet, keep a private injury journal: dates, pain levels, activities you couldn't do, doctors you saw, medications you took. A simple notebook works, or something like a dedicated injury journal (you can find them on Amazon; note the site may earn a commission on purchases). This private record supports your claim in the way public posts undermine it.
+Document your actual condition, privately. This is the flip side that doesn't get enough attention. While you're keeping social media quiet, keep a private injury journal: dates, pain levels, activities you couldn't do, doctors you saw, medications you took. A simple notebook works, or something like a dedicated injury journal. This private record supports your claim in the way public posts undermine it.
 
 For example, consider this scenario:
 

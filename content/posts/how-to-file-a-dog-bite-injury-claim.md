@@ -23,7 +23,7 @@ faqs:
     a: "No. The first offer is almost never the best offer. Insurers routinely open with a lowball figure to see if you'll take it. You have the right to counter, to request their reasoning in writing, and to let the negotiation run. If you've hired an attorney, this is their job."
   - q: "What if the bite happened on the dog owner's property while I was visiting?"
     a: "The same liability rules generally apply. Being a social guest doesn't forfeit your rights. The exception in some states is trespassers, though even trespassing doesn't automatically eliminate all liability in strict liability states. If you were invited, you're on solid ground."
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T19:00:00Z
 ---
 
 **Dog bite claims are usually paid by the owner's homeowner's or renter's liability insurance, and the settlement depends mainly on injury severity and how well the injury is documented.** Whether the injured person must prove the owner was careless depends on the state: strict liability states do not require it, while one-bite rule states require showing the owner knew the dog was dangerous. Some policies exclude certain breeds, which can reduce recovery.
@@ -36,7 +36,7 @@ The rest of this article covers what to do in the first 72 hours, who pays under
 
 Dog bite cases don't fall apart at trial. They fall apart on day one, when the injured person does three things wrong: they don't call animal control, they accept a verbal apology from the owner as if that resolves something, and they wait to see a doctor because the wound "doesn't look that bad."
 
-The wound not looking bad is almost irrelevant. Dog bites carry a disproportionate infection risk because of the oral bacteria involved, specifically *Pasteurella*, *Capnocytophaga*, and in some cases MRSA. A 2018 study published in *Infection* found that roughly 20% of dog bites become clinically infected. More practically: an infection that develops four days after the bite is still your injury. But if you never sought initial treatment, good luck connecting those dots to the insurance adjuster who's building her denial file.
+The wound not looking bad is almost irrelevant. Dog bites can become infected by bacteria from the dog's mouth, including *Pasteurella* and staphylococcal species, and the CDC describes [*Capnocytophaga* infection](https://www.cdc.gov/capnocytophaga/about/index.html) as rare but potentially serious. Not every dog bite becomes infected, but the risk is high enough that prompt cleaning and a medical visit matter. More practically: an infection that develops four days after the bite is still your injury. But if you never sought initial treatment, good luck connecting those dots to the insurance adjuster who's building her denial file.
 
 So. Within 24 hours:
 
@@ -48,7 +48,7 @@ So. Within 24 hours:
 
 That last one sounds obvious but almost nobody does it with enough specificity. "The owner said they were sorry" is weaker than "the owner said, 'she's never done this before, I don't know what got into her.'" The second version is a statement against interest. It's also, in many states, evidence relevant to the owner's knowledge of the dog's temperament.
 
-One more thing on documentation: if you want a structured way to track medical visits, symptoms, and daily impact on your life (all of which matter for damages), a personal injury journal or medical records organizer can be useful. Something like [this medical and legal records organizer on Amazon](https://www.amazon.com/s?k=personal+injury+journal) can keep your timeline coherent months later when you need it. (Full disclosure: the site may earn a small commission on purchases.)
+One more thing on documentation: if you want a structured way to track medical visits, symptoms, and daily impact on your life (all of which matter for damages), keeping a personal injury journal or organizing your medical records can be useful. A notebook or binder can keep your timeline coherent months later when you need it.
 
 ---
 
@@ -58,13 +58,13 @@ Here's where people often get it wrong even when they've done everything else ri
 
 Dog bite liability law runs on two different tracks depending on the state.
 
-**Strict liability states** hold the owner responsible just because their dog bit you, period. No proof of prior bad behavior required. California, Illinois, New Jersey, and roughly 38 other states operate this way to varying degrees. In these states, "my dog has never bitten anyone before" is a sympathy story, not a legal defense.
+**Strict liability states** hold the owner responsible just because their dog bit you, period. No proof of prior bad behavior required. Many states have [dog bite statutes that create a form of strict liability](https://www.alllaw.com/articles/nolo/personal-injury/one-bite-strict-liability-dog-bite.html), though the details differ from state to state. In these states, "my dog has never bitten anyone before" is a sympathy story, not a legal defense.
 
 **One-bite rule states** (sometimes called negligence states) require you to show the owner knew or should have known the dog had dangerous tendencies. A prior bite incident is the clearest evidence. But so is a dog with a documented history of aggression, reports to animal control, a "Beware of Dog" sign (yes, that sign can actually cut against the owner), or even a breed-specific reputation in jurisdictions that still allow that evidence.
 
-As of July 2026, the trend has clearly moved toward strict liability. If you don't know your state's rule, the American Bar Association's public guidance on dog bite liability is a reasonable starting point, though a local attorney will give you the specific answer faster.
+Some states mix the two approaches, and the rule can depend on where the bite happened or how serious the injury was. If you don't know your state's rule, the American Bar Association's public guidance on dog bite liability is a reasonable starting point, though a local attorney will give you the specific answer faster.
 
-Who actually pays? In most residential cases, it's the dog owner's homeowner's or renter's insurance. Liability coverage under a standard homeowner's policy typically handles dog bites. The owner's carrier becomes the counterparty you're dealing with. Some policies have breed exclusions (Rottweilers, pit bulls, and similar breeds are frequently excluded), which either reduces your recovery or requires you to pursue the owner personally. Worth knowing before you assume you're dealing with a well-funded insurer.
+Who actually pays? In most residential cases, it's the dog owner's homeowner's or renter's insurance. [Personal liability coverage under a standard homeowners policy typically handles dog bites](https://www.usnews.com/insurance/homeowners-insurance-does-homeowners-insurance-cover-dog-bites). The owner's carrier becomes the counterparty you're dealing with. Some policies have [breed exclusions or limits for dogs with a documented history of aggression](https://www.usnews.com/insurance/homeowners-insurance-does-homeowners-insurance-cover-dog-bites), which can reduce your recovery or require you to pursue the owner personally. Worth knowing before you assume you're dealing with a well-funded insurer.
 
 ---
 
@@ -90,21 +90,21 @@ This is the section most articles skip, probably because it requires taking a po
 
 Dog bite claims have two main damage categories: **economic damages** (medical bills, lost wages, future treatment) and **non-economic damages** (pain and suffering, scarring, emotional distress, fear of dogs). The ratio between them varies wildly based on severity.
 
-Soft tissue bites that heal cleanly with a few hundred dollars in urgent care bills are going to settle for multiples of the medical bills, but that multiplier is modest because there's limited documentation of suffering. Severe bites with nerve damage, tendon injury, significant scarring, or facial wounds are a different calculus entirely because the non-economic damages are substantial and documented.
+Soft tissue bites that heal cleanly with modest urgent care bills tend to settle for less, because there is limited documentation of suffering and little future treatment to account for. Severe bites with nerve damage, tendon injury, significant scarring, or facial wounds are a different calculus entirely because the non-economic damages are substantial and documented.
 
-Common scenarios in dog bite cases include:
+The following three scenarios are hypothetical illustrations, not real cases, and they do not show typical amounts:
 
-**Scenario 1:** Child, 8 years old, bitten on the forearm during a neighborhood playdate. Clean puncture wounds, one ER visit ($1,400), no infection. Parents photographed the wound over two weeks as it healed. Claim filed under owner's homeowner's policy.
+**Scenario 1 (hypothetical):** A child is bitten on the forearm during a neighborhood playdate. Clean puncture wounds, one ER visit, no infection. Parents photographed the wound over two weeks as it healed. Claim filed under owner's homeowner's policy.
 Action taken: Sent a demand letter at 12 weeks with photos, medical records, and a brief summary of the child's fear response.
-Result: Settled for $11,500, roughly 8x the medical bills.
+Likely outcome: A modest settlement. The amount would turn on the medical bills, how well the healing was documented and the evidence of the child's fear response, so no figure can be assumed.
 
-**Scenario 2:** Adult delivery driver, bitten through jeans on the calf, dog came from behind a fence. Two urgent care visits plus a follow-up for infection, total bills around $2,200. Driver missed four days of work.
+**Scenario 2 (hypothetical):** An adult delivery driver is bitten through jeans on the calf by a dog that came from behind a fence. Two urgent care visits plus a follow-up for infection. The driver missed four days of work.
 Action taken: Claim filed, driver gave a recorded statement before understanding they didn't have to. Statement included an offhand comment that he "didn't see the dog coming" which the adjuster used to suggest comparative negligence.
-Result: Settled for $6,800 after months of back-and-forth. Probably could have been higher with better early documentation and no recorded statement.
+Likely outcome: A lower and slower settlement than the documentation alone would support, because the adjuster used the recorded statement to argue comparative negligence. Better early documentation and no recorded statement would have helped.
 
-**Scenario 3:** Adult woman, severe facial bite requiring reconstructive surgery, hospitalization, and two follow-up procedures. Total medical around $94,000. Significant permanent scarring.
+**Scenario 3 (hypothetical):** An adult woman suffers a severe facial bite requiring reconstructive surgery, hospitalization, and two follow-up procedures. Medical bills are very large. Significant permanent scarring.
 Action taken: Attorney retained within a week of the incident. Strict liability state. Full documentation of surgeries, a plastic surgeon's written assessment of permanent disfigurement, and a therapist's notes on PTSD symptoms.
-Result: Settled for $340,000, with most of the value in non-economic damages for disfigurement and psychological harm.
+Likely outcome: A much larger settlement, with much of the value in non-economic damages for disfigurement and psychological harm. The amount would depend on the medical bills, the permanency evidence, the owner's coverage limits and the state's liability rules.
 
 The lesson from scenario 2 isn't that delivery drivers always get shorted. It's that what you say early in the process matters more than what you know later.
 
@@ -123,7 +123,7 @@ The math changes fast when:
 - You're in a one-bite state and need to build a negligence case
 - The insurer is stonewalling or denying coverage based on a policy exclusion
 
-In those situations, attorneys who handle personal injury work on contingency, meaning no upfront cost, and they take a percentage (typically 33% if settled before trial, higher if litigated). Nolo's personal injury resources have a clear breakdown of how contingency arrangements work if you want to understand the structure before you sit down with anyone.
+In those situations, attorneys who handle personal injury work on contingency, meaning no upfront cost, and they take a percentage of the recovery. The percentage is set in the fee agreement and often changes if a lawsuit is filed or the case goes to trial, so ask for the exact terms in writing. Nolo's personal injury resources have a clear breakdown of how contingency arrangements work if you want to understand the structure before you sit down with anyone.
 
 The contingency structure means an attorney self-selects: they only take cases they think they can win. If three attorneys pass on your case, that's information worth taking seriously.
 
@@ -133,6 +133,9 @@ The contingency structure means an attorney self-selects: they only take cases t
 
 - [American Bar Association - Public Legal Education](https://www.americanbar.org/groups/public_education/): Overview of liability law by state, including strict liability vs. one-bite rule distinctions
 - [Nolo - Personal Injury Law Resources](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-language explanations of damages, contingency fees, and the claims process
+- [Diseases Transmitted by Man's Best Friend: The Dog (Microbiology Spectrum)](https://journals.asm.org/doi/10.1128/microbiolspec.iol5-0002-2015): Dog bite infection rates reported at 3 to 18%, mean about 5%.
+- [About Capnocytophaga (CDC)](https://www.cdc.gov/capnocytophaga/about/index.html): Capnocytophaga infection is rare but potentially serious after dog bites.
+- [State Dog-Bite Laws: One-Bite vs. Strict Liability](https://www.alllaw.com/articles/nolo/personal-injury/one-bite-strict-liability-dog-bite.html): Many states have dog-bite statutes creating strict liability.
 
 ---
 

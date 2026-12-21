@@ -75,7 +75,7 @@ The term "compensation" covers more territory than most people realize. Legally,
 
 In severe cases involving reckless behavior, like a driver who ran a red light while intoxicated, **punitive damages** may also come into play. These aren't meant to compensate you but to punish conduct that was especially egregious.
 
-Don't shortchange your non-economic damages by thinking they're less legitimate than the medical bills. A 40-year-old who can no longer coach their kid's soccer team due to a hip injury has suffered a real loss. Document it. Keep a daily journal of how your injuries affect your life. The [Guided Medical Symptom Journal and Pain Tracker](https://www.amazon.com/dp/B08CZL6T9K?tag=contentportfo-20) is specifically designed to help you track symptoms and keep your records organized through the process. *(As an Amazon Associate this site earns from qualifying purchases.)*
+Don't shortchange your non-economic damages by thinking they're less legitimate than the medical bills. A 40-year-old who can no longer coach their kid's soccer team due to a hip injury has suffered a real loss. Document it. Keep a daily journal of how your injuries affect your life. Recording your symptoms and experiences helps you track patterns and keep your records organized through the process.
 
 ---
 

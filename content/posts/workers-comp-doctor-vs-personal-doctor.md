@@ -99,7 +99,7 @@ In another hypothetical, a retail worker with a wrist injury in Texas might work
 
 The single most practical thing you can do is start a written record the day you're injured. Not a mental note. A written one, timestamped.
 
-An [injury documentation journal](https://www.amazon.com/s?k=injury+documentation+journal) is a practical tool worth considering (note: the site may earn a small commission if you purchase through our links). It sounds almost comically simple, but a contemporaneous pain journal carries real weight in disputed claims. Judges and arbitrators give it credibility precisely because it's hard to fabricate a daily log that started on day one of the injury.
+An injury documentation journal is a practical tool worth considering. It sounds almost comically simple, but a contemporaneous pain journal carries real weight in disputed claims. Judges and arbitrators give it credibility precisely because it's hard to fabricate a daily log that started on day one of the injury.
 
 Write down: date, pain level on a 1-10 scale, specific limitations (couldn't grip a coffee cup, couldn't lift my arm past 90 degrees), names of everyone you spoke to about the injury, and any statements made at your medical appointments. Note exactly what you told the doctor and what they said back. Not a paraphrase. The actual words, as close as you can get.
 

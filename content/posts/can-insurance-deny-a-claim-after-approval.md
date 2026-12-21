@@ -84,7 +84,7 @@ Do these before you act on it.
 {{< ib "steps" >}}
 1. **Ask for it in writing.** An email or letter stating what was approved, the amount, and any conditions. If they only talk by phone, send a follow-up email summarizing the call ("Confirming you told me today that...").
 2. **Ask what's still pending.** Good question: "Is there any remaining investigation or review that could change this?"
-3. **Note names, dates, and claim numbers.** A simple notebook works. A dedicated [claim documentation journal](https://www.amazon.com/s?k=insurance+claim+documentation+journal) can keep it organized (the site may earn a commission if you buy through that link).
+3. **Note names, dates, and claim numbers.** Keep a simple notebook to record these details.
 4. **Don't sign anything you haven't read.** Releases can waive future claims. If you've been injured, you may not know the full cost of treatment yet.
 5. **Be careful with expensive decisions.** If you're about to schedule surgery or rebuild a vehicle on the strength of a verbal approval, wait for written confirmation.
 {{< /ib >}}

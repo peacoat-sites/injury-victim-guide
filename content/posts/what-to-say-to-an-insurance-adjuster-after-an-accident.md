@@ -96,7 +96,7 @@ By contrast, declining a recorded statement early and waiting until after diagno
 
 Document everything first. That means writing down your own account of what happened while it's fresh, before any call. Take photos of your vehicle, the scene if you haven't already, any visible injuries. Get a copy of the police report as soon as it's available (usually 3-7 days after the accident).
 
-If you want a structured way to do this, there are personal injury documentation journals available on Amazon, like the ones by Organized Injury Journals, that walk you through everything worth capturing, from symptom tracking to medical appointments to out-of-pocket expenses. (This site may earn a small commission on purchases made through links.) Not required, but Disorganized documentation can cost claimants money, so structured tracking is worth the investment.
+If you want a structured way to do this, keeping a personal injury documentation journal can walk you through everything worth capturing, from symptom tracking to medical appointments to out-of-pocket expenses. Disorganized documentation can cost claimants money, so structured tracking is worth the investment.
 
 Write down the names of everyone you speak to at the insurance company, the date and time of every call, and a summary of what was said. This sounds tedious. It matters enormously if the claim gets contested.
 

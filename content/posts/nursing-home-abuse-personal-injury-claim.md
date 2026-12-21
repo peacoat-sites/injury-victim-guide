@@ -63,7 +63,7 @@ Non-economic damages are the harder-to-quantify ones: pain and suffering, emotio
 
 Some states also allow punitive damages in cases of particularly egregious conduct, such as a facility that knew about a dangerous staff member and kept employing them, or a pattern of falsifying care records. These are harder to get, but they exist, and they can substantially change the value of a case.
 
-Families are encouraged to keep a detailed written record from the moment they suspect something's wrong. A simple dated journal documenting every conversation with staff, every observation during visits, every change in your loved one's condition. If you want something more structured, there are [medical records organizers and claim workbooks on Amazon](https://www.amazon.com/s?k=medical+records+organizer+personal+injury) that can help (the site may earn a commission on purchases). This sounds tedious when you're already overwhelmed, but an attorney will thank you for it.
+Families are encouraged to keep a detailed written record from the moment they suspect something's wrong. A simple dated journal documenting every conversation with staff, every observation during visits, every change in your loved one's condition. If you want something more structured, you can use a medical records organizer or claim workbook to help. This sounds tedious when you're already overwhelmed, but an attorney will thank you for it.
 
 ## The Role of Understaffing (And Why Facilities Fight Hard on This Point)
 

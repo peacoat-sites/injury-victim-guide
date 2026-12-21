@@ -51,7 +51,7 @@ Solid cases often get damaged, sometimes permanently, by missteps in the first t
 
 **Don't give a recorded statement to the other driver's insurance.** This one matters. You're not legally required to speak with their insurer. They'll ask to record. They'll ask questions designed to get you to downplay injuries or admit fault. Decline politely and talk to a personal injury attorney before you say anything on record.
 
-**Write everything down.** A simple daily injury journal, pain level, what you couldn't do, medical appointments, how you felt emotionally, creates a contemporaneous record that's persuasive later. Structured injury documentation journals online (the site may earn a commission from purchases) make this easier to stay consistent with.
+**Write everything down.** A simple daily injury journal, pain level, what you couldn't do, medical appointments, how you felt emotionally, creates a contemporaneous record that's persuasive later. Keeping a structured injury documentation journal makes this easier to stay consistent with.
 
 ## Understanding What Your Claim Is Actually Worth
 
@@ -91,7 +91,7 @@ Step by step.
 6. **Negotiate.** This is where an attorney earns their fee. Personal injury attorneys work on contingency, meaning you pay nothing unless you win and their fee comes from the settlement. An experienced attorney often gets significantly more than an unrepresented claimant, even after the fee.
 7. **Settlement or lawsuit.** Most pedestrian claims settle without filing suit. If the insurer won't offer fair value, an attorney can file, which changes their calculus.
 
-Medical records organization matters throughout this process. A medical records organizer or claim workbook (the site may earn a commission) lets you track every appointment, diagnosis, and bill in one place instead of scrambling through scattered papers when you need them.
+Medical records organization matters throughout this process. Keeping a journal or workbook lets you track every appointment, diagnosis, and bill in one place instead of scrambling through scattered papers when you need them.
 
 Getting hit by a car is terrifying, and what comes next can feel just as overwhelming. But you have rights and options. Don't make decisions in shock or financial panic, and don't assume the other driver's insurer is helping you. Take time to understand your injuries, document everything, and talk to a personal injury attorney before signing anything. Most offer free consultations. That conversation could be the difference between a settlement that covers your losses and one that leaves you paying bills for years.
 

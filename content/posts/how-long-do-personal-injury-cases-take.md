@@ -49,7 +49,7 @@ Here's roughly how it unfolds:
 1. **Seek medical care.** This starts your documentation trail. Every visit, diagnosis, and treatment note becomes evidence of your damages.
 2. **Report the incident.** Notify the at-fault party's insurer and, depending on your policy, your own.
 3. **Treat until MMI.** This could take weeks or many months. Don't let anyone pressure you to skip this step.
-4. **Collect your records.** Medical records, bills, lost wage documentation, property damage estimates. Organizing this is time-consuming. Some people find a dedicated medical records organizer helpful here. *(Note: this site may earn a small commission if you purchase through our links.)*
+4. **Collect your records.** Medical records, bills, lost wage documentation, property damage estimates. Organizing this is time-consuming. Keeping a dedicated record of your medical documents can help here.
 5. **[Send a demand letter](/personal-injury-claim-process-step-by-step/).** You or your attorney sends a formal demand outlining your injuries, treatment, and the compensation you're seeking.
 6. **Negotiate.** The insurer responds, usually with a lower counteroffer. Back-and-forth negotiation follows.
 7. **Accept, reject, or file suit.** If the insurer offers something fair, you settle. If not, you decide whether to take the case to court.
@@ -98,7 +98,7 @@ Don't assume the negotiation process "pauses" the clock. It doesn't. If the insu
 
 Cases that drag on unnecessarily often share a few common patterns. Recognizing them can help you avoid adding months to your own timeline.
 
-**Incomplete documentation.** Missing medical records, gaps in treatment, lost receipts for out-of-pocket expenses, insurers use these gaps to dispute damages. Keeping an organized injury journal from day one makes a real difference. Logging your symptoms, limitations, missed events, and conversations with medical providers creates a contemporaneous record that's hard to dismiss. *(This site may earn a commission on relevant products like injury documentation journals available on Amazon.)*
+**Incomplete documentation.** Missing medical records, gaps in treatment, lost receipts for out-of-pocket expenses, insurers use these gaps to dispute damages. Keeping an organized injury journal from day one makes a real difference. Logging your symptoms, limitations, missed events, and conversations with medical providers creates a contemporaneous record that's hard to dismiss.
 
 **Treating doctors who don't connect injuries to the accident.** If your medical records don't explicitly link your diagnosis to the incident, the insurer will argue it's a pre-existing condition or unrelated issue. Make sure your doctors document the connection clearly.
 

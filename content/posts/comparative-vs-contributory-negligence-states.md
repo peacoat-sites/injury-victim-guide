@@ -97,7 +97,7 @@ People also assume that if the other driver got a ticket, fault is settled. It i
 
 And one more thing: "last clear chance" doctrine. In some contributory negligence states, there's a common-law exception that says if the defendant had the last clear opportunity to avoid the accident and failed to take it, you can still recover despite your own negligence. It's narrow, inconsistently applied, and you'd need an attorney to invoke it effectively, but it exists and it matters.
 
-If you're trying to document your own claim carefully, something like a dedicated [injury and medical records organizer](https://www.amazon.com/s?k=medical+records+organizer) (Amazon has several good options in the $18-35 range, and this site may earn a small commission if you buy through our links) can make a genuine difference when your attorney or the adjuster asks for a timeline of symptoms and treatments.
+If you're trying to document your own claim carefully, keeping a dedicated injury and medical records organizer can make a genuine difference when your attorney or the adjuster asks for a timeline of symptoms and treatments.
 
 ## Sources
 

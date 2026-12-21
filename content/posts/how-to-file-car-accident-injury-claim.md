@@ -18,7 +18,7 @@ faqs:
  - q: "How long will my claim take to resolve?"
    a: "It varies enormously based on injury severity, how quickly you reach maximum medical improvement, whether liability is disputed, and how willing the insurer is to negotiate reasonably. Simple claims with clear fault and healed injuries can settle in a few weeks. Cases involving surgery, permanent injury, or disputed liability can take one to three years or longer if litigation is required. The timeline for personal injury cases has more detail on what drives those differences."
  - q: "What is pain and suffering and how is it calculated?"
-   a: "Pain and suffering is a category of 'non-economic damages' covering physical pain, emotional distress, loss of enjoyment of life, and the overall impact of your injuries on daily living. Unlike medical bills, there's no receipt for it, which is why documentation matters so much. Insurers often use a multiplier (applying a number between 1.5 and 5 to your total economic damages) or a per-diem method (assigning a daily dollar value to your suffering for the duration of your recovery). Neither method is legally mandated; they're negotiating frameworks. Strong documentation, objective medical evid"
+   a: "Pain and suffering is a category of 'non-economic damages' covering physical pain, emotional distress, loss of enjoyment of life, and the overall impact of your injuries on daily living. Unlike medical bills, there's no receipt for it, which is why documentation matters so much. Insurers often use a multiplier (applying a severity-based number to your total economic damages) or a per-diem method (assigning a daily dollar value to your suffering for the duration of your recovery). Neither method is legally mandated; they're negotiating frameworks. Strong documentation, objective medical evid"
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Publisher (not an attorney)"
@@ -62,7 +62,7 @@ This surprises a lot of people: you may need to file with multiple insurance com
 
 Here's the unglamorous truth about personal injury claims: the side with better paperwork usually wins. The insurance company has a trained team organizing their evidence against your claim. You need to match that organization.
 
-Learning [how to document injuries after an accident](/how-to-document-injury-for-insurance-claim/) strengthens your case. A dedicated injury documentation journal, where you record your pain levels, missed activities, sleep disruption, and emotional state daily, gives your attorney and the adjuster a vivid picture of how the injury affected your life. Vague statements like "my back hurt for a few months" are worth far less than a journal showing 47 consecutive days of rated pain, missed work, and cancelled family commitments. A physical or digital journal kept from day one is a small effort with a potentially significant payoff. (You can find injury documentation journals and medical records organizers on Amazon that are specifically designed for this purpose; this site may earn a small commission on purchases.)
+Learning [how to document injuries after an accident](/how-to-document-injury-for-insurance-claim/) strengthens your case. A dedicated injury documentation journal, where you record your pain levels, missed activities, sleep disruption, and emotional state daily, gives your attorney and the adjuster a vivid picture of how the injury affected your life. Vague statements like "my back hurt for a few months" are worth far less than a journal showing 47 consecutive days of rated pain, missed work, and cancelled family commitments. A physical or digital journal kept from day one is a small effort with a potentially significant payoff.
 
 **What to gather and keep:**
 
@@ -108,7 +108,7 @@ But if any of the following apply to your situation, get a consultation before d
 - You have a pre-existing condition the insurer is using to minimize your claim
 - The crash involved a commercial vehicle, rideshare car, or government vehicle
 
-Personal injury attorneys typically work on contingency, meaning they take a percentage of your settlement (often 33% before trial, more if the case goes to litigation) and charge nothing upfront. The real question isn't whether you can handle it yourself; it's whether having professional representation will result in a meaningfully higher outcome even after the attorney's fee.
+Personal injury attorneys typically work on contingency, meaning they take a percentage of your settlement ([often one-third to 40 percent, according to the American Bar Association](https://www.americanbar.org/groups/legal_services/milvets/aba_home_front/information_center/working_with_lawyer/fees_and_expenses/)) and charge nothing upfront. The real question isn't whether you can handle it yourself; it's whether having professional representation will result in a meaningfully higher outcome even after the attorney's fee.
 
 For more context on what your claim might realistically be worth given your specific injury type, the overview at [car accident settlement amounts by injury type](/personal-injury-settlement-calculator/) gives useful reference points without creating false expectations.
 

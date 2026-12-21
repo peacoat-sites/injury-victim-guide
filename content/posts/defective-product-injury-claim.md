@@ -72,7 +72,7 @@ If there were witnesses, get their names and contact info now, while they rememb
 
 Medical records are obvious, but people miss something crucial: the connection between the incident and your injuries has to actually appear in those records. When you see a doctor, tell them clearly what caused your injuries. "Injured by a defective [product] on [date]" needs to be in the documentation. If you just say your arm hurts without explaining why, there's no documented link between the product and the harm.
 
-A structured claim documentation journal can help. [This type of organized workbook](https://www.amazon.com/s?k=personal+injury+claim+organizer) (the site may earn a commission on purchases) lets you track medical appointments, expenses, lost wages, and symptom changes in one place. It sounds administrative, but organized records consistently produce better outcomes. The disorganized claimant looks less credible even when telling the truth.
+A structured claim documentation journal can help. Keeping an organized record lets you track medical appointments, expenses, lost wages, and symptom changes in one place. It sounds administrative, but organized records consistently produce better outcomes. The disorganized claimant looks less credible even when telling the truth.
 
 ---
 

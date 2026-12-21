@@ -23,7 +23,7 @@ author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Publisher (not an attorney)"
 author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T19:00:00Z
 ---
 You're sitting in the backseat of an Uber, heading home from a late dinner. The driver runs a yellow light, gets clipped by a pickup truck, and suddenly you're being helped out of the car by a stranger while your shoulder throbs and your phone screen is cracked. In the chaos, someone asks if you're okay and you say "I think so" because that's what people say. Two days later, the shoulder is worse. You file a claim. And then you discover that getting compensated for a rideshare accident is nothing like filing a claim after a regular car crash.
 
@@ -37,7 +37,7 @@ Most people assume that because Uber and Lyft are huge, well-funded companies, g
 
 That matters enormously. Because drivers aren't employees, Uber and Lyft aren't automatically liable for their actions the way a trucking company would be liable for a driver on the clock. Instead, both companies have structured their insurance coverage in layers tied to what the driver was doing at the exact moment of the crash.
 
-The Insurance Information Institute has documented how rideshare companies introduced a new category of coverage complexity that traditional auto insurance policies simply weren't built for. Your standard insurer, the rideshare company's commercial policy, and sometimes even a third-party driver's insurance can all be involved in a single claim. Knowing which policy applies when is the first real obstacle you'll face.
+The [Insurance Information Institute](https://www.iii.org/article/ride-sharing-and-insurance-qa) explains that, according to an NAIC white paper, there are three distinct periods where a personal auto policy offers no coverage to rideshare drivers. Your standard insurer, the rideshare company's commercial policy, and sometimes even a third-party driver's insurance can all be involved in a single claim. Knowing which policy applies when is the first real obstacle you'll face.
 
 ---
 
@@ -46,19 +46,19 @@ The Insurance Information Institute has documented how rideshare companies intro
 | Coverage Period | App Status | Driver Status | Bodily Injury Limit | Property Damage Limit | Notes |
 | --- | --- | --- | --- | --- | --- |
 | Period 0 | Off | Personal use only | Driver's personal policy | Driver's personal policy | Uber and Lyft provide no coverage |
-| Period 1 | On, waiting | Logged in, no ride accepted | $50,000 per person / $100,000 per accident | $25,000 | Contingent coverage only; kicks in if driver's personal insurance denies or is insufficient |
-| Period 2 | On, trip accepted | En route to pick up passenger | $1,000,000 | $1,000,000 | Commercial liability policy active |
-| Period 3 | On, passenger in vehicle | Passenger aboard | $1,000,000 | $1,000,000 | Full commercial liability coverage in effect |
+| Period 1 | On, waiting | Logged in, no ride accepted | [At least $50,000 per person / $100,000 per accident](https://www.uber.com/us/en/drive/insurance/?city=new-york) | [At least $25,000](https://www.uber.com/us/en/drive/insurance/?city=new-york) | Backup coverage that applies when the driver's personal insurance does not; limits vary by state |
+| Period 2 | On, trip accepted | En route to pick up passenger | [At least $1,000,000 in commercial liability coverage](https://www.uber.com/us/en/u/fair-insurance/) | Part of the liability coverage; confirm limits for your state | Commercial liability policy active |
+| Period 3 | On, passenger in vehicle | Passenger aboard | [At least $1,000,000 in commercial liability coverage](https://content.naic.org/insurance-topics/commercial-ride-sharing) | Part of the liability coverage; confirm limits for your state | Full commercial liability coverage in effect |
 
 Uber and Lyft both structure their insurance around what the industry calls "coverage periods." Which period applies at the time of your crash determines how much money is potentially available to cover your injuries.
 
 **Period 0: App is off.** The driver is just driving their personal vehicle. If they hit you, you're dealing with their personal auto insurance policy only. Uber and Lyft have zero involvement.
 
-**Period 1: App is on, no ride accepted yet.** The driver is logged in and waiting for a request. Coverage gets thin here. Both Uber and Lyft provide contingent liability coverage, typically $50,000 per person/$100,000 per accident for bodily injury, and $25,000 for property damage. That coverage only kicks in if the driver's personal insurance denies the claim or doesn't cover it fully.
+**Period 1: App is on, no ride accepted yet.** The driver is logged in and waiting for a request. Coverage gets thin here. Uber's insurance page says that when a driver is online but has not received a trip request, [coverage is at least $50,000 in injury liability per person, $100,000 per accident, and $25,000 in property damage](https://www.uber.com/us/en/drive/insurance/?city=new-york). Exact limits vary by state and company. That backup coverage generally applies only if the driver's personal insurance does not.
 
-**Period 2: Ride accepted, driver en route to pick you up.** The driver has accepted a trip and is heading to you. Here, Uber and Lyft's $1 million commercial liability policy becomes active.
+**Period 2: Ride accepted, driver en route to pick you up.** The driver has accepted a trip and is heading to you. Here, the rideshare company's commercial liability policy becomes active. Uber states that [every Uber trip is covered by at least $1 million in commercial liability insurance](https://www.uber.com/us/en/u/fair-insurance/) while a driver is on the way to pick up a rider or transporting one.
 
-**Period 3: Passenger in the vehicle.** You're in the car. The $1 million policy is fully in effect. This is the scenario most people imagine when they think "rideshare accident," and it's where coverage is most robust.
+**Period 3: Passenger in the vehicle.** You're in the car. The [primary commercial liability policy described by the NAIC](https://content.naic.org/insurance-topics/commercial-ride-sharing) applies in Periods 2 and 3, with a $1 million limit in many states. This is the scenario most people imagine when they think "rideshare accident," and it's where coverage is most robust.
 
 If you were a passenger in the rideshare vehicle, you were almost certainly in Period 3. That's the good news. The messier scenarios involve pedestrians, cyclists, or other drivers hit by a rideshare vehicle in Period 1, when coverage is limited and the driver's personal insurer may fight the claim hard.
 
@@ -84,7 +84,7 @@ Here's what to do, in order:
 
 7. **Don't give a recorded statement yet.** An adjuster may call you quickly. You are not required to give a recorded statement to anyone, including Uber or Lyft's insurer, before you understand your rights. Politely decline until you've consulted with someone.
 
-Keeping organized records throughout the entire process will save you real money and headaches. A detailed injury and claim journal, something like a [personal injury documentation workbook](https://www.amazon.com/s?k=personal+injury+claim+journal), can help you track medical visits, symptoms, missed work, and communications with insurers in one place. *(As an Amazon Associate this site earns from qualifying purchases.)*
+Keeping organized records throughout the entire process will save you real money and headaches. A detailed injury and claim journal can help you track medical visits, symptoms, missed work, and communications with insurers in one place.
 
 ---
 
@@ -102,7 +102,7 @@ A few things to watch for:
 
 **Comparative negligence arguments.** In many states, if you're found even partially at fault, your compensation can be reduced. Insurers will look for any reason to assign you some percentage of blame.
 
-Nolo's personal injury resources explain that rideshare accident claims often involve multiple insurers negotiating among themselves, and injured passengers can get lost in that shuffle without an advocate. Knowing this going in helps you push back.
+Rideshare accident claims can involve multiple insurers, and injured passengers can get lost in that shuffle without an advocate. Knowing this going in helps you push back.
 
 ---
 
@@ -126,10 +126,12 @@ The claims that seem simple often aren't. And the claims that seem hopeless some
 
 The rideshare industry moved faster than insurance law was ready for, and injured people often pay that price in the form of confusing claims, delayed settlements, and undervalued injuries. You're not being paranoid if you feel like the process is stacked against you. It kind of is. But understanding how the coverage layers work, documenting everything from minute one, and getting professional guidance before you sign anything puts you in a far stronger position than most people. You have more rights than the first phone call from an adjuster will suggest.
 
-## Sources & References
+## Sources
 
-- [Insurance Information Institute, Rideshare Insurance](https://www.iii.org/article/ridesharing), explains rideshare insurance layers and coverage phases
-- [FTC, Gig Economy and Independent Contractors](https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/gig-economy), independent contractor classification context
+- [Insurance Information Institute, Ride-sharing and insurance: Q&A](https://www.iii.org/article/ride-sharing-and-insurance-qa), explains rideshare coverage gaps and periods
+- [NAIC, Commercial Ride-Sharing](https://content.naic.org/insurance-topics/commercial-ride-sharing), explains TNC coverage periods and the $1 million commercial liability layer
+- [Insurance for Rideshare Drivers (Uber)](https://www.uber.com/us/en/drive/insurance/?city=new-york): Period 1 limits: $50,000 / $100,000 / $25,000 minimums.
+- [US Rideshare Insurance Requirements and Their Effects (Uber)](https://www.uber.com/us/en/u/fair-insurance/): At least $1 million commercial liability on trips.
 
 *Photo: [Aleksandr Neplokhov](https://www.pexels.com/@aleksandr-neplokhov-486399) via Pexels*
 

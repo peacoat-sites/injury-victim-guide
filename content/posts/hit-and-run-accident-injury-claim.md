@@ -65,7 +65,7 @@ The window after a hit-and-run closes fast. Evidence vanishes. Witnesses scatter
 
 **5. Notify your own insurance company promptly.** Most policies have reporting windows. Miss it and you could lose the claim entirely. When you call, stick to facts. Don't speculate about fault or downplay what happened.
 
-**6. Start a paper trail today.** An injury journal where you log pain levels, symptoms, and how the injury affects your daily life is one of the most underrated pieces of evidence in any injury claim. Something like a dedicated [injury documentation journal](https://www.amazon.com/s?k=injury+documentation+journal) keeps everything organized in one place.
+**6. Start a paper trail today.** An injury journal where you log pain levels, symptoms, and how the injury affects your daily life is one of the most underrated pieces of evidence in any injury claim. Keeping a dedicated journal keeps everything organized in one place.
 
 For the full walk-through on building an evidence file, see the guide on [how to document injuries after an accident](/how-to-document-injury-for-insurance-claim/).
 
@@ -127,7 +127,7 @@ Hit-and-run claims are messier than standard auto injury claims. You're dealing 
 
 A personal injury attorney can do things you can't. They find coverage sources you'd miss. They know how to value pain and suffering, which is where the real money lives. They push back when an adjuster's opening offer is weak.
 
-Most personal injury attorneys work on contingency, meaning they only get paid if you win. That's usually around 33% of the settlement, though it varies. That fee model means attorneys are picky about which cases they take. If one takes yours, they think it's winnable.
+Most personal injury attorneys work on contingency, meaning they only get paid if you win. That share is [often one-third to 40 percent, according to the American Bar Association](https://www.americanbar.org/groups/legal_services/milvets/aba_home_front/information_center/working_with_lawyer/fees_and_expenses/), though it varies. That fee model means attorneys are picky about which cases they take. If one takes yours, they think it's winnable.
 
 If you're still figuring out whether you have a claim worth pursuing, [do I have a personal injury case](/do-i-have-a-case/) answers the core questions in plain language.
 

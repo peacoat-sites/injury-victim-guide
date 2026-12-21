@@ -41,7 +41,7 @@ At the scene, if you're physically able, document everything. Take photos of veh
 
 Notify your own insurance company about the accident, even if the other driver was at fault. Most policies require prompt notification. This doesn't mean you have to give a detailed recorded statement immediately, just alert them that an incident occurred.
 
-One practical tool is a daily injury journal, started on day one. Write down your pain levels, what activities you couldn't do, and how the injury is affecting your sleep, work, and relationships. Courts and insurance companies both respond to specific, documented details. A general statement like "my back hurt" is far less compelling than "I was unable to lift my 3-year-old daughter for six weeks." (That line is just an example of the level of detail to aim for.) A simple notebook works fine, or you can use a [dedicated injury documentation journal](https://www.amazon.com/s?k=injury+documentation+journal) designed specifically for tracking medical and personal records during a claim. The site may earn a commission on purchases made through that link.
+One practical tool is a daily injury journal, started on day one. Write down your pain levels, what activities you couldn't do, and how the injury is affecting your sleep, work, and relationships. Courts and insurance companies both respond to specific, documented details. A general statement like "my back hurt" is far less compelling than "I was unable to lift my 3-year-old daughter for six weeks." (That line is just an example of the level of detail to aim for.) A simple notebook works fine for tracking medical and personal records during a claim.
 
 ---
 
@@ -49,7 +49,7 @@ One practical tool is a daily injury journal, started on day one. Write down you
 
 You don't technically need a lawyer for every personal injury claim. A minor fender-bender with a small medical bill and a cooperative insurance company? You might handle that yourself. Anything involving significant injuries, disputed fault, multiple parties, or insurance company pushback? Having an attorney changes the dynamic entirely.
 
-Most personal injury attorneys work on contingency. You pay nothing upfront. The attorney takes a percentage of your final settlement or court award, typically 25% to 40% depending on complexity and whether it goes to trial. No recovery means no attorney fees. This makes legal representation accessible to people who couldn't otherwise afford it.
+Most personal injury attorneys work on contingency. You pay nothing upfront. The attorney takes a percentage of your final settlement or court award, [often one-third to 40 percent, according to the American Bar Association](https://www.americanbar.org/groups/legal_services/milvets/aba_home_front/information_center/working_with_lawyer/fees_and_expenses/), depending on the agreement and whether it goes to trial. No recovery means no attorney fees. This makes legal representation accessible to people who couldn't otherwise afford it.
 
 When you consult with attorneys, ask specific questions. How many cases like mine have you handled? Will you personally work on my case or hand it to a junior associate? How do you communicate with clients, and how often? These aren't rude. An attorney who gets defensive is telling you something.
 
@@ -65,11 +65,11 @@ Your attorney, or you if you're handling this yourself, will gather several cate
 
 **Economic damages** are straightforward. Medical expenses, lost wages, cost of future treatment, costs of hiring help for things you can no longer do yourself. These come from actual records and bills.
 
-**[Non-economic damages](/personal-injury-settlement-calculator/)** are messier. Pain and suffering, emotional distress, loss of enjoyment of life, loss of consortium (the impact on your relationship with a spouse). No receipts exist for these. Attorneys typically use one of two methods: the multiplier method (multiplying your economic damages by a number, often 1.5 to 5, based on severity) or the per diem method (assigning a daily dollar value to your pain and multiplying by days of suffering). Neither guarantees what you'll receive. They're starting points for negotiation.
+**[Non-economic damages](/personal-injury-settlement-calculator/)** are messier. Pain and suffering, emotional distress, loss of enjoyment of life, loss of consortium (the impact on your relationship with a spouse). No receipts exist for these. Attorneys typically use one of two methods: the multiplier method (multiplying your economic damages by a number based on severity) or the per diem method (assigning a daily dollar value to your pain and multiplying by days of suffering). Neither guarantees what you'll receive. They're starting points for negotiation.
 
 Don't settle before you've reached maximum medical improvement, or MMI. MMI means your condition has stabilized and your doctor can give a realistic picture of long-term effects. Settle before MMI and you might be leaving future medical costs on the table. Once you sign a release, that claim is closed forever.
 
-Staying organized during this phase matters. A [medical records organizer](https://www.amazon.com/s?k=medical+records+organizer) helps you track bills, appointment summaries, and correspondence in one place, especially if you're managing care across multiple providers. Again, the site may earn a commission on that link.
+Staying organized during this phase matters. Keeping a medical records organizer helps you track bills, appointment summaries, and correspondence in one place, especially if you're managing care across multiple providers.
 
 ---
 

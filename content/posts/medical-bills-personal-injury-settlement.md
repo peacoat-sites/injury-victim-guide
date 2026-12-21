@@ -23,7 +23,7 @@ author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Publisher (not an attorney)"
 author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T19:00:00Z
 ---
 You're probably staring at a stack of medical bills right now, wondering whether the settlement check you're waiting on is actually going to cover any of it. Maybe you've already gotten the check and you're not sure why there's less money than you expected. Both situations are incredibly common, and both come with a confusion that nobody warned you about when this whole thing started.
 
@@ -36,7 +36,7 @@ Most people assume that a settlement check lands in their bank account and then 
 
 When you settle a personal injury claim, your attorney is typically required to hold the funds in a trust account and satisfy outstanding medical liens before releasing your portion. A lien is a legal claim on your settlement money by someone who provided you services on credit while your case was pending. Hospitals do this. Health insurers do this. Medicare and Medicaid absolutely do this.
 
-So the math looks something like this: settlement amount, minus attorney's fees (typically 33% to 40%), minus outstanding medical liens, equals what actually comes to you. That gap between "we settled for X" and "you're getting Y" is where most people feel blindsided.
+So the math looks something like this: settlement amount, minus attorney's fees (set by your fee agreement, so check the percentage and when it changes), minus case costs, minus outstanding medical liens, equals what actually comes to you. That gap between "we settled for X" and "you're getting Y" is where most people feel blindsided.
 
 The reason this feels unfair is that it kind of is, at least in the abstract. You were hurt. You suffered. And now you're watching money get distributed in directions that feel out of your control. But the legal logic is: the person or entity that paid for your care has a right to be repaid from the money you recovered because of that care.
 
@@ -48,7 +48,7 @@ Different types of liens come with wildly different rules, and this is where thi
 
 **Private health insurance:** If your Blue Cross or Aetna policy covered your treatment, there's almost certainly a subrogation clause buried in your policy. Subrogation is just the insurance company's right to recover what it paid out, from your settlement. The good news is that private health insurance liens are often negotiable, especially if your total recovery is limited. The "made whole" doctrine, which exists in many states, says your insurer can't collect its subrogation if doing so would leave you without full compensation for your losses. Whether that doctrine applies in your state and how courts interpret it varies enormously.
 
-**Medicare and Medicaid:** These are different animals entirely. Medicare's right to recover is governed by federal law, the Medicare Secondary Payer Act, and the agency takes it seriously. Settlements can be delayed for months while parties wait for Medicare to issue its final demand letter. Medicaid operates under state law but is similarly aggressive. Medicare and Medicaid liens can't be ignored, and any attorney who tries to finalize a settlement without addressing them is overlooking a serious problem.
+**Medicare and Medicaid:** These are different animals entirely. Medicare's right to recover is governed by federal law, the [Medicare Secondary Payer law](https://www.cms.gov/medicare/coordination-benefits-recovery/attorney-services/conditional-payment-information), and the agency takes it seriously. Medicare may pay conditionally and expects reimbursement when a liability settlement is paid. Settlement payouts can be delayed while parties wait for Medicare to issue its final demand letter. Under [federal regulation](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-411/subpart-B/section-411.37), Medicare reduces its recovery to account for the cost of procuring the settlement, such as attorney fees, so those costs need to be reported accurately. Medicaid operates under state law but is similarly aggressive. Medicare and Medicaid liens can't be ignored, and any attorney who tries to finalize a settlement without addressing them is overlooking a serious problem.
 
 **Medical providers (hospital liens):** In many states, hospitals and other providers can file liens directly against your settlement, separate from any insurance lien. Some states have hospital lien acts that give providers a statutory right to collect from a third-party recovery. These amounts are also negotiable, sometimes dramatically so.
 
@@ -58,9 +58,9 @@ Different types of liens come with wildly different rules, and this is where thi
 
 Here's a piece of industry knowledge most people don't have: the size of your medical bills affects your settlement value in ways that go way beyond simple reimbursement.
 
-Insurance adjusters look at your medical expenses as the anchor for calculating "pain and suffering" damages, which is the non-economic component of your claim. For decades, many insurers used a multiplier method: take your total medical bills, multiply by somewhere between 1.5 and 5 (depending on injury severity), and that's your pain and suffering estimate. Carriers have largely moved away from pure multipliers toward software like Colossus, which runs its own calculations, but the underlying principle remains: higher documented medical expenses generally support higher overall settlement demands.
+Insurance adjusters look at your medical expenses as the anchor for calculating "pain and suffering" damages, which is the non-economic component of your claim. For decades, many insurers used a multiplier method: take your total medical bills, multiply by a number that goes up with injury severity, and that's your pain and suffering estimate. Carriers have largely moved away from pure multipliers toward software like Colossus, which runs its own calculations, but the underlying principle remains: higher documented medical expenses generally support higher overall settlement demands.
 
-This is why people should keep getting care if they're still in pain. Not to inflate a claim. But because people stop treatment early because they can't afford it or they feel guilty about "running up bills," and then they settle based on incomplete medical records that don't reflect how badly they were actually hurt. The [CDC's injury statistics](https://www.cdc.gov/injury/wisqars/) show that millions of Americans experience ongoing symptoms after what seem like minor accidents, and those ongoing costs deserve documentation.
+This is why people should keep getting care if they're still in pain. Not to inflate a claim. But because people stop treatment early because they can't afford it or they feel guilty about "running up bills," and then they settle based on incomplete medical records that don't reflect how badly they were actually hurt. Ongoing symptoms after what seem like minor accidents are worth documenting, and so are the costs that come with them.
 
 The bills are evidence, not just debt.
 
@@ -78,11 +78,11 @@ Care is warranted here because this is case-specific, and this is not legal advi
 
 A few practical things that matter a lot and often don't get discussed until it's too late.
 
-First: document everything. Every bill, every EOB (explanation of benefits), every statement from a provider. If you've been juggling paper and email statements from multiple providers, a [medical records and insurance claim organizer](https://www.amazon.com/s?k=medical+records+organizer+binder) can help you keep track of what's been paid, what's outstanding, and what's been submitted. Attorneys work better when clients come organized.
+First: document everything. Every bill, every EOB (explanation of benefits), every statement from a provider. If you've been juggling paper and email statements from multiple providers, keeping a medical records and insurance claim organizer can help you keep track of what's been paid, what's outstanding, and what's been submitted. Attorneys work better when clients come organized.
 
 Second: tell your attorney about every entity that paid for your care. Your health insurer. Medicare if you're enrolled. Your car insurance's medical payments coverage (MedPay) if the accident was a vehicle crash. Any workers' comp payments. All of it. Failing to disclose these creates legal and ethical problems for everyone, including you.
 
-Third: understand that MedPay and PIP (Personal Injury Protection) are different from health insurance subrogation claims. In some states, your own auto insurer's MedPay coverage has a right to reimbursement from your settlement. In other states, it doesn't. [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury) have solid state-by-state breakdowns that can give you a starting point for understanding what applies where you live.
+Third: understand that MedPay and PIP (Personal Injury Protection) are different from health insurance subrogation claims. In some states, your own auto insurer's MedPay coverage has a right to reimbursement from your settlement. In other states, it doesn't. [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury) offer general background, but the rules differ by state, so confirm what applies where you live with a local attorney.
 
 Fourth: don't ignore billing from providers just because your case is pending. Accounts can go to collections, which hurts your credit and creates additional complications. If you're unrepresented, you may be able to negotiate a "letter of protection" with your provider, which is an agreement that they'll wait for payment until your case settles. Not all providers will agree to this, but it's worth asking.
 
@@ -90,5 +90,6 @@ The money you see in a settlement offer and the money you actually receive are t
 
 ## Sources
 
-- [CDC's injury statistics](https://www.cdc.gov/injury/wisqars/)
+- [CMS: Conditional Payment Information](https://www.cms.gov/medicare/coordination-benefits-recovery/attorney-services/conditional-payment-information)
+- [42 CFR 411.37, Amount of Medicare recovery](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-411/subpart-B/section-411.37)
 - [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury)

@@ -58,7 +58,7 @@ This is where most people leave serious money on the table. Medical records aren
 
 **Do every referral your doctor recommends.** Skip a specialist appointment and that's "failure to mitigate damages" in insurance speak, which lets them claim your injuries would've been better if you'd followed orders. Keep every appointment. If you can't afford it, tell your doctor and document that conversation.
 
-**Keep copies of everything.** Every bill. Every explanation of benefits from your own insurance. Prescriptions. Discharge summaries. Organize them by date in one place. A medical records organizer binder (available on Amazon, and yes, we may earn a small commission if you buy through our links) keeps it all accessible when you need to hand it to an attorney or find a specific date.
+**Keep copies of everything.** Every bill. Every explanation of benefits from your own insurance. Prescriptions. Discharge summaries. Organize them by date in one place. Keeping these records organized in one binder or folder keeps it all accessible when you need to hand it to an attorney or find a specific date.
 
 **Request your records in writing at each major treatment milestone.** Don't wait until settlement to discover your clinic's records don't match what you remember.
 
@@ -79,7 +79,7 @@ Write every single day, including the days you feel better. Especially those day
 
 Date every entry. Keep it honest. If you had a 4 out of 10 pain day, write that. Don't pump it up to a 9. Consistent, truthful entries beat inflated ones every single time.
 
-Injury documentation journals designed for this exist on Amazon (we may earn a commission there too). Or just use a regular notebook. Format doesn't matter as much as showing up and writing.
+Or just use a regular notebook. Format doesn't matter as much as showing up and writing.
 
 ## Documenting the Financial Impact
 

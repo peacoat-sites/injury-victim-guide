@@ -18,14 +18,14 @@ faqs:
  - q: "What if I can't afford to travel to meet an attorney in person?"
    a: "Most personal injury firms will do initial consultations by phone or video, and many will come to you if you're seriously injured. Don't let geography stop you from talking to a well-qualified attorney in your state. Ask up front about their communication process."
  - q: "Is it worth hiring a lawyer for a minor injury?"
-   a: "Honestly, sometimes no. If your injury fully resolved in a few weeks, you have no lost wages, and the insurer's offer covers your bills and a little more, you may not need representation. An attorney taking 33% of a $3,000 settlement helps them more than you. Where it gets complicated is when you're told an injury is minor but you're still having symptoms. In those cases, consult an attorney before settling."
+   a: "Honestly, sometimes no. If your injury fully resolved in a few weeks, you have no lost wages, and the insurer's offer covers your bills and a little more, you may not need representation. On a very small settlement, the attorney's fee can cost you more than the help is worth. Where it gets complicated is when you're told an injury is minor but you're still having symptoms. In those cases, consult an attorney before settling."
  - q: "How do I verify that an attorney is actually licensed and in good standing?"
    a: "Every state bar association maintains a public directory. Search '[your state] state bar attorney search' and you can confirm licensure, standing, and any disciplinary history in about two minutes. Do this. It's free and takes less time than checking a restaurant on Yelp."
  - q: "Can I switch lawyers if I'm unhappy with the one I hired?"
    a: "Yes, though there are practical complications. If you fire your attorney, they typically have a lien on the case for the work they've already done, and your new attorney will need to negotiate that. It's not a reason to stay with someone who's failing you, but it's worth understanding before you make the switch. New counsel can usually help you navigate it."
  - q: "What is a typical contingency fee for a personal injury lawyer?"
-   a: "Typically 33% if the case settles before trial, and often 40% or more if it goes to litigation. The percentage can sometimes be negotiated, and it matters whether the fee is figured before or after case expenses are deducted."
-lastmod: 2026-12-21T16:00:00Z
+   a: "Often one-third to 40 percent of the recovery, according to the American Bar Association, and it can go up if the case is litigated. The percentage can sometimes be negotiated, and it matters whether the fee is figured before or after case expenses are deducted."
+lastmod: 2026-12-21T19:00:00Z
 ---
 
 **Choose a personal injury lawyer who focuses on injury cases, is licensed in your state, and has a track record with claims like yours, not simply the closest or most heavily advertised firm.** Ask who will actually handle the case, whether the fee is calculated before or after expenses, and whether the lawyer has taken cases to trial, since insurers notice which attorneys litigate. Fee terms and court practices vary by state, so compare several free consultations before signing.
@@ -42,7 +42,7 @@ Choose a lawyer who focuses on personal injury, is licensed in your state, and h
 2. **Screen ratings and reviews.** Bar ratings and Martindale-Hubbell scores are a floor, not a ceiling. On Google and Avvo, read for patterns, such as several reviewers mentioning poor communication.
 3. **Meet at least three attorneys.** Consultations are free, and signing with the first firm out of overwhelm is a common mistake.
 4. **Ask about the work itself.** Cover how many PI cases they handle, who will actually run your case, and when they last tried a case. Insurers notice which lawyers litigate.
-5. **Pin down the fee in writing.** Contingency fees are typically 33% before trial and often 40% or more in litigation. Ask whether the fee is calculated before or after expenses, and whether you owe expenses if the case loses.
+5. **Pin down the fee in writing.** Contingency fees are a percentage of the recovery, and the agreement should state which percentage applies at settlement, trial or appeal. Ask whether the fee is calculated before or after expenses, and whether you owe expenses if the case loses.
 6. **Walk away from red flags.** These include guaranteed outcomes, pressure to sign at the first meeting, vague fee answers, and discouraging a second opinion.
 
 Fee terms and court practices vary by state, so confirm the details for your location.
@@ -53,9 +53,9 @@ Geography matters less than most people assume, but it's not completely irreleva
 
 For cases that go to trial, you want an attorney licensed in your state and ideally familiar with the local court system. Judges have personalities. Courtrooms have cultures. A lawyer who regularly appears in the 4th Judicial Circuit in Florida is going to have better instincts about what a local jury responds to than someone flying in from out of state. That's real, and worth factoring in.
 
-But here's the part most people don't hear: the overwhelming majority of personal injury cases, somewhere around 95% by most estimates, settle before trial. Which means your lawyer's job is mostly negotiation, not litigation. And for negotiation? What matters is their track record with cases like yours, how aggressively they pursue documentation, and how well they understand medical damages. None of that requires them to be two miles from your house.
+But here's the part most people don't hear: most personal injury cases resolve before trial. A [Bureau of Justice Statistics report](https://bjs.ojp.gov/library/publications/tort-bench-and-jury-trials-state-courts-2005) found that bench and jury trials accounted for an estimated 4% of all tort dispositions in 2005. Which means your lawyer's job is mostly negotiation, not litigation. And for negotiation? What matters is their track record with cases like yours, how aggressively they pursue documentation, and how well they understand medical damages. None of that requires them to be two miles from your house.
 
-People in rural areas often default to the one lawyer in their county who does "a little of everything." Family law, real estate closings, DUIs, and oh sure, some personal injury too. That's not the person you want going up against a full-time insurance defense team. Nolo's personal injury resources make this exact point: specialization in PI law matters enormously because the field has its own nuances around damages, liability standards, and settlement strategy that general practitioners don't live in every day.
+People in rural areas often default to the one lawyer in their county who does "a little of everything." Family law, real estate closings, DUIs, and oh sure, some personal injury too. That's not the person you want going up against a full-time insurance defense team. Specialization in PI law matters because the field has its own nuances around damages, liability standards, and settlement strategy that general practitioners don't live in every day.
 
 The sweet spot? An attorney who handles personal injury cases specifically, is licensed in your state, and has some presence in your region. You don't need them next door. You need them competent.
 
@@ -63,13 +63,13 @@ The sweet spot? An attorney who handles personal injury cases specifically, is l
 
 ## The Contingency Fee System: What It Actually Means for You
 
-Personal injury lawyers almost universally work on contingency. You pay nothing upfront; they take a percentage of your recovery, typically 33% if the case settles before trial and often 40% or more if it goes to litigation. This is actually a good system for injury victims, because the lawyer only earns a fee if you recover money.
+Personal injury lawyers almost universally work on contingency. You pay nothing upfront; they take a percentage of your recovery, and that percentage is set in the fee agreement. Under the rule on contingent fees described in an [ABA article on attorney fee rules](https://www.americanbar.org/groups/family_law/resources/family-advocate/2026-winter/ethics-attorney-fees-rules-charging-collecting-payment/), the written agreement must state the percentages that apply to settlement, trial or appeal, so the rate can differ depending on how far the case goes. This is actually a good system for injury victims, because the lawyer only earns a fee if you recover money.
 
-Here's why it aligns incentives: your lawyer only gets paid if you do. They're not billing you $400 an hour to write letters; they're motivated to actually win. That said, there are a few things about contingency that catch people off guard.
+Here's why it aligns incentives: your lawyer only gets paid if you do. They're not billing you by the hour to write letters; they're motivated to actually win. That said, there are a few things about contingency that catch people off guard.
 
 First, the percentage is negotiable. Not always by a lot, but in cases with strong liability and serious injuries, some firms will come down. You won't know unless you ask.
 
-Second, the fee is calculated on the gross recovery before case expenses are deducted, at most firms. So if your settlement is $100,000, your lawyer takes $33,000, and then case expenses (medical records, expert witnesses, filing fees) come off the remaining $67,000. Some firms deduct expenses first and then calculate the fee on the net, which is better for you. Ask which method they use. This is not a minor question.
+Second, the fee agreement must say whether case expenses are deducted before or after the fee is calculated, according to the same [ABA article](https://www.americanbar.org/groups/family_law/resources/family-advocate/2026-winter/ethics-attorney-fees-rules-charging-collecting-payment/). If the fee is calculated on the gross recovery, case expenses (medical records, expert witnesses, filing fees) come off what remains afterward. As a hypothetical illustration only, not a typical rate, a 30% fee on a $100,000 recovery would be $30,000, and expenses would then come off the remaining $70,000. Some firms deduct expenses first and then calculate the fee on the net, which is better for you. Ask which method they use. This is not a minor question.
 
 Third, "no win, no fee" sometimes means you're still on the hook for expenses if the case loses. Read the retainer agreement carefully. Every word of it.
 
@@ -107,9 +107,9 @@ Here are a few specific questions worth asking during a consultation, because th
 
 ## Three Cases That Illustrate What Good (and Bad) Hiring Looks Like
 
-A woman in suburban Atlanta was rear-ended in 2024, suffered a herniated disc at L4-L5, and initially hired a high-volume firm she saw on a billboard. They settled her case for $42,000 after six months. She later consulted a second attorney (too late to undo the settlement), who looked at her MRI findings and said the case had potential value of $150,000 or more given the permanency of the injury. She couldn't recoup the difference. That settlement was final. → Lesson: speed isn't a virtue when you have a serious injury; the biggest cost of the wrong lawyer is invisible.
+Consider a hypothetical: a woman is rear-ended, suffers a herniated disc, and initially hires a high-volume firm she saw on a billboard. They settle her case quickly for a modest amount. She later consults a second attorney (too late to undo the settlement), who looks at her MRI findings and says the case may have been worth considerably more given the permanency of the injury. She can't recoup the difference, because the settlement is final. → Lesson: speed isn't a virtue when you have a serious injury; the biggest cost of the wrong lawyer is invisible.
 
-For example, suppose a man in Houston with a moderate soft-tissue injury hired a boutique firm with strong trial credentials. Liability is clear (he was hit while stopped at a red light), and the insurer offers $18,000 to start. The attorney files suit immediately, conducts discovery, and the case settles for $67,000 eight months later. The attorney doesn't even have to go to trial; filing suit alone changes the math. → Filing suit, or credibly threatening to, is sometimes the entire negotiating move.
+For example, suppose a man in Houston with a moderate soft-tissue injury hired a boutique firm with strong trial credentials. Liability is clear (he was hit while stopped at a red light), and the insurer's first offer is low. The attorney files suit, conducts discovery, and the case later settles for a higher amount. The attorney does not have to go to trial; filing suit can change how the insurer values the case, though no outcome is guaranteed. → Filing suit, or credibly threatening to, is sometimes the entire negotiating move.
 
 Say a woman in a small town in rural Tennessee has been calling local attorneys and getting nowhere, because she assumed she needed someone within ten miles. This is a hypothetical example. If she widens her search to the nearest metro area and finds a PI specialist, her case, a premises liability slip-and-fall at a national chain store, may be accepted right away. The "local" attorneys she called may simply not focus on PI, or may have conflicts with the store's insurer. In that situation, distance was never the issue. If local calls go nowhere, search by specialty first and location second.
 
@@ -127,11 +127,11 @@ Attorneys who discourage you from getting a second opinion. That's a manipulatio
 
 No online presence whatsoever. As of June 2026, it's unusual for a practicing attorney to have zero reviews, no website, and no bar association profile you can verify. It doesn't mean they're bad, but you should understand what you're signing up for.
 
-The Insurance Information Institute notes that unrepresented claimants often accept settlements significantly below what represented claimants receive for comparable injuries. The data supports hiring someone who knows this system. The question is just which someone.
+Insurers handle injury claims every day, so for anything beyond a clearly minor injury it is worth talking with a lawyer who knows the system before accepting an offer. The question is just which lawyer.
 
 ---
 
-If you want to stay organized through this process, a medical records and injury documentation journal can be useful for tracking appointments, symptoms, and communications. There are a few solid options on Amazon in the $15-$20 range (the site may earn a commission if you purchase through a link). Buying a notebook does not change a case by itself. A contemporaneous record kept by the injured person is powerful evidence if basic dates are questioned in depositions.
+If you want to stay organized through this process, a medical records and injury documentation journal can be useful for tracking appointments, symptoms, and communications. Keeping a notebook does not change a case by itself. A contemporaneous record kept by the injured person is powerful evidence if basic dates are questioned in depositions.
 
 The right attorney is out there. The search just requires a little more deliberateness than most people give it.
 
@@ -144,6 +144,8 @@ The right attorney is out there. The search just requires a little more delibera
 - [ABA Standing Committee on Ethics and Professional Responsibility](https://www.americanbar.org/groups/professional_responsibility/committees_commissions/ethicsandprofessionalresponsibility/): ABA committee on legal ethics and professional responsibility
 - [RAND Institute for Civil Justice](https://www.rand.org/education-employment-infrastructure/centers/civil-justice.html): Research on civil litigation and the civil justice system
 - [Martindale.com](https://www.martindale.com/): Online directory of attorneys and law firms for consumers
+- [Tort Bench and Jury Trials in State Courts, 2005 (Bureau of Justice Statistics)](https://bjs.ojp.gov/library/publications/tort-bench-and-jury-trials-state-courts-2005): Trials were an estimated 4% of tort dispositions in 2005.
+- [The Ethics of Attorney Fees: The Rules for Charging and Collecting Payment (ABA)](https://www.americanbar.org/groups/family_law/resources/family-advocate/2026-winter/ethics-attorney-fees-rules-charging-collecting-payment/): Contingent fee agreements must be written and state percentages and expense order.
 
 ---
 

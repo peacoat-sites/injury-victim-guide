@@ -10,7 +10,7 @@ slug: "uninsured-motorist-claim-process"
 affiliate_disclosure: true
 faqs:
  - q: "What if I can't afford a lawyer to handle my UM claim?"
-   a: "Most personal injury attorneys who handle UM claims work on a contingency fee basis. You pay no upfront fees. If they recover money for you, they take a percentage, typically 33 percent before a lawsuit is filed and sometimes higher afterward. If they don't recover anything, you owe nothing for their legal fee (though some contracts do include costs like filing fees, so read the retainer agreement carefully). A free consultation costs you nothing and can tell you a lot about where you stand."
+   a: "Most personal injury attorneys who handle UM claims work on a contingency fee basis. You pay no upfront fees. If they recover money for you, they take a percentage, which is sometimes higher after a lawsuit is filed. If they don't recover anything, you owe nothing for their legal fee (though some contracts do include costs like filing fees, so read the retainer agreement carefully). A free consultation costs you nothing and can tell you a lot about where you stand."
  - q: "Can I sue the uninsured driver directly?"
    a: "Technically, yes. Practically, it's often not worth pursuing. If someone is driving without insurance, they frequently don't have significant assets to collect against. You can get a judgment, but collecting on a judgment against someone with no money is a different problem entirely. Your UM coverage is usually the more reliable path to actual compensation."
  - q: "What if the uninsured driver fled the scene (hit and run)?"

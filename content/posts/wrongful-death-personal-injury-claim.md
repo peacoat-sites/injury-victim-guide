@@ -16,7 +16,7 @@ faqs:
  - q: "What if the person responsible has no insurance or assets?"
    a: "This is a hard reality, and yes, it does affect what's recoverable. You may have other avenues: your own underinsured/uninsured motorist coverage in a vehicle accident, a third-party claim against someone else who shares liability, or workers' compensation if it was a workplace death. An attorney can help identify every possible source of recovery. Not every wrongful death case results in meaningful compensation, and being honest about that matters."
  - q: "How do attorneys charge for wrongful death cases?"
-   a: "Almost all personal injury and wrongful death attorneys work on contingency, meaning they take a percentage of whatever you recover (typically 33% before trial, sometimes more if it goes to trial or appeal). You pay nothing upfront. If the case doesn't recover anything, you don't owe attorney fees. You might still owe case expenses depending on your agreement, so read that contingency agreement carefully."
+   a: "Almost all personal injury and wrongful death attorneys work on contingency, meaning they take a percentage of whatever you recover (sometimes more if it goes to trial or appeal). You pay nothing upfront. If the case doesn't recover anything, you don't owe attorney fees. You might still owe case expenses depending on your agreement, so read that contingency agreement carefully."
  - q: "Does it matter if my loved one was also partially at fault?"
    a: "It can, significantly. Depending on your state's fault rules, shared liability can reduce your recovery or in rare cases eliminate it. But 'partial fault' arguments are also frequently used by insurance companies to lowball settlements, sometimes unfairly. Don't accept a fault determination from an insurer as the final word before getting an independent assessment."
 author: "Stephen Brenish"
@@ -77,7 +77,7 @@ They may call very quickly, sometimes within days of a death, when you're least 
 
 Do not sign anything before you've spoken to an attorney.
 
-Documenting everything from the beginning matters enormously. Keep records of every medical bill, every communication with insurers, every expense related to the death. Some families find it useful to keep a dedicated binder or claims workbook to stay organized. An [Avery Durable Binder with Medical Records Organizer Pockets](https://www.amazon.com/dp/B08MBF3WNH?tag=contentportfo-20) can help you track expenses and communications systematically. *(As an Amazon Associate this site earns from qualifying purchases.)* It sounds administrative when you're deep in grief, but organized documentation can make a real difference months later.
+Documenting everything from the beginning matters enormously. Keep records of every medical bill, every communication with insurers, every expense related to the death. Some families find it useful to keep a dedicated binder or claims workbook to stay organized. It sounds administrative when you're deep in grief, but organized documentation can make a real difference months later.
 
 ## The Question of Fault
 

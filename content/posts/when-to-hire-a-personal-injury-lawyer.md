@@ -99,11 +99,11 @@ Contact a lawyer well before you think you need to. Even if just to understand w
 
 People push back on hiring a lawyer because they believe the attorney's fee will eat up most of their recovery. That concern is understandable, and it feels logical. It's also, in most cases, wrong.
 
-Injury victims represented by attorneys often recover more than those who handle claims themselves, even after the contingency fee (typically 33 percent, though it can vary) is deducted. The insurer isn't sharing their valuation of your claim with you. They're offering what they believe you'll accept, not what they know it's worth. An experienced attorney knows what similar cases have resolved for and negotiates accordingly.
+Whether a lawyer leaves you with more money depends on how much they can add to the offer after the contingency fee ([often one-third to 40 percent, according to the American Bar Association](https://www.americanbar.org/groups/legal_services/milvets/aba_home_front/information_center/working_with_lawyer/fees_and_expenses/)) is deducted. The insurer isn't sharing their valuation of your claim with you. They're offering what they believe you'll accept, not what they know it's worth. An experienced attorney knows what similar cases have resolved for and negotiates accordingly.
 
 One more point worth making, and this is the position some people push back on: waiting to see how the claim develops before calling a lawyer is usually a mistake. A call makes sense as soon as an injury requires medical care. Not because every case needs to be litigated. Because the early stage of a case is where the most consequential decisions get made, and they get made whether anyone is paying attention or not.
 
-If you want to stay organized while you're figuring this out, a medical records and injury documentation organizer (something like [this one on Amazon](https://www.amazon.com/s?k=medical+records+organizer)) can help you keep everything in one place before you meet with anyone. (Disclosure: this site may earn a commission on purchases through that link.) It sounds basic, but the people who come into consultations with organized records get better, faster help.
+If you want to stay organized while you're figuring this out, a medical records and injury documentation organizer can help you keep everything in one place before you meet with anyone. It sounds basic, but the people who come into consultations with organized records get better, faster help.
 
 ---
 

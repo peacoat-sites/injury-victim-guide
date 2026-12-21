@@ -14,7 +14,7 @@ faqs:
  - q: "Are structured settlement payments really tax-free?"
    a: "In most personal injury cases, yes, including the growth portion that would otherwise be taxable interest. This is one of the genuine financial advantages of the structured option. However, punitive damages and interest on delayed payments can have different tax treatment, so your attorney and a tax professional should review the specifics of your case."
  - q: "What if the insurance company funding my structured settlement goes bankrupt?"
-   a: "Because the annuity is issued by a life insurance company (separate from the defendant's insurer), state guaranty associations provide some protection, typically up to $250,000 to $500,000 depending on your state. For large settlements, the annuity can sometimes be split between multiple carriers to reduce this risk. It's a fair question to raise with your attorney."
+   a: "Because the annuity is issued by a life insurance company (separate from the defendant's insurer), state guaranty associations provide some protection, up to a limit that depends on your state. For large settlements, the annuity can sometimes be split between multiple carriers to reduce this risk. It's a fair question to raise with your attorney."
  - q: "Should I get a financial advisor involved before agreeing to a structure?"
    a: "Yes, and specifically a fee-only advisor, meaning one who charges a flat fee or hourly rate rather than earning commissions on products. Ask about your state's bar association for referrals to attorneys who work with settlement planning specialists. The few hundred dollars you spend on independent financial advice before signing can be worth far more than that."
  - q: "Is a lump sum better for someone with ongoing medical needs?"
@@ -23,7 +23,7 @@ author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Publisher (not an attorney)"
 author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T19:00:00Z
 ---
 *People sometimes regret settlement decisions made years earlier.* Not because they were cheated, exactly. Because nobody sat down with them and explained what they were actually choosing between before they signed.
 
@@ -41,13 +41,13 @@ A structured settlement works differently. Instead of one payment, the defendant
 
 That last part is the one that bites people.
 
-The annuity that funds a structured settlement isn't held by the defendant or their insurance company after setup. It's held by a separate life insurer. The Insurance Information Institute has good background on how annuity-backed settlements work if you want to go deeper on the mechanics. Your payments are generally very secure, but inflexible.
+The annuity that funds a structured settlement isn't held by the defendant or their insurance company after setup. It's held by a separate life insurer. Your payments are generally very secure, but inflexible.
 
 ---
 
 ## The Tax Piece Nobody Explains Clearly
 
-Here's something that matters and often gets glossed over in the rush to close a case. Under Section 104(a)(2) of the Internal Revenue Code, compensation for physical injuries is excluded from federal income tax. Both the lump sum and structured settlement payments themselves are tax-free in most personal injury cases.
+Here's something that matters and often gets glossed over in the rush to close a case. Under [Section 104(a)(2) of the Internal Revenue Code](https://www.law.cornell.edu/uscode/text/26/104), damages (other than punitive damages) received on account of personal physical injuries or physical sickness are excluded from gross income, whether paid as lump sums or as periodic payments. Both the lump sum and structured settlement payments themselves are tax-free in most personal injury cases.
 
 But the *earnings* on a lump sum are not.
 
@@ -63,7 +63,7 @@ This is one area where the structured settlement has a genuine, concrete edge. W
 | --- | --- | --- |
 | Severe, permanent injuries with ongoing medical costs | Strong fit; payments can mirror expenses and include cost-of-living increases | Less ideal without disciplined long-term planning |
 | Young claimants or minors | Excellent fit; large payments can be scheduled at key ages (18, 25, 30) | Risk of mismanagement; inflexible once received |
-| Settlement amount below $150,000-$200,000 | Administrative complexity often outweighs tax benefits | Generally more practical |
+| Smaller settlement amounts | Administrative complexity can outweigh tax benefits | Often more practical |
 | Claimant with financial sophistication and existing wealth | Workable with professional advisor | Good fit with clear investment strategy |
 | Cases involving urgent debt or past-due obligations | Payment schedule does not solve immediate needs | Addresses urgent financial problems now |
 | Tax implications | Investment earnings are tax-free within annuity | Investment earnings on lump sum are taxable annually |
@@ -76,7 +76,7 @@ Young claimants, particularly children, are another strong fit. A structured set
 
 **When a lump sum often makes more sense:**
 
-Smaller cases, honestly. Below roughly $150,000 to $200,000, the administrative complexity and loss of flexibility in a structured settlement often outweighs the tax benefit. You're giving up control for not that much gain.
+Smaller cases, honestly. When the settlement is modest, the administrative complexity and loss of flexibility in a structured settlement can outweigh the tax benefit, so it is worth comparing the actual numbers. You're giving up control for not that much gain.
 
 Cases where the injured person has significant financial sophistication or existing wealth. If you have a financial advisor you trust, a clear investment strategy, and the discipline to treat settlement funds as long-term income replacement, managing a lump sum isn't the reckless choice it sometimes gets made out to be.
 
@@ -90,7 +90,7 @@ Once a structured settlement is established, you cannot simply call up the annui
 
 If you've ever seen those "get your cash now" commercials, that's what they're selling.
 
-The American Bar Association's public guidance on financial matters flags this as an area where consumers need to be cautious, and that caution is well founded. Factoring companies discount your future payments heavily. Selling a stream of payments worth $300,000 over 20 years might net $120,000 today. That's not a typo. The discount rates in this industry are brutal, sometimes 40 to 60 percent of face value. Courts are required to review and approve these transactions, but approval doesn't mean the deal is in your best interest.
+Consumers should be cautious here. Factoring companies pay less today than your future payments are worth, because the buyer's profit comes out of that gap. The size of the discount varies by company and by deal, so comparing offers and getting independent advice matters. Courts generally must review and approve these transactions, but approval doesn't mean the deal is in your best interest.
 
 The existence of this secondary market is sometimes cited as a reason structured settlements are fine because you can always access the money if you really need it. That argument has weaknesses. You *can* access it, the same way you can sell your house in an emergency. It's an option, but it's an expensive and painful one, not a safety valve.
 
@@ -110,18 +110,18 @@ What life insurance company is issuing the annuity, and what's their credit rati
 
 What happens to the remaining payments if you die? Some structures have no survivor benefit. Others pay to your estate or a named beneficiary. This matters a lot if you have dependents.
 
-Are there any cost-of-living adjustments built in? Flat payments that look generous today can feel thin in 20 years if inflation runs hot. A two or three percent annual increase can be negotiated into the structure.
+Are there any cost-of-living adjustments built in? Flat payments that look generous today can feel thin in 20 years if inflation runs hot. An annual increase can often be negotiated into the structure.
 
 ---
 
 There's no universal right answer here, and anyone who claims otherwise is probably selling something. The main takeaway is this: slow down before you sign. Ask the questions. Run the numbers with someone who doesn't earn a commission either way. The insurance company's settlement team has been through this process hundreds of times. Most claimants haven't. That gap in experience is real, and it's exactly why the decision deserves more than a quick yes in a conference room.
 
-*Dana Hargrove spent 12 years as an insurance adjuster before becoming a consumer advocate for injury victims.*
 
-## Sources & References
 
-- [CFPB, What is a structured settlement?](https://www.consumerfinance.gov/), Consumer protections and financial decision-making guidance
-- [NAIC, Structured Settlements](https://content.naic.org/), State insurance regulation of settlement annuities
+## Sources
+
+- [26 U.S. Code § 104, Compensation for injuries or sickness](https://www.law.cornell.edu/uscode/text/26/104), Federal tax exclusion for physical injury damages
+- [IRS, Tax implications of settlements and judgments](https://www.irs.gov/government-entities/tax-implications-of-settlements-and-judgments), IRS overview of settlement taxability and Publication 4345
 
 *Photo: [Monstera Production](https://www.pexels.com/@gabby-k) via Pexels*
 

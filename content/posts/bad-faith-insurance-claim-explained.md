@@ -99,7 +99,7 @@ Your claim has been "under investigation" for months with zero updates and no wr
 
 That last one is common. Broad medical authorizations are sometimes used to dig up pre-existing conditions that can reduce your claim. A reasonable authorization covers the injured body part and a reasonable lookback period. Anything wider than that deserves serious suspicion.
 
-Document absolutely everything. Keep a dedicated claim journal from day one: dates, names, what was said, what was promised. Injury documentation journals and claim organizers on Amazon (this site may earn commission) beat notebook-and-good-intentions every time. A claims log running from "day 1" to "day 180 with no response" tells a story a jury understands.
+Document absolutely everything. Keep a dedicated claim journal from day one: dates, names, what was said, what was promised. A dedicated injury documentation journal and claim organizer beat notebook-and-good-intentions every time. A claims log running from "day 1" to "day 180 with no response" tells a story a jury understands.
 
 ---
 
