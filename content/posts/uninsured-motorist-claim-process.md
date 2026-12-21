@@ -19,10 +19,10 @@ faqs:
    a: "This depends on your insurer and your state's laws. Some states prohibit insurers from raising your rates when you file a UM claim for an accident that wasn't your fault. Others allow it. Ask your insurer directly before you file, and get the answer in writing if you can. Even in states that allow rate increases, the hit to your premium is usually far less than walking away from a legitimate injury claim."
  - q: "How long does a UM claim take to resolve?"
    a: "It varies. A straightforward claim with clear liability and limited injuries might resolve in a few months. Complex cases involving serious injuries, disputed liability, or arbitration can take a year or longer. The timeline for how long personal injury cases take covers this in much more detail and is worth a read if you're trying to plan financially."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting in a hospital waiting room, ice pack on your neck, when the officer's words finally sink in: the driver who ran the red light and hit you had no insurance. No policy. Nothing. According to [CDC injury data](https://www.cdc.gov/injury/wisqars/), motor vehicle crashes send millions of Americans to emergency departments every year. And the Insurance Research Council estimates that roughly 1 in 8 drivers on the road is uninsured. That's not a fringe risk. That's the car two spots ahead of you in traffic right now.

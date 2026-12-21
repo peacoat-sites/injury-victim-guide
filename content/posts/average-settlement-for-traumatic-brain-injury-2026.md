@@ -19,10 +19,10 @@ faqs:
    a: "Yes, and this is a significant part of many TBI settlements. Personality changes, depression, anxiety, difficulty with memory and concentration, and strain on personal relationships all fall under the general damage categories of pain and suffering and loss of enjoyment of life. Documenting these changes carefully, through your own records and ideally through mental health treatment, is key to recovering for them."
  - q: "Should I accept the first offer the insurance company makes?"
    a: "Almost never, and certainly not before you've reached maximum medical improvement and had an attorney review the offer. First offers in TBI cases routinely reflect the insurer's best hope, not a fair assessment of damages. This is the part of the process where having experienced legal counsel matters most."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Nobody can tell you what your traumatic brain injury case is worth. Not a personal injury attorney you found at 2 a.m., not a settlement calculator you stumbled across online. What this guide can do is explain why most of what you'll read about "average TBI settlements" is either dangerously misleading or so vague it's useless, and give you a more honest picture of what actually drives value.

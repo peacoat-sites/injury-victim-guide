@@ -19,10 +19,10 @@ faqs:
    a: "This is extremely common. Whiplash, herniated discs, soft tissue damage, and concussions often don't manifest fully for days or even weeks. This is one of the strongest arguments for seeking medical attention immediately after any accident, even a 'minor' one. Your medical records will show when symptoms were first reported, and that timeline matters."
  - q: "How much is my car accident injury case worth?"
    a: "There's no honest one-size-fits-all answer, and anyone who gives you a number without reviewing your specific facts is guessing. Settlement values depend on the severity of your injury, your medical costs, lost income, your state's laws, and the available insurance coverage. For a broader picture of how these figures are determined, this overview of how personal injury settlements work is a solid place to start."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting in a crumpled car on the side of the highway. Your hands are shaking. Someone just rear-ended you at 45 mph, and your neck already feels wrong. In the next 60 minutes, you'll make decisions that could either protect your health and your legal rights or quietly destroy both. Most people have no idea what those decisions are. Common mistakes after a collision can cost you later, in medical outcomes and in any claim you file.

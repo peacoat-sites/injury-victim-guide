@@ -19,10 +19,10 @@ faqs:
    a: "It varies enormously based on injury severity, how quickly you reach maximum medical improvement, whether liability is disputed, and how willing the insurer is to negotiate reasonably. Simple claims with clear fault and healed injuries can settle in a few weeks. Cases involving surgery, permanent injury, or disputed liability can take one to three years or longer if litigation is required. The timeline for personal injury cases has more detail on what drives those differences."
  - q: "What is pain and suffering and how is it calculated?"
    a: "Pain and suffering is a category of 'non-economic damages' covering physical pain, emotional distress, loss of enjoyment of life, and the overall impact of your injuries on daily living. Unlike medical bills, there's no receipt for it, which is why documentation matters so much. Insurers often use a multiplier (applying a number between 1.5 and 5 to your total economic damages) or a per-diem method (assigning a daily dollar value to your suffering for the duration of your recovery). Neither method is legally mandated; they're negotiating frameworks. Strong documentation, objective medical evid"
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **To file a car injury claim, get medical care, document the crash, notify your own insurer, and then pursue the at-fault driver's insurer, though the route depends on your state.** No-fault states such as Florida, Michigan, and New York send you to your own insurer's PIP coverage first, regardless of fault. You do not have to give the other insurer a recorded statement, and a signed settlement release is typically permanent.

@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-description: "Get in touch with our editorial team. We read every message."
+description: "Contact Injury Victim Guide with a question, correction or topic request."
 hide_title: true
 ---
 

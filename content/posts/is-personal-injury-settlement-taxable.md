@@ -19,10 +19,10 @@ faqs:
    a: "Workers' compensation payments received under a workers' comp statute are specifically excluded from taxable income under IRC Section 104(a)(1). This is a separate exclusion from the personal injury one, but the result is the same: not taxable."
  - q: "Can the defendant's insurance company issue a 1099 for the full settlement even if it's not taxable?"
    a: "Yes, and this happens regularly. A 1099 is a reporting document, not a tax bill. The payer often doesn't know, or doesn't make the determination about, the taxability of what they're paying. You address this on your own return using the appropriate IRS exclusion."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most people think a personal injury settlement is basically free money. Walk away with $200,000, keep $200,000. That assumption is mostly right. But the "mostly" part? That's where people get blindsided.

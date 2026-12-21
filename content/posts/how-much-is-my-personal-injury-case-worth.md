@@ -19,10 +19,10 @@ faqs:
    a: "Usually yes, depending on your state. Most states use some form of comparative negligence. In a 'pure comparative' state like California, you can recover even if you were 99% at fault, though your award is reduced proportionally. In 'modified comparative' states, you're typically barred from recovery if you were 50% or 51% or more at fault (the threshold varies). Understanding your state's rule matters a lot to your case strategy."
  - q: "Is a lawsuit always necessary to get a fair settlement?"
    a: "No, and most cases don't go to trial. The litigation process, meaning actually filing a lawsuit, often motivates insurance companies to take settlement discussions more seriously. But a filed lawsuit doesn't mean a trial. The vast majority of cases resolve through negotiation or mediation before a jury ever hears them. Filing is a tool, not a commitment to fighting it out in a courtroom."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting in a hospital bed three days after a rear-end collision. The at-fault driver's insurance company calls and offers $4,500 to settle. Is that fair, or are they lowballing you? Most people have no idea, and the adjuster on the phone knows it. Experienced advocates for injury victims consistently find that opening offers almost never reflect what a case is actually worth. Understanding how value gets calculated won't make you a lawyer. But it will stop you from making a decision you'll regret for years.

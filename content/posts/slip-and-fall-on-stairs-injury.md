@@ -19,10 +19,10 @@ faqs:
    a: "It makes the case harder, but not necessarily unwinnable. Your medical records, photographs, and your own detailed written account of the fall still carry weight. Physical evidence of the hazardous condition, if it still exists and can be documented, matters a lot here."
  - q: "Can I still make a claim if I was partially at fault?"
    a: "In most states, yes. Under comparative negligence rules, your compensation is reduced by your percentage of fault, but you can often still recover something. A handful of states still use contributory negligence, which can bar recovery if you're found even slightly at fault. An attorney familiar with your state's rules can tell you where you stand."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Stair falls often happen near the bottom, when people think they are almost clear of the stairs and stop paying attention. Whatever step you fell on, the details of where and how you fell will matter to your claim, so note the exact step as soon as you can.
@@ -45,7 +45,7 @@ Here's why this matters for your legal case: an adjuster will almost always try 
 
 ## Who's Actually Responsible (This Is Where It Gets Complicated)
 
-Property owners have a legal duty to maintain reasonably safe conditions for people who are lawfully on their property. That's [premises liability](/wet-floor-slip-and-fall-injury/), and stairs are one of the most common triggers for those claims. But "the steps were dangerous" is a starting point, not a finished argument.
+Property owners have a legal duty to maintain reasonably safe conditions for people who are lawfully on their property. That's [premises liability](/slip-and-fall-injury-claim-process/), and stairs are one of the most common triggers for those claims. But "the steps were dangerous" is a starting point, not a finished argument.
 
 To have a viable claim, you generally need to show four things: the property owner controlled the staircase, there was a hazardous condition, the owner knew (or should have known) about it, and that condition caused your fall and injuries. That third element, the knowledge piece, is where cases often fall apart.
 

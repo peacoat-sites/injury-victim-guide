@@ -19,10 +19,10 @@ faqs:
     a: "Generally: medical expenses (past and future), lost wages and lost earning capacity if the injury affects your ability to work, pain and suffering, and in some cases loss of enjoyment of life. In rare cases involving particularly egregious conduct (a property owner who knowingly covered up a dangerous condition, for example), punitive damages may be available. The value of any specific claim depends entirely on the severity of the injury, the strength of the liability evidence, and the jurisdiction."
   - q: "Do I need a lawyer for a slip and fall claim?"
     a: "For minor injuries with quick and full recovery, you may be able to handle a claim directly. For anything involving significant medical treatment, surgery, ongoing symptoms, or time away from work, having an attorney is strongly advisable. Personal injury attorneys who handle slip and fall cases typically work on contingency, meaning you pay nothing unless they recover money for you. Given that insurers have experienced adjusters and lawyers on their side from day one, having professional representation levels the field considerably."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You slipped on a wet floor at a grocery store, caught yourself on a display rack, and felt something pop in your shoulder. The manager handed you an incident report, apologized, and offered you a coupon. Now you're home with a sling, a stack of medical bills, and a growing suspicion that a coupon isn't going to cover a torn rotator cuff. You're right. It won't.

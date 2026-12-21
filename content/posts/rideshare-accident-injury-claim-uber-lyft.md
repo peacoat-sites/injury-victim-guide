@@ -19,10 +19,10 @@ faqs:
    a: "It doesn't automatically destroy your claim, but it can complicate it. Insurers will point to those words. What helps counter it: seeking medical attention immediately, getting a documented diagnosis, and having medical records that explain the delayed onset of symptoms (which is medically common and well-documented, especially for whiplash and soft tissue injuries). Don't wait to get checked out, even now."
  - q: "How long do I have to file a claim?"
    a: "This depends on your state's statute of limitations for personal injury claims, which typically ranges from one to three years from the date of the accident. Missing that deadline usually means losing your right to sue entirely. Some states have shorter deadlines for certain types of claims. The clock starts ticking the day of the accident, so don't assume you have unlimited time to decide what to do."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting in the backseat of an Uber, heading home from a late dinner. The driver runs a yellow light, gets clipped by a pickup truck, and suddenly you're being helped out of the car by a stranger while your shoulder throbs and your phone screen is cracked. In the chaos, someone asks if you're okay and you say "I think so" because that's what people say. Two days later, the shoulder is worse. You file a claim. And then you discover that getting compensated for a rideshare accident is nothing like filing a claim after a regular car crash.

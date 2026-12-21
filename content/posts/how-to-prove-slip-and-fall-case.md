@@ -19,10 +19,10 @@ faqs:
    a: "I won't give you a number, because the honest answer is: it depends on too many factors to generalize. The severity and permanence of your injuries, your lost income, the strength of your evidence, your share of fault, and the policy limits of the property owner's insurance all play a role. Anyone who quotes you a specific dollar figure before reviewing your actual medical records and case details is guessing."
  - q: "Do I really need a lawyer for a slip and fall case?"
    a: "For minor injuries where you've fully recovered, you might handle a small claim yourself. But for anything involving significant medical treatment, time off work, or lasting effects, an attorney almost always improves your outcome. Studies consistently show that represented claimants receive higher settlements on average, even after attorney fees. Most personal injury attorneys work on contingency, so there's no upfront cost."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people who slip and fall on someone else's property assume they've got an easy case. The floor was wet. No warning sign. They fell. Simple, right? What catches them off guard, often weeks later when they're locked in a fight with an insurance adjuster, is that "I fell" and "someone is legally responsible for my fall" are two entirely different claims. The difference between these two claims determines whether an injured person recovers anything. A legitimately injured person can walk away with nothing if they can't prove the property owner was legally responsible. Conversely, a case that looks weak initially can turn into a solid settlement if the injured person establishes the right elements.
@@ -46,7 +46,7 @@ Then there's damages. You must show actual harm: medical bills, lost wages, docu
 
 ## The Evidence That Actually Wins These Cases
 
-Many people wait days after a fall before they think about evidence, and by then almost nothing usable is left. The [wet floor](/wet-floor-slip-and-fall-injury/) has dried. The broken handrail has been fixed. Surveillance footage has been overwritten. Property owners don't always do this maliciously. They just have no legal duty to preserve your case. That is why the first hours matter most: capture the hazard yourself before it changes, and ask in writing that the owner keep any footage.
+Many people wait days after a fall before they think about evidence, and by then almost nothing usable is left. The [wet floor](/slip-and-fall-injury-claim-process/) has dried. The broken handrail has been fixed. Surveillance footage has been overwritten. Property owners don't always do this maliciously. They just have no legal duty to preserve your case. That is why the first hours matter most: capture the hazard yourself before it changes, and ask in writing that the owner keep any footage.
 
 Here's what you need to get, fast:
 

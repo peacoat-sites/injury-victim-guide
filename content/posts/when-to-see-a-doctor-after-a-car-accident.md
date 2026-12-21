@@ -7,10 +7,10 @@ description: "Learn when to seek medical care after a car accident. Many injurie
 image: "/img/heroes/5458450.jpg"
 categories: ["Injury Symptoms"]
 tags: ["delayed symptoms", "car accident"]
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 slug: "when-to-see-a-doctor-after-a-car-accident"
 affiliate_disclosure: true
 faqs:
@@ -40,7 +40,7 @@ Your body is not a reliable injury detector in the first few hours after a crash
 
 When you're in a collision, your adrenal glands dump cortisol and adrenaline into your bloodstream within seconds. That hormonal flood is ancient biology, designed to get you out of danger. It suppresses pain signals, floods your muscles with blood, sharpens your focus. It also completely masks the sensation of injury. The [CDC's injury data](https://www.cdc.gov/injury/wisqars/) consistently shows that motor vehicle crashes are among the leading causes of traumatic brain injury in the United States, and TBIs are notoriously silent in the first 12-24 hours. You can have intracranial bleeding and feel nothing but a mild headache.
 
-Whiplash is the other sneaky one. The [soft tissue](/average-settlement-for-whiplash-injury-2026/) in your neck and upper back goes through a violent hyperextension during rear-end collisions, even low-speed ones at 10-15 mph. The inflammatory response that causes pain doesn't peak until 24 to 72 hours post-injury. Claims records frequently show people who went to bed the night of the accident feeling sore, woke up unable to turn their head, and then faced an argument with an adjuster about why they didn't seek care immediately. Adjusters win that argument more often than they should.
+Whiplash is the other sneaky one. The [soft tissue](/neck-injury-settlement-car-accident/) in your neck and upper back goes through a violent hyperextension during rear-end collisions, even low-speed ones at 10-15 mph. The inflammatory response that causes pain doesn't peak until 24 to 72 hours post-injury. Claims records frequently show people who went to bed the night of the accident feeling sore, woke up unable to turn their head, and then faced an argument with an adjuster about why they didn't seek care immediately. Adjusters win that argument more often than they should.
 
 ## When to Go: A Timeline by Scenario
 

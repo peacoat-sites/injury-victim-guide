@@ -19,10 +19,10 @@ faqs:
    a: "Two separate deadlines apply here. The workers' comp reporting deadline (notifying your employer) is typically 30 to 90 days from the injury, depending on the state. The statute of limitations for filing a workers' comp claim or a personal injury lawsuit is separate, typically one to three years from the date of injury, again depending on jurisdiction. Missing either deadline can be fatal to your claim. Don't let the workers' comp process lull you into thinking the civil lawsuit clock isn't also running."
  - q: "What if my employer says I don't qualify for workers' comp because I'm an independent contractor?"
    a: "This is a real and growing issue, particularly in gig economy and construction contexts. Employers sometimes misclassify workers as independent contractors to avoid workers' comp obligations. The legal test for worker classification isn't what your contract says. It's how the work relationship actually functions, including who controls how you work, whether you use the employer's equipment, and whether this work is central to the employer's business. If you suspect misclassification, a workers' comp attorney or your state's labor department can help you challenge it."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You slipped on a wet floor at work, hit the ground hard, and now you're lying there wondering whether this counts as a workers' comp claim or a personal injury lawsuit. The answer is: it depends on who owns that wet floor. Most articles skip right past that distinction and cost people real money.
@@ -37,7 +37,7 @@ If your employer's negligence caused the fall, workers' compensation is almost a
 
 If a third party caused the fall, you may have a personal injury lawsuit on your hands alongside or instead of a workers' comp claim. Third parties include building owners, janitorial contractors, equipment manufacturers, or property management companies that aren't your employer.
 
-Picture this: you're a delivery driver who slips on an unmarked wet floor at a client's warehouse. Your workers' comp kicks in because you were working. But the warehouse owner may also owe you compensation under [premises liability law](/wet-floor-slip-and-fall-injury/), because they had a duty to maintain safe conditions for people on their property. That's a separate civil claim, and it can include damages your workers' comp check will never touch. This distinction is the single most important thing you can understand before you do anything else.
+Picture this: you're a delivery driver who slips on an unmarked wet floor at a client's warehouse. Your workers' comp kicks in because you were working. But the warehouse owner may also owe you compensation under [premises liability law](/slip-and-fall-injury-claim-process/), because they had a duty to maintain safe conditions for people on their property. That's a separate civil claim, and it can include damages your workers' comp check will never touch. This distinction is the single most important thing you can understand before you do anything else.
 
 ---
 
@@ -78,7 +78,7 @@ That gap between what you actually lost and what workers' comp pays is exactly w
 
 ## The Premises Liability Angle: When the Property Owner Is in the Crosshairs
 
-Premises liability is the legal theory that property owners and occupiers have a duty to maintain reasonably safe conditions for people who are lawfully on their property. For workplace slip and fall injuries, this comes into play most often when you work in a building your employer leases (the building owner may be separately liable), when a third-party contractor created the hazard (a cleaning company that left a [wet floor without warning signs](/wet-floor-slip-and-fall-injury/), for example), or when you were injured at a client's location, vendor's facility, or any property your employer doesn't control.
+Premises liability is the legal theory that property owners and occupiers have a duty to maintain reasonably safe conditions for people who are lawfully on their property. For workplace slip and fall injuries, this comes into play most often when you work in a building your employer leases (the building owner may be separately liable), when a third-party contractor created the hazard (a cleaning company that left a [wet floor without warning signs](/slip-and-fall-injury-claim-process/), for example), or when you were injured at a client's location, vendor's facility, or any property your employer doesn't control.
 
 To succeed on a premises liability claim, you generally need to show three things: the property owner knew or should have known about the hazard, they failed to fix it or warn about it within a reasonable time, and that failure caused your injury. The "knew or should have known" standard is where cases often get contested. A wet floor that existed for 45 minutes is a harder argument than one that's been there for three days with a maintenance request ignored.
 

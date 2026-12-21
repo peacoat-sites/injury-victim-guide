@@ -19,10 +19,10 @@ faqs:
    a: "This is extremely common. Insurance-appointed physicians conducting IMEs sometimes reach conclusions that favor the insurer. Their opinions aren't automatically controlling. Your own treating physician's records and opinions carry real weight, especially if you've been a consistent patient over time. Disputed disability ratings often get resolved through negotiation, additional medical opinions, or, in litigation, through testimony before a judge or jury. According to Nolo's personal injury resources, having strong contemporaneous medical records is one of the most effective tools for counteri"
  - q: "How long does a permanent disability settlement take?"
    a: "Cases involving permanent disabilities tend to take longer than straightforward injury claims, because you need to reach MMI first, gather expert opinions on future losses, and often fight harder against lowball offers. A relatively straightforward case might resolve in 12 to 18 months. Complex cases involving catastrophic injuries, disputed liability, or large dollar amounts can take two to four years or longer if they go to trial. Understanding how long personal injury cases take and what drives those timelines helps you plan accordingly."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're 38, a plumber who's spent 15 years building a business. A distracted driver runs a red light and crushes your dominant hand. Surgery. Physical therapy. Six months later, your doctor says the words you've been dreading: permanent partial disability. You'll never grip a pipe wrench the same way. Your career as you knew it is over. The insurance adjuster calls with a settlement offer. How do you know if it's fair? How do you even know what "fair" looks like when this injury will affect you for the next 30 years? That's what this article answers.

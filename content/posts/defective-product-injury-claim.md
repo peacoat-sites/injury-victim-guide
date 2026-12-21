@@ -19,10 +19,10 @@ faqs:
    a: "You're not required to, but it can help. The Consumer Product Safety Commission (CPSC) maintains a database of product injury reports at SaferProducts.gov, and filing there creates a public record that can surface similar incidents involving the same product. For food, drugs, and medical devices, the FDA has its own reporting systems. These filings support your claim indirectly by building evidence of a pattern."
  - q: "How long do product liability cases typically take?"
    a: "Honestly, this varies so much that specific timelines can be misleading. Straightforward cases that settle without litigation can resolve in months. Complex cases involving major manufacturers, multiple defendants, and significant injuries can take two to four years or longer if they go to trial. The CDC's injury data shows just how common product-related injuries are nationally, which also means courts and insurers have well-worn processes for handling them, for better and worse."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people who get hurt by a defective product assume their biggest problem is proving the product was dangerous. In reality, that's rarely where cases actually fall apart. The real problems are the ones nobody warns you about before you throw out the broken blender or accept that first phone call from the manufacturer's insurance rep.

@@ -19,10 +19,10 @@ faqs:
    a: "It varies enormously depending on injury severity, how quickly you reach maximum medical improvement, and how cooperative the insurer is. Simple claims can resolve in a few months. Complex ones can stretch to two years or more. For a realistic timeline based on injury type, understanding how long personal injury cases typically take helps set expectations."
  - q: "What if I already accepted a lowball offer?"
    a: "In most cases, once you've signed a release and cashed the check, it's over. That's exactly why insurers move quickly. There are rare exceptions, such as fraud or duress, but they're legally difficult to prove. If you signed recently and haven't cashed the check, contact an attorney immediately. If the settlement check is already cashed and the release is signed, your options are extremely limited."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You open the envelope, and the number staring back at you is insultingly small. Maybe you've been out of work for six weeks, you've got $14,000 in medical bills, and the insurance company is offering you $3,500 to go away. That's not a negotiation. That's a test. They're checking whether you know what your claim is actually worth, or whether you'll just take the money and sign the release.

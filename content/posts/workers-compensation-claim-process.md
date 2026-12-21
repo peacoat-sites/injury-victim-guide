@@ -19,10 +19,10 @@ faqs:
     a: "An IME is a medical exam requested by the insurance carrier, performed by a doctor they select, to evaluate your injury and your reported limitations. In most states, you are required to attend or risk losing your benefits. You can and should inform your own treating physician beforehand and bring someone with you to take notes."
   - q: "What happens if my employer doesn't have workers' comp insurance?"
     a: "Most states have a fund specifically for this situation, often called an 'uninsured employer fund' or similar. You may also be able to sue the employer directly in civil court, which bypasses the usual restrictions on suing employers. An attorney who knows your state's laws is really your best resource here."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You filed the report, you iced the injury, and now you're sitting with a stack of paperwork you don't fully understand and a nagging worry that you're about to do something wrong. Maybe you've already heard a coworker say something like "they'll try to deny you" or "you need a lawyer immediately." Maybe you're afraid to say the wrong thing to your employer. Maybe you just want to know what actually happens next.

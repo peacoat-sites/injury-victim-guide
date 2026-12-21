@@ -3,9 +3,9 @@ title: "Injury Recovery Timelines & Expectations (Medical Data 2026)"
 draft: true
 image: "/img/heroes/9519544.jpg"
 description: "Medical recovery timelines by injury type. ACL tear 12 months, fractured wrist 8 weeks, ankle sprain 3 weeks. Data from orthopedic research + clinical trials."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
 date: 2026-06-28
 featured_depth: true
 categories: ["Personal Injury Basics"]
@@ -20,7 +20,7 @@ faqs:
  - q: "Should I keep moving or rest completely?"
    a: "Complete immobilization is outdated. Move gently within pain limits (Phase 2+). Controlled movement reduces stiffness and aids healing. But do not force it."
 lastmod: 2026-07-09
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 ---
 
 Nobody wants to hear a recovery timeline. You want to hear "three weeks and you are done."

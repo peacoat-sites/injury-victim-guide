@@ -19,10 +19,10 @@ faqs:
    a: "Almost all personal injury attorneys, including those handling catastrophic cases, work on contingency. That means no upfront fees. They take a percentage of the recovery, typically 33% to 40% depending on whether the case settles or goes to trial, and state rules on fee caps. Case expenses, which can be substantial in catastrophic cases given the expert witnesses required, are usually advanced by the firm and reimbursed from the settlement. Make sure you understand the fee agreement before signing."
  - q: "Should I accept the insurance company's first offer?"
    a: "In a catastrophic injury case? Almost certainly not. First offers in serious cases are routinely structured to close the claim before the full cost picture is established. The first offer is a starting point for negotiation, not a fair assessment. Before you respond to any offer, ask whether it accounts for future medical care, lost earning capacity, and home modifications, since those are often the largest numbers in the case. The only way to know whether an offer is reasonable is to have a complete damages analysis done first, which requires medical stabilization and expert review. A knowledgeable attorney will tell you immediately if an offer is even in the ballpark."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting in a hospital room, three weeks after a construction crane dropped a steel beam on your spouse's car. The bills are already past $200,000. The insurance adjuster called yesterday, friendly as a neighbor, offering a settlement that won't cover next year's care, let alone the next decade. You have no idea what you're supposed to do next. And every article you've found online either reads like a law school textbook or a billboard ad.

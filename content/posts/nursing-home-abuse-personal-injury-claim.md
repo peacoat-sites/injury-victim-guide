@@ -19,10 +19,10 @@ faqs:
    a: "You may still have options. Some arbitration clauses are unenforceable due to how they were presented (particularly if a cognitively impaired resident signed without a legal representative), and regulatory challenges have created ongoing uncertainty about their validity. An attorney who handles nursing home cases specifically will know your state's current case law on this."
  - q: "Can I file a criminal complaint in addition to a civil claim?"
    a: "Yes, and in some cases of egregious abuse, it may be appropriate. Criminal complaints go through local law enforcement or the state attorney general's office and are separate from your civil personal injury claim. A criminal investigation can sometimes generate evidence that strengthens your civil case, though the two processes move on different timelines and with different standards of proof."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 A **nursing home abuse claim** is a personal injury claim that succeeds when records show the facility failed to give a resident the standard of care they were owed. That covers physical, emotional and sexual abuse and financial exploitation, plus neglect such as preventable pressure sores, missed blood sugar monitoring and medication errors. Proof usually comes from medical records, incident reports, staffing logs and date-stamped photographs, and the rules on damages, elder abuse statutes and arbitration clauses vary by state.

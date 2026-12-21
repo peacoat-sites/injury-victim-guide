@@ -7,10 +7,10 @@ description: "Learn which 24 types of photos insurance adjusters need to see for
 image: "/img/heroes/8949852.jpg"
 categories: ["Slip and Fall"]
 tags: ["slip and fall", "insurance adjuster"]
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 slug: "photos-evidence-slip-and-fall-accident"
 affiliate_disclosure: true
 faqs:
@@ -30,13 +30,13 @@ Slip-and-fall victims who photograph their [accident scene](/how-to-document-inj
 
 That gap isn't about fault. It's about evidence. And evidence disappears fast.
 
-Scenes change fast after a fall. A [wet floor](/wet-floor-slip-and-fall-injury/) sign can show up in an incident report even though it was not there when you fell. A freshly mopped floor can dry out completely within 20 minutes. A broken handrail can be repaired the same afternoon someone is hurt on it. Property owners and their insurers aren't necessarily doing this maliciously (though sometimes they are). Mostly it's just how facilities operate. But the practical result for you is the same: if you don't document it yourself, it's gone. Before you leave, photograph the exact spot, any signs or the lack of them, and the condition of the floor or fixture.
+Scenes change fast after a fall. A [wet floor](/slip-and-fall-injury-claim-process/) sign can show up in an incident report even though it was not there when you fell. A freshly mopped floor can dry out completely within 20 minutes. A broken handrail can be repaired the same afternoon someone is hurt on it. Property owners and their insurers aren't necessarily doing this maliciously (though sometimes they are). Mostly it's just how facilities operate. But the practical result for you is the same: if you don't document it yourself, it's gone. Before you leave, photograph the exact spot, any signs or the lack of them, and the condition of the floor or fixture.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Photograph the hazard, your injuries, and the surrounding area within minutes, not hours.</li><li style="margin:5px 0">Get 15-30 photos minimum: wide establishing shots, medium context shots, and tight close-ups of the exact defect.</li><li style="margin:5px 0">Metadata (timestamp, GPS coordinates) embedded in your phone photos can corroborate your account in court.</li><li style="margin:5px 0">Wet floors dry, signs get moved, and lights get replaced fast, sometimes within hours of an incident.</li><li style="margin:5px 0">Video walkthroughs are more powerful than stills because they're harder for insurers to reframe.</li></ul></div>
 
 ## What You're Actually Trying to Prove
 
-In slip-and-fall cases, you don't just need to show you got hurt. You need to show the [property owner](/wet-floor-slip-and-fall-injury/) knew about the dangerous condition (or should have known), failed to fix it, and that the hazard caused your specific fall. That's three separate things, and photos speak to all three.
+In slip-and-fall cases, you don't just need to show you got hurt. You need to show the [property owner](/slip-and-fall-injury-claim-process/) knew about the dangerous condition (or should have known), failed to fix it, and that the hazard caused your specific fall. That's three separate things, and photos speak to all three.
 
 A close-up of a floor drain that's been patched four different times tells a jury this wasn't a one-day problem. The angle of a wet-floor cone placed 12 feet away from the actual spill tells an adjuster that someone was covering their backside without actually addressing the hazard. A photo that shows the lighting in the stairwell was so dim you can barely see the step edge? That's negligence, documented on your phone.
 

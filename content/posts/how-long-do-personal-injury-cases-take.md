@@ -19,10 +19,10 @@ faqs:
    a: "Possibly, but you need to check your state's statute of limitations immediately. Many states allow two or three years, so you may still be within the window. Some states allow only one year for certain claims. Contact a personal injury attorney as soon as possible if you're concerned about timing. Don't assume you're too late until you've confirmed the deadline for your specific state and type of claim."
  - q: "Why do insurance companies take so long to respond?"
    a: "Some of it is workload. But some of it is strategy. Delay is a documented tactic used to pressure claimants into accepting lower settlements out of financial desperation. If you're not represented by an attorney, adjusters may be less responsive because there's less urgency. Sending written follow-ups (email creates a paper trail), documenting every interaction, and having an attorney send demand correspondence can move things along."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You filed the insurance claim two weeks ago. The adjuster has gone quiet. Your medical bills are stacking up, your car still isn't fixed, and someone told you these cases "can take years." That's sometimes true. But a minor rear-end collision with clear liability and a few thousand dollars in damages might settle in six to eight weeks. A complex case involving a traumatic brain injury, disputed fault, and multiple defendants can stretch three to five years. The range is that wide, and understanding what drives it can help you make smarter decisions right now.

@@ -19,10 +19,10 @@ faqs:
    a: "You may still have options. If you have uninsured motorist (UM) coverage on your own auto policy, that coverage exists specifically for this scenario. It's worth reviewing your own policy carefully. Some states require UM coverage; others allow drivers to opt out. If you don't have it, your options narrow significantly, which is one reason consumer advocates consistently recommend carrying it."
  - q: "Should I accept the first settlement offer?"
    a: "Almost always, no. Insurance companies make early offers precisely because they're usually lower than what a fully documented, well-represented claim would recover. Once you sign a release and accept a settlement, you can't go back and ask for more, even if your injuries turn out to be worse than expected. Before accepting any offer, at least talk to an attorney about whether it's fair."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting in the hospital waiting room, ice pack on your knee, replaying the moment the grocery store floor sent you sliding across the tile. Or maybe you're home three days after a car accident, realizing the soreness isn't fading like you expected. Either way, the same question keeps circling: *do I actually have a case, or am I just wasting everyone's time?*

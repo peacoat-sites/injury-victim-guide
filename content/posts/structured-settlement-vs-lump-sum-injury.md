@@ -19,10 +19,10 @@ faqs:
    a: "Yes, and specifically a fee-only advisor, meaning one who charges a flat fee or hourly rate rather than earning commissions on products. Ask about your state's bar association for referrals to attorneys who work with settlement planning specialists. The few hundred dollars you spend on independent financial advice before signing can be worth far more than that."
  - q: "Is a lump sum better for someone with ongoing medical needs?"
    a: "Not necessarily, and this is where caution is warranted about the lump sum assumption. If your injuries are permanent and your medical costs are predictable and long-term, a structured settlement can be designed to mirror those costs precisely. The risk with a lump sum in that scenario is that the money gets spent, mismanaged, or eroded by market downturns right when you need it most for medical care. The structure removes that risk."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 *People sometimes regret settlement decisions made years earlier.* Not because they were cheated, exactly. Because nobody sat down with them and explained what they were actually choosing between before they signed.

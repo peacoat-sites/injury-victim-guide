@@ -19,10 +19,10 @@ faqs:
     a: "This is genuinely harder, but not necessarily hopeless. Your own detailed account, written close to the time of the incident, carries more weight than people expect. Physical evidence like your clothing, your shoes, photos of the scene, and medical records documenting the injury all help establish the narrative. Weather records, maintenance logs obtained through discovery, and prior complaint records about the same hazard can also support your case."
   - q: "Can I still file a claim if I signed an incident report that said I wasn't injured?"
     a: "Sometimes in the shock and adrenaline of a fall, people say they're fine when they're not. That initial statement can create a complication, but it's not automatically the end of the road. Courts and juries understand that injury symptoms often emerge or worsen hours or days later. What matters is seeking medical care promptly once symptoms develop and being honest and consistent about your account of events going forward."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You stepped out of your car, arms full of groceries, and the next thing you remember is staring up at the sky with your hip screaming. Or maybe you slipped on a patch of black ice near the shopping cart return, or tripped over a pothole that had been there long enough to grow weeds. Parking lot slip and fall injuries happen to thousands of people every year, and what surprises most of them isn't the fall itself. It's what happens after. The store manager hands you an incident report, the security footage "malfunctions," and suddenly you're left wondering whether any of this was even someone else's fault. Understanding both sides of this equation helps clarify what injured parties are really up against.
@@ -33,7 +33,7 @@ A common mistake is assuming the store is responsible because you fell in the st
 
 Parking lot liability is a tangled web of ownership, leases, and maintenance contracts. A grocery store might lease its space from a commercial property management company, which contracts snow removal to a third-party vendor, which subcontracts the actual salting to a seasonal crew. When you fall on an icy surface, you could theoretically have a claim against any one of them, all of them, or in some cases, none of them if the condition was genuinely unforeseeable or existed for only a few minutes.
 
-The legal concept at play is called *[premises liability](/wet-floor-slip-and-fall-injury/)*. It means property owners and occupiers have a legal duty to keep their property reasonably safe for people who are there lawfully. "Reasonably safe" does a lot of heavy lifting in that sentence. It doesn't mean perfect. It means the kind of care that a reasonable property manager would exercise given what they knew or should have known about the hazard.
+The legal concept at play is called *[premises liability](/slip-and-fall-injury-claim-process/)*. It means property owners and occupiers have a legal duty to keep their property reasonably safe for people who are there lawfully. "Reasonably safe" does a lot of heavy lifting in that sentence. It doesn't mean perfect. It means the kind of care that a reasonable property manager would exercise given what they knew or should have known about the hazard.
 
 The outcome depends heavily on the state you're in. Some states follow *contributory negligence* rules, where if you're found even 1% at fault, you can be barred from recovery entirely. Most states now use some version of *comparative negligence*, where your compensation gets reduced by your percentage of fault. Looking down at your phone while walking? That matters. Wearing shoes with no traction in a blizzard? That gets argued too.
 

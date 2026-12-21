@@ -19,10 +19,10 @@ faqs:
    a: "Almost never, especially in an amputation case. First offers in catastrophic injury cases are typically far below the full value of the claim, and they're sometimes made before the full extent of future medical needs is clear. Have an attorney review any offer before responding."
  - q: "Does the type of accident affect how much I can recover?"
    a: "Yes, significantly. Workers' compensation claims are generally capped under state statutory schedules and don't include pain and suffering damages, while third-party personal injury claims (against a negligent driver, manufacturer, or property owner) allow for a much broader range of damages. If your workplace amputation involved defective equipment, you may have both a workers' comp claim and a product liability claim running simultaneously, which can substantially increase your total recovery."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many people have already made at least one serious mistake with their claim after a [catastrophic injury](/permanent-disability-settlement-amounts/) before they ever call an attorney. Common ones: giving a recorded statement to the insurance adjuster, accepting a quick "goodwill" payment that quietly released part of the claim, or posting a photo on Instagram to show they're coping okay. Before you do any of these, check three things: do not give a recorded statement until an attorney has advised you, read any payment paperwork for release language before you cash or sign anything, and stay off social media about your recovery.

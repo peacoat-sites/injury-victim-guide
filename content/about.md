@@ -14,7 +14,7 @@ Injury Victim Guide explains what happens after an accident or injury: insurance
 ## Who writes here
 
 
-Every article is published under one byline, the Injury Victim Guide Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
+Injury Victim Guide is published by [Stephen Brenish](/stephen-brenish/), who is responsible for the site and its corrections. Stephen is not an attorney or a medical professional. The articles gather insights from reputable sources, including state statutes, court rules, federal agencies and established legal references, and list those sources so you can check them.
 
 ## How we work
 

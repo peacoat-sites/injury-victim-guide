@@ -19,10 +19,10 @@ faqs:
    a: "Probably not. The overwhelming majority of personal injury claims settle out of court. Trials are expensive, unpredictable, and time-consuming for everyone involved, including the insurance company. That said, being willing to go to court, and having an attorney who is prepared to do so, typically produces better settlement outcomes because the insurer knows you're serious."
  - q: "What does it cost to hire a personal injury attorney?"
    a: "Most personal injury attorneys work on a contingency fee arrangement. You pay no upfront costs. If they recover money for you, they take a percentage, commonly 33 percent before a lawsuit is filed and up to 40 percent if the case goes to litigation. If they don't win, you owe nothing. Out-of-pocket costs like filing fees and expert witnesses may be handled separately, so always clarify the full arrangement upfront."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting in an urgent care waiting room, ice pack on your wrist, replaying the moment you slipped on that unmarked wet floor at the grocery store. The manager handed you an incident report form, the staff was polite, and now you're wondering: do I have a case? What does "filing a personal injury claim" even mean? Most people have heard the phrase a hundred times, but very few understand what actually happens when you pursue one.

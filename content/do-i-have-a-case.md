@@ -4,8 +4,8 @@ date: 2026-06-10
 slug: "do-i-have-a-case"
 description: "Answer five questions to find out whether your situation shows strong, moderate, or weak indicators for a personal injury claim, and what to do next."
 categories: ["Personal Injury Basics"]
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
 faqs:
   - q: "What are the basic elements of a personal injury case?"
     a: "To win a personal injury claim, you generally need to prove four elements: (1) the defendant owed you a duty of care, (2) they breached that duty through negligence, (3) that breach caused your injury, and (4) you suffered actual damages. All four elements must be present."

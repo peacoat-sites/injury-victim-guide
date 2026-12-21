@@ -19,10 +19,10 @@ faqs:
    a: "Under a contingency fee agreement, your attorney gets paid a percentage of your recovery, typically 33% if the case settles before trial, and often 40% or higher if it goes to trial. If you recover nothing, you owe no attorney's fee, though you may still be responsible for case expenses like filing fees and expert witness costs. Always ask about both the fee percentage and how expenses are handled."
  - q: "Should I accept the insurance company's first offer?"
    a: "In most cases, the answer is no, at least not without having the offer reviewed by an attorney who understands your full medical picture. First offers are often initial negotiating positions, not final ones. That said, there are situations where a first offer is genuinely fair, particularly in clear-cut cases with limited damages. The key is knowing the difference, which is hard to do without professional guidance."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting in a hospital bed, arm in a cast, replaying the moment a distracted driver ran a red light and changed your life in seconds. The insurance adjuster calls within 48 hours, friendly as a neighbor, offering you a check that sounds significant until you realize you haven't even seen a specialist yet. Do you take it? Do you sue? Most injury victims have no idea how different those two paths really are, and choosing the wrong one too fast can cost you far more than the accident itself.

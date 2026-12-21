@@ -21,10 +21,10 @@ faqs:
    a: "Many large insurers use programs like Colossus to generate settlement ranges. These systems weigh coded inputs from your medical records and apply internal multipliers. The problem is that the output is only as good as the data entered, and adjusters often enter conservative values. An attorney familiar with these systems can identify when a software-generated offer undervalues your claim."
  - q: "Does a gap in medical treatment lower pain and suffering damages?"
    a: "Yes, it can. Adjusters often read a gap in treatment as a sign that the injury was not that serious, which can pull the multiplier down. Following the doctor's treatment plan and attending appointments consistently helps protect the claim."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-12-21T16:00:00Z
 ---
 **Pain and suffering is usually calculated by multiplying your economic damages (medical bills, lost wages, and out-of-pocket costs) by a number between 1.5 and 5, or by assigning a daily dollar amount and multiplying it by the days you were affected.** No universal law sets the method, so it varies by state, insurer, and attorney. Minor soft tissue injuries tend to fall near 1.5 to 2, while serious injuries with permanent limitations can reach 4 or 5, and sometimes higher.

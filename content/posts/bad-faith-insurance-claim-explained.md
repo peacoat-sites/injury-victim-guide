@@ -19,10 +19,10 @@ faqs:
    a: "The statute of limitations (the legal deadline to file) varies by state and sometimes by the type of bad faith claim. It's often between two and four years from when the bad faith conduct occurred, but don't rely on that range for your situation. Talk to an attorney sooner rather than later, because waiting rarely helps you."
  - q: "What if the insurer was just slow and disorganized, not deliberately acting in bad faith?"
    a: "Intent matters, but it's not always required. Many state bad faith statutes impose liability for unreasonable conduct regardless of whether the insurer intended to harm you. Systemic incompetence that results in your claim being mishandled can still be actionable. The question is whether the conduct was reasonable, not whether someone had evil intent."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people filing an insurance claim think the worst that'll happen is a settlement offer they have to negotiate. That's what costs injured people serious money.

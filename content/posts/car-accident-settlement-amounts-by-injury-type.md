@@ -19,10 +19,10 @@ faqs:
    a: "You may still have options. Your own uninsured motorist (UM) coverage can step in. If you don't have it, this is an important reminder to add it immediately. You can also sue the at-fault driver personally, though collecting on a judgment against someone with no assets can be practically difficult."
  - q: "Do I need a lawyer for a car accident settlement?"
    a: "Not always. For minor injuries with clear liability and a quick, fair-looking offer, some people handle claims on their own successfully. But for any injury requiring surgery, hospitalization, ongoing treatment, or resulting in permanent limitation, having a personal injury attorney evaluate your case costs you nothing upfront (most work on contingency) and often results in a higher recovery even after the attorney's fee. Insurers tend to negotiate differently when they know you have representation, so ask for a free consultation and compare what the attorney expects to recover against the offer on the table before you decide."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting in the hospital, arm in a cast, still shaken from the crash. A claims adjuster calls within 48 hours, friendly voice, quick offer. You have no idea if the number they mention is fair, low, or embarrassingly insulting. Most people don't. And that gap in knowledge costs injury victims real money every single year.

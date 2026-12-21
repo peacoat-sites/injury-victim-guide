@@ -19,10 +19,10 @@ faqs:
    a: "For minor injuries with clear liability and a quick recovery, you can often handle a claim yourself. For any injury involving disc damage, surgery, permanent impairment, or significant lost wages, an attorney almost always justifies the contingency fee. The complexity of future medical cost projection, permanency ratings, and countering insurer tactics is significant. A free consultation lets you make an informed decision."
  - q: "Should I accept the first settlement offer on my back injury?"
    a: "Rarely, and almost never on a serious injury. First offers are typically opening positions designed to close claims cheaply. They routinely undervalue future treatment, permanent impairment, and pain and suffering. Get the offer in writing, don't respond immediately, and consult with a personal injury attorney before you decide anything."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **A back injury claim after a car accident is worth what your diagnosis, treatment, and documented permanency support, and no fixed price list exists.** Illustrative ranges run from about $5,000 to $25,000 for a soft-tissue strain up to $500,000 to $1,000,000 or more for multi-level fusion or failed back surgery. Most claims settle without a lawsuit, and fault rules that can reduce your recovery vary by state.

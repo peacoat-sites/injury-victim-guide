@@ -7,10 +7,10 @@ description: "Learn why lower back pain develops after rear-end collisions and d
 image: "/img/heroes/5544753.jpg"
 categories: ["Injury Symptoms"]
 tags: ["car accident", "delayed symptoms"]
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 slug: "lower-back-pain-after-a-rear-end-collision"
 affiliate_disclosure: true
 faqs:
@@ -64,7 +64,7 @@ That chart makes the point plainly. Every day you wait, the number of hoops you'
 
 ## What the Medical Workup Looks Like
 
-Most initial evaluations start with a physical exam and X-rays. X-rays don't show [soft tissue](/average-settlement-for-whiplash-injury-2026/), so they're going to miss disc herniations and ligament tears entirely. This is normal. If your symptoms persist or include leg pain, numbness, or weakness, an MRI is the study that actually shows what's going on.
+Most initial evaluations start with a physical exam and X-rays. X-rays don't show [soft tissue](/neck-injury-settlement-car-accident/), so they're going to miss disc herniations and ligament tears entirely. This is normal. If your symptoms persist or include leg pain, numbness, or weakness, an MRI is the study that actually shows what's going on.
 
 The typical diagnostic pathway, current as of July 2026, looks something like this:
 

@@ -19,10 +19,10 @@ faqs:
    a: "It varies widely. A straightforward claim might settle in a few months. Complex cases involving serious injuries, surgery, or disputed liability can take a year or more. For a realistic sense of timelines, the breakdown of how long personal injury cases take covers the factors that extend or shorten the process."
  - q: "What if the insurance company stops responding to my letters?"
    a: "Document every attempt at contact. If an insurer is stonewalling, that's called bad faith, a legal term for an insurer unreasonably refusing to process or negotiate a legitimate claim. Bad faith carries its own legal consequences and is another situation where consulting an attorney becomes urgent, not optional."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You submitted a claim. The insurance adjuster reviewed it, ran it through their system, and sent back a number. It feels official. It looks final. But here's what most people don't know: that first offer is almost never the best offer. Insurance companies routinely open with figures 30 to 50 percent below what they were ultimately authorized to pay. The adjuster isn't trying to be cruel. They're doing their job, which is to close your claim for as little as possible. Your job is to push back, and push back smart.

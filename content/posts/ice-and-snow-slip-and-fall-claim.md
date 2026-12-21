@@ -19,10 +19,10 @@ faqs:
    a: "Read it very carefully before you sign anything. You're generally fine signing a report that accurately documents the basic facts of the fall, where it happened, when, and that you reported it. You should not sign anything that includes language releasing the business from liability, accepting any fault, or characterizing your injuries as minor. If anything feels off, politely decline to sign until you've had a chance to review it."
  - q: "Do I need an attorney for a slip and fall claim?"
    a: "Not always, but often the answer is yes, especially if your injuries required medical treatment beyond a basic ER visit, if you missed work, or if liability is disputed. Personal injury attorneys in these cases typically work on a contingency fee, meaning they only get paid if you recover compensation. The initial consultation is almost always free. A claim that seems straightforward can get complicated quickly, and having someone who understands how insurers operate on your side is worth the conversation."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You walked across that parking lot a hundred times before. Then one morning, under a thin glaze of ice that looked like nothing more than wet pavement, your feet went out and the ground came up fast. Maybe you grabbed for something that wasn't there. Maybe you don't even remember the fall itself, just the sudden shock of cold pavement and the slow realization that something was wrong. If that's where you are right now, or if it happened recently and you're still sorting out what to do, you're in the right place. According to [the CDC's injury data](https://www.cdc.gov/injury/wisqars/), falls are the leading cause of nonfatal injuries treated in emergency rooms in the United States, and winter slips on ice and snow account for a significant portion of those visits every single year. That number isn't abstract when you're the one who fell.
@@ -31,7 +31,7 @@ You walked across that parking lot a hundred times before. Then one morning, und
 
 You might be wondering: if it's obvious that the ice caused my fall, isn't this pretty straightforward? The answer is no. Property owners and their insurance companies have a lot of built-in defenses in these cases, and they use them aggressively.
 
-The central concept you'll hear in almost every one of these cases is **[duty of care](/wet-floor-slip-and-fall-injury/)**. A property owner owes you a reasonable duty to keep their premises safe. But what's "reasonable" in winter conditions is exactly where the fights happen. Property owners will argue that the storm was still in progress when you fell, that they had already treated the area, that you weren't paying attention, or that the hazard was so obvious you should have avoided it.
+The central concept you'll hear in almost every one of these cases is **[duty of care](/slip-and-fall-injury-claim-process/)**. A property owner owes you a reasonable duty to keep their premises safe. But what's "reasonable" in winter conditions is exactly where the fights happen. Property owners will argue that the storm was still in progress when you fell, that they had already treated the area, that you weren't paying attention, or that the hazard was so obvious you should have avoided it.
 
 That last one has a legal name: the **open and obvious doctrine**. It's a real obstacle in many states. The basic idea is that if a hazard would have been apparent to a reasonable person, the property owner may have reduced or even no liability. Ice that's clearly visible and well-known to you could trigger this defense. Black ice, on the other hand, by definition isn't obvious, which is actually one of the reasons those claims tend to be stronger.
 
@@ -71,7 +71,7 @@ A daily journal of your symptoms, your medical appointments, your limitations, a
 
 This is where a lot of people get confused, and honestly, the answer is "it depends" in ways that actually matter.
 
-**[Commercial property owners](/supermarket-slip-and-fall-lawsuit/)** (grocery stores, restaurants, shopping centers, employers) generally have the highest duty of care. They're expected to have systems in place: regular inspections, ice removal schedules, sand and salt applications. A store that opens at 7 a.m. and hasn't touched its icy entrance by noon has a hard time arguing it acted reasonably.
+**[Commercial property owners](/slip-and-fall-injury-claim-process/)** (grocery stores, restaurants, shopping centers, employers) generally have the highest duty of care. They're expected to have systems in place: regular inspections, ice removal schedules, sand and salt applications. A store that opens at 7 a.m. and hasn't touched its icy entrance by noon has a hard time arguing it acted reasonably.
 
 **Residential property owners** have varying obligations depending on your state and why you were on the property. A social guest (called a **licensee** in legal terms) is often owed a different level of care than a business invitee (someone who came to the property for a commercial purpose). Trespassers have almost no protections, with narrow exceptions.
 

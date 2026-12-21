@@ -7,10 +7,10 @@ description: "Discover warning signs of incompetent personal injury lawyers. Lea
 image: "/img/heroes/8382255.jpg"
 categories: ["Finding an Attorney"]
 tags: ["choosing a lawyer"]
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 slug: "signs-of-a-bad-personal-injury-lawyer"
 affiliate_disclosure: true
 faqs:

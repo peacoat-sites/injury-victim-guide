@@ -19,10 +19,10 @@ faqs:
    a: "Significantly. An attorney can object to questions outside the proper scope, prevent the paraphrase trap, advise you on what not to answer, and ensure the statement is taken fairly. If your own insurer requires a recorded statement, asking to have counsel present is a reasonable request they generally have to accommodate."
  - q: "What should I never say in a recorded statement, even if I think it's harmless?"
    a: "Avoid any speculation about fault ('I might have been going too fast'), any minimizing of your symptoms ('it's not that bad'), any reference to prior injuries without legal guidance, and any agreement with the adjuster's summary of what you said. Stick to direct observations: what you saw, what you felt, what happened step by step. If you don't know or don't remember, say exactly that."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You got a call from an insurance adjuster asking for a recorded statement. Maybe it came the same day as the accident, maybe a week later. Either way, you're probably sitting with that uneasy feeling of not knowing whether saying yes is the right move, and whether saying no will make you look guilty of something.

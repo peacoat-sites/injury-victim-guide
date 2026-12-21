@@ -19,10 +19,10 @@ faqs:
    a: "Yes. The legal concept is called the 'eggshell plaintiff' rule: defendants take victims as they find them. If a prior neck injury made you more vulnerable to the crash injury, that vulnerability doesn't reduce your recovery. What you can recover is the aggravation of your prior condition caused by the crash. This requires clear medical documentation comparing your pre-crash and post-crash condition, which is another reason prompt and thorough medical care matters."
  - q: "Should I accept the first settlement offer?"
    a: "Rarely. First offers from insurance adjusters are opening positions, not final offers. They're calculated to close the file quickly and cheaply. First offers on soft tissue claims often leave out the full cost of ongoing treatment, lost wages, or pain and suffering, because those totals aren't known yet early in treatment. Check any offer against your medical bills to date, any treatment your doctor still expects you to need, and your lost income. Get the offer in writing, don't respond immediately, and consult an attorney before accepting anything."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're sitting at a red light. Full stop. Then: impact. The other driver hit you from behind, and now your neck hurts, your car is crumpled, and someone at the insurance company is already calling to ask how you're feeling. That call isn't courtesy. It's strategy.

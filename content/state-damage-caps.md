@@ -2,9 +2,9 @@
 title: "State Non-Economic Damage Caps, All 50 States"
 slug: "state-damage-caps"
 date: 2026-06-10
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
 description: "A searchable, state-by-state reference table of non-economic damage caps in personal injury and medical malpractice cases. Understand your state's limits before settling."
 categories: ["Settlement Values"]
 faqs:

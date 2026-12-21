@@ -2,7 +2,7 @@
 
 # 2026-07-17 slug-change 301s (GSC 404 cleanup)
 /average-settlement-for-traumatic-brain-injury-2026/ /average-settlement-for-traumatic-brain-injury/ 301
-/whiplash-settlement-value-2026/ /average-settlement-for-whiplash-injury-2026/ 301
+/whiplash-settlement-value-2026/ /neck-injury-settlement-car-accident/ 301
 
 # 2026-07-18 structural cleanup 301s
 /author/ /about/ 301
@@ -34,7 +34,7 @@
 /how-long-to-settle-personal-injury-case/ /how-long-do-personal-injury-cases-take/ 301
 /personal-injury-claim-timeline-explained/ /how-long-do-personal-injury-cases-take/ 301
 /what-is-the-statute-of-limitations-for-personal-injury-claims/ /personal-injury-statute-of-limitations-by-state/ 301
-/car-accident-injury-claim-time-limit/ /how-long-after-a-car-accident-can-you-claim-an-injury/ 301
+/car-accident-injury-claim-time-limit/ /personal-injury-statute-of-limitations-by-state/ 301
 /what-to-do-immediately-after-a-car-accident-checklist/ /post-accident-checklist/ 301
 /what-to-do-immediately-after-an-accident/ /post-accident-checklist/ 301
 /taxes-on-personal-injury-settlement/ /is-personal-injury-settlement-taxable/ 301
@@ -52,15 +52,15 @@
 /what-is-pain-and-suffering-in-personal-injury/ /pain-and-suffering-calculation-formula/ 301
 /car-accident-pain-and-suffering-claim/ /pain-and-suffering-calculation-formula/ 301
 /average-personal-injury-settlement-amounts/ /personal-injury-settlement-calculator/ 301
-/whiplash-settlement-value/ /average-settlement-for-whiplash-injury-2026/ 301
+/whiplash-settlement-value/ /neck-injury-settlement-car-accident/ 301
 /traumatic-brain-injury-settlement-value/ /average-settlement-for-traumatic-brain-injury/ 301
 /how-much-compensation-for-spinal-cord-injury-lawsuit/ /permanent-disability-settlement-amounts/ 301
-/average-payout-for-soft-tissue-injury-car-accident/ /average-settlement-for-whiplash-injury-2026/ 301
+/average-payout-for-soft-tissue-injury-car-accident/ /neck-injury-settlement-car-accident/ 301
 /pedestrian-hit-by-a-car-injury-claim/ /pedestrian-accident-injury-claim/ 301
 /dog-bite-injury-claim-process/ /how-to-file-a-dog-bite-injury-claim/ 301
 /car-accident-injury-no-insurance-options/ /uninsured-motorist-claim-process/ 301
 /how-to-prove-fault-in-a-slip-and-fall-accident/ /slip-and-fall-injury-claim-process/ 301
-/average-slip-and-fall-settlement-at-grocery-store/ /supermarket-slip-and-fall-lawsuit/ 301
+/average-slip-and-fall-settlement-at-grocery-store/ /slip-and-fall-injury-claim-process/ 301
 /comparative-vs-contributory-negligence-explained/ /comparative-vs-contributory-negligence-states/ 301
 /what-to-do-when-workers-comp-denies-my-claim/ /workers-comp-denied-what-to-do/ 301
 /workers-comp-vs-personal-injury-lawsuit/ /workers-compensation-claim-process/ 301
@@ -73,7 +73,7 @@
 /social-media-addiction-as-personal-injury-what-the-2026-verdicts-mean/ /defective-product-injury-claim/ 301
 # 2026-12-10: trailing-slash variants (Cloudflare matches the slash exactly)
 /average-settlement-for-traumatic-brain-injury-2026 /average-settlement-for-traumatic-brain-injury/ 301
-/whiplash-settlement-value-2026 /average-settlement-for-whiplash-injury-2026/ 301
+/whiplash-settlement-value-2026 /neck-injury-settlement-car-accident/ 301
 /author /about/ 301
 /dr.-jennifer-marshall /about/ 301
 /categories/after-the-accident /categories/evidence-and-documentation/ 301
@@ -101,7 +101,7 @@
 /how-long-to-settle-personal-injury-case /how-long-do-personal-injury-cases-take/ 301
 /personal-injury-claim-timeline-explained /how-long-do-personal-injury-cases-take/ 301
 /what-is-the-statute-of-limitations-for-personal-injury-claims /personal-injury-statute-of-limitations-by-state/ 301
-/car-accident-injury-claim-time-limit /how-long-after-a-car-accident-can-you-claim-an-injury/ 301
+/car-accident-injury-claim-time-limit /personal-injury-statute-of-limitations-by-state/ 301
 /what-to-do-immediately-after-a-car-accident-checklist /post-accident-checklist/ 301
 /what-to-do-immediately-after-an-accident /post-accident-checklist/ 301
 /taxes-on-personal-injury-settlement /is-personal-injury-settlement-taxable/ 301
@@ -119,15 +119,15 @@
 /what-is-pain-and-suffering-in-personal-injury /pain-and-suffering-calculation-formula/ 301
 /car-accident-pain-and-suffering-claim /pain-and-suffering-calculation-formula/ 301
 /average-personal-injury-settlement-amounts /personal-injury-settlement-calculator/ 301
-/whiplash-settlement-value /average-settlement-for-whiplash-injury-2026/ 301
+/whiplash-settlement-value /neck-injury-settlement-car-accident/ 301
 /traumatic-brain-injury-settlement-value /average-settlement-for-traumatic-brain-injury/ 301
 /how-much-compensation-for-spinal-cord-injury-lawsuit /permanent-disability-settlement-amounts/ 301
-/average-payout-for-soft-tissue-injury-car-accident /average-settlement-for-whiplash-injury-2026/ 301
+/average-payout-for-soft-tissue-injury-car-accident /neck-injury-settlement-car-accident/ 301
 /pedestrian-hit-by-a-car-injury-claim /pedestrian-accident-injury-claim/ 301
 /dog-bite-injury-claim-process /how-to-file-a-dog-bite-injury-claim/ 301
 /car-accident-injury-no-insurance-options /uninsured-motorist-claim-process/ 301
 /how-to-prove-fault-in-a-slip-and-fall-accident /slip-and-fall-injury-claim-process/ 301
-/average-slip-and-fall-settlement-at-grocery-store /supermarket-slip-and-fall-lawsuit/ 301
+/average-slip-and-fall-settlement-at-grocery-store /slip-and-fall-injury-claim-process/ 301
 /comparative-vs-contributory-negligence-explained /comparative-vs-contributory-negligence-states/ 301
 /what-to-do-when-workers-comp-denies-my-claim /workers-comp-denied-what-to-do/ 301
 /workers-comp-vs-personal-injury-lawsuit /workers-compensation-claim-process/ 301
@@ -156,16 +156,16 @@
 /tags/small/ / 301
 /tags/small / 301
 # byline consolidation 2026-12-18
-/denise-wallace/ /editorial-team/ 301
-/denise-wallace /editorial-team/ 301
-/jennifer-harris/ /editorial-team/ 301
-/jennifer-harris /editorial-team/ 301
-/lisa-anderson/ /editorial-team/ 301
-/lisa-anderson /editorial-team/ 301
-/maya-rivera/ /editorial-team/ 301
-/maya-rivera /editorial-team/ 301
-/rachel-thompson/ /editorial-team/ 301
-/rachel-thompson /editorial-team/ 301
+/denise-wallace/ /stephen-brenish/ 301
+/denise-wallace /stephen-brenish/ 301
+/jennifer-harris/ /stephen-brenish/ 301
+/jennifer-harris /stephen-brenish/ 301
+/lisa-anderson/ /stephen-brenish/ 301
+/lisa-anderson /stephen-brenish/ 301
+/maya-rivera/ /stephen-brenish/ 301
+/maya-rivera /stephen-brenish/ 301
+/rachel-thompson/ /stephen-brenish/ 301
+/rachel-thompson /stephen-brenish/ 301
 # auto 2026-12-19: old URLs still requested (GA4 404 report)
 /tags/rear/ / 301
 /tags/rear / 301
@@ -185,8 +185,8 @@
 /ozempic-and-wegovy-injury-lawsuits-what-victims-need-to-know /defective-product-injury-claim/ 301
 /what-evidence-do-i-need-for-a-personal-injury-claim/ /how-to-document-injury-for-insurance-claim/ 301
 /what-evidence-do-i-need-for-a-personal-injury-claim /how-to-document-injury-for-insurance-claim/ 301
-/soft-tissue-injury-settlement-amounts/ /average-settlement-for-whiplash-injury-2026/ 301
-/soft-tissue-injury-settlement-amounts /average-settlement-for-whiplash-injury-2026/ 301
+/soft-tissue-injury-settlement-amounts/ /neck-injury-settlement-car-accident/ 301
+/soft-tissue-injury-settlement-amounts /neck-injury-settlement-car-accident/ 301
 /accident-with-an-uninsured-driver-what-to-do/ /uninsured-motorist-claim-process/ 301
 /accident-with-an-uninsured-driver-what-to-do /uninsured-motorist-claim-process/ 301
 /social-media-addiction-personal-injury-claims-explained/ /defective-product-injury-claim/ 301
@@ -217,10 +217,10 @@
 /signs-of-a-bad-personal-injury-lawyer /how-to-choose-the-best-personal-injury-lawyer-near-me/ 301
 /how-much-is-my-personal-injury-case-worth/ /personal-injury-settlement-calculator/ 301
 /how-much-is-my-personal-injury-case-worth /personal-injury-settlement-calculator/ 301
-/parking-lot-slip-and-fall-injury/ /wet-floor-slip-and-fall-injury/ 301
-/parking-lot-slip-and-fall-injury /wet-floor-slip-and-fall-injury/ 301
-/slip-and-fall-on-stairs-injury/ /wet-floor-slip-and-fall-injury/ 301
-/slip-and-fall-on-stairs-injury /wet-floor-slip-and-fall-injury/ 301
+/parking-lot-slip-and-fall-injury/ /slip-and-fall-injury-claim-process/ 301
+/parking-lot-slip-and-fall-injury /slip-and-fall-injury-claim-process/ 301
+/slip-and-fall-on-stairs-injury/ /slip-and-fall-injury-claim-process/ 301
+/slip-and-fall-on-stairs-injury /slip-and-fall-injury-claim-process/ 301
 /photos-evidence-slip-and-fall-accident/ /slip-and-fall-injury-claim-process/ 301
 /photos-evidence-slip-and-fall-accident /slip-and-fall-injury-claim-process/ 301
 /accident-scene-photos-what-to-take/ /how-to-document-injury-for-insurance-claim/ 301
@@ -237,8 +237,8 @@
 /what-to-do-after-a-car-accident-injury /post-accident-checklist/ 301
 /how-personal-injury-settlements-work/ /personal-injury-claim-process-step-by-step/ 301
 /how-personal-injury-settlements-work /personal-injury-claim-process-step-by-step/ 301
-/property-owner-liability-slip-and-fall/ /wet-floor-slip-and-fall-injury/ 301
-/property-owner-liability-slip-and-fall /wet-floor-slip-and-fall-injury/ 301
+/property-owner-liability-slip-and-fall/ /slip-and-fall-injury-claim-process/ 301
+/property-owner-liability-slip-and-fall /slip-and-fall-injury-claim-process/ 301
 /car-accident-injury-claim-tips/ /how-to-negotiate-higher-personal-injury-settlement/ 301
 /car-accident-injury-claim-tips /how-to-negotiate-higher-personal-injury-settlement/ 301
 /headaches-after-a-car-accident-when-to-worry/ /delayed-injury-symptoms-after-car-accident/ 301
@@ -309,8 +309,8 @@
 /dog-bite-laws-by-state /how-to-file-a-dog-bite-injury-claim/ 301
 /how-injury-settlement-money-is-paid/ /structured-settlement-vs-lump-sum-injury/ 301
 /how-injury-settlement-money-is-paid /structured-settlement-vs-lump-sum-injury/ 301
-/how-long-does-whiplash-take-to-heal/ /average-settlement-for-whiplash-injury-2026/ 301
-/how-long-does-whiplash-take-to-heal /average-settlement-for-whiplash-injury-2026/ 301
+/how-long-does-whiplash-take-to-heal/ /neck-injury-settlement-car-accident/ 301
+/how-long-does-whiplash-take-to-heal /neck-injury-settlement-car-accident/ 301
 /how-much-compensation-for-ankle-ligament-damage/ /broken-bone-injury-settlement-average/ 301
 /how-much-compensation-for-ankle-ligament-damage /broken-bone-injury-settlement-average/ 301
 /how-much-is-a-herniated-disc-settlement-worth/ /back-injury-settlement-amounts-car-accident/ 301
@@ -351,8 +351,8 @@
 /slip-and-fall-claim-denied /slip-and-fall-injury-claim-process/ 301
 /spinal-cord-injury-settlement/ /permanent-disability-settlement-amounts/ 301
 /spinal-cord-injury-settlement /permanent-disability-settlement-amounts/ 301
-/statute-of-limitations-vs-statute-of-repose/ /how-long-after-a-car-accident-can-you-claim-an-injury/ 301
-/statute-of-limitations-vs-statute-of-repose /how-long-after-a-car-accident-can-you-claim-an-injury/ 301
+/statute-of-limitations-vs-statute-of-repose/ /personal-injury-statute-of-limitations-by-state/ 301
+/statute-of-limitations-vs-statute-of-repose /personal-injury-statute-of-limitations-by-state/ 301
 /stomach-pain-days-after-a-car-accident/ /delayed-injury-symptoms-after-car-accident/ 301
 /stomach-pain-days-after-a-car-accident /delayed-injury-symptoms-after-car-accident/ 301
 /surveillance-video-accident-claim/ /how-to-document-injury-for-insurance-claim/ 301
@@ -379,3 +379,13 @@
 /categories/case-outcomes /categories/settlement-values/ 301
 /could-you-have-a-personal-injury-claim/ /do-i-have-a-case/ 301
 /could-you-have-a-personal-injury-claim /do-i-have-a-case/ 301
+/editorial-team/ /stephen-brenish/ 301
+/editorial-team /stephen-brenish/ 301
+/how-long-after-a-car-accident-can-you-claim-an-injury/ /personal-injury-statute-of-limitations-by-state/ 301
+/how-long-after-a-car-accident-can-you-claim-an-injury /personal-injury-statute-of-limitations-by-state/ 301
+/average-settlement-for-whiplash-injury-2026/ /neck-injury-settlement-car-accident/ 301
+/average-settlement-for-whiplash-injury-2026 /neck-injury-settlement-car-accident/ 301
+/wet-floor-slip-and-fall-injury/ /slip-and-fall-injury-claim-process/ 301
+/wet-floor-slip-and-fall-injury /slip-and-fall-injury-claim-process/ 301
+/supermarket-slip-and-fall-lawsuit/ /slip-and-fall-injury-claim-process/ 301
+/supermarket-slip-and-fall-lawsuit /slip-and-fall-injury-claim-process/ 301

@@ -7,10 +7,10 @@ description: "Neck pain lingering weeks after a car accident? Learn why it happe
 image: "/img/heroes/4506165.jpg"
 categories: ["Injury Symptoms"]
 tags: ["whiplash", "car accident", "delayed symptoms"]
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 slug: "neck-pain-after-car-accident-not-going-away"
 affiliate_disclosure: true
 faqs:
@@ -30,7 +30,7 @@ Persistent neck pain after a car accident sits in a strange medical no-man's-lan
 
 Here's what the standard articles skip: a significant portion of people who suffer whiplash-type injuries don't recover in the six-to-twelve week window that [insurance companies](/pain-and-suffering-calculation-formula/) love to cite. Many whiplash patients report persistent symptoms beyond a year. That matters enormously for your medical treatment decisions and, frankly, for how you handle your insurance claim.
 
-Insurers sometimes try to close soft tissue claims early, using "[soft tissue injury](/average-settlement-for-whiplash-injury-2026/) resolves with conservative care" as the rationale, regardless of what the claimant was actually experiencing. That isn't medicine. It's a billing assumption dressed up as a prognosis.
+Insurers sometimes try to close soft tissue claims early, using "[soft tissue injury](/neck-injury-settlement-car-accident/) resolves with conservative care" as the rationale, regardless of what the claimant was actually experiencing. That isn't medicine. It's a billing assumption dressed up as a prognosis.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Many people with whiplash still have some symptoms months after the crash, so plan for a longer recovery than the first offer assumes.</li><li style="margin:5px 0">"Soft tissue" doesn't mean minor, ligament and disc injuries often don't appear on standard X-rays.</li><li style="margin:5px 0">Continuing to treat and document is the single most important thing you can do for your health and your claim.</li><li style="margin:5px 0">Settling before you reach maximum medical improvement risks leaving significant compensation on the table.</li><li style="margin:5px 0">A physiatrist or spine specialist referral, not just a general practitioner, is the diagnostic step most people skip.</li></ul></div>
 

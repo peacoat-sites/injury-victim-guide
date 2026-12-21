@@ -6,10 +6,10 @@ description: "Georgia's tort reform law is transforming injury claims with new c
 image: "/img/heroes/5673498.jpg"
 categories: ["trending"]
 tags: ["negligence laws", "settlement amounts"]
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 slug: "how-georgias-tort-reform-law-is-changing-injury-claims-right-now"
 affiliate_disclosure: true
 ---

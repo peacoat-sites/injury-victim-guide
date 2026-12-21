@@ -21,10 +21,10 @@ faqs:
     a: "Keep everything: the incident report, photos of the scene and your injuries, medical records and bills, prescription receipts, correspondence with the property owner or their insurer, records of missed work, and any written statements from witnesses. A medical records organizer, available at office supply stores or on Amazon (this site may earn a commission), can help you keep everything in one place from day one. Organization isn't glamorous, but documentation is what lets you prove each part of your losses, and a claim with clear records is much harder for an insurer to discount than one that relies on memory."
   - q: "What reduces a slip and fall settlement?"
     a: "Common reducers include being partly at fault under comparative or contributory negligence, gaps in medical treatment, pre-existing conditions in the injured area, and low insurance policy limits on the defendant's side."
-author: "Injury Victim Guide Editorial Team"
-author_slug: "editorial-team"
-author_title: "Editorial team"
-author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
+author: "Stephen Brenish"
+author_slug: "stephen-brenish"
+author_title: "Publisher (not an attorney)"
+author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 lastmod: 2026-12-21T16:00:00Z
 ---
 When a broken drainage pipe causes a slip and fall, you might find yourself soaking wet with a throbbing ankle and an incident report form in hand, already wondering what your claim is worth. Settlement amounts vary widely, and understanding why matters for getting fair compensation. The number that shows up on a settlement check varies wildly, and understanding why is the most useful thing you can do right now.
@@ -63,7 +63,7 @@ If you want to understand what your case might be worth, think about it in two c
 A few factors that can significantly increase a settlement:
 
 - Severe or permanent injuries, particularly those involving the spine, head, or joints
-- Clear negligence by the [property owner](/wet-floor-slip-and-fall-injury/), especially if they had prior notice of the hazard
+- Clear negligence by the [property owner](/slip-and-fall-injury-claim-process/), especially if they had prior notice of the hazard
 - Evidence the property owner tried to cover up or ignore the dangerous condition
 - Strong witness testimony or video surveillance footage
 - High pre-injury income or an occupation that requires physical ability
@@ -79,7 +79,7 @@ Factors that can reduce a settlement:
 
 This is the part most people learn about too late. Most states use some version of **comparative negligence**, which means if you were partially at fault for your fall, your settlement gets reduced proportionally. A few states still use **contributory negligence**, which is far harsher: if you were even 1% at fault, you may recover nothing.
 
-Here's how it plays out in practice. Say you fell on a [wet floor in a restaurant](/wet-floor-slip-and-fall-injury/) where a pipe had been leaking for three days and nobody fixed it. You were also looking at your phone instead of where you were going. In a comparative negligence state, a jury might decide you were 25% at fault. If your damages were valued at $100,000, you'd recover $75,000. In the handful of contributory negligence states, that same 25% finding might zero out your recovery entirely.
+Here's how it plays out in practice. Say you fell on a [wet floor in a restaurant](/slip-and-fall-injury-claim-process/) where a pipe had been leaking for three days and nobody fixed it. You were also looking at your phone instead of where you were going. In a comparative negligence state, a jury might decide you were 25% at fault. If your damages were valued at $100,000, you'd recover $75,000. In the handful of contributory negligence states, that same 25% finding might zero out your recovery entirely.
 
 Insurance adjusters know exactly which state you're in and they'll use the fault system to their advantage from the very first call. They may ask you questions that seem casual but are designed to get you to admit partial responsibility. "Were you in a hurry?" "Were you paying attention?" "Had you been there before and seen the floor was sometimes wet?" These aren't friendly questions. They're claim management.
 
