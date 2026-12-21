@@ -1,0 +1,17 @@
+{
+ "steps": {
+  "title": "Protect yourself after an approval",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "Note names, dates, claim numbers",
+   "Read before you sign",
+   "Wait before expensive decisions"
+  ],
+  "watch": {
+   "4": "If fraud or misrepresentation is alleged, don't give another recorded statement or sign anything before getting legal advice.",
+   "1": "Suppose a health insurer preauthorizes a $40,000 procedure on March 1."
+  }
+ }
+}
