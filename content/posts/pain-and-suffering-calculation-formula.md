@@ -2,7 +2,7 @@
 title: "How Is Pain and Suffering Calculated in an Injury Claim?"
 date: 2026-05-26T01:39:34.253128+00:00
 draft: false
-description: "Pain and suffering is usually calculated by multiplying economic damages by 1.5 to 5 or using a daily rate. Learn both methods and what changes the number."
+description: "Pain and suffering is usually economic damages times 1.5 to 5, or a daily rate times days affected. See examples and what moves the number."
 image: "/img/heroes/7298879.jpg"
 categories: ["Settlement Values"]
 tags: ["pain and suffering", "settlement amounts", "insurance tactics"]
@@ -19,11 +19,13 @@ faqs:
    a: "If you're found partially at fault, most states reduce your total damages by your percentage of fault. In a pure comparative negligence state, you can recover even if you're 99% at fault (though your recovery is minimal). In a modified comparative negligence state, you're typically barred from recovery if you're 50% or 51% or more at fault, depending on the state. Check your state's specific rules."
  - q: "What if the insurance company uses software to calculate my damages?"
    a: "Many large insurers use programs like Colossus to generate settlement ranges. These systems weigh coded inputs from your medical records and apply internal multipliers. The problem is that the output is only as good as the data entered, and adjusters often enter conservative values. An attorney familiar with these systems can identify when a software-generated offer undervalues your claim."
+ - q: "Does a gap in medical treatment lower pain and suffering damages?"
+   a: "Yes, it can. Adjusters often read a gap in treatment as a sign that the injury was not that serious, which can pull the multiplier down. Following the doctor's treatment plan and attending appointments consistently helps protect the claim."
 author: "Injury Victim Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 ---
 **Pain and suffering is usually calculated by multiplying your economic damages (medical bills, lost wages, and out-of-pocket costs) by a number between 1.5 and 5, or by assigning a daily dollar amount and multiplying it by the days you were affected.** No universal law sets the method, so it varies by state, insurer, and attorney. Minor soft tissue injuries tend to fall near 1.5 to 2, while serious injuries with permanent limitations can reach 4 or 5, and sometimes higher.
 
@@ -66,6 +68,23 @@ If you suffered significantly for 180 days and the per diem rate is $200, that's
 The per diem method works best for injuries with a clear endpoint. For permanent injuries, it becomes harder to apply because you'd be projecting suffering across potentially decades of life. In those situations, attorneys typically combine per diem calculations with life expectancy tables to build a complete picture.
 
 Understanding how adjusters approach these formulas matters. The breakdown of [how insurance companies calculate settlements](/pain-and-suffering-calculation-formula/) explains the internal logic insurers use, which is often different from what they tell you.
+
+## Multiplier or per diem: which method calculates pain and suffering?
+
+Pain and suffering is calculated in one of two main ways: economic damages multiplied by a number from 1.5 to 5, or a daily dollar amount multiplied by the days the injury affected you. No law requires one method, so the choice depends on the state, the insurer, and the attorney.
+
+| | Multiplier method | Per diem method |
+| --- | --- | --- |
+| Formula | Medical bills, lost wages, and out-of-pocket costs × 1.5 to 5 | Daily rate × days affected |
+| Example | $30,000 × 3 = $90,000 | $200 × 180 days = $36,000 |
+| Works best for | Most claims, from minor to serious injuries | Injuries with a clear recovery endpoint |
+| Weak spot | The multiplier is a judgment call tied to severity and documentation | Hard to apply to permanent injuries without life expectancy tables |
+
+In the multiplier example, the $90,000 for pain and suffering plus the $30,000 in economic damages gives a total claim value of $120,000.
+
+A common way to set the daily rate is to use your daily wage as a reference point. Attorneys argue that if a day of work is worth $200, a day lived in pain is worth at least that much.
+
+Because the two methods produce different numbers, running both gives a realistic range. An insurer's offer that falls below even the conservative end of that range is a reason to push back or speak with an attorney.
 
 ## Factors That Move the Number Up or Down
 

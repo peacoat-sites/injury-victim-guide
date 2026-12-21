@@ -2,7 +2,7 @@
 title: "How to Choose a Personal Injury Lawyer You Can Trust"
 date: 2026-06-30T13:16:42.867673+00:00
 draft: false
-description: "Choose a personal injury lawyer who focuses on injury cases, is licensed in your state, and explains fees clearly. Compare free consultations and red flags."
+description: "Choose a personal injury lawyer by checking PI focus, state license, trial record, and fee terms, then compare at least three free consultations."
 image: "/img/heroes/4427430.jpg"
 categories: ["Finding an Attorney"]
 tags: ["choosing a lawyer", "lawsuit process"]
@@ -23,7 +23,9 @@ faqs:
    a: "Every state bar association maintains a public directory. Search '[your state] state bar attorney search' and you can confirm licensure, standing, and any disciplinary history in about two minutes. Do this. It's free and takes less time than checking a restaurant on Yelp."
  - q: "Can I switch lawyers if I'm unhappy with the one I hired?"
    a: "Yes, though there are practical complications. If you fire your attorney, they typically have a lien on the case for the work they've already done, and your new attorney will need to negotiate that. It's not a reason to stay with someone who's failing you, but it's worth understanding before you make the switch. New counsel can usually help you navigate it."
-lastmod: 2026-12-14T16:00:00Z
+ - q: "What is a typical contingency fee for a personal injury lawyer?"
+   a: "Typically 33% if the case settles before trial, and often 40% or more if it goes to litigation. The percentage can sometimes be negotiated, and it matters whether the fee is figured before or after case expenses are deducted."
+lastmod: 2026-12-21T16:00:00Z
 ---
 
 **Choose a personal injury lawyer who focuses on injury cases, is licensed in your state, and has a track record with claims like yours, not simply the closest or most heavily advertised firm.** Ask who will actually handle the case, whether the fee is calculated before or after expenses, and whether the lawyer has taken cases to trial, since insurers notice which attorneys litigate. Fee terms and court practices vary by state, so compare several free consultations before signing.
@@ -31,6 +33,19 @@ lastmod: 2026-12-14T16:00:00Z
 The rest of this article explains when location matters, how contingency fees work, which questions to ask in a consultation, what good and bad hiring looks like, and which red flags mean walking away.
 
 ---
+
+## How to choose a personal injury lawyer step by step
+
+Choose a lawyer who focuses on personal injury, is licensed in your state, and has a track record with claims like yours, then compare at least three free consultations before signing. A simple order to follow:
+
+1. **Search by specialty first, location second.** A general practitioner who does "a little of everything" is not the right match against a full-time insurance defense team. The best fit is a PI-focused attorney licensed in your state with some presence in your region.
+2. **Screen ratings and reviews.** Bar ratings and Martindale-Hubbell scores are a floor, not a ceiling. On Google and Avvo, read for patterns, such as several reviewers mentioning poor communication.
+3. **Meet at least three attorneys.** Consultations are free, and signing with the first firm out of overwhelm is a common mistake.
+4. **Ask about the work itself.** Cover how many PI cases they handle, who will actually run your case, and when they last tried a case. Insurers notice which lawyers litigate.
+5. **Pin down the fee in writing.** Contingency fees are typically 33% before trial and often 40% or more in litigation. Ask whether the fee is calculated before or after expenses, and whether you owe expenses if the case loses.
+6. **Walk away from red flags.** These include guaranteed outcomes, pressure to sign at the first meeting, vague fee answers, and discouraging a second opinion.
+
+Fee terms and court practices vary by state, so confirm the details for your location.
 
 ## What "Near Me" Actually Means (and When It Doesn't Matter)
 
