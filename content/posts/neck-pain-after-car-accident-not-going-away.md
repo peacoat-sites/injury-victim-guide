@@ -23,7 +23,7 @@ faqs:
   - q: "Should I keep going to physical therapy if it doesn't seem to be working?"
     a: "Not the same physical therapy, no. If you've done eight-plus weeks of a passive, modality-heavy PT program without measurable functional improvement, that's not evidence that PT can't help you; it's evidence that the specific approach isn't working. A good physiatrist can re-evaluate and prescribe a more targeted active rehabilitation program, or determine that PT alone isn't the right primary treatment at this stage."
   - q: "Does ongoing neck pain affect the value of my injury claim?"
-    a: "Significantly, yes. Persistent pain that's well-documented, causally linked to the accident, and being actively treated is worth substantially more than a resolved soft tissue injury. The key words are 'well-documented' and 'causally linked.' This is where gaps in treatment, lack of specialist records, and failure to do appropriate diagnostic imaging can genuinely hurt you, separate from the health impact of undertreatment. Both your body and your claim benefit from consistent, documented, escalating care."
+    a: "Significantly, yes. Persistent pain that's well-documented, causally linked to the accident, and being actively treated is worth substantially more than a resolved soft tissue injury. The key words are 'well-documented' and 'causally linked.' This is where gaps in treatment, lack of specialist records, and failure to do appropriate diagnostic imaging can hurt you, separate from the health impact of undertreatment. Both your body and your claim benefit from consistent, documented, escalating care."
 ---
 
 Persistent neck pain after a car accident sits in a strange medical no-man's-land. Doctors reassure you it'll resolve. The [insurance adjuster](/what-to-say-to-an-insurance-adjuster-after-an-accident/) sends a lowball offer based on a two-week recovery estimate. Weeks become months, and you're still waking up at 3 a.m. because you can't find a position that doesn't hurt. Most of what you read online treats this like a routine inconvenience. It isn't.
@@ -44,11 +44,11 @@ The most commonly missed diagnosis in the immediate aftermath is facet joint inj
 
 Disc injuries are the other big one. A herniated cervical disc can be asymptomatic at first and become progressively symptomatic as inflammation develops over the following weeks. If your pain started mild and got worse around weeks three to six, not better, that's a red flag worth discussing with a spine specialist, not a general practitioner.
 
-Ligament laxity is less discussed but genuinely nasty. The ligaments that stabilize your cervical vertebrae can be overstretched without tearing completely, which means they show as "normal" on imaging while leaving you with a structurally unstable segment that aches constantly and flares with any sustained posture. In documented cases, this type of injury has gone unidentified for eighteen months or more. By that point, the injured person had typically been told by multiple adjusters that their ongoing symptoms were "not causally related" to the accident.
+Ligament laxity is less discussed but nasty. The ligaments that stabilize your cervical vertebrae can be overstretched without tearing completely, which means they show as "normal" on imaging while leaving you with a structurally unstable segment that aches constantly and flares with any sustained posture. In documented cases, this type of injury has gone unidentified for eighteen months or more. By that point, the injured person had typically been told by multiple adjusters that their ongoing symptoms were "not causally related" to the accident.
 
 ## What the Insurance Company Is Doing With Your Claim Right Now
 
-Let me be blunt. If your neck pain is still present at ninety days post-accident, the claims department has likely already flagged your file for closer scrutiny or a medical review. This is standard. It doesn't mean they think you're lying. It means the file has moved from "routine" to "reserves may need to increase," and someone is now paying attention to every treatment note looking for inconsistencies.
+To put it bluntly: if neck pain is still present at ninety days post-accident, the claims department has likely already flagged the file for closer scrutiny or a medical review. This is standard. It doesn't mean they think the claimant is lying. It means the file has moved from "routine" to "reserves may need to increase," and someone is now paying attention to every treatment note looking for inconsistencies.
 
 A few things that adjusters specifically watch for in prolonged soft-tissue claims:
 
@@ -99,11 +99,11 @@ The contrast matters. Earlier specialist involvement doesn't just get you better
 
 ## Your Claim and Your Timeline
 
-One point that cannot be stressed enough: do not settle before you reach maximum medical improvement (MMI). MMI means your condition has stabilized and your treating physician doesn't expect significant further improvement. That is the only rational point at which you can meaningfully calculate your damages, because before MMI you genuinely don't know what ongoing care you'll need, what your functional limitations will be, or whether you'll need future procedures.
+One point that cannot be stressed enough: do not settle before you reach maximum medical improvement (MMI). MMI means your condition has stabilized and your treating physician doesn't expect significant further improvement. That is the only rational point at which you can meaningfully calculate your damages, because before MMI you don't know what ongoing care you'll need, what your functional limitations will be, or whether you'll need future procedures.
 
 Insurance companies know this and they apply pressure anyway. Recorded statements, "courtesy calls" from adjusters, letters suggesting the offer expires, all of it is designed to get you to settle while you're still injured and uncertain. A third-party letter from an adjuster on day forty-five is not a deadline for your recovery.
 
-If your neck pain is genuinely not resolving, you're probably past the point where handling your own claim makes sense. The right attorney fit varies by jurisdiction and case type, but a personal injury attorney consultation is typically free and non-binding. At minimum, go into it knowing your medical treatment history, your documented gaps (if any), and what diagnostic workup has or hasn't been done.
+If your neck pain is not resolving, you're probably past the point where handling your own claim makes sense. The right attorney fit varies by jurisdiction and case type, but a personal injury attorney consultation is typically free and non-binding. At minimum, go into it knowing your medical treatment history, your documented gaps (if any), and what diagnostic workup has or hasn't been done.
 
 ---
 

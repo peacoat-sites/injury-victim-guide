@@ -12,7 +12,7 @@ faqs:
  - q: "What is the average settlement for a mild traumatic brain injury in 2026?"
    a: "Mild TBI settlements vary enormously, from roughly $20,000 to $300,000 or more, depending on the strength of documentation, liability facts, insurance coverage available, and whether the injury caused lasting functional impairment. The cases at the higher end almost always involve well-documented persistent symptoms, credible expert testimony, and real economic loss like missed work."
  - q: "Does a TBI settlement go through trial or settle out of court?"
-   a: "The large majority of TBI claims, probably 90% to 95%, resolve before trial. That said, the credible threat of trial is often what forces a fair offer. Cases that settle quickly and quietly frequently settle low. Having an attorney willing to file and litigate is not just a formality, it genuinely changes what insurers offer."
+   a: "The large majority of TBI claims, probably 90% to 95%, resolve before trial. That said, the credible threat of trial is often what forces a fair offer. Cases that settle quickly and quietly frequently settle low. Having an attorney willing to file and litigate is not just a formality, it changes what insurers offer."
  - q: "How long does it take to settle a traumatic brain injury claim?"
    a: "Realistically, anywhere from 12 months for simpler cases to 4 or 5 years for complex litigation. Severity of injury, disputes over liability, the need for long-term medical records, and the specific defendant's litigation style all affect the timeline. Don't let anyone promise you a fast resolution on a serious brain injury case."
  - q: "Can I be compensated for cognitive and emotional changes, not just physical ones?"
@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Nobody can tell you what your traumatic brain injury case is worth. Not a personal injury attorney you found at 2 a.m., not a settlement calculator you stumbled across online. What this guide can do is explain why most of what you'll read about "average TBI settlements" is either dangerously misleading or so vague it's useless, and give you a more honest picture of what actually drives value.
 
-Let me start with the number everyone wants: studies and jury verdict databases consistently show TBI settlements ranging from under $100,000 for mild cases to well over $10 million for severe ones. A 2023 analysis by Jury Verdict Research put the median plaintiff verdict in [traumatic brain injury cases](/average-settlement-for-traumatic-brain-injury/) at roughly $1.2 million. That sounds impressive until you understand what that number actually means, where it comes from, and why it probably tells you almost nothing about your specific situation.
+The number everyone wants comes first: studies and jury verdict databases consistently show TBI settlements ranging from under $100,000 for mild cases to well over $10 million for severe ones. A 2023 analysis by Jury Verdict Research put the median plaintiff verdict in [traumatic brain injury cases](/average-settlement-for-traumatic-brain-injury/) at roughly $1.2 million. That sounds impressive until the meaning of that number, where it comes from, and why it probably says almost nothing about a specific situation are understood.
 
 ---
 
@@ -72,7 +72,7 @@ Forget the average. These are the variables that actually determine where your c
 
 The mild TBI category deserves extra attention, because it is where claimants face the most confusion and the most unfair outcomes.
 
-The research on mild TBI outcomes is genuinely mixed. Most people with a concussion recover fully within weeks. A meaningful subset, estimates range from 15% to 30% depending on the study, develop what's called Persistent Post-Concussion Syndrome, a cluster of symptoms including headaches, cognitive fog, light sensitivity, irritability, and sleep disruption that can last months or years. The problem is that there's no blood test for this. There's no scan. It lives in reported symptoms and functional testing.
+The research on mild TBI outcomes is mixed. Most people with a concussion recover fully within weeks. A meaningful subset (estimates range from 15% to 30% depending on the study) develop what's called Persistent Post-Concussion Syndrome, a cluster of symptoms including headaches, cognitive fog, light sensitivity, irritability, and sleep disruption that can last months or years. The problem is that there's no blood test for this. There's no scan. It lives in reported symptoms and functional testing.
 
 Insurance companies have spent decades building defenses around this ambiguity. Adjusters are trained to look for pre-existing conditions, prior head injuries, anxiety and depression diagnoses (which overlap symptomatically with PCS), and gaps in treatment. Before you talk to anyone, check your own records for each of those four items and ask your doctor to address them in writing. None of this means the injury isn't real. It means the claim requires more proof, more documentation, and frankly more experienced legal representation.
 

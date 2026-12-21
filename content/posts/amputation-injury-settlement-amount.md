@@ -48,7 +48,7 @@ This article covers what actually shapes an amputation settlement, what the insu
 
 You'll find articles claiming amputation settlements average anywhere from $500,000 to over $2 million. Those ranges aren't wrong. They're just nearly useless for your situation.
 
-The variation is genuinely enormous. A 28-year-old electrician who loses a dominant hand in a workplace accident has a completely different claim than a 67-year-old retiree who loses a toe to a defective product. Both are amputations. The settlement spread between them could be ten to one.
+The variation is enormous. A 28-year-old electrician who loses a dominant hand in a workplace accident has a completely different claim than a 67-year-old retiree who loses a toe to a defective product. Both are amputations. The settlement spread between them could be ten to one.
 
 What drives that gap? A few specific things matter far more than the rest.
 

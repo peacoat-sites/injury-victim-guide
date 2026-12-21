@@ -14,11 +14,11 @@ faqs:
  - q: "Can I sue my employer if workers' comp is denied?"
    a: "Usually no. Workers' comp is what's called an 'exclusive remedy' in most states, meaning you give up the right to sue your employer in exchange for the no-fault benefits system. The exceptions are narrow: intentional harm by the employer, or situations where a third party (like equipment manufacturer) caused the injury. An attorney can tell you quickly whether an exception applies to your situation."
  - q: "What if I missed the appeal deadline?"
-   a: "This is genuinely difficult, and I won't soften it. Most states have very limited exceptions for missed deadlines, typically fraud by the carrier or a documented medical incapacity that prevented you from filing. Talk to a workers' comp attorney immediately. There may be options, but the window closes fast."
+   a: "This is difficult, and it should not be softened. Most states have very limited exceptions for missed deadlines, typically fraud by the carrier or a documented medical incapacity that prevented you from filing. Talk to a workers' comp attorney immediately. There may be options, but the window closes fast."
  - q: "Will getting an attorney make my employer angry?"
    a: "Probably not in the way you're worried about. Most employers have workers' comp insurance specifically so that the carrier handles claims, not them personally. The adversarial relationship is usually between you and the insurer, not you and your boss. That said, workplace dynamics are real, and you know your situation better than anyone."
  - q: "Do I need a workers' comp attorney specifically, or will any personal injury lawyer do?"
-   a: "Workers' comp law is genuinely specialized. The rules, deadlines, fee structures, and hearing procedures are completely different from a car accident case or slip and fall. A general personal injury attorney can point you in the right direction, but for the actual appeal, find someone who does workers' comp regularly. It makes a real difference."
+   a: "Workers' comp law is specialized. The rules, deadlines, fee structures, and hearing procedures are completely different from a car accident case or slip and fall. A general personal injury attorney can point you in the right direction, but for the actual appeal, find someone who does workers' comp regularly. It makes a real difference."
 author: "Injury Victim Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -69,7 +69,7 @@ Medical evidence is the spine of a workers' comp case. If your treating physicia
 
 See your own doctor. A specialist, ideally. Ask them specifically to document the causal link between your job duties and your injury. That phrase, "causally related to occupational exposure" or something close to it, needs to appear in your medical records. Doctors aren't always trained to write workers' comp-friendly documentation. You may need to explain what you need. That's not coaching the testimony; that's asking for complete records.
 
-If the carrier sent you to an IME doctor, understand what that is: a physician paid by the insurance company to evaluate you. I'm not saying they're all dishonest. But their financial relationship with the carrier is a real thing, and [studies on IME bias in workers' comp cases](https://www.cdc.gov/injury/wisqars/) have consistently found that IME physicians side with the paying party at rates that should raise eyebrows. You're allowed to challenge that report. With the right independent medical opinion on your side, you can.
+If the carrier sent you to an IME doctor, understand what that is: a physician paid by the insurance company to evaluate you. That is not to say they're all dishonest. But their financial relationship with the carrier is a real thing, and [studies on IME bias in workers' comp cases](https://www.cdc.gov/injury/wisqars/) have consistently found that IME physicians side with the paying party at rates that should raise eyebrows. You're allowed to challenge that report. With the right independent medical opinion on your side, you can.
 
 ---
 
@@ -77,7 +77,7 @@ If the carrier sent you to an IME doctor, understand what that is: a physician p
 
 Most denied workers' comp claims that are worth fighting are worth fighting with an attorney.
 
-I know that's not what everyone wants to hear. Attorneys take a fee, typically 10 to 20 percent of your settlement or award (states cap this, and approval is usually required by the workers' comp board). That's real money. But here's the math that matters: studies consistently show represented claimants receive significantly higher settlements than unrepresented ones, often enough to more than cover the fee. You're also not paying out of pocket in most cases. Workers' comp attorneys work on contingency, meaning they get paid when you do, not before.
+That may not be what everyone wants to hear. Attorneys take a fee, typically 10 to 20 percent of your settlement or award (states cap this, and approval is usually required by the workers' comp board). That's real money. But here's the math that matters: studies consistently show represented claimants receive significantly higher settlements than unrepresented ones, often enough to more than cover the fee. You're also not paying out of pocket in most cases. Workers' comp attorneys work on contingency, meaning they get paid when you do, not before.
 
 When you probably can handle it yourself: the denial is purely procedural (late filing, missing form), the facts are completely undisputed, and the fix is straightforward documentation. That's a narrow category.
 
@@ -93,9 +93,9 @@ The formal appeal (called a petition, a request for hearing, or a similar name d
 
 You file a written objection or request for hearing within the deadline. The carrier responds. There's usually a period of information exchange, essentially both sides sharing their evidence. Then a hearing before a workers' compensation judge or administrative law judge, where both sides present their case. The judge issues a decision. You can often appeal further if needed.
 
-This isn't a courtroom drama. It's usually a relatively informal administrative hearing. But "informal" doesn't mean "low stakes," and it definitely doesn't mean "unprepared is fine." Bring everything: your original incident report, all medical records, any witness statements from coworkers, photos of the scene, pay stubs showing your employment status. A personal injury documentation journal can be genuinely useful here for tracking dates, symptoms, and conversations. Something like the [Personal Injury Journal on Amazon](https://www.amazon.com/s?k=personal+injury+journal) (the site may earn a small commission if you purchase through that link) is a $10 investment that keeps your records organized in a format that's easy to present.
+This isn't a courtroom drama. It's usually a relatively informal administrative hearing. But "informal" doesn't mean "low stakes," and it definitely doesn't mean "unprepared is fine." Bring everything: your original incident report, all medical records, any witness statements from coworkers, photos of the scene, pay stubs showing your employment status. A personal injury documentation journal can be useful here for tracking dates, symptoms, and conversations. Something like the [Personal Injury Journal on Amazon](https://www.amazon.com/s?k=personal+injury+journal) (the site may earn a small commission if you purchase through that link) is a $10 investment that keeps your records organized in a format that's easy to present.
 
-One thing that surprises people: at the hearing, you can often submit new medical evidence that wasn't part of the original claim file. If you got that independent medical opinion I mentioned earlier, this is where it actually matters most.
+One thing that surprises people: at the hearing, you can often submit new medical evidence that wasn't part of the original claim file. If you got that independent medical opinion mentioned earlier, this is where it actually matters most.
 
 ---
 
@@ -103,7 +103,7 @@ One thing that surprises people: at the hearing, you can often submit new medica
 
 The honest answer is: it depends on how long this takes.
 
-If your wage loss benefits were denied along with medical, you have no income replacement coming from workers' comp while the appeal is pending. That's brutal, and I won't pretend it isn't. Your options while you wait include short-term disability insurance, if you have it through your employer. It's worth checking your benefits paperwork immediately. State disability programs exist in a handful of states (California, New York, New Jersey, Hawaii, Rhode Island, and Washington have the most developed programs). If your injury is serious enough and long-lasting enough, Social Security Disability Insurance may be an option, though that process is slow.
+If your wage loss benefits were denied along with medical, there is no income replacement coming from workers' comp while the appeal is pending. That's brutal, and it would be wrong to pretend otherwise. Options while waiting include short-term disability insurance, if it is available through an employer. It's worth checking benefits paperwork immediately. State disability programs exist in a handful of states (California, New York, New Jersey, Hawaii, Rhode Island, and Washington have the most developed programs). If the injury is serious enough and long-lasting enough, Social Security Disability Insurance may be an option, though that process is slow.
 
 What you cannot do: assume your employer will keep your job open indefinitely. Workers' comp retaliation is illegal, and firing someone for filing a claim is specifically prohibited in every state. But "we had to eliminate your position for business reasons" is a thing that happens, and it's harder to fight. Document everything your employer says to you during this period.
 

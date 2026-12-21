@@ -39,7 +39,7 @@ If a customer spilled a drink 30 seconds before you walked by, that's a complete
 
 ## The First 24 Hours: Do This Before You Do Anything Else
 
-The actions you take immediately after a slip and fall can make or break a future claim. I know you might be in pain, or shaken, or both. Do what you can. Even if you only manage a few of these steps, you'll be ahead of most people.
+The actions taken immediately after a slip and fall can make or break a future claim. Being in pain, shaken, or both is common after a fall. Do what is possible. Even completing only a few of these steps puts a person ahead of most people.
 
 **Step 1: Get medical attention, even if you feel "okay."**
 

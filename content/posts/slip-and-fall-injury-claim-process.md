@@ -85,7 +85,7 @@ Once you've stabilized and documented, the formal claim process begins. Here's w
 
 There is no honest way to tell you what your specific claim is worth without knowing your medical situation, your state's laws, and the specific facts of your case. Anyone who quotes you a dollar figure before knowing those details is guessing.
 
-What I can tell you is what factors genuinely affect value:
+The factors that affect value include the following:
 
 **Factors that strengthen your claim:**
 - Clear evidence of the hazard (photos, maintenance logs, prior complaints)
@@ -116,7 +116,7 @@ Most personal injury attorneys work on a **contingency fee** basis. They take a 
 
 The **statute of limitations** is the deadline to file a lawsuit. It varies by state, typically one to three years from the date of injury. Miss it, and you lose your right to sue. That's one reason not to wait too long before at least consulting with an attorney.
 
-Nobody expects to need this information until the moment they do. If you're reading this because something just happened to you, take a breath. Focus first on your health, then on documentation, then on understanding your options before making any decisions. You don't have to figure this out alone, and you don't have to rush into anything. A personal injury attorney consultation costs you nothing in most cases and gives you real answers about your specific situation. That's the most useful next step I can point you toward.
+Nobody expects to need this information until the moment they do. If you're reading this because something just happened to you, take a breath. Focus first on your health, then on documentation, then on understanding your options before making any decisions. You don't have to figure this out alone, and you don't have to rush into anything. A personal injury attorney consultation costs you nothing in most cases and gives you real answers about your specific situation. That's the most useful next step to consider.
 
 ---
 

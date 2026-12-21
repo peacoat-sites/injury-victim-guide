@@ -56,7 +56,7 @@ There are two broad categories of neck injury that show up in car accident claim
 
 ## The Factors That Actually Drive Settlement Value
 
-Ask ten people what a neck injury settlement is worth and you'll get ten different answers. The range is genuinely enormous, from a few thousand dollars to well into six figures. There is no universal average that means anything useful.
+Ask ten people what a neck injury settlement is worth and you'll get ten different answers. The range is enormous, from a few thousand dollars to well into six figures. There is no universal average that means anything useful.
 
 Here are the factors that carry the most weight:
 

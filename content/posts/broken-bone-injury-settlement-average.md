@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 You just got the call from the insurance adjuster. Your arm is still in a cast, the hospital bills are piling up on the kitchen table, and this person on the phone is throwing out a number that sounds like it might be fair, but you honestly have no idea. That moment, right there, is exactly why understanding broken bone settlements matters before you need the information, not after.
 
-Here's the uncomfortable truth: there is no single "average" broken bone settlement. I know that's not what you searched for, but bear with me, because what I'm about to explain will actually help you evaluate any offer you receive, which is far more useful than a number pulled from a database.
+Here's the uncomfortable truth: there is no single "average" broken bone settlement. That may not be what you searched for, but the explanation below will actually help you evaluate any offer you receive, which is far more useful than a number pulled from a database.
 
 ## Why a Single "Average" Number Is Misleading
 As of June 2026, 

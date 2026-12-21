@@ -47,7 +47,7 @@ Right after an accident, most people are in shock, dealing with insurance reps, 
 
 **Take photos before anything heals or changes.** Your injuries. The accident scene. Both vehicles. Road conditions. Damage to property. Use your phone. Take far more photos than feels necessary. A bruise on day one that's massive by day three tells a story no description can match.
 
-**Write down what happened in full detail.** Not a summary. The actual sequence of events while it's fresh. What you were doing, what you heard or felt, where the impact hit, what the other person said. Memory fades fast, and a statement written days later often contradicts your initial account just because you genuinely forgot something.
+**Write down what happened in full detail.** Not a summary. The actual sequence of events while it's fresh. What you were doing, what you heard or felt, where the impact hit, what the other person said. Memory fades fast, and a statement written days later often contradicts your initial account just because you forgot something.
 
 **Skip the recorded statement to the other driver's insurance company.** You're not legally required to give one right away in most states. Once recorded, every word locks in. Talk to a personal injury attorney first. Most offer free consultations.
 

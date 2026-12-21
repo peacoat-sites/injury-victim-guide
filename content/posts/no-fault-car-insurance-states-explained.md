@@ -23,7 +23,7 @@ faqs:
   - q: "Does no-fault insurance affect my ability to claim for a totaled car?"
     a: "No. Property damage claims follow traditional fault rules even in no-fault states. The at-fault driver's property damage liability coverage pays for your vehicle, or your own collision coverage pays if you have it (subject to your deductible, which you'd recover from the at-fault driver once fault is established)."
   - q: "If I'm visiting a no-fault state and get in an accident there, which rules apply?"
-    a: "Generally, your home state's policy coverage travels with you, but the laws of the state where the accident occurred govern things like the right to sue. This gets legally complex fast. If you're seriously injured in a state that isn't your home state, talking to a personal injury attorney licensed in that state is genuinely worth doing, not just a precaution."
+    a: "Generally, your home state's policy coverage travels with you, but the laws of the state where the accident occurred govern things like the right to sue. This gets legally complex fast. If you're seriously injured in a state that isn't your home state, talking to a personal injury attorney licensed in that state is worth doing, not just a precaution."
 ---
 
 **No-fault insurance states are the 12 states, plus Puerto Rico, where your own car insurance pays your medical bills and lost wages after a crash, no matter who caused it.** They are Florida, Michigan, New Jersey, New York, Pennsylvania, Hawaii, Kansas, Kentucky, Massachusetts, Minnesota, North Dakota, and Utah. The coverage is called Personal Injury Protection (PIP), and in most of these states you can sue the at-fault driver only if your injuries meet a serious injury threshold that differs by state.
@@ -34,7 +34,7 @@ The rest of this article explains what no-fault does and does not cover, compare
 
 ## What "No-Fault" Actually Means (and What It Doesn't)
 
-The phrase "no-fault" is genuinely misleading, and insurers use it in official claim correspondence all the time. It doesn't mean nobody is at fault. It doesn't mean fault is irrelevant. It means that for the purpose of paying your initial medical expenses and lost wages, fault is temporarily set aside, and your own PIP (Personal Injury Protection) coverage kicks in first.
+The phrase "no-fault" is misleading, and insurers use it in official claim correspondence all the time. It doesn't mean nobody is at fault. It doesn't mean fault is irrelevant. It means that for the purpose of paying your initial medical expenses and lost wages, fault is temporarily set aside, and your own PIP (Personal Injury Protection) coverage kicks in first.
 
 What most people don't realize is that fault still absolutely matters for property damage. If someone T-bones your car, their liability insurance still pays to fix it under standard collision fault rules. No-fault only applies to the bodily injury side of things, at least initially.
 
@@ -65,7 +65,7 @@ Here's a comparison of current PIP minimums and key thresholds across the major 
 | North Dakota | $30,000 | Serious injury standard | No |
 | Utah | $3,000 | $3,000+ in medical bills OR certain injuries | No |
 
-Michigan deserves special mention. The state overhauled its no-fault law in 2019, and what emerged is genuinely unlike anything else in the country. Drivers now choose a PIP coverage tier: $50,000, $250,000, $500,000, unlimited, or an opt-out if you have qualifying Medicare coverage. The unlimited tier, while still available, costs significantly more in premiums. My honest read: the reform reduced premiums for some drivers but created a situation where the tier you pick could mean the difference between having your catastrophic injury covered for life versus running out of coverage at a critical moment.
+Michigan deserves special mention. The state overhauled its no-fault law in 2019, and what emerged is unlike anything else in the country. Drivers now choose a PIP coverage tier: $50,000, $250,000, $500,000, unlimited, or an opt-out if you have qualifying Medicare coverage. The unlimited tier, while still available, costs significantly more in premiums. The reform reduced premiums for some drivers but created a situation where the tier a driver picks could mean the difference between having a catastrophic injury covered for life versus running out of coverage at a critical moment.
 
 ## The Serious Injury Threshold: This Is Where It Gets Real
 
@@ -79,9 +79,9 @@ The lesson isn't that the system always fails people. It's that how your injury 
 
 ## Fraud, Premiums, and the Inconvenient Truth About No-Fault
 
-Here's where I'll say something that might be unpopular: no-fault insurance has a significant fraud problem in certain markets, and that fraud is part of why premiums in no-fault states like Florida and Michigan have historically been among the highest in the country. The [CDC's injury data](https://www.cdc.gov/injury/wisqars/) doesn't lie about injury rates per accident, which is why inflated PIP claims stand out statistically.
+No-fault insurance has a significant fraud problem in certain markets, and that fraud is part of why premiums in no-fault states like Florida and Michigan have historically been among the highest in the country. The [CDC's injury data](https://www.cdc.gov/injury/wisqars/) doesn't lie about injury rates per accident, which is why inflated PIP claims stand out statistically.
 
-Staged accidents, phantom billing, and unnecessary treatments run through PIP systems in ways that genuinely cost honest policyholders real money. Florida's fraud problem got bad enough that the state legislature has repeatedly reformed its PIP rules (and is currently debating whether to scrap PIP entirely in favor of a traditional fault-based system, though as of this writing that hasn't happened). Michigan's 2019 reform was partly driven by the same concern.
+Staged accidents, phantom billing, and unnecessary treatments run through PIP systems in ways that cost honest policyholders real money. Florida's fraud problem got bad enough that the state legislature has repeatedly reformed its PIP rules (and is currently debating whether to scrap PIP entirely in favor of a traditional fault-based system, though as of this writing that hasn't happened). Michigan's 2019 reform was partly driven by the same concern.
 
 None of this is meant to protect insurance companies. Understanding why the system is structured the way it is helps you work within it more effectively. The fraud environment is why PIP claims get scrutinized harder than people expect. Getting treatment from well-documented, established providers matters. Keeping every receipt matters. Starting treatment promptly after the accident matters, because gaps in care are one of the first things adjusters flag.
 
@@ -93,7 +93,7 @@ Sort of, and this surprises people. If you live in Texas, California, Illinois, 
 
 The difference is that in fault states, your primary recourse after an accident is still the at-fault driver's liability coverage, and you can pursue pain and suffering damages without meeting any injury threshold. Some people find this system more straightforward. Some find it slower, because you may have to wait for the liability investigation to conclude before seeing any money. Neither system is cleanly better, they just have different tradeoffs.
 
-If you're shopping for coverage and you live in a fault state, $5,000 to $10,000 in MedPay is genuinely worth considering. It gives you that immediate cash flow for bills while liability plays out.
+If you're shopping for coverage and you live in a fault state, $5,000 to $10,000 in MedPay is worth considering. It gives you that immediate cash flow for bills while liability plays out.
 
 Worked example 3: A Georgia driver (traditional fault state) broke her wrist in a crash. She had no MedPay on her policy. The at-fault driver's liability insurer took 11 weeks to accept liability, during which time she paid $4,300 in medical bills out of pocket on a credit card. Had she carried $5,000 in MedPay, those bills would have been covered immediately. The MedPay premium for that coverage level in Georgia typically runs $15-30 per month. → Lesson: The difference between having and not having it was roughly $360/year in premium versus $4,300 in immediate financial stress.
 

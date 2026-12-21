@@ -110,13 +110,13 @@ Vague or evasive answers about fees. The contingency agreement should be in writ
 
 Attorneys who discourage you from getting a second opinion. That's a manipulation tactic, not professional confidence.
 
-No online presence whatsoever. As of June 2026, it's genuinely unusual for a practicing attorney to have zero reviews, no website, and no bar association profile you can verify. It doesn't mean they're bad, but you should understand what you're signing up for.
+No online presence whatsoever. As of June 2026, it's unusual for a practicing attorney to have zero reviews, no website, and no bar association profile you can verify. It doesn't mean they're bad, but you should understand what you're signing up for.
 
 The Insurance Information Institute notes that unrepresented claimants often accept settlements significantly below what represented claimants receive for comparable injuries. The data supports hiring someone who knows this system. The question is just which someone.
 
 ---
 
-If you want to stay organized through this process, a medical records and injury documentation journal can be genuinely useful for tracking appointments, symptoms, and communications. There are a few solid options on Amazon in the $15-$20 range (the site may earn a commission if you purchase through a link). I'm not here to tell you that buying a notebook changes your case. A contemporaneous record you kept yourself is powerful evidence if basic dates are questioned in depositions.
+If you want to stay organized through this process, a medical records and injury documentation journal can be useful for tracking appointments, symptoms, and communications. There are a few solid options on Amazon in the $15-$20 range (the site may earn a commission if you purchase through a link). Buying a notebook does not change a case by itself. A contemporaneous record kept by the injured person is powerful evidence if basic dates are questioned in depositions.
 
 The right attorney is out there. The search just requires a little more deliberateness than most people give it.
 

@@ -27,7 +27,7 @@ lastmod: 2026-07-08
 ---
 You're probably reading this because someone told you your pre-existing condition is going to tank your case. Maybe it was the insurance adjuster who called three days after your accident, sounding almost apologetic as he mentioned your old back injury. Maybe it was a well-meaning friend. Either way, you're sitting here wondering if the game's already over.
 
-It's not. But I won't pretend it's simple.
+It's not. But it would be misleading to pretend it's simple.
 
 Pre-existing conditions have historically been one of the most common reasons insurers reduce or deny payouts. Not because the law supports that outcome, but because many claimants don't understand their rights well enough to push back. That's what this guide aims to change.
 
@@ -49,7 +49,7 @@ When an adjuster asks about your prior treatment records, they're usually not ga
 
 Found a 2019 chiropractic note mentioning lower back tension? That becomes "evidence" that your L4-L5 injury predates the accident. Went to urgent care for a headache in 2021? Suddenly your post-concussion symptoms were "pre-existing."
 
-I'm not saying every adjuster does this with bad intent. The system incentivizes it. But you need to understand what's happening when those questions start piling up.
+This is not to say every adjuster acts with bad intent. The system incentivizes it. But it is important to understand what is happening when those questions start piling up.
 
 Be truthful about your medical history, always. Do not hide or minimize prior conditions. But also don't volunteer extensive detail in early conversations with adjusters, and be very cautious about signing broad medical record authorizations that give them access to decades of records with no relevance to the accident. An attorney can help you narrow the scope of what you're required to provide.
 
@@ -63,7 +63,7 @@ A pure pre-existing condition argument, the one insurance companies prefer, says
 
 The medical evidence almost always tells the story. A good orthopedist, neurologist, or pain specialist can usually articulate whether your current condition represents a new injury, an aggravation of a prior one, or something that was already progressing toward this outcome. That testimony matters enormously.
 
-Here's my honest opinion, and you can push back on it: most of the "your symptoms were going to happen anyway" arguments adjusters make aren't well-supported medically. Degenerative disc disease at the level where you're asymptomatic or mildly symptomatic is genuinely common in adults over 40. Finding it on an MRI doesn't mean the accident didn't cause your pain. It means you had a condition that made you more vulnerable, and the eggshell doctrine exists precisely for that situation.
+Most of the "your symptoms were going to happen anyway" arguments adjusters make are not well-supported medically. Degenerative disc disease at the level where a person is asymptomatic or mildly symptomatic is common in adults over 40. Finding it on an MRI does not mean the accident did not cause the pain. It means a condition existed that made the person more vulnerable, and the eggshell doctrine exists precisely for that situation.
 
 What tips these cases is the "before and after" picture. Your activities before the accident. Your work performance. Your relationships. What you could do physically. Medical records showing stability. All of that, documented well, tells the story of what the accident actually took from you.
 

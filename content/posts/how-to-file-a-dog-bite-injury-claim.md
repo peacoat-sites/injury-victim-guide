@@ -48,7 +48,7 @@ So. Within 24 hours:
 
 That last one sounds obvious but almost nobody does it with enough specificity. "The owner said they were sorry" is weaker than "the owner said, 'she's never done this before, I don't know what got into her.'" The second version is a statement against interest. It's also, in many states, evidence relevant to the owner's knowledge of the dog's temperament.
 
-One more thing on documentation: if you want a structured way to track medical visits, symptoms, and daily impact on your life (all of which matter for damages), a personal injury journal or medical records organizer can be genuinely useful. Something like [this medical and legal records organizer on Amazon](https://www.amazon.com/s?k=personal+injury+journal) can keep your timeline coherent months later when you need it. (Full disclosure: the site may earn a small commission on purchases.)
+One more thing on documentation: if you want a structured way to track medical visits, symptoms, and daily impact on your life (all of which matter for damages), a personal injury journal or medical records organizer can be useful. Something like [this medical and legal records organizer on Amazon](https://www.amazon.com/s?k=personal+injury+journal) can keep your timeline coherent months later when you need it. (Full disclosure: the site may earn a small commission on purchases.)
 
 ---
 
@@ -78,7 +78,7 @@ Then you call the insurer and open a claim. This is different from giving a reco
 
 The insurer will assign an adjuster. That adjuster's job is to close the file for as little as possible. That isn't personal. It's the structural incentive of the job. Adjusters aren't evil; they're measured on reserve accuracy and file closure. Keep that in mind every time they call, and keep your answers short, factual, and in writing whenever you can.
 
-**Do not give a recorded statement without at least consulting an attorney first.** I cannot say this plainly enough. Recorded statements are not about gathering facts. They're about locking you into a version of events that they can use to limit your claim. "Do you have any pre-existing conditions that affect your arm?" asked conversationally over the phone can become part of a causation argument later.
+**Do not give a recorded statement without at least consulting an attorney first.** This point cannot be stressed enough. Recorded statements are not about gathering facts. They're about locking you into a version of events that they can use to limit your claim. "Do you have any pre-existing conditions that affect your arm?" asked conversationally over the phone can become part of a causation argument later.
 
 The adjuster will ask you questions that seem reasonable. They are not on your side. They are polite because they're trained to be polite.
 

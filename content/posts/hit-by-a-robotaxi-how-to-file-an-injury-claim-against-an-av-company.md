@@ -14,7 +14,7 @@ slug: "hit-by-a-robotaxi-how-to-file-an-injury-claim-against-an-av-company"
 affiliate_disclosure: true
 ---
 
-Something changed on July 1, 2026, and most injury coverage hasn't caught up yet. California's AB 1777 went live, rewriting the rules for autonomous vehicle crashes in ways that directly affect what you can recover if a robotaxi hits you. If you were injured before July 1, the old playbook applied. If it happens now, you're in genuinely new legal territory, and the companies operating these vehicles have been preparing for it far longer than victims have.
+Something changed on July 1, 2026, and most injury coverage hasn't caught up yet. California's AB 1777 went live, rewriting the rules for autonomous vehicle crashes in ways that directly affect what you can recover if a robotaxi hits you. If you were injured before July 1, the old playbook applied. If it happens now, you're in new legal territory, and the companies operating these vehicles have been preparing for it far longer than victims have.
 
 The January 2026 crash in Santa Monica made this concrete. A Waymo robotaxi struck a student in a school zone, triggering separate investigations by both the NHTSA and the NTSB into the vehicle's predictive software and remote monitoring protocols. That's two federal agencies, one incident, and a sharp reminder that these aren't fender-benders with a distracted driver. They're potential product defects moving at 35 mph through a school zone.
 

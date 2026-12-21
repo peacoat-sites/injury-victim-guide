@@ -12,7 +12,7 @@ faqs:
  - q: "How long do I have to file a truck accident lawsuit?"
    a: "The statute of limitations varies by state, but most states give personal injury claimants between two and three years from the date of the accident to file a lawsuit. Some states have shorter windows. Wrongful death claims sometimes have different timelines. Missing this deadline typically means you lose the right to sue entirely, regardless of how strong your case is. Talking to an attorney as early as possible protects you from accidentally running out the clock."
  - q: "Can I settle directly with the trucking company without an attorney?"
-   a: "You can, but I'll be honest with you: it's rarely in your best interest. The trucking company's insurer employs professional negotiators whose job is to resolve claims for as little as possible. Without knowledge of trucking regulations, the full scope of potential defendants, or how to value future medical needs, most unrepresented claimants undervalue their claims significantly. A free consultation with a personal injury attorney costs you nothing and gives you a baseline for what your case is actually worth."
+   a: "You can, but it's rarely in your best interest. The trucking company's insurer employs professional negotiators whose job is to resolve claims for as little as possible. Without knowledge of trucking regulations, the full scope of potential defendants, or how to value future medical needs, most unrepresented claimants undervalue their claims significantly. A free consultation with a personal injury attorney costs you nothing and gives you a baseline for what your case is actually worth."
  - q: "What if the truck driver was an independent contractor, not a company employee?"
    a: "This is a common defense trucking companies raise, and it's often worth challenging legally. Courts look at the actual relationship between the driver and the company, not just what the contract says. If the company controlled the driver's schedule, required them to use company equipment, or set specific operational standards, the contractor classification may not hold up. This is exactly the kind of legal nuance that affects which insurance policies are potentially available."
  - q: "Will my own insurance cover me in the meantime?"
@@ -107,7 +107,7 @@ After medical treatment concludes (or reaches maximum medical improvement), your
 | Negotiation | Back and forth with insurer | Weeks to months |
 | Litigation (if needed) | Filing a lawsuit, discovery, possible trial | Months to years |
 
-The research on settlement timelines is genuinely mixed. Simpler cases with clear liability can resolve in months. Complex cases involving catastrophic injuries, disputed liability, or multiple defendants can take several years. Patience matters here, particularly when accepting an early number would mean leaving significant compensation on the table.
+The research on settlement timelines is mixed. Simpler cases with clear liability can resolve in months. Complex cases involving catastrophic injuries, disputed liability, or multiple defendants can take several years. Patience matters here, particularly when accepting an early number would mean leaving significant compensation on the table.
 
 If negotiations stall, filing a lawsuit doesn't necessarily mean going to trial. The majority of personal injury cases settle after a lawsuit is filed but before reaching a courtroom. Filing often changes the insurer's calculus because litigation is expensive for everyone.
 

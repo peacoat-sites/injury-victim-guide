@@ -18,7 +18,7 @@ faqs:
  - q: "Should I get a financial advisor involved before agreeing to a structure?"
    a: "Yes, and specifically a fee-only advisor, meaning one who charges a flat fee or hourly rate rather than earning commissions on products. Ask about your state's bar association for referrals to attorneys who work with settlement planning specialists. The few hundred dollars you spend on independent financial advice before signing can be worth far more than that."
  - q: "Is a lump sum better for someone with ongoing medical needs?"
-   a: "Not necessarily, and this is where I'd actually caution against the lump sum assumption. If your injuries are permanent and your medical costs are predictable and long-term, a structured settlement can be designed to mirror those costs precisely. The risk with a lump sum in that scenario is that the money gets spent, mismanaged, or eroded by market downturns right when you need it most for medical care. The structure removes that risk."
+   a: "Not necessarily, and this is where caution is warranted about the lump sum assumption. If your injuries are permanent and your medical costs are predictable and long-term, a structured settlement can be designed to mirror those costs precisely. The risk with a lump sum in that scenario is that the money gets spent, mismanaged, or eroded by market downturns right when you need it most for medical care. The structure removes that risk."
 author: "Injury Victim Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -47,13 +47,13 @@ The annuity that funds a structured settlement isn't held by the defendant or th
 
 ## The Tax Piece Nobody Explains Clearly
 
-Here's something that genuinely matters and often gets glossed over in the rush to close a case. Under Section 104(a)(2) of the Internal Revenue Code, compensation for physical injuries is excluded from federal income tax. Both the lump sum and structured settlement payments themselves are tax-free in most personal injury cases.
+Here's something that matters and often gets glossed over in the rush to close a case. Under Section 104(a)(2) of the Internal Revenue Code, compensation for physical injuries is excluded from federal income tax. Both the lump sum and structured settlement payments themselves are tax-free in most personal injury cases.
 
 But the *earnings* on a lump sum are not.
 
 Say you receive $500,000 as a lump sum and invest it. The interest, dividends, and capital gains you earn are taxable. Every year. A structured settlement, because the growth is baked into the annuity contract before it's established, is also tax-free, including the portion that represents investment earnings over time. That's a meaningful difference, especially in a large case over a long time horizon.
 
-This is one area where the structured settlement has a genuine, concrete edge. Whether that edge is big enough to matter for your situation depends on numbers I can't give you in a general article, but it's worth running the actual math with a fee-only financial planner (not one who earns a commission on the product they recommend).
+This is one area where the structured settlement has a genuine, concrete edge. Whether that edge is big enough to matter for a given situation depends on numbers that a general article can't provide, but it's worth running the actual math with a fee-only financial planner (not one who earns a commission on the product they recommend).
 
 ---
 
@@ -90,9 +90,9 @@ Once a structured settlement is established, you cannot simply call up the annui
 
 If you've ever seen those "get your cash now" commercials, that's what they're selling.
 
-The American Bar Association's public guidance on financial matters flags this as an area where consumers need to be cautious, and I'd second that strongly. Factoring companies discount your future payments heavily. Selling a stream of payments worth $300,000 over 20 years might net you $120,000 today. That's not a typo. The discount rates in this industry are brutal, sometimes 40 to 60 percent of face value. Courts are required to review and approve these transactions, but approval doesn't mean the deal is in your best interest.
+The American Bar Association's public guidance on financial matters flags this as an area where consumers need to be cautious, and that caution is well founded. Factoring companies discount your future payments heavily. Selling a stream of payments worth $300,000 over 20 years might net $120,000 today. That's not a typo. The discount rates in this industry are brutal, sometimes 40 to 60 percent of face value. Courts are required to review and approve these transactions, but approval doesn't mean the deal is in your best interest.
 
-The existence of this secondary market is sometimes cited as a reason structured settlements are fine because you can always access the money if you really need it. I'd push back on that. You *can* access it, the same way you can sell your house in an emergency. It's an option, but it's an expensive and painful one, not a safety valve.
+The existence of this secondary market is sometimes cited as a reason structured settlements are fine because you can always access the money if you really need it. That argument has weaknesses. You *can* access it, the same way you can sell your house in an emergency. It's an option, but it's an expensive and painful one, not a safety valve.
 
 If there's any meaningful chance you'll need flexibility within the first five to ten years, build that into your thinking before you agree to the structure, not after.
 
@@ -114,7 +114,7 @@ Are there any cost-of-living adjustments built in? Flat payments that look gener
 
 ---
 
-There's no universal right answer here, and anyone who tells you otherwise is probably selling something. What I'd ask you to take away from this is one thing: slow down before you sign. Ask the questions. Run the numbers with someone who doesn't earn a commission either way. The insurance company's settlement team has been through this process hundreds of times. You probably haven't. That gap in experience is real, and it's exactly why the decision deserves more than a quick yes in a conference room.
+There's no universal right answer here, and anyone who claims otherwise is probably selling something. The main takeaway is this: slow down before you sign. Ask the questions. Run the numbers with someone who doesn't earn a commission either way. The insurance company's settlement team has been through this process hundreds of times. Most claimants haven't. That gap in experience is real, and it's exactly why the decision deserves more than a quick yes in a conference room.
 
 *Dana Hargrove spent 12 years as an insurance adjuster before becoming a consumer advocate for injury victims.*
 

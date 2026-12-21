@@ -54,7 +54,7 @@ Every other state uses some version of comparative negligence, but this is where
 
 The 50% rule (used in states like Colorado, Maine, and Utah) bars recovery if you're 50% or more at fault. The 51% rule (used in Texas, Illinois, Florida, and many others) bars recovery only if you're more than 50% at fault. One percent makes the difference between recovering something and recovering nothing, and adjusters know this and aim for that threshold when they can.
 
-There's also a third variant called **slight/gross negligence**, used only in South Dakota, that compares whether plaintiff's negligence was "slight" versus defendant's "gross." It's genuinely odd and rarely discussed, but if you're in South Dakota, it applies to you.
+There's also a third variant called **slight/gross negligence**, used only in South Dakota, that compares whether plaintiff's negligence was "slight" versus defendant's "gross." It's odd and rarely discussed, but if you're in South Dakota, it applies to you.
 
 ## What the System Looks Like by State
 

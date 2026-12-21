@@ -95,7 +95,7 @@ One thing the guides can't fully capture: pain that doesn't show on imaging. Chr
 
 ---
 
-If you're tracking your own claim, a dedicated medical records organizer can make a real difference when you're trying to reconstruct timelines for your attorney or at deposition. Amazon carries several injury documentation workbooks in the $12-$18 range (the site may earn a small commission on purchases through links here) that are genuinely more useful than a folder of loose papers. Not glamorous advice. True advice.
+If you're tracking your own claim, a dedicated medical records organizer can make a real difference when you're trying to reconstruct timelines for your attorney or at deposition. Amazon carries several injury documentation workbooks in the $12-$18 range (the site may earn a small commission on purchases through links here) that are more useful than a folder of loose papers. Not glamorous advice. True advice.
 
 The single smartest thing you can do right now, before MMI is declared: ask your treating physician directly, "Have you noted maximum medical improvement in my chart?" Get the answer in writing. Everything that follows hinges on it.
 

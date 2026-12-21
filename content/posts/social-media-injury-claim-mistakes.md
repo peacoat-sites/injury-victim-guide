@@ -20,9 +20,9 @@ faqs:
  - q: "Should I deactivate my accounts entirely?"
    a: "Deactivating is safer than actively posting, but it's not a complete shield. If litigation begins, courts have ordered claimants to reactivate accounts so content can be collected through discovery. Talk to your attorney before deactivating, because the timing matters."
  - q: "My friend posted a photo of me. Is that as damaging as if I posted it myself?"
-   a: "Legally and practically, yes. It doesn't matter who posted the photo or where it appeared. If it's accessible and it's of you, it can be used. This is why telling your close circle to hold off on tagging you is genuinely important, not just a precaution."
+   a: "Legally and practically, yes. It doesn't matter who posted the photo or where it appeared. If it's accessible and it's of you, it can be used. This is why telling your close circle to hold off on tagging you is important, not just a precaution."
  - q: "How long do I need to stay off social media during a claim?"
-   a: "Until the case is fully resolved, including any settlement being finalized or a verdict being entered. There's no safe midpoint during active litigation. I know that's not the answer people want, but cutting corners here is how cases fall apart in the final stretch."
+   a: "Until the case is fully resolved, including any settlement being finalized or a verdict being entered. There's no safe midpoint during active litigation. That's not the answer people want, but cutting corners here is how cases fall apart in the final stretch."
 lastmod: 2026-11-16T16:00:00Z
 ---
 
@@ -44,7 +44,7 @@ Adjusters regularly find usable content from posts made years before the acciden
 
 ## The Specific Mistakes That Kill Claims
 
-Let me be direct about what actually damages cases, because the generic "be careful on social media" advice you'll read everywhere doesn't tell you what to actually watch for.
+What actually damages cases is worth stating directly, because the generic "be careful on social media" advice you'll read everywhere doesn't tell you what to actually watch for.
 
 **Posting anything that contradicts your claimed injuries.** This is the obvious one, but people underestimate how easy it is to do accidentally. You claim chronic neck pain from a rear-end collision. Then a friend tags you at a concert where you're clearly standing, dancing, and having a great time. The adjuster doesn't know that you took three ibuprofen to get through that hour, or that you paid for it for a week afterward. They see what they see. Social media evidence is often used against claimants in personal injury cases, and that has only become more common over time.
 
@@ -62,7 +62,7 @@ Let me be direct about what actually damages cases, because the generic "be care
 
 The goal here is to be practical, because a lot of the advice in this space is either too vague or too paranoid to be useful.
 
-The most protective thing you can do is simply stop posting for the duration of the claim. Full stop. I know that feels extreme. We're in 2026 and social media is woven into how people communicate. There is no upside to posting while a claim is active, and the downside is real. Every post is a possible deposition exhibit.
+The most protective thing you can do is simply stop posting for the duration of the claim. Full stop. That can feel extreme. It is 2026 and social media is woven into how people communicate. There is no upside to posting while a claim is active, and the downside is real. Every post is a possible deposition exhibit.
 
 If going dark isn't realistic for you, a few things to lock down immediately:
 
@@ -82,9 +82,9 @@ In contrast, one documented scenario involved a claimant who posted a video of h
 
 ## The Part That Is Genuinely Frustrating
 
-What is genuinely troubling about all of this is that it punishes people for being human. Nobody should have to perform their suffering for an insurance company. The fact that you went to your cousin's birthday party doesn't mean your injuries aren't real. People push through pain. People have good days and bad days. People don't stay home in bed for six months just because they're injured.
+What is troubling about all of this is that it punishes people for being human. Nobody should have to perform their suffering for an insurance company. The fact that you went to your cousin's birthday party doesn't mean your injuries aren't real. People push through pain. People have good days and bad days. People don't stay home in bed for six months just because they're injured.
 
-But the insurance industry built its evaluation system around moments, not trajectories. And social media is a machine for producing moments stripped of context. That's a genuinely unfair dynamic, and I don't think there's a clean solution to it except to stop feeding the machine while your claim is open.
+But the insurance industry built its evaluation system around moments, not trajectories. And social media is a machine for producing moments stripped of context. That's an unfair dynamic, and there is no clean solution to it except to stop feeding the machine while a claim is open.
 
 Feeling frustrated about having to modify behavior because an insurance company might be watching is completely valid. And then, practically: do it anyway. Protect your claim.
 

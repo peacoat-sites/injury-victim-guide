@@ -16,7 +16,7 @@ faqs:
  - q: "How long does a personal injury trial take?"
    a: "Most personal injury trials run 3-7 days for straightforward cases. Complex cases involving catastrophic injuries, multiple defendants, or disputed liability can run 2-4 weeks. Keep in mind that getting to trial often takes 2-3 years from the date you file suit, depending on the jurisdiction."
  - q: "What is mediation and does it really work?"
-   a: "Mediation is a structured negotiation session with a neutral third party, usually a retired judge or experienced attorney, who helps both sides find common ground. It's not binding, you don't have to accept anything. It's genuinely effective: success rates in civil personal injury mediation run around 70-80%, meaning most cases that reach mediation resolve there rather than proceeding to trial."
+   a: "Mediation is a structured negotiation session with a neutral third party, usually a retired judge or experienced attorney, who helps both sides find common ground. It's not binding, you don't have to accept anything. It's effective: success rates in civil personal injury mediation run around 70-80%, meaning most cases that reach mediation resolve there rather than proceeding to trial."
  - q: "If I turn down a settlement and lose at trial, do I owe money?"
    a: "Typically, you won't owe the defendant's legal fees just for losing, the U.S. system generally doesn't shift attorney fees to the losing party the way some countries do. However, you will be responsible for your own side's litigation costs, which your attorney may have advanced. If your attorney worked on contingency, review your fee agreement carefully to understand who bears litigation expenses in a zero verdict."
 author: "Injury Victim Guide Editorial Team"
@@ -47,7 +47,7 @@ None of this means settlement is always the right answer. It means the system is
 
 Here's where it gets specific, because "your case might go to trial" is not very useful information without understanding why cases end up there.
 
-**Liability is genuinely disputed.** If both drivers claim the other ran the light, and there's no camera footage, no independent witness, and conflicting police reports, you may have a case an insurer won't settle reasonably. They'd rather let a jury sort it out than pay full value on a case they think they can win.
+**Liability is disputed.** If both drivers claim the other ran the light, and there's no camera footage, no independent witness, and conflicting police reports, you may have a case an insurer won't settle reasonably. They'd rather let a jury sort it out than pay full value on a case they think they can win.
 
 **The damages are catastrophic.** Counterintuitively, very high-value cases sometimes go to trial because the settlement gap is too large to bridge. If you're asking for $3 million and the insurer's final offer is $800,000, neither side may budge. A traumatic brain injury case with disputed future care costs, or a wrongful death case with complicated economic damages, has a wider range of reasonable valuations than a soft-tissue injury case.
 
@@ -88,7 +88,7 @@ If your case is in that 5%, here's a realistic picture of what you're looking at
 
 Jury selection, opening statements, witness testimony, cross-examination, closing arguments, jury deliberation, the whole production. For a moderate personal injury case, that might take 3-5 days. A complex catastrophic injury or wrongful death trial can run 2-3 weeks.
 
-Verdicts are genuinely unpredictable. [The CDC's injury and violence cost data](https://www.cdc.gov/injury/wisqars/) gives a sense of the national scope of injury costs, but how a jury values your specific case depends on factors no one can fully control: the demographics of the jury pool, which witnesses were most believable, whether the defense expert came across as a hired gun, whether a juror had a bad experience with a personal injury plaintiff in their own past. Clear-liability cases with catastrophic injuries sometimes yield modest verdicts. Cases the defense felt confident about can turn into large verdicts when the defendant's witnesses come across as arrogant on the stand.
+Verdicts are unpredictable. [The CDC's injury and violence cost data](https://www.cdc.gov/injury/wisqars/) gives a sense of the national scope of injury costs, but how a jury values your specific case depends on factors no one can fully control: the demographics of the jury pool, which witnesses were most believable, whether the defense expert came across as a hired gun, whether a juror had a bad experience with a personal injury plaintiff in their own past. Clear-liability cases with catastrophic injuries sometimes yield modest verdicts. Cases the defense felt confident about can turn into large verdicts when the defendant's witnesses come across as arrogant on the stand.
 
 Winning at trial doesn't always mean getting more than the last offer. Some states have rules about offers of judgment that shift attorney fee liability if you don't beat the settlement offer at trial. Your attorney should walk you through this before you reject a final offer.
 

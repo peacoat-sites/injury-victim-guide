@@ -97,7 +97,7 @@ A physical journal, or even a notes app on your phone where you record daily pai
 
 Not all injuries are treated the same. Insurers and courts look at injury type as a signal of severity, even before they review your records in detail.
 
-Soft tissue injuries, like whiplash or muscle strains, typically sit at the lower end of the multiplier range. That's partly because they're harder to prove objectively and partly because recovery, while genuinely painful, is often complete. [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury) note that soft tissue cases are among the most contested by insurance companies precisely because the injury doesn't appear on an X-ray.
+Soft tissue injuries, like whiplash or muscle strains, typically sit at the lower end of the multiplier range. That's partly because they're harder to prove objectively and partly because recovery, while painful, is often complete. [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury) note that soft tissue cases are among the most contested by insurance companies precisely because the injury doesn't appear on an X-ray.
 
 Broken bones carry more objective weight. There's a fracture on film. Surgery may be involved. Recovery timelines are documented. If you're curious how those cases typically shake out, the data on [broken bone injury settlement averages](/broken-bone-injury-settlement-average/) gives a useful frame of reference.
 

@@ -87,7 +87,7 @@ Car accidents are the most common scenario, but wrongful death claims arise from
 
 Comparative fault is a doctrine that many people don't know about until they're in a case. If the deceased was partially responsible for the accident, that can reduce the damages recovered. In some states with "contributory negligence" rules, it can bar recovery entirely if the deceased was even 1% at fault. Most states have moved to comparative fault systems that reduce (but don't necessarily eliminate) recovery based on percentage of fault, but the specifics matter a lot.
 
-This is genuinely one area where having an attorney on your side changes outcomes. The insurance company's investigation of fault will be conducted by people who do this professionally, every day. Having someone equally experienced advocating for your version of events isn't optional. It's how the system is designed to work.
+This is one area where having an attorney on your side changes outcomes. The insurance company's investigation of fault will be conducted by people who do this professionally, every day. Having someone equally experienced advocating for your version of events isn't optional. It's how the system is designed to work.
 
 ---
 

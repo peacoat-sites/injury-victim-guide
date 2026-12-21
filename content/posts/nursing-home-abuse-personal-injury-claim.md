@@ -37,7 +37,7 @@ Some concrete examples: a resident develops a Stage 3 pressure ulcer that could 
 
 Financial exploitation is its own corner of this. Financial exploitation can occur when staff build relationships with lonely residents and receive cash gifts, or when family members with power of attorney drain accounts after a resident becomes cognitively impaired. Courts treat financial exploitation of a vulnerable adult seriously, and many states have specific elder abuse statutes on top of standard negligence law that allow for enhanced damages.
 
-Falls are where things get genuinely murky. Not every fall is the facility's fault. Elderly people fall. The question is whether the facility identified that your loved one was a fall risk, had a care plan in place, and followed it. If they did and a fall still happened, that's often not negligence. If the fall risk was documented, the plan called for non-slip footwear and two-person assists, and staff put your mother in socks and left her to walk alone to the bathroom at 2 a.m., that's something else entirely.
+Falls are where things get murky. Not every fall is the facility's fault. Elderly people fall. The question is whether the facility identified that your loved one was a fall risk, had a care plan in place, and followed it. If they did and a fall still happened, that's often not negligence. If the fall risk was documented, the plan called for non-slip footwear and two-person assists, and staff put your mother in socks and left her to walk alone to the bathroom at 2 a.m., that's something else entirely.
 
 ## How the Claims Process Actually Works
 
@@ -63,7 +63,7 @@ Non-economic damages are the harder-to-quantify ones: pain and suffering, emotio
 
 Some states also allow punitive damages in cases of particularly egregious conduct, such as a facility that knew about a dangerous staff member and kept employing them, or a pattern of falsifying care records. These are harder to get, but they exist, and they can substantially change the value of a case.
 
-I recommend families keep a detailed written record from the moment they suspect something's wrong. A simple dated journal documenting every conversation with staff, every observation during visits, every change in your loved one's condition. If you want something more structured, there are [medical records organizers and claim workbooks on Amazon](https://www.amazon.com/s?k=medical+records+organizer+personal+injury) that can help (the site may earn a commission on purchases). This sounds tedious when you're already overwhelmed, but an attorney will thank you for it.
+Families are encouraged to keep a detailed written record from the moment they suspect something's wrong. A simple dated journal documenting every conversation with staff, every observation during visits, every change in your loved one's condition. If you want something more structured, there are [medical records organizers and claim workbooks on Amazon](https://www.amazon.com/s?k=medical+records+organizer+personal+injury) that can help (the site may earn a commission on purchases). This sounds tedious when you're already overwhelmed, but an attorney will thank you for it.
 
 ## The Role of Understaffing (And Why Facilities Fight Hard on This Point)
 
@@ -77,7 +77,7 @@ Staffing data functions almost like a weather report for what happened. If a fac
 
 ---
 
-If there's one thing I'd want families to take away, it's this: the discomfort you feel about "making this into a legal thing" is something insurance carriers are counting on. You placed someone you love in a facility and paid, often thousands of dollars a month, for professional care. When that care fails, holding someone accountable isn't greedy or litigious. It's the mechanism that keeps facilities honest. The claims that get filed are the reason any standards exist at all.
+If there's one thing families should take away, it's this: the discomfort felt about "making this into a legal thing" is something insurance carriers are counting on. A loved one was placed in a facility, and often thousands of dollars a month were paid for professional care. When that care fails, holding someone accountable isn't greedy or litigious. It's the mechanism that keeps facilities honest. The claims that get filed are the reason any standards exist at all.
 
 ## Sources & References
 

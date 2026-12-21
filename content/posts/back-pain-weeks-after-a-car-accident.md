@@ -32,11 +32,11 @@ That surprise is exactly what insurance companies count on. Delayed back pain of
 
 ## Why Your Back Hurts More Now Than It Did at the Scene
 
-Adrenaline is a remarkable painkiller. In the hours following a collision, your body floods itself with stress hormones that genuinely suppress pain signals. That is why someone can tell a police officer "I feel fine" at the scene and then end up in an emergency room a day or two later barely able to walk. That's not exaggeration, and it's not faking. It's biology. If you said you felt fine at the scene, that statement reflects the adrenaline, not your actual condition. Tell your doctor exactly what you said and when, so the record shows the pain started later.
+Adrenaline is a remarkable painkiller. In the hours following a collision, your body floods itself with stress hormones that suppress pain signals. That is why someone can tell a police officer "I feel fine" at the scene and then end up in an emergency room a day or two later barely able to walk. That's not exaggeration, and it's not faking. It's biology. If you said you felt fine at the scene, that statement reflects the adrenaline, not your actual condition. Tell your doctor exactly what you said and when, so the record shows the pain started later.
 
 What often gets missed is that some injuries don't generate significant inflammation until 48 to 72 hours post-impact. Soft tissue injuries (meaning damage to muscles, ligaments, and tendons rather than bone) follow this pattern almost universally. Your back muscles seize up trying to protect an injured area. That guarding creates its own pain, which creates more guarding. By week two or three, you're dealing with a cascading problem that started the moment of impact.
 
-There's also the disc issue, which is the one I wish more people understood upfront. Intervertebral discs, the shock-absorbing pads between your vertebrae, can sustain micro-tears during a crash that don't produce noticeable symptoms until fluid accumulates or the disc begins to bulge outward and press on a nerve. A 2021 study published in *Spine* found that patients with whiplash-associated disorders showed progressive disc changes on MRI up to 12 weeks post-injury. Twelve weeks. If someone told you the accident "wasn't that bad" because you weren't laid out at the scene, they were working with incomplete information.
+There's also the disc issue, which is one that more people should understand upfront. Intervertebral discs, the shock-absorbing pads between your vertebrae, can sustain micro-tears during a crash that don't produce noticeable symptoms until fluid accumulates or the disc begins to bulge outward and press on a nerve. A 2021 study published in *Spine* found that patients with whiplash-associated disorders showed progressive disc changes on MRI up to 12 weeks post-injury. Twelve weeks. If someone told you the accident "wasn't that bad" because you weren't laid out at the scene, they were working with incomplete information.
 
 ## What "Weeks Later" Actually Tells a Doctor
 
@@ -64,7 +64,7 @@ She had a herniated disc at L4-L5. Confirmed by MRI. Directly consistent with th
 
 For example, a claimant with a documentation gap between the accident and consistent care may struggle to establish causation and recover full damages. Had the claimant seen a specialist early and maintained continuous care, the claim trajectory could have been different.
 
-What "continuous care" means practically: don't skip appointments because you had a "good week." I know that sounds counterintuitive and a little cynical, but insurance carriers literally track your appointment gaps against your pain diary entries. A good week is worth documenting as such, not worth using as a reason to cancel physical therapy.
+What "continuous care" means practically: don't skip appointments because of a "good week." That may sound counterintuitive and a little cynical, but insurance carriers literally track appointment gaps against pain diary entries. A good week is worth documenting as such, not worth using as a reason to cancel physical therapy.
 
 If you want to build a solid record, a physical pain journal is one of the best low-tech tools available. Something like this [Daily Pain Journal on Amazon](https://www.amazon.com/s?k=pain+journal+diary) (the site may earn a small commission) gives you structured space to log intensity, activities, sleep disruption, and emotional impact. Those specific details matter more than most people realize when a claim goes to negotiation or litigation.
 
@@ -83,9 +83,9 @@ These timelines are real, not reassuring fiction. If your back pain has arrived 
 
 ## Choosing the Right Provider (This Order Matters)
 
-A lot of people go to a chiropractor first because it's easy to get an appointment and the bills are lower. I understand the impulse. But if your pain is radiating, if you have any neurological symptoms at all, meaning tingling, numbness, weakness, or bowel/bladder changes, you need an MD or DO first. Specifically, a physiatrist (physical medicine and rehabilitation), an orthopedic spine specialist, or a neurologist, depending on your symptom profile.
+A lot of people go to a chiropractor first because it's easy to get an appointment and the bills are lower. The impulse is understandable. But if your pain is radiating, if you have any neurological symptoms at all, meaning tingling, numbness, weakness, or bowel/bladder changes, you need an MD or DO first. Specifically, a physiatrist (physical medicine and rehabilitation), an orthopedic spine specialist, or a neurologist, depending on your symptom profile.
 
-Here's the sequence I'd recommend:
+Here's the recommended sequence:
 
 1. Urgent care or ER if you have weakness, bladder/bowel issues, or severe pain. Not tomorrow.
 2. Primary care physician within the first week, get a formal diagnosis documented in a medical record, get a referral if needed.
@@ -93,7 +93,7 @@ Here's the sequence I'd recommend:
 4. Physical therapy once acute inflammation is under control, typically 2-4 weeks after injury onset, though your doctor guides this timing.
 5. Pain management if the above isn't resolving symptoms within 6-8 weeks.
 
-Chiropractors can genuinely help certain back injuries. I'm not dismissing them. But they work best as a complement to medical diagnosis, not as a substitute for it. And some adjustments are contraindicated with acute disc herniation. Get the MRI first.
+Chiropractors can help certain back injuries, and this is not a dismissal of them. But they work best as a complement to medical diagnosis, not as a substitute for it. And some adjustments are contraindicated with acute disc herniation. Get the MRI first.
 
 ## The Insurance Piece (Straight Talk)
 

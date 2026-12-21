@@ -74,7 +74,7 @@ Fault gets determined by a few specific factors that adjusters and courts actual
 
 Here's what the claim patterns show. Roughly 65-70% of left-turn accidents involve the left-turning driver bearing primary fault. That's just the statistical reality. But that also means 30-35% *don't*. And if you're in that 30-35%, you need to know it, because your insurance company isn't going to volunteer that information.
 
-The cases that break the pattern usually share a few things in common. The oncoming driver was speeding (that moves the needle). There was distraction on the oncoming side (phones, passengers, fatigue). The turning driver had a protected turn arrow, meaning they had the light and oncoming traffic didn't. Visibility was genuinely impaired in a way that was documented.
+The cases that break the pattern usually share a few things in common. The oncoming driver was speeding (that moves the needle). There was distraction on the oncoming side (phones, passengers, fatigue). The turning driver had a protected turn arrow, meaning they had the light and oncoming traffic didn't. Visibility was impaired in a way that was documented.
 
 The cases that stick with 80-100% fault on the turning driver? They usually involve someone who turned without ever looking, or who turned on a red light, or whose timing was so obviously wrong that no expert could find ambiguity.
 
@@ -96,9 +96,9 @@ The rule to follow is simple: assume you'll need proof. Don't assume the police 
 
 Get photos of the traffic signals, the intersection geometry, and the road conditions. If it was raining, take a photo that shows that. If there was glare, note what time of day it was. Dashcam footage is gold, it settles questions about speed, timing, and visibility instantly. If you drive frequently, a dashcam is a practical investment. Video evidence costing $300 to buy and install can save a driver $15,000 in additional liability.
 
-Get witness information at the scene, if there are any. I prefer witnesses who were stationary, not in other cars. A person in a nearby building, a pedestrian on the corner, or a business owner on the street has a clearer view than another driver who might be focused on their own driving.
+Get witness information at the scene, if there are any. Witnesses who were stationary, rather than in other cars, are often more useful. A person in a nearby building, a pedestrian on the corner, or a business owner on the street has a clearer view than another driver who might be focused on their own driving.
 
-Written or recorded statements from the other driver at the scene can matter too. If they admit they didn't see you, or that they were on their phone, get that on record. I'm not suggesting you interrogate them, but a simple "I'm just trying to understand what happened, did you see me before you hit me?" can yield surprising admissions.
+Written or recorded statements from the other driver at the scene can matter too. If they admit they didn't see you, or that they were on their phone, get that on record. This does not mean interrogating them, but a simple "I'm just trying to understand what happened, did you see me before you hit me?" can yield surprising admissions.
 
 Get the police report as soon as you can, and read it carefully. Police reports can contain errors: an officer's diagram of the accident might not match the physical evidence, or the officer might misunderstand the traffic signal timing. If there are errors, corrections can be requested.
 

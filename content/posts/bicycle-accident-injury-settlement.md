@@ -38,7 +38,7 @@ The standard categories of compensation are medical expenses (past and future), 
 
 Cyclists often leave property damage on the table. A quality carbon road bike can run $3,500 to $8,000 or more. A helmet that absorbed impact needs to be replaced even if it looks fine. Cycling computers, power meters, custom shoes, Garmin devices, and similar equipment are all compensable. Document every item with purchase receipts if you have them, or current replacement cost if you don't. Adjusters may offer significantly less than actual value. Push back and get an independent appraisal if needed.
 
-The severity and permanence of your injuries will dominate the settlement math. Soft tissue injuries (sprains, road rash, minor fractures) typically settle in a lower range. Traumatic brain injuries, spinal damage, internal injuries, or anything requiring surgery or long-term rehabilitation pull numbers into territory that's genuinely life-changing. I don't want to quote you ranges here because they vary so much by state, by specific injury, and by insurance policy limits, but the [Insurance Information Institute](https://www.iii.org/) publishes data on average liability claim payouts that give you at least a baseline orientation.
+The severity and permanence of your injuries will dominate the settlement math. Soft tissue injuries (sprains, road rash, minor fractures) typically settle in a lower range. Traumatic brain injuries, spinal damage, internal injuries, or anything requiring surgery or long-term rehabilitation pull numbers into territory that's life-changing. Ranges are not quoted here because they vary so much by state, by specific injury, and by insurance policy limits, but the [Insurance Information Institute](https://www.iii.org/) publishes data on average liability claim payouts that give you at least a baseline orientation.
 
 These are industry estimates, not guarantees. Your actual outcome depends on policy limits, comparative fault rules in your state, and the quality of your documentation. Current as of July 2026.
 
@@ -50,7 +50,7 @@ Use this checklist as early as you can: photograph everything at the scene if yo
 
 The detail that only someone who's processed hundreds of these claims would tell you: request the police report within 3-5 business days, before it gets archived into a slower retrieval system. The officer's narrative and their diagram of the accident scene are worth more than almost any other document you'll produce, because they were created contemporaneously by a neutral third party. Adjusters weight them heavily.
 
-Start a daily pain and function journal the same day you get home from the hospital or urgent care. Every morning, write two or three sentences: what hurts, what you couldn't do today that you could do before, and your sleep quality. It sounds tedious. It is tedious. But this journal becomes your most persuasive evidence of non-economic damages, and it's something an adjuster genuinely cannot discount the way they can a medical bill.
+Start a daily pain and function journal the same day you get home from the hospital or urgent care. Every morning, write two or three sentences: what hurts, what you couldn't do today that you could do before, and your sleep quality. It sounds tedious. It is tedious. But this journal becomes your most persuasive evidence of non-economic damages, and it's something an adjuster cannot discount the way they can a medical bill.
 
 Medical records organizers designed for personal injury situations can be helpful (you can find injury documentation journals and claim organizers on Amazon; as an Amazon associate this site may earn a commission on purchases). Keeping everything in one physical binder rather than scattered papers presents your claim more professionally to adjusters.
 
@@ -60,7 +60,7 @@ Every state handles comparative fault differently, and this single factor can ma
 
 The core question is: did you do anything that contributed to the crash? In a pure contributory negligence state (Virginia and a handful of others), any fault on your part, even 1%, can bar you from recovering anything. That's a brutal standard. Most states use comparative negligence instead: your recovery gets reduced by your percentage of fault. So if a jury decides you were 20% at fault and your damages are $100,000, you collect $80,000. Some states use "modified" comparative negligence, which cuts off your recovery if you're 50% or 51% at fault depending on the state.
 
-Knowing your state's rule before you start negotiating is non-negotiable. The [American Bar Association's public education resources](https://www.americanbar.org/groups/public_education/) have plain-language explainers on fault standards by state that are genuinely useful for non-lawyers.
+Knowing your state's rule before you start negotiating is non-negotiable. The [American Bar Association's public education resources](https://www.americanbar.org/groups/public_education/) have plain-language explainers on fault standards by state that are useful for non-lawyers.
 
 A few scenarios to make this concrete:
 

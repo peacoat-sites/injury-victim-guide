@@ -18,7 +18,7 @@ faqs:
  - q: "Can I still file a claim if it's been over a year since my accident?"
    a: "Possibly, but you need to check your state's statute of limitations immediately. Many states allow two or three years, so you may still be within the window. Some states allow only one year for certain claims. Contact a personal injury attorney as soon as possible if you're concerned about timing. Don't assume you're too late until you've confirmed the deadline for your specific state and type of claim."
  - q: "Why do insurance companies take so long to respond?"
-   a: "Some of it is genuinely workload. But some of it is strategy. Delay is a documented tactic used to pressure claimants into accepting lower settlements out of financial desperation. If you're not represented by an attorney, adjusters may be less responsive because there's less urgency. Sending written follow-ups (email creates a paper trail), documenting every interaction, and having an attorney send demand correspondence can move things along."
+   a: "Some of it is workload. But some of it is strategy. Delay is a documented tactic used to pressure claimants into accepting lower settlements out of financial desperation. If you're not represented by an attorney, adjusters may be less responsive because there's less urgency. Sending written follow-ups (email creates a paper trail), documenting every interaction, and having an attorney send demand correspondence can move things along."
 author: "Injury Victim Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -33,7 +33,7 @@ Personal injury cases don't move on a fixed timeline. They move at the speed of 
 
 Think of it like a home renovation. A bathroom refresh takes a weekend. A full gut renovation with permits takes months. Same house, completely different scope.
 
-The factors that genuinely control timing include:
+The factors that control timing include:
 
 - **How serious your injuries are.** This one matters more than anything else. Settling before you've reached "maximum medical improvement" (MMI) is one of the costliest mistakes an injury victim can make. MMI is the point at which your doctor says your condition has stabilized, whether you're fully recovered or not. Until you hit that point, nobody, not you, not a lawyer, not an adjuster, knows the true value of your claim. Rushing to settle before MMI is like selling a house before knowing if the foundation needs work.
 - **Whether liability is clear.** If you were rear-ended at a red light and there's a police report confirming it, liability is usually straightforward. If a slip-and-fall happened at a poorly lit property and the owner is claiming you were careless too, expect a fight.
@@ -49,7 +49,7 @@ Here's roughly how it unfolds:
 1. **Seek medical care.** This starts your documentation trail. Every visit, diagnosis, and treatment note becomes evidence of your damages.
 2. **Report the incident.** Notify the at-fault party's insurer and, depending on your policy, your own.
 3. **Treat until MMI.** This could take weeks or many months. Don't let anyone pressure you to skip this step.
-4. **Collect your records.** Medical records, bills, lost wage documentation, property damage estimates. Organizing this is genuinely time-consuming. Some people find a dedicated medical records organizer helpful here. *(Note: this site may earn a small commission if you purchase through our links.)*
+4. **Collect your records.** Medical records, bills, lost wage documentation, property damage estimates. Organizing this is time-consuming. Some people find a dedicated medical records organizer helpful here. *(Note: this site may earn a small commission if you purchase through our links.)*
 5. **[Send a demand letter](/personal-injury-claim-process-step-by-step/).** You or your attorney sends a formal demand outlining your injuries, treatment, and the compensation you're seeking.
 6. **Negotiate.** The insurer responds, usually with a lower counteroffer. Back-and-forth negotiation follows.
 7. **Accept, reject, or file suit.** If the insurer offers something fair, you settle. If not, you decide whether to take the case to court.
@@ -70,7 +70,7 @@ Filing a personal injury lawsuit doesn't mean you're heading to trial. In fact, 
 
 After a lawsuit is filed, you enter the **discovery phase**. This is where both sides exchange information: depositions (recorded sworn testimony), interrogatories (written questions), medical record subpoenas, expert witness designations, and more. Discovery alone can take six months to over a year in complex cases.
 
-After discovery, there are often motions, mediation sessions, and pretrial hearings. By the time a case is genuinely "ready for trial," 18 to 36 months may have passed since the lawsuit was filed. And trial itself, if it happens, can add months to the clock.
+After discovery, there are often motions, mediation sessions, and pretrial hearings. By the time a case is "ready for trial," 18 to 36 months may have passed since the lawsuit was filed. And trial itself, if it happens, can add months to the clock.
 
 Here's what to expect:
 
@@ -106,7 +106,7 @@ Cases that drag on unnecessarily often share a few common patterns. Recognizing 
 
 **Unresponsive clients.** Yes, this goes both ways. Attorneys need signed authorizations, answers to questions, and responses to settlement offers. Delays on your end delay your case.
 
-[Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury) offer some genuinely clear explanations of how the documentation and demand process works, which can help you understand what your attorney is doing during what can feel like silent stretches of time.
+[Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury) offer some clear explanations of how the documentation and demand process works, which can help you understand what your attorney is doing during what can feel like silent stretches of time.
 
 ## Should You Settle Faster or Hold Out Longer?
 

@@ -27,8 +27,6 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 You slipped on a wet floor at work, hit the ground hard, and now you're lying there wondering whether this counts as a workers' comp claim or a personal injury lawsuit. The answer is: it depends on who owns that wet floor. Most articles skip right past that distinction and cost people real money.
 
-Let me fix that.
-
 ---
 
 ## Workers' Comp vs. Personal Injury Lawsuit: The Fork in the Road

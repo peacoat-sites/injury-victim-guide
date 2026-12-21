@@ -110,7 +110,7 @@ For context on what injury claims look like by category, check out [car accident
 
 ---
 
-Being hit by an uninsured driver feels like a double injustice. You did everything right, paid your premiums, followed the rules, and someone else's carelessness left you injured and chasing money from your own insurance company. That's genuinely unfair. But understanding the process, moving quickly, documenting everything carefully, and getting professional guidance when the stakes are high will turn an unfair situation into one you can actually recover from. Don't let the complexity of this process talk you out of pursuing what you're legitimately owed.
+Being hit by an uninsured driver feels like a double injustice. You did everything right, paid your premiums, followed the rules, and someone else's carelessness left you injured and chasing money from your own insurance company. That's unfair. But understanding the process, moving quickly, documenting everything carefully, and getting professional guidance when the stakes are high will turn an unfair situation into one you can actually recover from. Don't let the complexity of this process talk you out of pursuing what you're legitimately owed.
 
 ---
 

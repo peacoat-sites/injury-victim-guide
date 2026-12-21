@@ -20,7 +20,7 @@ faqs:
  - q: "What is an Independent Medical Examination (IME) and should I be worried about it?"
    a: "An IME is a medical examination requested by the insurance company, performed by a doctor they select and pay. Despite the word 'independent,' these physicians are often used regularly by insurers and their findings tend to favor minimizing injury severity. You should bring someone with you if allowed, take notes, and make sure your own treating doctors are documenting your condition thoroughly."
  - q: "Can my social media posts really hurt my injury claim?"
-   a: "Yes, genuinely. Even posts that seem unrelated to your injuries can be taken out of context. Adjusters and defense attorneys review public social media as a standard part of claim investigation. Set your accounts to private, and be cautious about posting anything depicting physical activity until your claim is fully resolved."
+   a: "Yes, it can. Even posts that seem unrelated to your injuries can be taken out of context. Adjusters and defense attorneys review public social media as a standard part of claim investigation. Set your accounts to private, and be cautious about posting anything depicting physical activity until your claim is fully resolved."
  - q: "When should I hire a personal injury attorney?"
    a: "The more serious your injury, the more you need one. If you've been hospitalized, if you're missing significant work, if there's any dispute about fault, or if the first settlement offer seems low relative to what you've been through, a free consultation costs you nothing and could change the outcome significantly. Most personal injury attorneys work on contingency, meaning they only get paid if you do."
 lastmod: 2026-11-16T16:00:00Z
@@ -29,7 +29,7 @@ Most people filing an injury claim are already losing before the adjuster says h
 
 Insurance companies deploy specific tactics in a deliberate sequence, designed to work on people who are hurt, stressed, and trying to do the right thing. These tactics are effective precisely because they target someone at their most vulnerable. The order matters: each step is calibrated to lower your guard before the next one arrives. What looks like bureaucracy is actually strategy.
 
-Is your adjuster actually trying to trick you? Sometimes, not really. Some adjusters are decent people working a brutal job under pressure to close claims cheaply. But the tactics I'm about to describe aren't mistakes. They're trained behaviors. They're in the official guidelines. And yeah, they're designed to protect the insurance company's bottom line, not your health or your future.
+Is your adjuster actually trying to trick you? Sometimes, not really. Some adjusters are decent people working a brutal job under pressure to close claims cheaply. But the tactics described below aren't mistakes. They're trained behaviors. They're in the official guidelines. And yeah, they're designed to protect the insurance company's bottom line, not your health or your future.
 
 ## The Early Recorded Statement Trap
 
@@ -59,7 +59,7 @@ Adjusters get trained to separate "subjective complaints" from "objective findin
 
 It's rooted in legitimate medicine. But it gets weaponized constantly. Adjusters often describe whiplash injuries that disable someone for three months as "minor soft tissue" because the MRI looked clean. The CDC's injury data shows soft tissue injuries account for a huge portion of accident injuries. They're real. They hurt. They cost money. But calling something "soft tissue" in insurance language usually means: "we're fighting you on this."
 
-Keep a detailed daily pain journal. I know it sounds annoying, but written records of how your injury affects your sleep, work, your ability to care for your kids, changes the narrative from "subjective" to documented. [Structured injury documentation journals](https://www.amazon.com/s?k=injury+journal+pain+diary) exist for exactly this (note: this site may earn a commission on qualifying purchases). A $10 notebook can be worth thousands at negotiation time.
+Keep a detailed daily pain journal. It may sound annoying, but written records of how the injury affects sleep, work, and the ability to care for kids change the narrative from "subjective" to documented. [Structured injury documentation journals](https://www.amazon.com/s?k=injury+journal+pain+diary) exist for exactly this (note: this site may earn a commission on qualifying purchases). A $10 notebook can be worth thousands at negotiation time.
 
 ## The Sympathy Play (Yes, It Works Both Ways)
 

@@ -42,7 +42,7 @@ You walked away from the fender-bender feeling shaken but okay. The other driver
 
 Adrenaline. That's the short answer, and it's doing something remarkable inside your body right now.
 
-When a car hits you, your system floods with adrenaline and cortisol. These hormones genuinely block pain signals from reaching your brain. They're built to keep you functional in survival situations, which is exactly why soldiers sometimes walk off the battlefield before realizing they've been shot. Once those hormones wear off, usually between 24 and 72 hours, pain signals that were sitting in the queue come through loud and clear.
+When a car hits you, your system floods with adrenaline and cortisol. These hormones block pain signals from reaching your brain. They're built to keep you functional in survival situations, which is exactly why soldiers sometimes walk off the battlefield before realizing they've been shot. Once those hormones wear off, usually between 24 and 72 hours, pain signals that were sitting in the queue come through loud and clear.
 
 Soft tissue injuries add another layer. Muscles, tendons, ligaments don't always swell or hurt immediately. Inflammation takes time. A strained muscle on day one can be debilitating by day four, after the full inflammatory cascade kicks in.
 

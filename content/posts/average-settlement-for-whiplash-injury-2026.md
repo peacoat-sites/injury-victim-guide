@@ -39,7 +39,7 @@ The rest of this article covers the factors that move the number, including trea
 | Permanent impairment | Above $100,000 | Documented by imaging and specialist opinion |
 | Multiplier range | 1.5-5× medical bills | Applied to calculate pain and suffering from medical expenses |
 
-Minor whiplash claims, meaning [soft-tissue neck injuries](/average-settlement-for-whiplash-injury-2026/) with no structural damage, no surgery, and a recovery measured in weeks rather than months, tend to settle somewhere between $2,500 and $15,000. That's a wide range, I know. More significant whiplash involving herniated discs, nerve involvement, or injuries that drag on past six months can push settlements into the $30,000 to $100,000 range. Cases with permanent impairment, documented by imaging and specialist opinion, can go higher.
+Minor whiplash claims, meaning [soft-tissue neck injuries](/average-settlement-for-whiplash-injury-2026/) with no structural damage, no surgery, and a recovery measured in weeks rather than months, tend to settle somewhere between $2,500 and $15,000. That's a wide range. More significant whiplash involving herniated discs, nerve involvement, or injuries that drag on past six months can push settlements into the $30,000 to $100,000 range. Cases with permanent impairment, documented by imaging and specialist opinion, can go higher.
 
 Whiplash settlement amounts vary widely based on medical documentation and how the injury is presented to adjusters. Without solid medical records, even serious cases may settle for less; strong documentation of how the injury disrupts daily life can lead to substantially higher settlements. The medical facts matter, but how they're presented matters almost as much.
 
@@ -47,7 +47,7 @@ What most people don't realize is that "whiplash" isn't a precise medical diagno
 
 ## The Factors That Actually Move the Number
 
-Here's where I'll give you something more useful than a dollar range.
+Here is something more useful than a dollar range.
 
 **The severity and duration of your treatment.** Insurance companies calculate something called a "multiplier," typically between 1.5 and 5, applied to your medical bills (your "specials") to arrive at a [pain and suffering estimate](/pain-and-suffering-calculation-formula/). The longer you treat, and the more specialized your treatment, the higher the multiplier tends to go. Physical therapy for twelve weeks reads differently than one urgent care visit and three ibuprofen.
 
@@ -57,17 +57,17 @@ Here's where I'll give you something more useful than a dollar range.
 
 **Liability clarity.** A clean rear-end collision where the other driver admitted fault is a different negotiation than a multi-car intersection accident where both drivers are pointing fingers. Disputed liability reduces what a carrier will pay because there's a realistic chance they could win at trial. Some states use comparative fault rules, meaning your compensation can be reduced by your percentage of fault. A few still use contributory negligence, where any fault on your part can bar recovery entirely.
 
-**Your attorney. Or lack of one.** I'll be contrarian here: a lot of people with minor whiplash probably don't need an attorney, and paying 33% in contingency fees on a $5,000 settlement you could have gotten yourself is a real cost. But for anything involving more than a few weeks of treatment, disputed liability, pre-existing conditions, or wage loss, an attorney almost always gets you more even after the fee. [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury) lay this out clearly if you want to do your own reading on when representation makes financial sense.
+**Your attorney. Or lack of one.** A contrarian point worth noting: a lot of people with minor whiplash probably don't need an attorney, and paying 33% in contingency fees on a $5,000 settlement that could have been obtained without representation is a real cost. But for anything involving more than a few weeks of treatment, disputed liability, pre-existing conditions, or wage loss, an attorney almost always gets more even after the fee. [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury) lay this out clearly for anyone who wants to do their own reading on when representation makes financial sense.
 
 ## The Documentation Problem (This Is Where Most People Lose Money)
 
-I want to spend some extra time here because this is where claims fall apart.
+This point deserves some extra time because it is where claims fall apart.
 
 The gap between getting hurt and getting paid is a documentation problem more often than a legal one. Adjusters are trained to look for inconsistency. If you tell the ER doctor you're at a 3/10 pain level on the night of the crash but you're describing debilitating pain to your chiropractor three weeks later, that inconsistency becomes a defense. It shouldn't, because delayed onset of whiplash symptoms is clinically documented and pretty common. But in a negotiation, or at trial, it gets used against you.
 
 Start a daily symptom journal the day after your accident. Paper, a notes app on your phone, anything. Write down what you can't do that you normally could. "Couldn't drive to pick up my kids because turning my head to check blind spots hurts too much." "Slept three hours because I can't find a position that doesn't aggravate my neck." Specific functional limitations carry more weight than a pain scale number.
 
-Keep copies of everything: every explanation of benefits from your health insurer, every bill, every out-of-pocket receipt, every piece of communication with the at-fault driver's insurance company. A medical records organizer can genuinely help here, something like the ones designed for insurance claims available on Amazon (note: this site may earn a commission on purchases made through links). It sounds like overkill until you're trying to reconstruct six months of treatment records at 11pm before a demand letter deadline.
+Keep copies of everything: every explanation of benefits from your health insurer, every bill, every out-of-pocket receipt, every piece of communication with the at-fault driver's insurance company. A medical records organizer can help here, something like the ones designed for insurance claims available on Amazon (note: this site may earn a commission on purchases made through links). It sounds like overkill until you're trying to reconstruct six months of treatment records at 11pm before a demand letter deadline.
 
 Go to the doctor. Even if you think you'll be fine. Even if you don't want to deal with it. [The CDC's injury data](https://www.cdc.gov/injury/wisqars/) consistently shows that motor vehicle crashes cause a significant percentage of soft-tissue injuries that become chronic conditions. The people who don't get treated early tend to have worse outcomes, and they also have weaker claims because there's no contemporaneous medical record connecting the crash to their pain.
 

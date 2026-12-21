@@ -34,7 +34,7 @@ So if you're wondering what to say to an insurance adjuster after an accident, t
 
 ## The Call You're Not Ready For
 
-Most accident victims don't realize the first call is a tactic, not a formality. Adjusters are trained to call quickly, partly because it's genuinely efficient, and partly because you're more likely to say something inconsistent or damaging when you're still in shock, still in pain, and haven't had a chance to talk to anyone.
+Most accident victims don't realize the first call is a tactic, not a formality. Adjusters are trained to call quickly, partly because it's efficient, and partly because you're more likely to say something inconsistent or damaging when you're still in shock, still in pain, and haven't had a chance to talk to anyone.
 
 A common mistake is downplaying symptoms in that first call. For example, someone in shock after a collision might say "I feel okay, just a little stiff." That phrase can be used later to minimize medical treatment, even if serious soft tissue injuries like whiplash take days or weeks to fully manifest. [The CDC's injury data](https://www.cdc.gov/injury/wisqars/) consistently shows delayed symptom presentation is common in motor vehicle collisions, which makes those early statements especially dangerous.
 

@@ -31,7 +31,7 @@ The workers' comp process is more manageable than it looks, but it's also easier
 
 ## The First 72 Hours Matter More Than You Think
 
-Report the injury to your employer. I know that sounds obvious, but timing isn't just a formality here. Every state has a deadline by which you must report a workplace injury to keep your claim valid. Some states give you 30 days. California gives you 30 days too, but occupational disease injuries get longer windows. A handful of states will cut you off in as little as a week if you don't give written notice.
+Report the injury to your employer. That may sound obvious, but timing isn't just a formality here. Every state has a deadline by which you must report a workplace injury to keep your claim valid. Some states give you 30 days. California gives you 30 days too, but occupational disease injuries get longer windows. A handful of states will cut you off in as little as a week if you don't give written notice.
 
 Write it down if you can. Even a text message creates a timestamp. Something simple like "I'm letting you know I injured my lower back on the warehouse floor this morning around 10 a.m." beats a verbal conversation that someone later misremembers entirely.
 
@@ -51,7 +51,7 @@ During the investigation period, the carrier is deciding whether to accept or de
 
 ## The Part Nobody Reads Until They Need It
 
-Here's where it gets more complicated, and I want to be direct with you: the workers' comp system isn't designed around your convenience. It's designed to limit litigation, which sounds good, but in practice it can mean your options when something goes wrong are narrower than you'd expect.
+Here's where it gets more complicated: the workers' comp system isn't designed around the injured worker's convenience. It's designed to limit litigation, which sounds good, but in practice it can mean the available options when something goes wrong are narrower than expected.
 
 When the carrier sends your case to a specific doctor for an "Independent Medical Examination," understand that this exam is not independent in any meaningful sense. The carrier chose and pays that doctor. Doctors who do IMEs regularly are known quantities to the carriers. That doesn't mean every IME result is tainted, but you shouldn't walk in assuming the doctor is on your side or is your treating physician. Ask who is paying for the exam, and ask for a copy of the report afterward. Get your own treating physician's assessment documented clearly before any IME happens.
 
@@ -71,7 +71,7 @@ Keeping organized records from day one makes appeals dramatically easier. Medica
 
 ## A Few Things Most Articles Skip
 
-The "return to work" pressure is real and sometimes starts faster than you expect. Your employer may offer you "light duty" or "modified duty" work. If they make a genuine, documented offer of work within your medical restrictions and you refuse it without good reason, your wage benefits can be reduced or cut off entirely. That said, if the offered duties genuinely exceed your restrictions, you can decline. Have your treating physician document your restrictions in writing before any return-to-work conversation happens.
+The "return to work" pressure is real and sometimes starts faster than you expect. Your employer may offer you "light duty" or "modified duty" work. If they make a genuine, documented offer of work within your medical restrictions and you refuse it without good reason, your wage benefits can be reduced or cut off entirely. That said, if the offered duties truly exceed your restrictions, you can decline. Have your treating physician document your restrictions in writing before any return-to-work conversation happens.
 
 Also: workers' comp benefits are, in most states, not taxable income. That's not nothing when you're trying to figure out how to pay bills on two-thirds of your usual wage.
 

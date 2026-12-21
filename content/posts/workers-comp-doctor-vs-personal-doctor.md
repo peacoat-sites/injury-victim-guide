@@ -44,17 +44,17 @@ If it's a genuine emergency, go to the ER. For non-emergency injuries, skipping 
 
 ## The Workers' Comp Doctor: What They're Actually Doing
 
-Most workers' comp doctors are genuinely trying to provide good care. But the system creates incentives that don't always align with your recovery.
+Most workers' comp doctors are trying to provide good care. But the system creates incentives that don't always align with your recovery.
 
 Workers' comp physicians are often part of occupational medicine networks that contract with insurers. Their documentation language tends to track certain phrases: "[maximum medical improvement](/what-is-maximum-medical-improvement-in-an-injury-claim/)," "work capacity," "return-to-work date." These aren't neutral medical terms. They're administrative milestones that trigger changes in your benefit payments.
 
-Maximum Medical Improvement, or MMI, is the moment the doctor declares you've recovered as much as you're going to. After that point, insurers can push to close your temporary disability benefits and move to a permanent settlement. Workers can reach MMI on paper while still genuinely struggling, because the threshold for that designation is a clinical judgment call with real financial consequences attached to it.
+Maximum Medical Improvement, or MMI, is the moment the doctor declares you've recovered as much as you're going to. After that point, insurers can push to close your temporary disability benefits and move to a permanent settlement. Workers can reach MMI on paper while still struggling, because the threshold for that designation is a clinical judgment call with real financial consequences attached to it.
 
 The workers' comp doctor also documents your reported pain level, your functional limitations, your cooperation with treatment. All of that goes into the claim file. If you tell the doctor you're feeling "pretty good" on a day when you happen to feel okay, that quote can appear in a denial letter three months later.
 
 ## Your Personal Doctor's Role (And Why It's Not Automatic)
 
-Your personal doctor knows your full history. They know about your pre-existing conditions, your baseline mobility, your prior treatments. That context is genuinely valuable and often absent from a workers' comp evaluation.
+Your personal doctor knows your full history. They know about your pre-existing conditions, your baseline mobility, your prior treatments. That context is valuable and often absent from a workers' comp evaluation.
 
 The catch: your personal physician's findings don't automatically carry weight in the claim. The insurer isn't obligated to accept their opinion over the designated provider's. If your doctor says you need six more weeks of physical therapy and the workers' comp doctor says you're at MMI, that conflict doesn't resolve itself in your favor just because your doctor knows you better.
 
@@ -115,7 +115,7 @@ Write down: date, pain level on a 1-10 scale, specific limitations (couldn't gri
 
 ---
 
-The rules around employer-directed medical care and your right to see a personal physician vary by state and can change when legislatures or agencies update them. If you're not sure what your state allows, a free consultation with a workers' comp attorney in your state is worth an hour of your time before you make any decisions about your care. Not because you're planning to sue anyone, but because understanding the rules before you break them accidentally is genuinely the simplest form of self-protection available to you.
+The rules around employer-directed medical care and your right to see a personal physician vary by state and can change when legislatures or agencies update them. If you're not sure what your state allows, a free consultation with a workers' comp attorney in your state is worth an hour of your time before you make any decisions about your care. Not because you're planning to sue anyone, but because understanding the rules before you break them accidentally is the simplest form of self-protection available to you.
 
 *Photo: [Pavel Danilyuk](https://www.pexels.com/@pavel-danilyuk) via Pexels*
 

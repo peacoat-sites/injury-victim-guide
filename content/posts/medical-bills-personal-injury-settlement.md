@@ -45,7 +45,7 @@ What you need to know is that those lien amounts are often negotiable. Not alway
 
 ## The Lien Landscape (and Why It's Messy)
 
-Different types of liens come with wildly different rules, and this is where things get genuinely complicated.
+Different types of liens come with wildly different rules, and this is where things get complicated.
 
 **Private health insurance:** If your Blue Cross or Aetna policy covered your treatment, there's almost certainly a subrogation clause buried in your policy. Subrogation is just the insurance company's right to recover what it paid out, from your settlement. The good news is that private health insurance liens are often negotiable, especially if your total recovery is limited. The "made whole" doctrine, which exists in many states, says your insurer can't collect its subrogation if doing so would leave you without full compensation for your losses. Whether that doctrine applies in your state and how courts interpret it varies enormously.
 
@@ -53,7 +53,7 @@ Different types of liens come with wildly different rules, and this is where thi
 
 **Medical providers (hospital liens):** In many states, hospitals and other providers can file liens directly against your settlement, separate from any insurance lien. Some states have hospital lien acts that give providers a statutory right to collect from a third-party recovery. These amounts are also negotiable, sometimes dramatically so.
 
-**Workers' compensation:** If you received workers' comp benefits for an injury that also supports a third-party personal injury claim (say, you were hurt at work by someone other than your employer), your workers' comp carrier likely has a lien too. These cases are genuinely complex and really do require an attorney who handles both types of claims.
+**Workers' compensation:** If you received workers' comp benefits for an injury that also supports a third-party personal injury claim (say, you were hurt at work by someone other than your employer), your workers' comp carrier likely has a lien too. These cases are complex and really do require an attorney who handles both types of claims.
 
 ## How Medical Bills Factor Into Your Settlement Value
 
@@ -61,7 +61,7 @@ Here's a piece of industry knowledge most people don't have: the size of your me
 
 Insurance adjusters look at your medical expenses as the anchor for calculating "pain and suffering" damages, which is the non-economic component of your claim. For decades, many insurers used a multiplier method: take your total medical bills, multiply by somewhere between 1.5 and 5 (depending on injury severity), and that's your pain and suffering estimate. Carriers have largely moved away from pure multipliers toward software like Colossus, which runs its own calculations, but the underlying principle remains: higher documented medical expenses generally support higher overall settlement demands.
 
-This is why people should keep getting care if they're genuinely still in pain. Not to inflate a claim. But because people stop treatment early because they can't afford it or they feel guilty about "running up bills," and then they settle based on incomplete medical records that don't reflect how badly they were actually hurt. The [CDC's injury statistics](https://www.cdc.gov/injury/wisqars/) show that millions of Americans experience ongoing symptoms after what seem like minor accidents, and those ongoing costs deserve documentation.
+This is why people should keep getting care if they're still in pain. Not to inflate a claim. But because people stop treatment early because they can't afford it or they feel guilty about "running up bills," and then they settle based on incomplete medical records that don't reflect how badly they were actually hurt. The [CDC's injury statistics](https://www.cdc.gov/injury/wisqars/) show that millions of Americans experience ongoing symptoms after what seem like minor accidents, and those ongoing costs deserve documentation.
 
 The bills are evidence, not just debt.
 
@@ -73,13 +73,13 @@ The basic argument goes like this: if the total available compensation is limite
 
 There's a reduction that attorneys sometimes negotiate called a "common fund" reduction, where the lienholder reduces its claim by a percentage to account for the attorney's fees that made the recovery possible in the first place. The logic: if there was no attorney, there would be no settlement, so the lienholder shouldn't get a free ride on the legal work.
 
-I want to be careful here because this is genuinely case-specific and I'm not giving you legal advice. But you should ask your attorney directly: "Are you negotiating the liens, and if so, what's the strategy?" If they look at you blankly or wave it off, that's worth a follow-up conversation.
+Care is warranted here because this is case-specific, and this is not legal advice. It is worth asking the attorney directly: "Are you negotiating the liens, and if so, what's the strategy?" If the attorney looks at you blankly or waves it off, that's worth a follow-up conversation.
 
 ## Protecting Yourself Before Your Case Resolves
 
 A few practical things that matter a lot and often don't get discussed until it's too late.
 
-First: document everything. Every bill, every EOB (explanation of benefits), every statement from a provider. If you've been juggling paper and email statements from multiple providers, a [medical records and insurance claim organizer](https://www.amazon.com/s?k=medical+records+organizer+binder) can genuinely help you keep track of what's been paid, what's outstanding, and what's been submitted. Attorneys work better when clients come organized.
+First: document everything. Every bill, every EOB (explanation of benefits), every statement from a provider. If you've been juggling paper and email statements from multiple providers, a [medical records and insurance claim organizer](https://www.amazon.com/s?k=medical+records+organizer+binder) can help you keep track of what's been paid, what's outstanding, and what's been submitted. Attorneys work better when clients come organized.
 
 Second: tell your attorney about every entity that paid for your care. Your health insurer. Medicare if you're enrolled. Your car insurance's medical payments coverage (MedPay) if the accident was a vehicle crash. Any workers' comp payments. All of it. Failing to disclose these creates legal and ethical problems for everyone, including you.
 

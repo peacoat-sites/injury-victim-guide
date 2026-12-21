@@ -58,7 +58,7 @@ Here's where people make expensive mistakes.
 
 **Punitive damages.** Always taxable. The point of punitive damages isn't to compensate you, it's to punish the defendant. The IRS won't let punishment money flow through tax-free. Even if those damages were awarded in a case involving serious, documented physical injury, they get taxed as ordinary income. Settlement or verdict, doesn't matter.
 
-**Emotional distress not caused by physical injury.** This one's genuinely confusing. If your emotional distress claim stands alone, meaning you weren't physically injured but you're claiming psychological harm (harassment, discrimination, employment claims), that settlement is taxable. But if you were physically injured and the emotional distress flows from that injury, the exclusion applies. The distinction matters enormously in employment and discrimination cases where no physical injury happened.
+**Emotional distress not caused by physical injury.** This one is confusing. If your emotional distress claim stands alone, meaning you weren't physically injured but you're claiming psychological harm (harassment, discrimination, employment claims), that settlement is taxable. But if you were physically injured and the emotional distress flows from that injury, the exclusion applies. The distinction matters enormously in employment and discrimination cases where no physical injury happened.
 
 **Lost wages.** This trips people up constantly. The basic rule: lost wages recovered as part of a physical injury settlement are generally excluded. The reasoning is that the entire recovery is "on account of" the physical injury. But there's a wrinkle. If you're also claiming lost wages in a separate employment lawsuit with no physical injury, those wages are taxable because they replace income you would've paid taxes on anyway.
 
@@ -92,19 +92,19 @@ What you do is report the amount on your return, then use the appropriate exclus
 
 ## How Your Settlement Agreement Wording Actually Matters
 
-This is what I wish more claimants knew before they signed.
+This is what more claimants should know before they sign.
 
 The allocation of a settlement, meaning how the money is described and categorized in the agreement, influences how it gets taxed at year-end. If a settlement agreement says "$50,000 for pain and suffering related to the claimant's physical injuries" and "$50,000 for punitive damages," those two buckets are treated completely differently.
 
 Vague settlement agreements that just say "full and final settlement of all claims" create ambiguity that can work against you. The IRS doesn't have to accept your post-hoc explanation of what the money was for. Courts have held that the characterization in the settlement agreement carries significant weight.
 
-This doesn't mean you should hold up a settlement negotiation over tax language. But before you sign anything, having a tax attorney or CPA review the allocation language is genuinely worthwhile. Nolo's personal injury resources have a solid overview of settlement documentation if you want a starting point.
+This doesn't mean you should hold up a settlement negotiation over tax language. But before you sign anything, having a tax attorney or CPA review the allocation language is worthwhile. Nolo's personal injury resources have a solid overview of settlement documentation if you want a starting point.
 
 For more complex cases, keeping meticulous records from day one helps enormously. Documenting your injuries, treatments, and how different damages were calculated gives you cleaner support for your tax position later. A [medical records and injury documentation organizer](https://www.amazon.com/s?k=medical+records+organizer) (note: this site may earn a commission) can be surprisingly useful for keeping this all in one place, especially if your case drags out over a year or two.
 
 ---
 
-The tax piece of a personal injury settlement is one of those things most people don't think about until a year later, sitting across from their accountant, wondering why nobody told them. The rules genuinely favor injury victims in most cases. Physical injury settlements come out clean more often than not. But punitive damages, standalone emotional distress claims, and certain wage-loss scenarios don't. The difference can be substantial.
+The tax piece of a personal injury settlement is one of those things most people don't think about until a year later, sitting across from their accountant, wondering why nobody told them. The rules favor injury victims in most cases. Physical injury settlements come out clean more often than not. But punitive damages, standalone emotional distress claims, and certain wage-loss scenarios don't. The difference can be substantial.
 
 Get a tax professional involved before you finalize any settlement of real size. Not after you've already signed.
 

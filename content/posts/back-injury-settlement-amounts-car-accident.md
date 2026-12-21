@@ -50,11 +50,11 @@ Settlement values vary dramatically based on injury severity, treatment required
 
 ## Why Back Injuries Are So Complicated to Value
 
-Back injuries don't behave like a broken arm. A fracture shows up clean on an X-ray. A [herniated disc at L4-L5](/back-injury-settlement-amounts-car-accident/), a torn facet joint, or a compression fracture can be genuinely debilitating but look surprisingly subtle on imaging, especially in the first 48 to 72 hours post-accident. Adjusters know this.
+Back injuries don't behave like a broken arm. A fracture shows up clean on an X-ray. A [herniated disc at L4-L5](/back-injury-settlement-amounts-car-accident/), a torn facet joint, or a compression fracture can be debilitating but look surprisingly subtle on imaging, especially in the first 48 to 72 hours post-accident. Adjusters know this.
 
 Skilled adjusters routinely challenge back injury claims by pointing to "pre-existing degeneration" or questioning whether the accident could physically have caused the reported symptoms. They're trained to spot the weaknesses that can reduce payout.
 
-The spine is also structurally complex in ways that make valuation genuinely difficult. The cervical spine (your neck), the thoracic spine (mid-back), and the lumbar spine (lower back) each carry different functional significance and different treatment pathways. A lumbar herniation that requires microdiscectomy surgery has a dramatically different claim profile than a cervical strain that resolves with six weeks of physical therapy. Both are "back injuries." The similarity ends there.
+The spine is also structurally complex in ways that make valuation difficult. The cervical spine (your neck), the thoracic spine (mid-back), and the lumbar spine (lower back) each carry different functional significance and different treatment pathways. A lumbar herniation that requires microdiscectomy surgery has a dramatically different claim profile than a cervical strain that resolves with six weeks of physical therapy. Both are "back injuries." The similarity ends there.
 
 What's also true: back injuries are expensive to treat and often long-lasting. The National Institute of Neurological Disorders and Stroke has tracked low back pain as one of the leading causes of job-related disability in the U.S. When an insurer is staring at an MRI showing disc damage at two levels, plus a treatment plan involving an orthopedic surgeon, pain management, and potential future surgery, the financial stakes are real, and they'll protect their bottom line aggressively.
 
@@ -114,7 +114,7 @@ The single biggest mistake injured people make is treating their claim as paperw
 
 ## When to Settle and When to Wait
 
-The timing of settlement is genuinely one of the most important decisions in a back injury claim, and most people don't know they have control over it.
+The timing of settlement is one of the most important decisions in a back injury claim, and most people don't know they have control over it.
 
 The standard guidance from experienced attorneys: don't settle until you've reached "maximum medical improvement," which is the point where your treating physicians believe your condition has stabilized and they can assess permanency. Settling before that point is risky because you can't know your future medical costs with any accuracy. Once you sign a release, the claim is closed. If you need surgery six months later, you typically have no recourse.
 

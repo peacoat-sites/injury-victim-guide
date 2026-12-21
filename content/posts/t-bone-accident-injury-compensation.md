@@ -10,7 +10,7 @@ slug: "t-bone-accident-injury-compensation"
 affiliate_disclosure: true
 faqs:
  - q: "How much is a T-bone accident settlement worth?"
-   a: "There's no honest answer that comes with a specific number, and anyone who quotes you a typical figure without reviewing your case is guessing. Compensation depends on the severity of your injuries, your medical costs, your lost income, your state's fault rules, the at-fault driver's insurance policy limits, and the skill of whoever negotiates on your behalf. What I can tell you is that claims involving surgery, permanent impairment, or significant lost wages tend to produce substantially higher settlements than soft-tissue-only injuries with a quick recovery."
+   a: "There's no honest answer that comes with a specific number, and anyone who quotes a typical figure without reviewing the case is guessing. Compensation depends on the severity of the injuries, medical costs, lost income, the state's fault rules, the at-fault driver's insurance policy limits, and the skill of whoever negotiates on the injured person's behalf. Generally, claims involving surgery, permanent impairment, or significant lost wages tend to produce substantially higher settlements than soft-tissue-only injuries with a quick recovery."
  - q: "What if the other driver doesn't have enough insurance?"
    a: "This is more common than most people expect. If the at-fault driver carries the minimum liability limits in their state, and your injuries are serious, their policy may not cover your full losses. This is where your own underinsured motorist (UIM) coverage becomes critical. Review your own policy and find out what UIM limits you carry. If you don't have it, consider adding it before your next renewal."
  - q: "Can I still recover compensation if I was partially at fault?"
@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Injury Victim Guide Editorial Team is the single byline for every article on Injury Victim Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
-You're sitting in your car, or maybe you're already home, and everything happened so fast. One moment you're moving through an intersection, and the next there's an impact you didn't even see coming, a wall of force hitting the side of your door. T-bone collisions, where one vehicle strikes the side of another at roughly a perpendicular angle, are among the most violent crashes on the road. The [CDC's injury data](https://www.cdc.gov/injury/wisqars/) consistently shows that side-impact crashes account for a disproportionate share of serious injuries and fatalities compared to other crash types, largely because the door panel offers far less protection than the front or rear of a vehicle. If you're reading this, you might be wondering what your injuries are actually worth, who's responsible, and how to avoid making a costly mistake in the days ahead. I'll walk you through all of it.
+You're sitting in your car, or maybe you're already home, and everything happened so fast. One moment you're moving through an intersection, and the next there's an impact you didn't even see coming, a wall of force hitting the side of your door. T-bone collisions, where one vehicle strikes the side of another at roughly a perpendicular angle, are among the most violent crashes on the road. The [CDC's injury data](https://www.cdc.gov/injury/wisqars/) consistently shows that side-impact crashes account for a disproportionate share of serious injuries and fatalities compared to other crash types, largely because the door panel offers far less protection than the front or rear of a vehicle. If you're reading this, you might be wondering what your injuries are actually worth, who's responsible, and how to avoid making a costly mistake in the days ahead. This article walks through all of it.
 
 ---
 
@@ -89,7 +89,7 @@ If you haven't done these yet, start today. Each day that passes makes some of t
 
 **Step 3: Request the police report.** You can usually do this through your local police department's records division or online portal within a week of the crash.
 
-**Step 4: Notify your own insurance company.** Even if the other driver is clearly at fault, your policy likely requires prompt notification. This does not mean giving a recorded statement, which I'll address below.
+**Step 4: Notify your own insurance company.** Even if the other driver is clearly at fault, your policy likely requires prompt notification. This does not mean giving a recorded statement, which is addressed below.
 
 **Step 5: Do not give a recorded statement to the other driver's insurance.** This is the step where many people hurt themselves the most. The other driver's insurer will call quickly, often within 24 to 48 hours, and ask for a recorded statement. They'll frame it as routine. It's not in your interest. Anything you say can be used to minimize your claim. You're not legally required to give one to an insurer you have no contract with.
 

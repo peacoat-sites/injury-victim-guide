@@ -40,7 +40,7 @@ The decisions you make immediately after a crash shape everything that follows. 
 1. Call 911. A police report creates an official, timestamped record of what happened. Without it, the other driver's insurer can dispute basic facts like fault, location, and even whether a crash occurred.
 2. Get medical attention, even if you feel okay. Tell paramedics about every sensation, no matter how minor. "Mild neck stiffness" documented at the scene is evidence. Pain you mention for the first time three weeks later looks suspicious to adjusters.
 3. Collect information. The other driver's name, license, insurance card, and plate number. Contact info for every witness. Photos of vehicle damage, skid marks, road conditions, traffic signs, and your visible injuries.
-4. Don't say "I'm fine" or "it was probably my fault." You genuinely don't know either of those things yet.
+4. Don't say "I'm fine" or "it was probably my fault." You don't know either of those things yet.
 
 Within 24 hours, go to an emergency room or urgent care if you haven't already. Insurers scrutinize the gap between an accident and your first medical visit closely. Every additional day of delay weakens the connection between the crash and your injuries in their eyes.
 
@@ -114,7 +114,7 @@ For more context on what your claim might realistically be worth given your spec
 
 ---
 
-The car accident injury claim process can feel overwhelming when you're also trying to heal, get back to work, and manage the emotional aftermath of a crash. But the process has a logic to it, and understanding that logic is genuinely protective. Take the time to document carefully, don't rush to accept early offers, and consult an attorney if your injuries are serious. The insurance company has professionals working this file every day. You deserve to walk into those negotiations just as prepared.
+The car accident injury claim process can feel overwhelming when you're also trying to heal, get back to work, and manage the emotional aftermath of a crash. But the process has a logic to it, and understanding that logic is protective. Take the time to document carefully, don't rush to accept early offers, and consult an attorney if your injuries are serious. The insurance company has professionals working this file every day. You deserve to walk into those negotiations just as prepared.
 
 ---
 

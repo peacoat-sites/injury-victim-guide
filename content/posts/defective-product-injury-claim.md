@@ -31,7 +31,7 @@ Here is what tends to happen in these claims, again and again: the evidence prob
 
 A product hurts someone. They go to the ER. They come home, feel relieved to be alive, and then they do three things that quietly gut their claim: they throw away the product, they talk to the company's claims team before they've talked to anyone else, and they wait too long to document anything. By the time they understand what they had, it's gone.
 
-That's the article I want to write here. Not a sanitized overview of product liability law, but the real shape of how these claims work, where they break down, and what actually matters if you're trying to get fair compensation after a defective product hurt you.
+This article is not a sanitized overview of product liability law. It covers the real shape of how these claims work, where they break down, and what actually matters if you're trying to get fair compensation after a defective product hurt you.
 
 ---
 
@@ -46,7 +46,7 @@ That's the article I want to write here. Not a sanitized overview of product lia
 
 ## The Three Types of Product Defects (and Why It Matters Which One You Have)
 
-Product liability law recognizes three distinct theories for holding manufacturers, retailers, or distributors responsible. I'll use plain language because these categories are actually useful, not just legal busywork.
+Product liability law recognizes three distinct theories for holding manufacturers, retailers, or distributors responsible. Plain language is used here because these categories are actually useful, not just legal busywork.
 
 **Manufacturing defects** happen when something goes wrong on the assembly line. The design was sound, but your specific unit came out broken. An undertorqued bolt at the factory, a contaminated chemical batch, a tire with a weak seam. These are often easiest to prove because you can compare your product to others from the same run. If every other unit functions normally and yours didn't, that gap tells the story.
 
@@ -112,7 +112,7 @@ Don't assume you have more time than you do. A common mistake is spending months
 
 ---
 
-The situation after a defective product hurts you is genuinely unfair. You bought something, used it the way intended, and now you're dealing with medical bills, lost work, and pain that shouldn't exist. What I hope you take from this is that you have real legal tools, but they're time-sensitive and evidence-dependent in ways that catch people off guard. Move fast on documentation. Be careful what you say to the manufacturer's team before talking with your own attorney. Don't let anyone pressure you into a quick settlement before you know what your injuries will actually cost.
+The situation after a defective product hurts you is unfair. You bought something, used it the way intended, and now you're dealing with medical bills, lost work, and pain that shouldn't exist. The key takeaway is that injured people have real legal tools, but they're time-sensitive and evidence-dependent in ways that catch people off guard. Move fast on documentation. Be careful what you say to the manufacturer's team before talking with your own attorney. Don't let anyone pressure you into a quick settlement before you know what your injuries will actually cost.
 
 ## Sources & References
 

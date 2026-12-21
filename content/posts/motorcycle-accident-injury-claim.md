@@ -16,7 +16,7 @@ faqs:
  - q: "How long does a motorcycle accident claim typically take to settle?"
    a: "Straightforward claims with clear liability and resolved injuries (meaning you've finished treatment) often settle in three to six months. Cases involving serious injury, disputed fault, or litigation can run two to four years. Don't settle before your injuries have stabilized, because once you sign a release, that's permanent."
  - q: "Should I accept the first settlement offer from the insurance company?"
-   a: "Almost never. First offers are generated to close the file cheaply, not to make you whole. They're a starting point. The one exception might be a clear-liability, minor-injury claim where the offer genuinely covers all your bills and lost income with something reasonable left over for pain and suffering, but even then, a quick free consultation with an attorney is worth the hour."
+   a: "Almost never. First offers are generated to close the file cheaply, not to make you whole. They're a starting point. The one exception might be a clear-liability, minor-injury claim where the offer covers all your bills and lost income with something reasonable left over for pain and suffering, but even then, a quick free consultation with an attorney is worth the hour."
  - q: "What if the other driver doesn't have insurance?"
    a: "Your own Uninsured Motorist (UM) coverage becomes your primary recovery. If you don't have UM coverage on your motorcycle policy, check your auto policy, it sometimes extends to motorcycle accidents depending on your state and policy language. UM claims are handled through your own insurer, but don't assume they're on your side just because you're the policyholder. They can be just as adversarial."
  - q: "Can I still recover damages if I was partially at fault?"
@@ -27,8 +27,6 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 
 Most articles about motorcycle accident claims spend three paragraphs explaining what a personal injury lawsuit is, then bury the one thing you actually need to know: insurers treat motorcyclists differently, and almost none of the general "how to file a claim" advice accounts for that.
-
-Let me fix that.
 
  Motorcycle claims get undervalued more consistently than almost any other vehicle category. Not always because of bad math. Often because of bias that gets baked into the process from the first call, and riders who don't know enough to push back.
 
@@ -66,7 +64,7 @@ Get the other driver's insurance information directly, not just their word that 
 
 If anyone witnessed the crash, ask for their contact information on the spot. Don't wait for the police report to do it for you, because sometimes it doesn't.
 
-One more thing: don't give a recorded statement to the other driver's insurance company before you've talked to an attorney. I cannot stress this enough. You have no legal obligation to do so at that stage. What you say will be used to cap your claim. That's not paranoia, that's the purpose of the call.
+One more thing: don't give a recorded statement to the other driver's insurance company before talking to an attorney. This point cannot be overstated. There is no legal obligation to do so at that stage. What gets said will be used to cap the claim. That's not paranoia, that's the purpose of the call.
 
 ---
 

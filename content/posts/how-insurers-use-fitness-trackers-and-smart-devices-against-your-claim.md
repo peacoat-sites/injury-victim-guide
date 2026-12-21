@@ -29,7 +29,7 @@ The practical reality: anything digital that touches your life is potentially di
 
 ## Your Fitness Tracker Is Now a Witness Against You
 
-This is the part that genuinely surprises people. A California personal injury attorney, writing for Attorney at Law Magazine in January 2026, flagged something that should alarm anyone going through rehabilitation after an injury: insurers are now demanding fitness tracker data even when doctors prescribed the devices to monitor recovery progress. Think about that. Your doctor tells you to wear a Fitbit or Apple Watch so they can track your heart rate and activity levels during physical therapy. You're complying with medical advice. And the insurance company turns around and subpoenas that same data to argue you're more active than you claim.
+This is the part that surprises people. A California personal injury attorney, writing for Attorney at Law Magazine in January 2026, flagged something that should alarm anyone going through rehabilitation after an injury: insurers are now demanding fitness tracker data even when doctors prescribed the devices to monitor recovery progress. Think about that. Your doctor tells you to wear a Fitbit or Apple Watch so they can track your heart rate and activity levels during physical therapy. You're complying with medical advice. And the insurance company turns around and subpoenas that same data to argue you're more active than you claim.
 
 Your Garmin, your Apple Watch, your Whoop band, your Oura ring, none of them know you're injured. They just count steps, measure sleep, record heart rate spikes. Out of context, a day where you had a higher step count because you were hobbling around a medical office could be presented as evidence that you're physically capable of more than you say.
 
@@ -68,7 +68,7 @@ An attorney can send what's called a litigation hold notice, which formally pres
 
 In the meantime, treat every device and every platform as if someone with hostile intentions will eventually see everything on it. That's not paranoia. Based on the current trajectory of how defense teams are building their cases in 2026, it's just accurate. Adjust your privacy settings, yes, but don't rely on them as protection. Stop posting updates about your daily life, your activities, your mood, your recovery. And if you have wearable health devices, let your attorney know about them immediately.
 
-You didn't ask to be in this situation. You got hurt, and now you're trying to get fair compensation, and instead you're learning that an algorithm is combing through your tagged photos from three years ago. That's genuinely unfair. But knowing what's happening is the first step to not letting it derail what you deserve.
+You didn't ask to be in this situation. You got hurt, and now you're trying to get fair compensation, and instead you're learning that an algorithm is combing through your tagged photos from three years ago. That's unfair. But knowing what's happening is the first step to not letting it derail what you deserve.
 
 ## Sources
 

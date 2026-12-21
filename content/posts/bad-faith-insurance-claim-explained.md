@@ -52,7 +52,7 @@ A delayed response becomes bad faith when it's unreasonable and the insurer has 
 
 The distinction matters hard because bad faith claims work completely differently than ordinary coverage disputes. In a coverage dispute, you're arguing about whether the policy pays and how much. In a bad faith case, you're arguing that the insurer owes you damages beyond the policy limits, plus potentially punitive damages on top of that.
 
-Most articles skip right past this part. So I'll say it directly: a successful bad faith claim can result in a jury awarding you several times the original policy limit. Courts don't treat this lightly when insurance companies weaponize the claims process against the people they're supposed to protect.
+Most articles skip right past this part, so it is worth stating directly: a successful bad faith claim can result in a jury awarding several times the original policy limit. Courts don't treat this lightly when insurance companies weaponize the claims process against the people they're supposed to protect.
 
 ---
 

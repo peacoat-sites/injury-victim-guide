@@ -69,7 +69,7 @@ Your attorney, or you if you're handling this yourself, will gather several cate
 
 Don't settle before you've reached maximum medical improvement, or MMI. MMI means your condition has stabilized and your doctor can give a realistic picture of long-term effects. Settle before MMI and you might be leaving future medical costs on the table. Once you sign a release, that claim is closed forever.
 
-Staying organized during this phase genuinely matters. A [medical records organizer](https://www.amazon.com/s?k=medical+records+organizer) helps you track bills, appointment summaries, and correspondence in one place, especially if you're managing care across multiple providers. Again, the site may earn a commission on that link.
+Staying organized during this phase matters. A [medical records organizer](https://www.amazon.com/s?k=medical+records+organizer) helps you track bills, appointment summaries, and correspondence in one place, especially if you're managing care across multiple providers. Again, the site may earn a commission on that link.
 
 ---
 

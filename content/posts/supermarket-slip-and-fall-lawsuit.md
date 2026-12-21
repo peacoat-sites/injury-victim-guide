@@ -55,7 +55,7 @@ Ask to speak with a manager, not just an employee. Ask them to complete an incid
 
 **2. Photograph everything immediately.**
 
-Your phone is the most powerful evidence-gathering tool you have. Photograph the wet floor, the absence of a warning cone (crucial), the specific display or refrigeration unit nearby, your wet shoes or clothing, and any visible injury. Don't move to a dry spot before you take those photos. I know it feels awkward. Do it anyway.
+Your phone is the most powerful evidence-gathering tool you have. Photograph the wet floor, the absence of a warning cone (crucial), the specific display or refrigeration unit nearby, your wet shoes or clothing, and any visible injury. Don't move to a dry spot before taking those photos. It may feel awkward, but it is worth doing anyway.
 
 **3. Identify witnesses.**
 
@@ -67,11 +67,11 @@ Even if you feel like you can walk it off, go. A delay in medical care is the si
 
 **5. Write everything down.**
 
-That evening, write a detailed account of exactly what happened, what the floor looked like, what you were wearing, and how you felt. Memories fade. Written accounts created close to the event carry real weight. An organized claim workbook from Amazon can be genuinely useful for tracking your symptoms, medical visits, and expenses going forward.
+That evening, write a detailed account of exactly what happened, what the floor looked like, what you were wearing, and how you felt. Memories fade. Written accounts created close to the event carry real weight. An organized claim workbook from Amazon can be useful for tracking your symptoms, medical visits, and expenses going forward.
 
 **6. Don't post on social media.**
 
-I can't stress this enough. The insurer's adjuster will look at your Facebook, Instagram, and TikTok. A photo of you at your niece's birthday party three weeks after a knee injury can and will be used to challenge your claim.
+This point cannot be overstated. The insurer's adjuster will look at your Facebook, Instagram, and TikTok. A photo of you at your niece's birthday party three weeks after a knee injury can and will be used to challenge your claim.
 
 ---
 
