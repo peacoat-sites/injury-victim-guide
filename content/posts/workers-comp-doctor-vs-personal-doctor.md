@@ -1,5 +1,5 @@
 ---
-title: "Workers Comp Doctor vs Personal Doctor: 12 Key Differences"
+title: "Workers Comp Doctor vs Personal Doctor: Key Differences"
 date: 2026-08-12T11:59:12.693639+00:00
 lastmod: 2026-11-26
 draft: false
@@ -91,7 +91,7 @@ The following hypothetical scenarios illustrate how these dynamics can play out:
 
 For example, consider a construction worker with a lower back injury in Illinois who saw only the employer's designated physician, reached MMI at 12 weeks, returned to work, and reinjured the same area 8 weeks later. Second claim partially denied because insurer argued the new injury was a continuation of the first. If he'd had parallel documentation from his own doctor, the timeline argument would have been harder to make. → Result: contested claim, reduced settlement.
 
-Or consider a nurse with a shoulder injury from a patient lift in California who complied with the Medical Provider Network but simultaneously saw her own orthopedist and documented her pain scores and limitations weekly in a journal. If the MPN doctor cleared her for full duty at 10 weeks while her own records showed a consistent pattern of limitation, she could use those records to support a request for an independent review. → Possible result: a stronger basis to dispute the clearance and press for additional benefits or a surgical evaluation, though outcomes depend on the evidence and state procedures.
+Or consider a nurse with a shoulder injury from a patient lift in California who complied with the Medical Provider Network but simultaneously saw her own orthopedist and documented her pain scores and limitations weekly in a journal. If the MPN doctor cleared her for full duty at 10 weeks while her own records showed ongoing limitation, she could use those records to support a request for an independent review. → Possible result: a stronger basis to dispute the clearance and press for additional benefits or a surgical evaluation, though outcomes depend on the evidence and state procedures.
 
 In another hypothetical, a retail worker with a wrist injury in Texas might work for an employer that has opted out of the state workers' comp system, which Texas allows. She would not have standard state-system benefits, and her recourse could be the employer's private injury benefit plan or, in some situations, a negligence claim against the employer. Her personal doctor's records could become the main independent documentation in any dispute. → Possible result: a partial recovery through the private plan and a continuing dispute.
 

@@ -33,7 +33,6 @@ That gap just became the insurance adjuster's best friend.
 Treatment gaps in [medical records](/how-to-document-injury-for-insurance-claim/) are a common reason adjusters reduce settlement offers. A six-week silence in treatment documentation can significantly weaken a claim, even when the injury and pain were real. Understanding how gaps affect your case and what to do about them is critical.
 
 ## Why Adjusters Care So Much About Treatment Gaps
-As of June 2026, 
 An insurance adjuster's incentive is to minimize payouts. A gap in treatment is one of the easiest justifications to use for reducing a settlement offer.
 
 The logic they'll use goes like this: if you were really hurt, you'd have kept going to the doctor. The fact that you stopped (or never started) suggests either you weren't that injured to begin with, or you recovered during the gap. Either way, they'll argue, your injuries after the gap might not be connected to the accident at all.

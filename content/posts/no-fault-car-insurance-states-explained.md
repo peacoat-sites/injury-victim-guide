@@ -5,7 +5,7 @@ lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "No-fault insurance states are 12 states plus Puerto Rico where your own PIP pays medical bills after a crash. See the list, limits and when you can sue."
 image: "/img/heroes/968881.jpg"
-categories: ["Case Outcomes"]
+categories: ["Car Accidents"]
 tags: ["car accident", "negligence laws"]
 author: "Injury Victim Guide Editorial Team"
 author_slug: "editorial-team"

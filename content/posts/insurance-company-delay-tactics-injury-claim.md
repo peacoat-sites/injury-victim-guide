@@ -36,7 +36,6 @@ A common pattern in claims handling is the use of delay tactics, whether intenti
 | Claim acknowledgment | 10-30 days | Often delayed with documentation requests |
 | Accept or deny decision | 40-45 days from proof of loss | Stretched through adjuster transfers and repeated requests |
 | Initial contact after filing | Within stated window | May take weeks; adjuster unavailable or unresponsive |
-As of June 2026, 
 Let me be direct: delay is a business strategy. Insurance companies hold billions of dollars in reserves, and every day that money sits uninvested is a day it's not earning returns. But the more immediate reason is simpler. They're betting that you'll get desperate.
 
 When your bills are piling up and you're not sure how you'll cover next month's rent, a lowball settlement starts to look attractive. That $18,000 offer feels a lot more tempting at month four than it would have at week two, when you still had some financial cushion. The industry even has an informal term for this: "delay and diminish." Stall long enough, reduce the perceived value of the claim, and settle for less.

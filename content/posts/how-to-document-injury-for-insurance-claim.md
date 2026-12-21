@@ -30,7 +30,6 @@ Most people think heading to the hospital after an accident wraps things up. The
 Legitimate claims often get slashed or rejected because the medical documentation is incomplete, vague, or scattered across time. The injury may be real and the suffering absolutely real, but a paper trail with gaps gives adjusters what they need to justify a lower offer. Many honest people with serious injuries simply don't know how to make their case on paper.
 
 ## Why Documentation Is the Whole Game
-As of June 2026, 
 Here's what no one tells you: insurance companies don't pay for your pain. They pay for proof of your pain. That's a massive difference.
 
 When an adjuster cracks open your file, they're hunting for a coherent story. Every missing piece becomes a negotiating tool. A two-week gap between accident and first doctor visit? That's "inconsistent with injury severity." Pain you mention in your personal diary but never showed up in a medical chart? Didn't happen, according to the claim file. Adjusters often cut settlements by 30 to 50 percent when documentation doesn't support the full picture of injury and losses.

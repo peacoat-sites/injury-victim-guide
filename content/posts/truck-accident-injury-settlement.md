@@ -75,7 +75,7 @@ The components of a truck accident settlement generally include:
 
 **Punitive damages:** In cases involving egregious conduct, say, a company that knowingly kept a driver on the road despite documented hours-of-service violations, punitive damages may be available. They're not common, but they're worth understanding as a possibility in the most serious cases.
 
-A consistent pattern in truck accident claims is that claimants without legal representation accept settlements that heavily undervalue future costs. An injury that requires one surgery might require a second. Chronic pain conditions develop. Psychological injuries like PTSD following serious crashes are real and often require ongoing treatment. Settling before the full picture of your injury is clear, especially before you reach what's called "maximum medical improvement" (the point where your condition has stabilized), is almost always a mistake.
+A common risk in truck accident claims is accepting a settlement that undervalues future costs. An injury that requires one surgery might require a second. Chronic pain conditions develop. Psychological injuries like PTSD following serious crashes are real and often require ongoing treatment. Settling before the full picture of your injury is clear, especially before you reach what's called "maximum medical improvement" (the point where your condition has stabilized), is almost always a mistake.
 
 ## A Practical Guide to Protecting Your Claim
 

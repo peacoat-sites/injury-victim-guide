@@ -82,7 +82,7 @@ What they can actually collect depends on your state's exemption laws and your f
 
 An umbrella policy is what most people should have and few do. A $1 million umbrella policy typically costs a few hundred dollars a year and sits above your auto and home liability limits, covering the gap. If you have meaningful assets, not carrying an umbrella is a real financial gamble.
 
-One thing that sometimes surprises people: your insurer has an incentive to settle within your limits to close the claim. If they fail to settle a case they [could have](/could-you-have-a-personal-injury-claim/) resolved within your limits, and a verdict comes in above them, there are legal doctrines in many states that can hold the insurer liable for the excess. It's called bad faith failure to settle. You'll want an attorney's read on the specifics if you're facing a large claim.
+One thing that sometimes surprises people: your insurer has an incentive to settle within your limits to close the claim. If they fail to settle a case they [could have](/do-i-have-a-case/) resolved within your limits, and a verdict comes in above them, there are legal doctrines in many states that can hold the insurer liable for the excess. It's called bad faith failure to settle. You'll want an attorney's read on the specifics if you're facing a large claim.
 
 ## The Premium Impact
 

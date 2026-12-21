@@ -29,7 +29,7 @@ Many people have already made at least one serious mistake with their claim afte
 
 With amputation injuries specifically, that pattern plays out differently. The damages are so obviously severe that insurance companies don't bother lowballing the way they do with soft tissue cases. Instead, they go quiet. They drag their feet. They wait for your medical bills to pile up and your savings to drain while their defense team builds a strategy.
 
-Adjusters who later switch to plaintiff-side work have described sitting in rooms where defense teams discussed amputation claimants by their file numbers, not their names, and talked about how long they could reasonably delay before the claimant's financial pressure peaked.   Understanding that dynamic is essential to protecting your claim.
+An insurer's file on you is a cost to be managed, and delay costs the insurer little while it can cost you a great deal when bills are arriving and you cannot work. Understanding that dynamic is essential to protecting your claim.
 
 This article covers what actually shapes an amputation settlement, what the insurance company already knows that claimants often do not, and where the real money gets left on the table.
 

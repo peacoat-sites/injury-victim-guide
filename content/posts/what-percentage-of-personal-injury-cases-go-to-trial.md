@@ -4,7 +4,7 @@ date: 2026-06-08T14:54:31.366670+00:00
 draft: false
 description: "Discover what percentage of personal injury cases actually go to trial, why most settle out of court, and key factors that influence whether your case will face"
 image: "/img/heroes/34816946.jpg"
-categories: ["Case Outcomes"]
+categories: ["Personal Injury Basics"]
 tags: ["lawsuit process", "settlement negotiation"]
 slug: "what-percentage-of-personal-injury-cases-go-to-trial"
 affiliate_disclosure: true
