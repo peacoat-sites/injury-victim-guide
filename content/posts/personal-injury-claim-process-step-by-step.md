@@ -99,7 +99,7 @@ The insurance company will almost always respond with a counteroffer significant
 
 Back-and-forth can take weeks or months. The adjuster looks for reasons to reduce value: pre-existing conditions, gaps in treatment, inconsistencies in medical records, anything creating doubt about the connection between accident and injury. Your attorney counters these arguments with evidence.
 
-The majority of personal injury claims settle without trial. Most cases settle before trial. Insurers generally prefer certainty over the risk and expense of trial. But don't let that statistic make you complacent. A fair settlement depends on strong evidence and a credible attorney willing to litigate if necessary.
+The majority of personal injury claims settle without trial. Insurers generally prefer certainty over the risk and expense of trial. But don't let that statistic make you complacent. A fair settlement depends on strong evidence and a credible attorney willing to litigate if necessary.
 
 ---
 
