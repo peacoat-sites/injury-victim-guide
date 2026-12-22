@@ -1,7 +1,7 @@
 ---
 title: "No-Fault Car Insurance States and How the Rules Work"
 date: 2026-07-16T12:54:42.374984+00:00
-lastmod: 2026-12-22T16:00:00Z
+lastmod: 2026-12-22T22:00:00Z
 draft: false
 description: "No-fault states: Florida, Michigan, New Jersey, New York, Pennsylvania, Hawaii, Kansas, Kentucky, Massachusetts, Minnesota, North Dakota, Utah."
 image: "/img/heroes/968881.jpg"
@@ -56,18 +56,18 @@ Here's a comparison of how PIP requirements and suing thresholds are structured 
 
 | State | Minimum PIP Required | Serious Injury Threshold to Sue | Choice System? |
 |---|---|---|---|
-| Florida | $10,000 | Permanent injury, significant scarring, or death | No |
-| Michigan | Varies by tier (see below) | Objectively manifested impairment | No |
+| Florida | $10,000 | [Permanent injury, significant permanent scarring or loss of function, or death](https://www.flsenate.gov/Laws/Statutes/2026/627.737) | No |
+| Michigan | Varies by tier (see below) | [Serious impairment of body function, permanent serious disfigurement, or death](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-500-3135) | No |
 | New York | $50,000 | Serious injury (9 defined categories) | No |
-| New Jersey | $15,000 | Permanent injury, significant limitation | Yes |
+| New Jersey | $15,000 | Death or listed serious injuries, such as permanent injury or a displaced fracture | Yes |
 | Pennsylvania | $5,000 | Serious impairment of body function | Yes |
 | Kentucky | $10,000 | $1,000+ in medical bills OR certain injury types | Yes |
-| Hawaii | $10,000 | Serious injury definition applies | No |
-| Kansas | $4,500 medical / $900/month lost wages | Serious injury standard | No |
-| Massachusetts | $8,000 | $2,000+ in medical bills OR certain injuries | No |
-| Minnesota | $40,000 ($20K medical, $20K other) | Disability 60+ days or $4,000 in expenses | No |
-| North Dakota | $30,000 | Serious injury standard | No |
-| Utah | $3,000 | $3,000+ in medical bills OR certain injuries | No |
+| Hawaii | $10,000 | [$5,000 or more in PIP benefits](https://data.capitol.hawaii.gov/hrscurrent/Vol09_Ch0431-0435H/HRS0431/HRS_0431-0010C-0306.htm), OR death or certain permanent injuries | No |
+| Kansas | $4,500 medical / $900/month lost wages | [$2,000 or more in medical treatment](https://ksrevisor.gov/statutes/chapters/ch40/040_031_0017.html), OR death or certain injuries | No |
+| Massachusetts | $8,000 | [More than $2,000 in medical bills](https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleII/Chapter231/Section6D), OR death or certain injuries | No |
+| Minnesota | $40,000 ($20K medical, $20K other) | [More than $4,000 in medical expenses](https://www.revisor.mn.gov/statutes/cite/65B.51), OR disability of 60 days or more, permanent injury, permanent disfigurement, or death | No |
+| North Dakota | $30,000 | [More than $2,500 in medical expenses](https://ndlegis.gov/cencode/t26-1c41.pdf), OR disability beyond 60 days, serious permanent disfigurement, dismemberment, or death | No |
+| Utah | $3,000 | [More than $3,000 in medical expenses](https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-S309_1800010118000101.html), OR death or certain permanent injuries | No |
 
 Michigan deserves special mention. The state overhauled its no-fault law in 2019, and what emerged is unlike anything else in the country. Drivers now choose a PIP medical coverage level, ranging from capped options up to unlimited coverage, and some options are open only to people with qualifying Medicaid, Medicare or other health coverage. Higher coverage levels generally cost more in premiums. The reform let some drivers pay less, but the level a driver picks could mean the difference between having a catastrophic injury covered for life versus running out of coverage at a critical moment. Check your policy's PIP selection form to see which level you actually have.
 
@@ -76,7 +76,7 @@ Michigan deserves special mention. The state overhauled its no-fault law in 2019
 The no-fault states are Florida, Michigan, New Jersey, New York, Pennsylvania, Hawaii, Kansas, Kentucky, Massachusetts, Minnesota, North Dakota, and Utah, plus Puerto Rico. The other 38 states use traditional fault rules, and no-fault states differ mainly in three ways.
 
 - **Choice states:** Kentucky, New Jersey, and Pennsylvania let you pick at purchase between full no-fault protection and keeping the right to sue.
-- **Dollar-based thresholds to sue:** Kentucky ($1,000+ in medical bills), Massachusetts ($2,000+), Utah ($3,000+), and Minnesota ($4,000 in expenses, or disability of 60+ days) tie the right to sue partly to medical costs. Florida, New York, New Jersey, Pennsylvania, and others rely on injury-type standards such as permanent injury or serious impairment.
+- **Dollar-based thresholds to sue:** Kentucky ($1,000), Kansas and Massachusetts ($2,000), North Dakota ($2,500), Utah ($3,000), Minnesota ($4,000), and Hawaii ($5,000) tie the right to sue partly to medical costs. Florida, Michigan, New Jersey, New York, and Pennsylvania rely on injury-type standards such as permanent injury or serious impairment.
 - **PIP minimums:** These range from $3,000 in Utah to $50,000 in New York. Minnesota requires $40,000 and North Dakota $30,000. Michigan has no single minimum because drivers choose a coverage tier.
 
 Minimums and thresholds are set by each state and change over time, so confirm current figures with the state insurance department or the policy declarations page.
@@ -87,9 +87,7 @@ Every no-fault state has a "serious injury threshold," and crossing it is the on
 
 What counts as "serious" varies by state, and it is not clear-cut. [New York's statute](https://law.justia.com/codes/new-york/isc/article-51/5102/) lists nine specific categories of serious injury, including significant disfigurement, fracture, and a "medically determined injury or impairment of a non-permanent nature which prevents the injured person from performing substantially all of the material acts which constitute such person's usual and customary daily activities for not less than ninety days during the one hundred eighty days immediately following the occurrence." That's a real sentence from an actual statute, and it is dense enough that you should read it slowly, or have an attorney read it, before assuming your injury does or doesn't qualify.
 
-Worked example 1 (hypothetical): Say a driver in Tampa is rear-ended at a stoplight in 2025. He has $9,200 in emergency care and physical therapy bills. His Florida PIP covers only part of it, subject to the policy limit and the state's payment rules. His injury is a significant cervical herniation, but his neurologist's language in the medical records is vague about permanency. The adjuster points to that vague language as a reason to dispute the threshold. On paper he doesn't meet the Florida serious injury standard, despite living with real pain, so he recovers his medical costs but nothing for his ongoing disability. → Action: He retains a personal injury attorney who works with his doctors to clarify the medical documentation. → Result: On review, the claim is reopened and he ultimately receives a settlement, but the process takes far longer than a routine PIP claim and he has already paid some costs out of pocket that his PIP didn't cover.
-
-The lesson isn't that the system always fails people. It's that how your injury is documented from the very first day matters enormously. If you're in a no-fault state and you've been in an accident, the notes your treating physician writes in the first weeks of your care can literally determine whether you ever get to make a pain-and-suffering claim. Ask your doctor to state clearly whether an injury is permanent or expected to be, and to describe what you can no longer do. A detailed injury journal during recovery helps too. Keeping a detailed record in a notebook or journal can work well for people managing their own claims.
+How your injury is documented from the first day matters. If you're in a no-fault state and you've been in an accident, the notes your treating physician writes in the first weeks of your care can literally determine whether you ever get to make a pain-and-suffering claim. Ask your doctor to state clearly whether an injury is permanent or expected to be, and to describe what you can no longer do. A detailed injury journal during recovery helps too. Keeping a detailed record in a notebook or journal can work well for people managing their own claims.
 
 ## Fraud, Premiums, and the Inconvenient Truth About No-Fault
 
@@ -99,8 +97,6 @@ Staged accidents, phantom billing, and unnecessary treatments run through PIP sy
 
 None of this is meant to protect insurance companies. Understanding why the system is structured the way it is helps you work within it more effectively. The fraud environment is why PIP claims get scrutinized harder than people expect. Getting treatment from well-documented, established providers matters. Keeping every receipt matters. Starting treatment promptly after the accident matters, because gaps in care are one of the first things adjusters flag.
 
-Worked example 2 (hypothetical): A Minnesota driver is injured in a crash and needs knee surgery. → Action: She files promptly with her insurer, keeps a daily symptom log, and her orthopedic surgeon's records clearly document her functional limitations. → Result: Her PIP pays her medical bills up to its limits. Because her records show she meets Minnesota's threshold for suing, she can then pursue the at-fault driver's liability coverage for lost wages and other losses PIP does not cover. The amounts depend on her policy limits and the statute's threshold.
-
 ## If You Live in a Fault State, Does Any of This Apply?
 
 Sort of, and this surprises people. If you live in Texas, California, Illinois, or any of the 38 traditional fault states, you're not in a no-fault system, but you might still have PIP coverage on your policy, or something called MedPay (Medical Payments coverage). These are optional add-ons in most fault states, and they provide some of the same immediate payment function.
@@ -109,19 +105,21 @@ The difference is that in fault states, your primary recourse after an accident 
 
 If you're shopping for coverage and you live in a fault state, adding MedPay is worth considering, and the right limit depends on your health insurance deductible and budget. It gives you immediate cash flow for bills while liability plays out.
 
-Worked example 3 (hypothetical): A driver in a traditional fault state breaks her wrist in a crash. She has no MedPay on her policy. The at-fault driver's liability insurer takes weeks to accept liability, and in the meantime she pays her medical bills out of pocket on a credit card. Had she carried MedPay, those bills could have been paid right away. → Lesson: A modest extra premium can prevent a long stretch of financial stress while liability is sorted out.
-
 ## Sources
 
 - [Background on: No-fault auto insurance (Insurance Information Institute)](https://www.iii.org/article/background-on-no-fault-auto-insurance): List of no-fault states, choice states and PIP fraud concerns
+- [Florida Statutes 627.737, tort exemption (2026)](https://www.flsenate.gov/Laws/Statutes/2026/627.737)
+- [Michigan Compiled Laws 500.3135, tort liability for noneconomic loss](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-500-3135)
+- [Hawaii Revised Statutes 431:10C-306, abolition of tort liability](https://data.capitol.hawaii.gov/hrscurrent/Vol09_Ch0431-0435H/HRS0431/HRS_0431-0010C-0306.htm)
+- [Kansas Statutes 40-3117, conditions for pain and suffering damages](https://ksrevisor.gov/statutes/chapters/ch40/040_031_0017.html)
+- [Massachusetts General Laws chapter 231, section 6D](https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleII/Chapter231/Section6D)
+- [Minnesota Statutes 65B.51, limits on damages](https://www.revisor.mn.gov/statutes/cite/65B.51)
+- [North Dakota Century Code chapter 26.1-41 (PDF)](https://ndlegis.gov/cencode/t26-1c41.pdf)
+- [Utah Code 31A-22-309, personal injury protection](https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-S309_1800010118000101.html)
 - [New York Insurance Law section 5102 (Justia)](https://law.justia.com/codes/new-york/isc/article-51/5102/): Statutory definition of serious injury in New York
 - [State PIP comparison (Minnesota Department of Commerce)](https://mn.gov/commerce-stat/pdfs/nofault-pip-table.pdf): PIP limits by state
 - [Insurance Handbook (Insurance Information Institute)](https://www.iii.org/sites/default/files/docs/pdf/Insurance_Handbook_20103.pdf): History of no-fault and number of no-fault states
 - [No-Fault Auto Insurance in Michigan (Born and Klein, 2023)](https://www.iii.org/sites/default/files/docs/pdf/born_klein_michigan_no-fault_paper_public_4-3-2023.pdf): Analysis of PIP costs and Michigan premiums
-
----
-
-*Photo: [Godisable Jacob](https://www.pexels.com/@godisable-jacob-226636) via Pexels*
 
 ---
 

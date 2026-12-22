@@ -2,129 +2,130 @@
 title: "How to File a Car Injury Claim After an Accident"
 date: 2026-05-28T02:09:12.263897+00:00
 draft: false
-description: "File a car injury claim by getting medical care, documenting the crash, notifying your insurer, and claiming against the at-fault driver's insurer."
+description: "Which insurer to call first after a crash, what to have ready, how to open a car injury claim, and what to do if the company doesn't answer."
 image: "/img/heroes/5351114.jpg"
 categories: ["Car Accidents"]
 tags: ["car accident", "insurance adjuster"]
 slug: "how-to-file-car-accident-injury-claim"
 affiliate_disclosure: true
 faqs:
- - q: "How long do I have to file a car accident injury claim?"
-   a: "Every state has a statute of limitations, a legal deadline for filing a lawsuit. Most states give you two or three years from the date of the accident, but some are shorter. Missing this deadline typically bars you from recovery entirely, regardless of how strong your case is. Filing a claim with an insurance company is different from filing a lawsuit, and you should do the insurance claim as soon as possible regardless of the legal deadline."
- - q: "What if the other driver's insurance denies my claim?"
-   a: "Denials happen and they're not the end of the road. You can appeal the denial, request the insurer's written explanation, and present additional evidence. If bad-faith denial tactics are involved, your own UM coverage may become an option, and an attorney can help you evaluate whether the denial has legal merit. Understanding whether you have a viable personal injury case is the right first step after a denial."
- - q: "Can I still recover compensation if I was partially at fault?"
-   a: "Probably, but it depends on your state. Most states use comparative negligence rules. Under 'pure comparative negligence,' you can recover even if you were 99% at fault, with your award reduced by your percentage of fault. Under 'modified comparative negligence,' you can typically only recover if you were less than 50% or 51% at fault, depending on the state. A handful of states still use 'contributory negligence,' which bars any recovery if you were even slightly at fault. Know your state's rule before assuming the answer."
- - q: "How long will my claim take to resolve?"
-   a: "It varies enormously based on injury severity, how quickly you reach maximum medical improvement, whether liability is disputed, and how willing the insurer is to negotiate reasonably. Simple claims with clear fault and healed injuries can settle in a few weeks. Cases involving surgery, permanent injury, or disputed liability can take one to three years or longer if litigation is required. The timeline for personal injury cases has more detail on what drives those differences."
- - q: "What is pain and suffering and how is it calculated?"
-   a: "Pain and suffering is a category of 'non-economic damages' covering physical pain, emotional distress, loss of enjoyment of life, and the overall impact of your injuries on daily living. Unlike medical bills, there's no receipt for it, which is why documentation matters so much. Insurers often use a multiplier (applying a severity-based number to your total economic damages) or a per-diem method (assigning a daily dollar value to your suffering for the duration of your recovery). Neither method is legally mandated; they're negotiating frameworks. Strong documentation, objective medical evid"
+  - q: "Can I file directly with the other driver's insurance company?"
+    a: "Yes. If you think the other driver caused the crash, you can report it to their insurer, and you should still tell your own company. In no-fault states, injury claims generally start with your own personal injury protection coverage."
+  - q: "Does my claim notice have to be in writing?"
+    a: "It depends on your policy and state. In California, an insurer can't require written notice of a claim unless the policy or an endorsement says so. Even when a phone call is enough, write down the date, the person you spoke with and the claim number."
+  - q: "Do I have to use the body shop the insurer suggests?"
+    a: "Texas and its insurance department say you can take your car to any shop, even if the company gives you a list. If you live elsewhere, check your policy and ask your state insurance department."
+  - q: "What if my totaled car is worth less than my loan balance?"
+    a: "You're still responsible for the loan, and the lender will expect you to pay the difference. Gap insurance is coverage designed for this, so check whether you bought it."
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Publisher (not an attorney)"
 author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
-lastmod: 2026-12-14T16:00:00Z
----
-**To file a car injury claim, get medical care, document the crash, notify your own insurer, and then pursue the at-fault driver's insurer, though the route depends on your state.** No-fault states such as Florida, Michigan, and New York send you to your own insurer's PIP coverage first, regardless of fault. You do not have to give the other insurer a recorded statement, and a signed settlement release is typically permanent.
-
-This guide covers the first 24 hours, which insurers you may file with, how to document injuries, the filing steps through the demand letter and negotiation, and when to hire an attorney.
-
+lastmod: 2026-12-22T22:00:00Z
 ---
 
-## What to Do at the Scene and in the First 24 Hours
+Report the crash to your own insurer right away, even if the other driver caused it. If someone else was at fault, you can also open a claim with that driver's insurer, but in a no-fault state your injury bills generally go to your own policy first.
 
-The decisions you make immediately after a crash shape everything that follows. Even if you feel fine, adrenaline masks pain. Whiplash or a herniated disc can take days to show up.
+If you're hurt, call 911 or get medical care before dealing with any of this.
 
-**At the scene, focus on four things:**
+## Which insurer to file with first
 
-1. Call 911. A police report creates an official, timestamped record of what happened. Without it, the other driver's insurer can dispute basic facts like fault, location, and even whether a crash occurred.
-2. Get medical attention, even if you feel okay. Tell paramedics about every sensation, no matter how minor. "Mild neck stiffness" documented at the scene is evidence. Pain you mention for the first time three weeks later looks suspicious to adjusters.
-3. Collect information. The other driver's name, license, insurance card, and plate number. Contact info for every witness. Photos of vehicle damage, skid marks, road conditions, traffic signs, and your visible injuries.
-4. Don't say "I'm fine" or "it was probably my fault." You don't know either of those things yet.
+Your own company comes first for notice. The Insurance Information Institute advises [calling your insurer as soon as possible](https://www.iii.org/article/how-to-file-an-auto-insurance-claim), no matter who was at fault. Which company pays is a separate question.
 
-Within 24 hours, go to an emergency room or urgent care if you haven't already. Insurers scrutinize the gap between an accident and your first medical visit closely. Every additional day of delay weakens the connection between the crash and your injuries in their eyes.
+| Your situation | Where to file | Why |
+|---|---|---|
+| Other driver is clearly at fault | Your insurer (notice) and theirs (claim) | Their liability coverage [should pay for repairs, medical bills and a rental](https://www.tdi.texas.gov/tips/what-to-do-after-a-wreck.html) |
+| Fault is disputed | Your insurer first, then theirs | Your own coverages may pay while fault is argued |
+| You're in a no-fault state | Your insurer for injuries | Your personal injury protection (PIP) pays regardless of fault |
+| Other driver is uninsured or left | Your insurer, plus police | Your own coverage may be the main source of payment |
 
----
+**If fault is disputed,** look at your declarations page, the summary of what you bought. Collision coverage [pays for your car even if you were at fault](https://www.iii.org/article/what-is-covered-by-a-basic-auto-insurance-policy), minus your deductible. If you weren't at fault, your insurer may try to recover its payment from the other side, and you get the deductible back if it succeeds. Medical payments coverage or PIP may help with treatment bills.
 
-## Understanding Who You're Filing Against (and Why It Matters)
+**If you're in a no-fault state,** PIP can cover medical costs and, in broader versions, lost wages. As the Insurance Information Institute explains, [12 states and Puerto Rico have no-fault laws](https://www.iii.org/article/background-on-no-fault-auto-insurance), and they limit when you can sue the other driver. Kentucky, New Jersey and Pennsylvania let drivers choose, so your choice on the policy matters. See [how no-fault states and PIP work](/no-fault-car-insurance-states-explained/). Car damage is handled under other coverages, such as collision or property damage liability, so ask how your state treats it.
 
-This surprises a lot of people: you may need to file with multiple insurance companies depending on your state and the circumstances of the crash.
+**If the other driver has no insurance or too little,** check for uninsured/underinsured motorist coverage. The guide to [uninsured motorist claims](/uninsured-motorist-claim-process/) covers that route. If the driver fled, call police promptly. Many policies set a time limit for reporting a hit-and-run to police, and [hit-and-run claims](/hit-and-run-accident-injury-claim/) have their own proof problems.
+
+## What to have ready before you call
+
+You don't need every item to report the crash. Don't delay the call while you gather paperwork.
 
 ![Two cars after a collision, one with a crumpled front](/img/heroes/z2-how-to-file-car-accident-injury-claim.jpg)
 
-**The other driver's liability insurance** covers your injuries and property damage when they're at fault. This is the most common claim path.
+- Your policy number and declarations page
+- Date, time, location and weather
+- The other driver's name, phone number, insurer and policy number, ideally from a photo of their insurance card and license
+- License plates and names of passengers and witnesses
+- The police report or report number
+- Photos of all vehicles, damage, signs and road angles
+- Where your car is now
+- Names of any doctors or hospitals you've seen
 
-**Your own insurance** may also come into play in several situations. If the at-fault driver has no insurance or minimal coverage, your uninsured/underinsured motorist (UM/UIM) coverage kicks in. If your injuries are severe and the other driver's policy limits are low, you might need both. You may also have medical payments coverage (MedPay) or personal injury protection (PIP) on your own policy, which pay your medical bills regardless of fault. According to the [Insurance Information Institute](https://www.iii.org/), roughly 1 in 8 drivers on the road has no insurance at all, so your own UM coverage matters more than most people realize.
+Start a folder for bills, receipts and notes from the beginning. Here's [how to document an injury for a claim](/how-to-document-injury-for-insurance-claim/).
 
-**No-fault states** work differently. In states like Florida, Michigan, and New York, you file with your own insurer first through PIP regardless of who caused the crash. You can only step outside that system and sue the at-fault driver if your injuries meet a certain threshold of severity. Knowing your state's rules before you call anyone saves confusion and wasted time.
+## How to open the claim
 
----
+1. **Call your insurer or use its app.** Say a crash happened, where, who was involved and that you're hurt or being checked. Don't guess about fault or how serious your injuries are.
+2. **Ask about your coverages and deadlines.** Does your policy have PIP, medical payments, uninsured motorist, collision or rental coverage? Is there a time limit for reporting, sending bills or disputing a decision?
+3. **Call the other driver's insurer if they may be at fault.** Give the policy number, crash date and location, and ask for a claim number.
+4. **Get the adjuster's details.** Write down the name, phone number and email. There may be separate adjusters for your car and your injuries.
+5. **Ask what proof they need.** Your own company may require a proof of claim form. Send copies and keep the originals.
+6. **Check state reporting rules.** A claim may not satisfy them. In California, for example, a crash with any injury [must be reported to the DMV within 10 days](https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/hadaccident.cfm).
 
-## Building Your Claim: Documentation Is Everything
+Either company may ask for a recorded statement. Your duties to your own insurer can differ from what you owe the other driver's, so read your policy and review [what to say to an adjuster](/what-to-say-to-an-insurance-adjuster-after-an-accident/) first.
 
-Here's the unglamorous truth about personal injury claims: the side with better paperwork usually wins. The insurance company has a trained team organizing their evidence against your claim. You need to match that organization.
+## Why your car and your injuries are handled separately
 
-Learning [how to document injuries after an accident](/how-to-document-injury-for-insurance-claim/) strengthens your case. A dedicated injury documentation journal, where you record your pain levels, missed activities, sleep disruption, and emotional state daily, gives your attorney and the adjuster a vivid picture of how the injury affected your life. Vague statements like "my back hurt for a few months" are worth far less than a journal showing 47 consecutive days of rated pain, missed work, and cancelled family commitments. A physical or digital journal kept from day one is a small effort with a potentially significant payoff.
+Property damage can often be measured quickly with an estimate. An injury may take much longer to understand. You don't necessarily have to wait on your injury claim to get your car fixed.
 
-**What to gather and keep:**
+Settling the car first can be fine **if the paperwork releases only the property damage claim**. Before you sign or cash anything:
 
-- All medical records and bills from every provider you see
-- Prescription receipts
-- Pay stubs or employer letters confirming missed work (your [lost wages claim](/personal-injury-settlement-calculator/) is a real and recoverable part of your damages)
-- Repair estimates and total loss documentation for your vehicle
-- Your daily injury journal
-- All correspondence with insurance companies, including emails and notes from phone calls with dates and times
+- Read the title and the full text of the release, plus any wording on the check.
+- Look for phrases such as "all claims," "bodily injury," "personal injury" or "full and final settlement."
+- Ask for a release limited to property damage, and get the answer in writing.
+- If you can't tell what you're giving up, don't sign until a lawyer has read it.
 
-Nolo's personal injury resources at [nolo.com](https://www.nolo.com/legal-encyclopedia/personal-injury) offer straightforward guidance on organizing these records, and it's worth reviewing before your first conversation with any adjuster.
+For the car itself, an insurer generally pays [the lesser of the repair cost or the vehicle's actual cash value](https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/hadaccident.cfm) under a standard policy. In Washington, delaying settlement under one part of a policy to influence another part is [listed as an unfair practice](https://app.leg.wa.gov/wac/default.aspx?cite=284-30-330), and so is failing to promptly pay an innocent third party's property damage when liability is clear.
 
----
+For what happens to the injury side after filing, see the [injury claim process step by step](/personal-injury-claim-process-step-by-step/).
 
-## Step-by-Step: How to Actually File the Claim
+## How fast insurers have to respond
 
-Once you've received medical attention and started documenting, here's the practical sequence for filing:
+These are examples from three states. Your state's rules may differ.
 
-**Step 1: Notify your own insurance company.** Do this even if the other driver is at fault. Most policies require prompt notification. You don't have to say much, just that an accident occurred, you're seeking medical treatment, and you'll provide more information as you have it.
+| State | Rule |
+|---|---|
+| Texas, your own insurer | [15 business days to acknowledge your claim](https://www.tdi.texas.gov/tips/getting-your-insurance-claim-paid.html), start reviewing it and request information |
+| California | [15 calendar days to acknowledge notice](https://www.law.cornell.edu/regulations/california/10-CCR-2695.5), provide forms and help, and begin investigating |
+| Washington | Insurers must [act reasonably promptly](https://app.leg.wa.gov/wac/default.aspx?cite=284-30-330) on claim communications |
 
-**Step 2: Get the at-fault driver's insurance information confirmed.** Call their insurer to verify coverage is active. Get the claim number and the adjuster's name assigned to the file.
+In Texas, your insurer then has 15 business days after getting what it needs to say whether it will pay. It can extend that by 45 days if it explains why, and a rejection must be in writing. Once it agrees to pay, it has five business days. Weather catastrophes can lengthen some deadlines. These Texas timelines don't apply to the other driver's insurer, though that company still has to try to settle quickly and fairly.
 
-**Step 3: Decline the recorded statement.** The other driver's insurer will ask for one. You are not legally required to give it. Politely say you're still receiving medical treatment and will provide information through proper channels. This isn't about being difficult; it's about not having your words used against you before you know the full extent of your injuries.
+None of these dates extends your time to sue. Check the [filing deadline in your state](/personal-injury-statute-of-limitations-by-state/) separately.
 
-**Step 4: Understand the demand letter process.** Once your medical treatment is complete, or you've reached what's called "maximum medical improvement" (the point where your condition has stabilized), you or your attorney sends a demand letter to the at-fault driver's insurer. This letter outlines your injuries, your medical costs, your lost income, your pain and suffering, and the total amount you're requesting. This formally opens negotiations.
+## Whether a claim will raise your premium
 
-**Step 5: Negotiate, or have an attorney negotiate for you.** The first offer you receive will almost always be lower than what your claim is actually worth. Understanding [how insurance companies calculate settlements](/pain-and-suffering-calculation-formula/) helps you see why their opening number is a starting point, not a final answer. [Factors that increase settlement value](/how-to-negotiate-higher-personal-injury-settlement/) include clear liability, documented ongoing treatment, and objective evidence of injury like imaging results.
+It depends on things to confirm for your own policy and state. Ask your agent how a not-at-fault claim, an at-fault claim and a PIP or medical payments claim are each treated at renewal. Your state insurance department can tell you what limits apply to surcharges. Don't skip required notice over premium worries, since late reporting could cause coverage problems.
 
-**Step 6: Evaluate any settlement offer carefully before signing.** A signed release is permanent. Once you accept a settlement and sign the release, you typically cannot go back for additional compensation even if your injuries worsen or new medical problems emerge.
+## What to do if the insurer won't answer
 
----
+1. Call again and ask for the adjuster or a supervisor. Your agent may be able to help with your own company.
+2. Follow up in writing with the claim number, the dates you called and a specific question. In California, a message from a claimant that expects a reply generally requires [a response within 15 calendar days](https://www.law.cornell.edu/regulations/california/10-CCR-2695.5), unless you've already started legal action.
+3. If it's the other driver's insurer, consider using your own coverage. In Texas, if the other company refuses to pay or won't pay in full, you can [file with your own insurer](https://www.tdi.texas.gov/tips/what-to-do-after-a-wreck.html), which then tries to recover the money.
+4. Contact your state insurance department. Texas residents can call 800-252-3439.
 
-## Should You Hire a Personal Injury Attorney?
+If your own insurer keeps stalling or denies the claim without a clear reason, learn what may count as [insurance bad faith](/bad-faith-insurance-claim-explained/) in your state, and keep every letter and call note.
 
-Not every car accident claim requires a lawyer. A minor fender-bender with a few hundred dollars in medical bills and no lasting injury can often be handled directly with the insurer, especially if liability is clear.
+## Sources
 
-But if any of the following apply to your situation, get a consultation before doing anything else:
-
-- Your injuries required hospitalization, surgery, or specialist treatment
-- You missed work, especially for an extended period
-- The other driver disputes fault
-- You're being offered a settlement quickly and pressured to sign
-- You have a pre-existing condition the insurer is using to minimize your claim
-- The crash involved a commercial vehicle, rideshare car, or government vehicle
-
-Personal injury attorneys typically work on contingency, meaning they take a percentage of your settlement ([often one-third to 40 percent, according to the American Bar Association](https://www.americanbar.org/groups/legal_services/milvets/aba_home_front/information_center/working_with_lawyer/fees_and_expenses/)) and charge nothing upfront. The real question isn't whether you can handle it yourself; it's whether having professional representation will result in a meaningfully higher outcome even after the attorney's fee.
-
-For more context on what your claim might realistically be worth given your specific injury type, the overview at [car accident settlement amounts by injury type](/personal-injury-settlement-calculator/) gives useful reference points without creating false expectations.
-
----
-
-The car accident injury claim process can feel overwhelming when you're also trying to heal, get back to work, and manage the emotional aftermath of a crash. But the process has a logic to it, and understanding that logic is protective. Take the time to document carefully, don't rush to accept early offers, and consult an attorney if your injuries are serious. The insurance company has professionals working this file every day. You deserve to walk into those negotiations just as prepared.
+- [Insurance Information Institute, how to file an auto insurance claim](https://www.iii.org/article/how-to-file-an-auto-insurance-claim)
+- [Texas Department of Insurance, tips after a wreck](https://www.tdi.texas.gov/tips/what-to-do-after-a-wreck.html)
+- [Insurance Information Institute, basic auto policy coverage](https://www.iii.org/article/what-is-covered-by-a-basic-auto-insurance-policy)
+- [Insurance Information Institute, no-fault auto insurance](https://www.iii.org/article/background-on-no-fault-auto-insurance)
+- [California Department of Insurance, what to do after an accident](https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/hadaccident.cfm)
+- [Washington Administrative Code 284-30-330, unfair claims settlement practices](https://app.leg.wa.gov/wac/default.aspx?cite=284-30-330)
+- [Texas Department of Insurance, getting your claim paid](https://www.tdi.texas.gov/tips/getting-your-insurance-claim-paid.html)
+- [California Code of Regulations, title 10, section 2695.5, duties on receiving communications](https://www.law.cornell.edu/regulations/california/10-CCR-2695.5)
 
 ---
 
 *This article is for general informational purposes only and does not constitute legal advice. Laws vary by state. Consult a licensed personal injury attorney in your jurisdiction for advice specific to your situation. Most personal injury attorneys offer free consultations.*
-
----
-
-## Sources
-
-- [Insurance Information Institute](https://www.iii.org/)
-- [nolo.com](https://www.nolo.com/legal-encyclopedia/personal-injury)

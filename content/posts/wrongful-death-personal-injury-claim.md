@@ -1,105 +1,130 @@
 ---
-title: "What You Need to Know About Wrongful Death Claims"
+title: "Wrongful Death Claims: Who Can File and What They Cover"
 date: 2026-06-06T12:21:38.282995+00:00
 draft: false
-description: "Learn how to file a wrongful death personal injury claim, understand your legal rights, and find out what compensation you may be entitled to after losing a lov"
+description: "Who can file a wrongful death claim, who receives the money, what it can cover, and how Florida, Ohio and Virginia rules compare."
 image: "/img/heroes/6907779.jpg"
 categories: ["Serious Injuries"]
 tags: ["wrongful death", "lawsuit process"]
 slug: "wrongful-death-personal-injury-claim"
 affiliate_disclosure: true
 faqs:
- - q: "Can I file a wrongful death claim even if there's a criminal case pending?"
-   a: "Yes. Civil and criminal cases are legally independent. You don't have to wait for a criminal verdict, and the outcome of a criminal case doesn't automatically determine the outcome of your civil claim. The standards of proof are different: criminal cases require 'beyond a reasonable doubt,' while civil cases use the lower standard of 'preponderance of the evidence' (basically, more likely than not)."
- - q: "How is compensation divided among multiple family members?"
-   a: "It depends on the state and the specifics of the case. Sometimes a court allocates the award among eligible claimants. Sometimes the family agrees on a distribution. When families are in conflict about this, it can slow things down significantly and occasionally requires court intervention. It's worth discussing this directly with an attorney before the case progresses."
- - q: "What if the person responsible has no insurance or assets?"
-   a: "This is a hard reality, and yes, it does affect what's recoverable. You may have other avenues: your own underinsured/uninsured motorist coverage in a vehicle accident, a third-party claim against someone else who shares liability, or workers' compensation if it was a workplace death. An attorney can help identify every possible source of recovery. Not every wrongful death case results in meaningful compensation, and being honest about that matters."
- - q: "How do attorneys charge for wrongful death cases?"
-   a: "Almost all personal injury and wrongful death attorneys work on contingency, meaning they take a percentage of whatever you recover (sometimes more if it goes to trial or appeal). You pay nothing upfront. If the case doesn't recover anything, you don't owe attorney fees. You might still owe case expenses depending on your agreement, so read that contingency agreement carefully."
- - q: "Does it matter if my loved one was also partially at fault?"
-   a: "It can, significantly. Depending on your state's fault rules, shared liability can reduce your recovery or in rare cases eliminate it. But 'partial fault' arguments are also frequently used by insurance companies to lowball settlements, sometimes unfairly. Don't accept a fault determination from an insurer as the final word before getting an independent assessment."
+  - q: "Can a family member file a wrongful death lawsuit in their own name?"
+    a: "In Florida, Ohio and Virginia, a wrongful death action for a person who has died is generally brought by the personal representative of the estate. Virginia has a separate rule for fetal death, which lets the mother bring the action in her own name."
+  - q: "Is a wrongful death claim possible if the death was also a crime?"
+    a: "Yes, it can be. The Florida and Virginia statutes both say liability applies even when the circumstances of the death amount to a felony."
+  - q: "Do parents of an adult child have a claim?"
+    a: "It depends on the state. Ohio includes parents among the main beneficiaries, while Florida lets parents of an adult child recover for mental pain and suffering only if there are no other survivors, and not in medical negligence claims."
+  - q: "Can creditors take wrongful death money?"
+    a: "In Florida, awards made to the estate are subject to valid creditor claims under probate law. Ask a lawyer how your state treats the estate's share compared with money paid for family members."
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Publisher (not an attorney)"
 author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
----
-Someone you loved died because of another person's negligence. You're probably exhausted, you might be deep in grief, and somewhere in the middle of all that, someone told you that you might have a "wrongful death claim." And now you're sitting here trying to figure out what that even means while also trying to hold everything else together.
-
-Families in this position are often exhausted, grieving, and unsure where to start. This guide aims to give you the kind of clear, honest explanation that most legal websites bury under a pile of qualifications. You deserve to understand what you're actually dealing with.
-
-## What a Wrongful Death Claim Actually Is
-
-Here's the simplest version: a wrongful death claim is a civil lawsuit filed when someone dies because of another party's negligent, reckless, or intentional act. The key word is "civil." This is completely separate from any criminal case that might exist. A drunk driver who kills someone can face criminal charges from the state AND a civil wrongful death claim from the family. Both can move forward at the same time. Both can succeed or fail independently of each other.
-
-The legal foundation is that the deceased person would have had a valid personal injury claim if they'd survived. Because they didn't, the law lets certain surviving family members step into that role and pursue compensation on their own behalf. It's not the estate suing for what the deceased "lost." It's specific people suing for what THEY lost.
-
-That distinction matters more than most people realize, because it shapes everything about who can bring the claim and what they can recover.
-
-## Who Can Actually File
-
-Not every family member has the legal standing to file a wrongful death lawsuit. This is where a lot of families get surprised, and sometimes hurt. Each state defines this differently, and it matters enormously.
-
-In most states, the surviving spouse, adult children, and sometimes parents of the deceased can file, particularly if the deceased had no spouse or children. Some states extend this to siblings, financial dependents, or anyone who was financially dependent on the person who died. California, Texas, Florida, New York, they all handle the eligible parties list a little differently.
-
-Before assuming anything, check your state's specific statute. Look for who is allowed to file, who must file as personal representative, and what the filing deadline is. The [Insurance Information Institute](https://www.iii.org/) has a solid overview of how state laws differ, and it's a good starting point before you talk to anyone.
-
-There's also the question of who actually files the lawsuit. In many states, the suit must be filed by a "personal representative" of the deceased's estate, even if the compensation will ultimately go to surviving family members. That means someone (often named in a will, or appointed by a probate court) formally brings the case. The family members are the real beneficiaries, but procedurally there's a middleman role involved. This sounds more complicated than it usually ends up being in practice, but it does mean the legal and family dynamics can get messy when families aren't unified.
-
-## What You Can Recover (and What You Can't)
-
-This is the part of the conversation that's hardest to have, because putting a dollar figure on losing someone you love is painful and honestly a little disorienting. But understanding the categories of compensation helps you know whether you're being treated fairly by an insurance company or opposing counsel.
-
-Wrongful death claims allow recovery in two broad buckets: economic losses and non-economic losses.
-
-Economic losses are the concrete ones. They include medical bills incurred before death (if the person survived for some period), funeral and burial costs, lost income and future earnings the deceased would have provided to the family, and the value of services the deceased provided to the household. That last one sounds cold, but it's real: a stay-at-home parent who provided childcare and household management provided something with genuine economic value. Courts recognize this.
-
-Non-economic losses are trickier. Loss of companionship, loss of guidance for children, emotional pain and suffering of the survivors. Some states allow recovery for the grief and mental anguish of surviving family members directly. Others limit this significantly. A handful of states cap non-economic damages in wrongful death cases, which families often don't know about until after the deadline has passed.
-
-Punitive damages, money designed to punish especially bad behavior rather than just compensate you, are allowed in some states when the conduct was particularly egregious, but they're far from automatic.
-
-One thing [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury) explain well is the difference between wrongful death claims and "survival actions," a related concept that sometimes runs alongside a wrongful death case. A survival action is the deceased's own claim, brought by the estate, for pain and suffering or other losses the person experienced before death. The two claims are often filed together but they're legally distinct and benefit different parties.
-
-## The Timeline: Shorter Than You Think
-
-Statute of limitations. That's the legal deadline for filing a lawsuit, and in wrongful death cases it ranges from one year to three years depending on the state. California gives you two years from the date of death. Texas gives you two years. Some states give you only one. Families sometimes lose valid claims entirely by waiting too long, often because grief delays action and the deadline goes unnoticed.
-
-There are some exceptions. The clock might pause (lawyers call this "tolling") if a beneficiary is a minor, or if the death was caused by a government entity, which actually shortens the deadline in many states and adds notice requirements. But counting on an exception is a bad strategy. The general rule is: the sooner you consult with an attorney, the better preserved your options are.
-
-The practical timeline for the case itself, once filed, varies wildly. A straightforward case against a clearly liable driver with good insurance might settle in 12-18 months. A complex case involving a large corporation, a defective product, or disputed liability could take four or five years. That's not a reason to skip pursuing it. It's just something to be realistic about.
-
-## The Insurance Company Is Not on Your Side
-
-Hear this clearly: the insurance company's adjuster who calls you after your loved one's death is not your advocate. They are employed to resolve claims for as little money as possible. That's the job. It's nothing personal, but it's real.
-
-They may call very quickly, sometimes within days of a death, when you're least equipped to make major financial decisions. They may offer a settlement that sounds significant when you're overwhelmed with funeral bills and lost income but is a fraction of what a represented family might ultimately recover. They may ask you to sign a release that closes your claim permanently.
-
-Do not sign anything before you've spoken to an attorney.
-
-Documenting everything from the beginning matters enormously. Keep records of every medical bill, every communication with insurers, every expense related to the death. Some families find it useful to keep a dedicated binder or claims workbook to stay organized. It sounds administrative when you're deep in grief, but organized documentation can make a real difference months later.
-
-## The Question of Fault
-
-The liability side of a wrongful death case asks who was responsible, and how responsible. This is more complicated than people often expect.
-
-Car accidents are the most common scenario, but wrongful death claims arise from medical malpractice, workplace accidents, defective products, dangerous premises like a fall at a business, nursing home neglect, and intentional acts. The type of case shapes everything: what evidence you need, what experts are required, how long it takes, how it's likely to resolve.
-
-Comparative fault is a doctrine that many people don't know about until they're in a case. If the deceased was partially responsible for the accident, that can reduce the damages recovered. In some states with "contributory negligence" rules, it can bar recovery entirely if the deceased was even 1% at fault. Most states have moved to comparative fault systems that reduce (but don't necessarily eliminate) recovery based on percentage of fault, but the specifics matter a lot.
-
-This is one area where having an attorney on your side changes outcomes. The insurance company's investigation of fault will be conducted by people who do this professionally, every day. Having someone equally experienced advocating for your version of events isn't optional. It's how the system is designed to work.
-
+lastmod: 2026-12-22T22:00:00Z
 ---
 
-Grief and legal claims make a brutal combination. You shouldn't have to learn civil litigation while also learning to live without someone you loved. What you should know is that these claims exist for a reason, that your family's losses are real and potentially compensable, and that the time to understand your options is before that statute of limitations runs out. Take it one step at a time. Start with information. Then find the right help.
+A wrongful death claim is a civil claim against a person or company whose [negligent, reckless or intentional conduct caused a death](https://www.law.cornell.edu/wex/wrongful_death_action). In many cases one appointed person, called the personal representative, files it, and the money goes to family members and sometimes the estate, as state law directs.
+
+The practical first step is usually finding out who that representative is, or getting someone appointed.
+
+## Start by naming a personal representative
+
+A personal representative is typically the [executor or administrator of the estate](https://www.law.cornell.edu/wex/survival_statute). Florida, Ohio and Virginia all use this role for wrongful death cases.
+
+1. Look for a will and see whom it names as executor.
+2. Contact the probate court where your relative lived. Ask how to open an estate, who has priority to serve and what documents to bring.
+3. Ask whether the appointment allows the representative to bring and settle a wrongful death claim.
+4. Keep death-related records together: the death certificate, medical bills, funeral receipts, proof of income and insurance letters.
+5. Ask early about [preserving evidence of what happened](/how-to-document-injury-for-insurance-claim/), such as photos, vehicles, video and witness names.
+
+Virginia has a specific rule when a child dies and one parent had custody under a court order or written agreement. That parent has [first right to administer the estate](https://law.lis.virginia.gov/vacode/title8.01/chapter3/section8.01-50/), and may name someone else. If neither applies within 30 days of the death, the usual rules take over.
+
+If an insurer calls before anyone is appointed, you can take down the caller's details and wait. Read up on [what to say to an adjuster](/what-to-say-to-an-insurance-adjuster-after-an-accident/) before giving a statement, and don't sign a release you don't fully understand.
+
+## Who files and who receives the money in three states
+
+These three states show how much the rules can differ. They aren't a national standard.
+
+| | Florida | Ohio | Virginia |
+|---|---|---|---|
+| Who files | [Personal representative](https://www.flsenate.gov/Laws/Statutes/2026/768.20) | [Personal representative](https://codes.ohio.gov/ohio-revised-code/section-2125.02) | Personal representative; the mother for fetal death |
+| Who benefits | Survivors and the estate | Spouse, children, parents and other next of kin | [Spouse and children first](https://law.lis.virginia.gov/vacode/title8.01/chapter3/section8.01-53/), then parents, siblings and dependent relatives if there are none |
+| Deadline | [Two years](https://www.flsenate.gov/Laws/Statutes/2026/95.11) | Generally two years after death | [Two years after death](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-244/) |
+| Notable limits | Some family members lose certain damages in medical negligence cases | A parent who abandoned a minor child who died gets no benefit | The person who died must have had a valid claim if they had lived |
+
+In Ohio, the spouse, children and parents are presumed to have suffered damages. That presumption can be challenged. Other next of kin have to prove their losses.
+
+Ohio also has a notice rule for those other relatives. If the request to approve a settlement is filed more than two years after the death, they need to have filed a written notice of claim with the probate court within those two years to remain interested parties.
+
+Deadlines have exceptions and traps. For example, Ohio generally bars wrongful death product claims against makers and suppliers once 10 years have passed since the product's first delivery to a qualifying buyer or lessee, with several exceptions. Claims involving a government body may carry shorter notice periods. Check [filing deadlines in your state](/personal-injury-statute-of-limitations-by-state/) right away.
+
+## What damages can cover
+
+Damages depend on the state and on each person's relationship to the one who died.
+
+In Ohio, [compensatory damages may include](https://codes.ohio.gov/ohio-revised-code/section-2125.02):
+
+- Lost financial support and services
+- Loss of companionship, care, guidance and education
+- Lost prospective inheritance
+- Mental anguish of the spouse, dependent children, parents or next of kin
+
+Florida [assigns damages by family member](https://www.flsenate.gov/Laws/Statutes/2026/768.21). Survivors may recover lost support and services. A spouse may also recover for lost companionship and protection, and for mental pain and suffering.
+
+Minor children may recover for lost parental guidance and their own pain and suffering. Adult children may do so if there's no surviving spouse. Parents of a minor child may recover for mental pain and suffering, while parents of an adult child may only if there are no other survivors.
+
+In Florida medical negligence cases, adult children can't recover those companionship and suffering damages, and neither can parents of an adult child.
+
+Fault matters too. In Florida, a defense that would reduce or block one survivor's own recovery can be used against that survivor without affecting the others. If the person who died may have shared blame, see how [shared fault rules differ by state](/comparative-vs-contributory-negligence-states/).
+
+## Funeral and medical bills
+
+Keep every bill and note who paid it. That detail can decide who recovers the money.
+
+In Florida, a survivor who paid medical or funeral expenses may recover them. The personal representative may recover expenses that were charged to the estate, or paid by or for the person who died, excluding what survivors recover themselves.
+
+Ohio allows reasonable funeral and burial expenses, and a verdict must list that amount separately.
+
+Health insurers or medical providers may also seek repayment from a recovery. Ask about [medical liens and reimbursement](/medical-bills-personal-injury-settlement/) before any money is distributed.
+
+## Wrongful death and survival claims
+
+A wrongful death claim mainly addresses what the family lost. A [survival action continues the person's own claim](https://www.law.cornell.edu/wex/survival_statute) through the estate. It can cover losses up to the date of death, such as medical bills, lost wages, property damage and, in some places, pain and suffering.
+
+The two can have different deadlines. In California, a survival action is due two years after the act or six months after the death, whichever is later.
+
+Florida works differently from many descriptions of survival claims. When a personal injury results in death, the separate injury action [does not survive](https://www.flsenate.gov/Laws/Statutes/2026/768.20), and a pending one ends. Certain losses, including lost earnings and medical expenses, are handled within the wrongful death case.
+
+If your relative had already filed an injury claim, tell the lawyer or probate court promptly.
+
+## How the money is divided and approved
+
+Don't assume the money is split equally or passes under the will.
+
+In Ohio, a jury, or a judge if there's no jury, awards damages in proportion to the beneficiaries' losses. A representative appointed in Ohio may settle with the consent of the appointing court. The probate court process covers approval of both the settlement and its distribution.
+
+In Florida, each survivor's damages depend on the categories above. Money awarded to the estate is subject to valid creditor claims.
+
+In Virginia, separate code sections govern compromising (settling) a claim and distributing the money. Ask what court approval is needed before agreeing to anything.
+
+For federal tax, damages for physical injuries are [generally excluded from income, while punitive damages usually aren't](https://www.irs.gov/government-entities/tax-implications-of-settlements-and-judgments), with a narrow wrongful death exception explained in the guide to [taxes on settlements](/is-personal-injury-settlement-taxable/).
+
+Relatives may have different interests in the same case, especially when there are children from different relationships or a disagreement about who should serve. Consider [talking with a lawyer](/when-to-hire-a-personal-injury-lawyer/) early, and ask whom that lawyer represents: the personal representative, particular family members or both.
+
+## Sources
+
+- [Cornell Legal Information Institute, wrongful death action](https://www.law.cornell.edu/wex/wrongful_death_action)
+- [Cornell Legal Information Institute, survival statute](https://www.law.cornell.edu/wex/survival_statute)
+- [Virginia Code 8.01-50, action for death by wrongful act](https://law.lis.virginia.gov/vacode/title8.01/chapter3/section8.01-50/)
+- [Florida Statutes 768.20, parties (2026)](https://www.flsenate.gov/Laws/Statutes/2026/768.20)
+- [Ohio Revised Code 2125.02, wrongful death actions](https://codes.ohio.gov/ohio-revised-code/section-2125.02)
+- [Virginia Code 8.01-53, wrongful death beneficiaries](https://law.lis.virginia.gov/vacode/title8.01/chapter3/section8.01-53/)
+- [Florida Statutes 95.11, limitations other than for the recovery of real property (2026)](https://www.flsenate.gov/Laws/Statutes/2026/95.11)
+- [Virginia Code 8.01-244, wrongful death deadline](https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-244/)
+- [Florida Statutes 768.21, damages (2026)](https://www.flsenate.gov/Laws/Statutes/2026/768.21)
+- [IRS, tax implications of settlements and judgments](https://www.irs.gov/government-entities/tax-implications-of-settlements-and-judgments)
 
 ---
 
 *This article is for general informational purposes only and does not constitute legal advice. Laws vary by state. Consult a licensed personal injury attorney in your jurisdiction for advice specific to your situation. Most personal injury attorneys offer free consultations.*
-
----
-
-## Sources
-
-- [Insurance Information Institute](https://www.iii.org/)
-- [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury)

@@ -2,7 +2,7 @@
 title: "Hit by a Robotaxi? How to File an Injury Claim Against an AV Company"
 date: 2026-07-30T12:55:47.640154+00:00
 draft: false
-description: "Hit by a robotaxi? Learn how to file an injury claim against autonomous vehicle companies, understand liability laws, and protect your legal rights."
+description: "Hit by a robotaxi? See who may be responsible with no driver, what to record at the scene, and how to ask that crash data be kept."
 image: "/img/heroes/38600239.jpg"
 categories: ["trending"]
 tags: ["car accident", "product liability"]
@@ -12,73 +12,117 @@ author_title: "Publisher (not an attorney)"
 author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 slug: "hit-by-a-robotaxi-how-to-file-an-injury-claim-against-an-av-company"
 affiliate_disclosure: true
+faqs:
+  - q: "Can a robotaxi legally drive in Florida with nobody in it?"
+    a: "Yes. Florida law says a fully autonomous vehicle may operate whether or not a human operator is physically present, and for traffic law purposes the engaged automated driving system is generally deemed the operator."
+  - q: "Do I have to prove the self-driving software was defective?"
+    a: "It depends on your state and the legal theory used. A product liability claim generally requires a defect that caused your injury, and depending on the jurisdiction it may rest on strict liability, negligence or breach of warranty."
+  - q: "Can I look up crash reports for autonomous vehicles in California?"
+    a: "The California DMV publishes collision reports from manufacturers testing autonomous vehicles, who must report every collision involving property damage, injury or death. Don't assume your crash will appear there, and file or request your own police report."
+  - q: "Does a company's safety record affect my individual claim?"
+    a: "Overall crash rates don't show what happened in your collision. Your claim turns on the evidence from your crash, such as what the vehicle did, what others did and how you were hurt."
+lastmod: 2026-12-22T22:00:00Z
 ---
 
-Something changed on July 1, 2026, and most injury coverage hasn't caught up yet. California's AB 1777 went live, rewriting the rules for autonomous vehicle crashes in ways that directly affect what you can recover if a robotaxi hits you. If you were injured before July 1, the old playbook applied. If it happens now, you're in new legal territory, and the companies operating these vehicles have been preparing for it far longer than victims have.
+If a robotaxi hurt you, your claim generally goes to the companies behind the vehicle, such as the one running the ride service or the one that built the driving system. Another driver or other people may share the blame, and which rules apply depends on your state.
 
-The January 2026 crash in Santa Monica made this concrete. A Waymo robotaxi struck a student in a school zone, triggering separate investigations by both the NHTSA and the NTSB into the vehicle's predictive software and remote monitoring protocols. That's two federal agencies, one incident, and a sharp reminder that these aren't fender-benders with a distracted driver. They're potential product defects moving at 35 mph through a school zone.
+Right away, call 911, get medical care even if you feel okay, and write down which company and which car it was.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">AB 1777 (eff. July 1, 2026) lets police issue a Noncompliance Notice directly to the AV manufacturer, not the driver.</li><li style="margin:5px 0">Liability in robotaxi crashes shifts to the manufacturer/operator under California's strict product-liability doctrine.</li><li style="margin:5px 0">California now requires AVs to transmit collision data immediately to first responders, preserving evidence for your claim.</li><li style="margin:5px 0">Waymo recalled thousands of vehicles in 2025–2026 over a documented software defect, a fact attorneys can use in product liability cases.</li><li style="margin:5px 0">Never sign documents or give recorded statements to a tech company's rapid-response team before speaking with an attorney.</li></ul></div>
+## Who is responsible when no one was driving
 
-## AB 1777 Changes the Paper Trail, and Paper Trails Win Cases
+Florida's statute gives one clear example. [Florida Statutes section 316.85](https://www.flsenate.gov/Laws/Statutes/2026/316.85) says a fully autonomous vehicle doesn't need a licensed human operator. When the automated driving system is engaged, it's deemed the vehicle's operator for purposes of the state's traffic control chapter, unless the context requires otherwise.
 
-Before July 1, 2026, if an autonomous vehicle crashed, the incident report looked a lot like any other collision report. The officer documented the scene, the vehicles, the injuries. What happened inside the software was largely the company's business.
+That doesn't settle who pays for your injuries. Software can't write you a check, so you need to identify the businesses responsible for it and for the car. These may include:
 
-AB 1777 changes that. Under the new Vehicle Code sections 38750 through 38752, a police officer can now issue a "Notice of Autonomous Vehicle Noncompliance" directly to the manufacturer when the self-driving system appears to be at fault. That notice goes on the record. It names the company. It documents the officer's on-scene assessment that the AV's behavior was the problem.
+- The company operating the ride or delivery service
+- The developer of the automated driving system
+- The vehicle or parts manufacturer
+- A business that maintained the car
+- Another driver who contributed to the crash
 
-For an [injury claim](/rideshare-accident-injury-claim-uber-lyft/), that's significant. You're no longer building your case entirely from scratch against a company with a hundred engineers and a legal team on retainer. The government is handing you a formal, dated document that says, in effect, your vehicle didn't behave correctly. That's not a guarantee of liability, but it's a foundation that didn't exist three weeks ago.
+The same Florida law says on-demand autonomous vehicle networks generally follow the state's rules for [rideshare companies](/rideshare-accident-injury-claim-uber-lyft/), except for provisions that reasonably apply only to human drivers. It also sets a separate insurance requirement, in section 627.749, for these cars while they're engaged and logged on to the network. Ask which insurer covers the car and what the policy limits are.
 
-The law also requires autonomous vehicles to transmit collision data immediately to first responders. Sensor logs, speed data, the system's decision tree in the seconds before impact. As VictimsLawyer.com noted in their June 2026 analysis of Waymo crashes in Los Angeles, this data preservation requirement is a direct win for victims, because historically, obtaining that kind of internal data meant months of litigation and discovery fights.
+## When product liability comes into it
 
-## Why "Driver Negligence" Is the Wrong Frame
+[Product liability](https://www.law.cornell.edu/wex/products_liability) is the legal responsibility of businesses in a product's chain of manufacture for harm the product causes. It covers three kinds of defects: flawed design, a mistake in making a particular item, and inadequate instructions or warnings.
 
-Every instinct you have from a normal [car accident](/delayed-injury-symptoms-after-car-accident/) doesn't apply here. There's no driver to blame. No one was texting. No one ran a red light out of impatience.
+There's no single federal product liability law. Depending on the state, a claim may rest on strict liability, negligence or breach of warranty. Strict liability means you don't have to show the company was careless, but you still have to show a defect that caused your injury.
 
-In a robotaxi crash, liability moves to the manufacturer and the fleet operator under California's strict product liability doctrine. That means you're not trying to prove someone was careless. You're trying to prove the vehicle had a defect, either in design, manufacturing, or software, and that defect caused your injury. That's a different legal claim, and it requires different evidence.
+A robotaxi crash isn't automatically a defect case. A human driver may have run into the robotaxi and pushed it into you, for instance.
 
-The good news is that Waymo has handed plaintiffs some useful ammunition without anyone asking. The company recalled thousands of vehicles in 2025 and into 2026 over a documented software defect. Regulators opened multiple investigations. According to Trevino Law's March 2026 analysis of Waymo liability, those documented defects directly support product liability claims because they establish a pattern of known problems, not a one-off anomaly.
+Shared blame matters too. In Florida, [fault is divided among those responsible](https://www.flsenate.gov/Laws/Statutes/2026/768.81), including in product liability cases, and a defendant can try to assign part of it to someone who isn't in the lawsuit. In negligence actions covered by that law, someone more than 50% at fault for their own harm generally recovers nothing, with an exception for medical negligence. Other states use [different shared-fault rules](/comparative-vs-contributory-negligence-states/).
 
-The comparison below shows how the legal frameworks differ, because the distinction matters when you're deciding whether to pursue a claim.
+## What to record at the scene
 
-| Factor | Traditional Car Crash | Robotaxi Crash |
+Once you're safe and your injuries are being looked after, collect the details that identify this exact car and trip. Ask a bystander to help if you can't.
+
+- Company name shown on the vehicle
+- Car number, license plate and any other ID
+- Time to the minute, plus exact location and direction of travel
+- Photos or video of the car, its roof and side equipment, damage, signals and road markings
+- What the car did: stopped, kept moving, pulled over, turned or signaled
+- Messages on the passenger screen or outside the car
+- Any support call: when it started, who spoke and what was said
+- Whether a person was in the driver's seat or arrived later
+- Names and contacts of witnesses, including anyone who took video
+
+If you were riding, screenshot the trip page, receipt, route and in-app messages before closing the app.
+
+## How to report the crash
+
+1. **Call police.** Say that the vehicle appeared to be driving itself, and ask that the report name the company and car number. Get the report or incident number.
+2. **Tell the company in writing.** Use its app, website or support line, then follow up by email or letter. Stick to the date, time, place, car number and the fact that you were hurt.
+3. **Be careful with follow-up calls.** You don't need to guess about fault or your injuries, and it's wise to read up on [what to say to an adjuster](/what-to-say-to-an-insurance-adjuster-after-an-accident/) before giving a recorded statement.
+4. **Notify your own auto insurer if you have one.** Check your policy's deadlines, and if you live in a [no-fault state](/no-fault-car-insurance-states-explained/), ask how your injury coverage applies.
+
+In California, the DMV issues [autonomous vehicle permits](https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/) for testing with a safety driver, driverless testing and deployment. Manufacturers testing these vehicles must report every collision that causes property damage, injury or death, and the DMV publishes collision reports. The agency also has [reporting rules for permit holders](https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/california-autonomous-vehicle-regulations/) that have been changing, so check the current version. A company's report to the state doesn't open an injury claim for you.
+
+## Ask the company to keep its data
+
+Much of the best evidence may be in the company's hands. Send a written request soon, and keep proof of when you sent it. Ask the company to preserve any of these that exist:
+
+- Exterior and interior video and audio
+- Sensor data and driving system logs from before, during and after the crash
+- Speed, braking and steering records
+- Remote assistance and support call records
+- Software version, maintenance history and prior reports of similar problems
+- Trip records and internal crash reports
+
+Identify the car, time and place, and say that nothing related to the crash should be deleted or overwritten. Asking for data to be kept doesn't mean the company will hand it over. A lawyer can send a formal preservation letter and seek the records through the legal process.
+
+## Passenger claims vs. claims from outside the car
+
+| Issue | If you were riding | If you were outside |
 |---|---|---|
-| Who's liable | Driver (and their insurer) | Manufacturer and/or fleet operator |
-| Legal theory | Driver negligence | Product defect (design, manufacturing, software) |
-| Key evidence | Police report, witness accounts, dash cam | Sensor data, software logs, recall history |
-| Insurance model | Personal auto policy | Commercial liability, potentially self-insured |
-| Formal notice mechanism | Standard collision report | AB 1777 Noncompliance Notice (as of July 1, 2026) |
+| Proof you were involved | Trip receipt and app history | Police report, photos, witnesses |
+| App terms | You likely accepted them, so read them | If you've never used the app, ask whether any terms could apply |
+| Questions about your conduct | Seat belt use, how you got in or out | Where you were walking, riding or driving |
+| Possible other coverage | Your own auto policy | Your auto policy or another driver's |
 
-## The Rapid-Response Team Problem
+People on foot can read more about [pedestrian injury claims](/pedestrian-accident-injury-claim/).
 
-Here's something that doesn't get enough attention. When a Waymo vehicle is involved in a serious crash, the company may deploy a rapid-response team to the scene or contact you very quickly afterward. They're trained. You're not. You've just been hit by a car.
+Riders should save a copy of the terms of service and look for an arbitration clause. Arbitration sends a dispute to a private decision-maker instead of a court. Check whether the clause covers injuries, whether there's a window to opt out and what notice you must give first. Also check this if you've used the same company's app before, even though you weren't riding that day.
 
-These representatives may present themselves as helpful and concerned, because they are, in part. They also work for the company that may be liable for your injuries. Signing anything, agreeing to anything on record, or giving a formal statement before you've spoken with an attorney can seriously undermine your claim. This isn't paranoia. It's the same dynamic that plays out in every major injury case involving a well-funded defendant.
+## What company safety numbers can tell you
 
-Davidoff Law flagged this explicitly in their April 2026 breakdown of Waymo accident statistics: the speed at which tech companies respond to crashes creates a victim-rights gap that most people aren't prepared for. You don't have to be hostile. You can be polite, take their card, and say you'll be in touch. That's enough.
+Companies may publish their own crash comparisons. Waymo, for example, [reports that through September 2026](https://waymo.com/safety/impact/) it had driven 339.1 million miles without a human driver, with 84% fewer injury-causing crashes than its human-driver benchmark.
 
-## What to Do in the First 48 Hours
+Those are the company's own figures and comparison. They don't show what happened in your crash or whether a particular car had a defect.
 
-The evidence window closes fast, especially with software-driven vehicles where logs can be overwritten or the vehicle returned to service. A few things matter immediately.
+## When to get legal help
 
-Get medical attention, even if you feel fine. Adrenaline masks a lot. A documented medical visit on the day of the crash is worth more than an urgent care visit three days later when an insurer questions whether your injuries were really caused by the collision.
+Consider talking to a lawyer early if you have more than minor injuries, the company disputes what happened or you need the vehicle's data. Product claims can require technical experts, so ask whether the lawyer has handled product liability or autonomous vehicle cases. Here's more on [when hiring a lawyer makes sense](/when-to-hire-a-personal-injury-lawyer/).
 
-Make sure law enforcement responds and files a report. Under AB 1777, an officer at the scene now has the authority to issue that Noncompliance Notice. That only happens if there's an officer at the scene. Don't let anyone wave off a police response.
-
-Photograph everything: your injuries, the vehicle, the road, the intersection, any visible damage. If bystanders saw what happened, get their contact information before they walk away.
-
-Then, before you talk to anyone representing the company, talk to an attorney who has handled AV cases specifically. This isn't standard auto-accident territory. The legal theory is different, the evidence is different, and the defendants are companies that spend heavily on liability management.
-
-California is the first place in the country where ordinary people are filing injury claims under this new framework, right now, in real time. The rules are new, the case law is thin, and the companies involved are not unprepared. You shouldn't be either.
+Check your [state's filing deadline](/personal-injury-statute-of-limitations-by-state/) now. A report to the company or a preservation request shouldn't be treated as filing a lawsuit or pausing that deadline.
 
 ## Sources
 
-- [Waymo Robotaxis in Los Angeles: What Happens If One Crashes (2026 Update)](https://www.victimslawyer.com/blog/waymo-robotaxis-in-los-angeles-what-happens-if-they-crash/) (June 18, 2026)
-- [State of Personal Injury 2026: 10 Trends for Californians](https://dklaw.com/insights/state-of-personal-injury-2026-ca-trends/) (June 3, 2026)
-- [Waymo Accidents in California: Who Is Liable When the Driver Is a Robot?](https://www.trevino.law/waymo-accidents-in-california-who-is-liable-when-the-driver-is-a-robot/) (March 2, 2026)
-- [Waymo Accident 2026 Statistics and What It Means for Injury Claims](https://www.lawfirmdavidoff.com/blog/waymo-accident-2026-statistics-and-what-it-means-for-injury-claims/) (April 1, 2026)
-- [Autonomous Vehicle Accidents Liability Claims in 2026](https://www.injuriesattorney.net/autonomous-vehicle-accidents-liability-claims-in-2026/) (April 2, 2026)
-
-*Photo: [Tahir Xəlfəquliyev](https://www.pexels.com/@tahir) via Pexels*
+- [Florida Statutes 316.85, autonomous vehicles (2026)](https://www.flsenate.gov/Laws/Statutes/2026/316.85)
+- [Cornell Legal Information Institute, products liability](https://www.law.cornell.edu/wex/products_liability)
+- [Florida Statutes 768.81, comparative fault (2026)](https://www.flsenate.gov/Laws/Statutes/2026/768.81)
+- [California DMV, autonomous vehicles](https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/)
+- [California DMV, autonomous vehicle regulations](https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/california-autonomous-vehicle-regulations/)
+- [Waymo, safety impact data](https://waymo.com/safety/impact/)
 
 ---
 

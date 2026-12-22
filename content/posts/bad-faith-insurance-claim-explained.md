@@ -2,131 +2,134 @@
 title: "Bad Faith Insurance Claims: What They Are and How to Spot One"
 date: 2026-06-06T12:19:19.226071+00:00
 draft: false
-description: "Learn what bad faith insurance claims are, how to identify unfair insurer tactics, your legal rights, and the steps you can take to fight back and get fair comp"
+description: "What a bad faith insurance claim is, who can bring one, how Florida, Washington and Minnesota differ, and how to build your record."
 image: "/img/heroes/261679.jpg"
 categories: ["Insurance Tactics"]
 tags: ["insurance tactics", "insurance adjuster"]
 slug: "bad-faith-insurance-claim-explained"
 affiliate_disclosure: true
 faqs:
- - q: "Is a low settlement offer automatically bad faith?"
-   a: "No. An insurer can make a low offer and it's not bad faith on its own. It becomes bad faith when the insurer knows the offer is inadequate based on its own evidence and offers it anyway as a deliberate strategy, or when the offer has no reasonable basis in the facts of the claim."
- - q: "Can I file a bad faith complaint myself, without an attorney?"
-   a: "You can file a complaint with your state's Department of Insurance, and you should, it creates a paper record and regulators do act on patterns of complaints. But a bad faith lawsuit requires an attorney. The legal standards are specific and the discovery process is complex."
- - q: "Does bad faith apply to health insurance too?"
-   a: "Yes. Health insurers can act in bad faith by wrongfully denying coverage, delaying authorizations for medically necessary treatment, or misrepresenting what your policy covers. The legal framework is similar, though health insurance bad faith has some additional layers due to federal ERISA rules if your coverage is employer-sponsored."
- - q: "How long do I have to file a bad faith claim?"
-   a: "The statute of limitations (the legal deadline to file) varies by state and sometimes by the type of bad faith claim. It's often between two and four years from when the bad faith conduct occurred, but don't rely on that range for your situation. Talk to an attorney sooner rather than later, because waiting rarely helps you."
- - q: "What if the insurer was just slow and disorganized, not deliberately acting in bad faith?"
-   a: "Intent matters, but it's not always required. Many state bad faith statutes impose liability for unreasonable conduct regardless of whether the insurer intended to harm you. Systemic incompetence that results in your claim being mishandled can still be actionable. The question is whether the conduct was reasonable, not whether someone had evil intent."
+  - q: "Is a low settlement offer enough to prove bad faith?"
+    a: "Usually not by itself. The stronger questions are whether the insurer investigated reasonably, explained its number and had a reasonable basis for it, and the legal test depends on your state."
+  - q: "Is an insurer's careless mistake considered bad faith?"
+    a: "It depends on the state and the facts. In Florida, mere negligence alone isn't enough, and Minnesota's statute requires that the insurer knew it lacked a reasonable basis for denying benefits or recklessly disregarded that."
+  - q: "Can my own conduct affect a bad faith case?"
+    a: "It can. In Florida, claimants and insureds must act in good faith when giving information, making demands, setting deadlines and trying to settle, and damages against the insurer may be reduced if they don't."
+  - q: "Do I have to warn the insurer before suing for bad faith?"
+    a: "In some states, yes. Florida's statute requires 60 days' written notice and Washington's requires 20 days' notice, each to both the insurer and state insurance regulators."
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Publisher (not an attorney)"
 author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
----
-Most people filing an insurance claim think the worst that'll happen is a settlement offer they have to negotiate. That's what costs injured people serious money.
-
-Bad faith is something else entirely. It's not a stingy adjuster or a slow claims process. It's your insurance company (or the other driver's) breaking the law in how it handles your claim, and it opens the door to compensation that goes way beyond what your original claim was worth.
-
-Bad faith can happen by accident, through pure incompetence, or deliberately, as a calculated strategy to protect a company's loss ratios. Both are illegal. Neither gets explained clearly enough.
-
+lastmod: 2026-12-22T22:00:00Z
 ---
 
-<div class="value-module">
- <div class="vm-head">Bad Faith vs. Coverage Dispute: Key Distinctions</div>
- <div class="vm-body">
- <p class="vm-intro">Use this comparison to identify whether your situation involves a legitimate coverage dispute or potential bad faith conduct.</p>
- <table><thead><tr><th>Situation</th><th>Likely Coverage Dispute</th><th>Potential Bad Faith Indicator</th></tr></thead><tbody><tr><td>Claim response time</td><td>30-45 day investigation with status updates</td><td>90+ days with no communication or explanation</td></tr><tr><td>Settlement offer</td><td>Lower than expected but supported by documented reasoning</td><td>Offer contradicts insurer's own internal damage assessment</td></tr><tr><td>Information requests</td><td>Asking for medical records, repair estimates, or police reports</td><td>Repeated requests for same documents or demands for irrelevant information</td></tr><tr><td>Claim denial</td><td>Cites specific policy exclusion with written explanation</td><td>Misrepresents policy language or ignores evidence supporting coverage</td></tr><tr><td>Investigation conduct</td><td>Independent adjuster reviews damage and interviews claimant</td><td>Adjuster instructed to find reasons to deny rather than evaluate fairly</td></tr><tr><td>Your legal options</td><td>Appeal, negotiate, file with state insurance department, or sue for policy benefits</td><td>Sue for policy benefits plus extra-contractual damages and potentially punitive damages</td></tr></tbody></table>
- <p class="vm-note">General information for comparison, confirm specifics for your situation.</p>
- </div>
-</div>
+A bad faith insurance claim says an insurer handled a claim unfairly or dishonestly, beyond simply disagreeing with you about money. These rights usually belong to the person insured under the policy, and the rules change a lot from state to state.
 
-## What Bad Faith Actually Means (and What It Doesn't)
-Insurance companies have a legal obligation called the "duty of good faith and fair dealing." Every state recognizes it. It means your insurer can't prioritize its own bottom line over yours when handling your claim. They can dispute coverage. They can investigate. They can make an offer you think is too low. None of that is bad faith on its own.
+If you're dealing with a denial or a stall now, ask for the reason in writing and start a dated record.
 
-Bad faith is what happens when they cross specific legal lines.
+## How bad faith differs from a dispute or a low offer
 
-A delayed response becomes bad faith when it's unreasonable and the insurer has zero legitimate reason for it. A low offer becomes bad faith when the company knows, based on its own internal documents, that the offer doesn't reflect the claim's actual value. A denial becomes bad faith when the company fabricates or ignores evidence to justify it.
+In general legal use, [bad faith](https://www.law.cornell.edu/wex/bad_faith) means dishonesty or neglect of fair dealing standards. It's often tied to the duty built into contracts to deal with the other side in good faith.
 
-The distinction matters hard because bad faith claims work completely differently than ordinary coverage disputes. In a coverage dispute, you're arguing about whether the policy pays and how much. In a bad faith case, you're arguing that the insurer owes you damages beyond the policy limits, plus potentially punitive damages on top of that.
+An insurer can question a bill, investigate fault or read a policy differently than you do without acting in bad faith. In Florida, for example, [mere negligence alone isn't enough](https://www.flsenate.gov/Laws/Statutes/2026/624.155).
 
-Most articles skip right past this part, so it is worth stating directly: a successful bad faith claim can result in a jury awarding several times the original policy limit. Courts don't treat this lightly when insurance companies weaponize the claims process against the people they're supposed to protect.
+| What happened | May be an ordinary dispute | Worth a closer look |
+|---|---|---|
+| Denial | Cites policy language and applies it to your facts | Gives no reason, or ignores evidence you sent |
+| Low offer | Explains what was counted and why | Far below the documented loss, with no explanation |
+| Delay | Says what's still needed and follows up | Goes silent or keeps asking for the same papers |
 
----
+A first offer you dislike is usually a reason to [counter with evidence](/how-to-negotiate-higher-personal-injury-settlement/). No single item in the right-hand column proves bad faith.
 
-## The Specific Behaviors That Qualify
+## Who can bring a bad faith claim
 
-"Bad faith" gets thrown around loosely, and that hurts legitimate claimants. Call every frustrating insurance interaction bad faith and you dilute the concept until attorneys who might actually help you won't touch your case.
+A **first-party claim** is one you make under a policy that covers you, such as [uninsured or underinsured motorist coverage](/uninsured-motorist-claim-process/). This is where your rights against an insurer are usually clearest.
 
-What actually qualifies, based on state insurance codes and the [American Bar Association's guidance](https://www.americanbar.org/groups/public_education/) on policyholder rights:
+A **third-party claim** is one you make against someone else's liability policy, such as the other driver's. That insurer's contract is with its policyholder, so you may have no bad faith claim of your own, even if the handling frustrates you.
 
-**Unreasonable denial.** Denying a claim without a reasonable basis, or denying it without conducting an actual investigation. An adjuster who closes a file after one phone call and a quick look at photos isn't investigating. They're rubber-stamping.
+There are exceptions. Florida's statute expressly contemplates actions by third-party claimants. It also gives liability insurers a protection: no bad faith action lies if the insurer offers the policy limits or your demand, whichever is less, within 90 days after actual notice of a claim backed by enough evidence.
 
-**Lowball offers with no support.** Settlement offers the insurer knows are far below the claim's actual value, especially when their own internal valuation tools show something higher.
+If your losses may exceed the other person's policy limits, ask a lawyer early whether the insurer's handling could create a claim, who would own it and what a settlement demand needs to say.
 
-**Delay without cause.** Most states have specific timeframes (often 15 to 45 days) for acknowledging claims, starting investigations, and making coverage decisions. Missing those deadlines without explanation is a statutory violation in most states.
+## Florida, Washington and Minnesota compared
 
-**Misrepresenting policy language.** Telling you your policy doesn't cover something when it does. This happens constantly, and it's not always adjusters lying outright. It's companies training adjusters to lead with exclusions and see who pushes back hard enough.
+These three states show how far the rules can differ. The table covers one main statute in each: [Florida's civil remedy law](https://www.flsenate.gov/Laws/Statutes/2026/624.155), [Washington's Insurance Fair Conduct Act](https://app.leg.wa.gov/rcw/default.aspx?cite=48.30.015) and [Minnesota's insurance standard of conduct](https://www.revisor.mn.gov/statutes/cite/604.18).
 
-**Refusing to communicate.** An insurer that stops returning calls, sends your letters to the wrong address, or claims repeatedly that it never got your documentation isn't just disorganized. That pattern is actionable.
+| Question | Florida | Washington | Minnesota |
+|---|---|---|---|
+| Who can claim | Insureds and, in some cases, third-party claimants | First-party claimants only | Insureds only, on benefits payable directly to them |
+| Before you can proceed | 60 days' written notice on a state form; no action if the insurer pays the damages or corrects the problem in that time | 20 days' written notice to the insurer and insurance commissioner | File suit first, then ask the court's permission to add this claim, with sworn support |
+| Test | Depends on the violation; includes not settling in good faith when the insurer could and should have | Unreasonable denial of coverage or payment; certain rule violations also carry remedies | No reasonable basis for denial, and the insurer knew it or recklessly disregarded it |
+| What can be recovered | Damages, court costs and attorney fees; punitive damages only in narrow cases | Actual damages, attorney fees and litigation costs; court may raise damages up to triple | Added award and attorney fees; no punitive damages |
+| Cap | Check current law for limits on your type of damages | Increased damages limited to three times actual damages | Added award up to $250,000; fees up to $100,000 |
 
-**Failing to defend you.** If you have liability coverage and someone sues you, your insurer has to defend you. Refusing to, or defending you so poorly that you end up with a judgment against you, triggers bad faith liability.
+Minnesota's added award is half of what you're awarded above the insurer's offer made at least 10 days before trial, subject to the cap. As an example, if the offer was $40,000 and the award is $100,000, half of the $60,000 difference is $30,000.
 
-One documented tactic involves insurers requesting the same documentation multiple times, letting the statutory clock reset with each request. Management in such cases often calls it thoroughness. It was actually a stall tactic.  
+Minnesota's law leaves out liability coverage, workers' compensation and health carriers, among others. It also doesn't apply to claims resolved by arbitration or appraisal. Washington's act excludes health plans. A [denied workers' comp claim](/workers-comp-denied-what-to-do/) has its own steps.
 
----
+Other legal remedies may exist alongside these statutes. Notice periods don't replace your [filing deadline](/personal-injury-statute-of-limitations-by-state/), so check both.
 
-## First-Party vs. Third-Party Bad Faith
+## Conduct that unfair claims rules list
 
-This distinction matters because it affects what you can claim and who you're suing.
+Washington's [unfair claims settlement rule](https://app.leg.wa.gov/wac/default.aspx?cite=284-30-330) is a useful example of what regulators look for. It includes:
 
-**First-party bad faith** happens when your own insurer mishandles your claim. Collision coverage and your insurer stonewalls your car repair? That's first-party. Uninsured motorist coverage and your insurer lowballs your injury claim? Also first-party. You have a direct contractual relationship with that company, and the duty of good faith runs straight to you.
+- Misstating important facts or policy provisions
+- Failing to acknowledge and act reasonably promptly on claim communications
+- Denying payment without a reasonable investigation, including one that relies only on databases or estimating software
+- Not trying in good faith to settle fairly once liability is reasonably clear
+- Offering so much less than is owed that an insured has to sue, arbitrate or seek appraisal to recover it
+- Asking for documents and then asking again for substantially the same information
+- Failing to promptly explain the basis for a denial or compromise offer
 
-**Third-party bad faith** is messier. You're the injured party making a claim against someone else's liability insurance. That insurer's primary duty goes to their own policyholder, not to you. But if that insurer refuses a reasonable settlement demand within their policy limits and the case goes to trial, resulting in a verdict above policy limits, they're liable to their own policyholder for that excess judgment. Your attorney can then pursue that claim.
+California has [its own claim handling standards](https://www.law.cornell.edu/regulations/california/10-CCR-2695.7). Insurers generally must accept or deny a claim within 40 days after receiving proof of it. If they need more time, they must say so in writing and update the claimant every 30 days. They also may not make unreasonably low offers.
 
-This is how injured plaintiffs sometimes collect on verdicts exceeding a defendant's coverage. It's a legitimate legal strategy, not a loophole. But it requires events to unfold in a specific sequence, and you need an attorney who knows this angle inside out.
+A rule violation doesn't automatically give you the right to sue. That depends on your state's law.
 
----
+## How to build your record
 
-## How to Recognize It While It's Happening
+1. Get the full policy, including the declarations page and endorsements, if it's your coverage.
+2. Log every contact with the date, name, what was said and what was promised.
+3. Follow up phone calls with a short email confirming them.
+4. Save letters, envelopes, emails, texts and portal screenshots.
+5. Keep proof of what you sent and when the insurer got it.
+6. Note each repeat request and when you first supplied the item.
 
-The frustrating part about bad faith is that it often feels, in the moment, like routine insurance frustration. Adjusters are trained to be polite. Letters read like corporate boilerplate. Nothing screams "illegal conduct" until you zoom out and see the pattern.
+Keep answering reasonable requests while you dispute the handling. Your [injury and expense records](/how-to-document-injury-for-insurance-claim/) show what the insurer had in front of it.
 
-Pay closer attention if you see these:
+## A sample letter asking for the reason in writing
 
-Your claim has been "under investigation" for months with zero updates and no written explanation of what's actually being investigated. You've asked three separate times for a copy of the policy provision they're using to deny your claim, and you get a different answer each time. The adjuster on your file has changed twice, and the new person claims there are no notes from the previous one. You sent a time-limited settlement demand and they just didn't respond before the deadline passed. They're asking you to sign a medical authorization covering your entire medical history going back 20 years for a knee injury that happened last April.
+> Re: Claim number [number], policy number [number], date of loss [date]
+>
+> On [date], I was told that my claim was [denied / delayed / valued at $___]. Please explain in writing the reason for this decision, including the facts you relied on and any policy language or law that applies.
+>
+> Please also list any information you still need and why, and tell me when you expect to decide. If this is my policy, please send me a complete copy of it.
+>
+> Please reply by [date].
+>
+> [Name and contact information]
 
-That last one is common. Broad medical authorizations are sometimes used to dig up pre-existing conditions that can reduce your claim. A reasonable authorization covers the injured body part and a reasonable lookback period. Anything wider than that deserves serious suspicion.
+This letter is not the formal notice that Florida or Washington requires before a lawsuit.
 
-Document absolutely everything. Keep a dedicated claim journal from day one: dates, names, what was said, what was promised. A dedicated injury documentation journal and claim organizer beat notebook-and-good-intentions every time. A claims log running from "day 1" to "day 180 with no response" tells a story a jury understands.
+## What a state insurance department complaint can do
 
----
+A complaint asks your state's insurance regulator to look into a problem. The Texas Department of Insurance, for instance, [takes complaints about companies, agents and adjusters](https://www.tdi.texas.gov/consumer/get-help-with-an-insurance-complaint.html) and has a help line at 800-252-3439, weekdays from 8 a.m. to 5 p.m. Central.
 
-## What Happens When You Pursue It
+Include your claim number, a short timeline, your written request and any reply.
 
-If you think you have a bad faith claim, you need an attorney who handles insurance bad faith specifically. This isn't a standard personal injury situation. Bad faith litigation is its own subspecialty, and an attorney who's built a career on slip-and-fall cases probably isn't your person.
+A complaint isn't a lawsuit, and the department isn't your personal lawyer. Don't assume it will get you damages, decide who was at fault or pause a filing deadline. Ask the department what it can do for your type of claim, including whether it handles complaints from third-party claimants.
 
-Most bad faith attorneys work on contingency. No upfront cost. Their fee comes from the recovery. Since bad faith cases can include punitive damages, they have real motivation to take strong cases.
+Consider [talking with a lawyer](/when-to-hire-a-personal-injury-lawyer/) who handles insurance bad faith if you have a written denial you can't reconcile with the policy, long unexplained delays or a loss that may exceed policy limits. Bring the policy, your log and the letters.
 
-What does pursuing it actually look like?
+## Sources
 
-Your attorney typically sends a formal demand letter, laying out the insurer's conduct and the legal basis for bad faith. Sometimes this alone moves an insurer that was unmovable before. A company willing to ignore a claimant gets very cooperative when potential damages jump past their policy limits.
-
-If the demand doesn't work, litigation follows. Discovery in bad faith cases is unusual because your attorney can often force production of the insurer's internal claim notes, training materials, reserve calculations, and anything written about your file. That's where patterns emerge. Adjusters write things in notes they would never say aloud, and those internal records often reveal the pattern of conduct your case depends on.
-
-Outcomes depend heavily on your state, because bad faith law is largely state-specific. California and Florida have fairly robust bad faith frameworks. Some states allow punitive damages routinely; others cap them or rarely award them. Some states offer weak protections. Where you live matters as much as what happened to you.
-
----
-
-You don't have to accept whatever a claims department decides. You have rights, you have legal remedies, and the companies handling your claim know exactly where the legal lines are. The ones who cross them are betting you don't.
-
-## Sources & References
-
-- [III, How to File a Claim](https://www.iii.org/article/understanding-the-insurance-claims-payment-process), covers standard claims process and timelines
-- [CFPB, Insurance Complaints](https://www.consumerfinance.gov/complaint/), supports recourse options when insurers act improperly
-
-*Photo: [Pixabay](https://www.pexels.com/@pixabay) via Pexels*
+- [Cornell Legal Information Institute, bad faith](https://www.law.cornell.edu/wex/bad_faith)
+- [Florida Statutes 624.155, civil remedy (2026)](https://www.flsenate.gov/Laws/Statutes/2026/624.155)
+- [Revised Code of Washington 48.30.015, unreasonable denial of a claim](https://app.leg.wa.gov/rcw/default.aspx?cite=48.30.015)
+- [Minnesota Statutes 604.18, insurance standard of conduct](https://www.revisor.mn.gov/statutes/cite/604.18)
+- [Washington Administrative Code 284-30-330, unfair claims settlement practices](https://app.leg.wa.gov/wac/default.aspx?cite=284-30-330)
+- [California Code of Regulations, title 10, section 2695.7, claim settlement standards](https://www.law.cornell.edu/regulations/california/10-CCR-2695.7)
+- [Texas Department of Insurance, complaint help](https://www.tdi.texas.gov/consumer/get-help-with-an-insurance-complaint.html)
 
 ---
 

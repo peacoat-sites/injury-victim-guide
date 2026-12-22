@@ -1,9 +1,8 @@
 ---
 title: "Maximum Medical Improvement (MMI): What It Means for Your Claim"
 date: 2026-08-03T13:49:08.744761+00:00
-lastmod: 2026-12-21T19:00:00Z
 draft: false
-description: "Learn what maximum medical improvement means for injury claims, how it affects benefits, and timelines for reaching MMI status."
+description: "Maximum medical improvement means your condition has stabilized. See what it changes in your claim, how ratings work and how to disagree."
 image: "/img/heroes/7659869.jpg"
 categories: ["Personal Injury Basics"]
 tags: ["medical records", "delayed symptoms"]
@@ -14,94 +13,100 @@ author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insigh
 slug: "what-is-maximum-medical-improvement-in-an-injury-claim"
 affiliate_disclosure: true
 faqs:
-  - q: "Can I settle my injury claim before reaching MMI?"
-    a: "Technically yes, but it's usually a mistake. Before MMI, your future medical costs are unknown and speculative. Once you settle, you typically release all future claims. If your condition worsens or requires surgery later, that money is gone."
-  - q: "What happens if I disagree with my MMI date?"
-    a: "You can request an independent medical evaluation from a physician of your own choosing. In workers' comp cases, there are often formal dispute procedures with strict deadlines (sometimes as short as 30 days), so act quickly. Your attorney, if you have one, should flag this immediately."
-  - q: "Does MMI mean I stop receiving treatment?"
-    a: "Not necessarily. MMI means further treatment isn't expected to improve your condition, but ongoing maintenance care (physical therapy, pain management, medication) may still be appropriate and compensable. The distinction matters: 'curative' care typically ends at MMI; 'palliative' care to manage a permanent condition may continue."
-  - q: "How long does it typically take to reach MMI?"
-    a: "It varies widely. Soft tissue injuries might reach MMI in 8-16 weeks. Fractures often take 4-6 months. Surgical cases, spinal injuries, or traumatic brain injuries can take 12-24 months or longer. Anyone pushing you to MMI in under 8 weeks for anything other than a minor injury should raise your suspicion."
-  - q: "Will my impairment rating change after MMI?"
-    a: "In most systems, no. MMI is meant to be a fixed point. However, if your condition significantly worsens due to the original injury (called a 'change in condition' in workers' comp), you may be able to reopen the claim. The rules differ by state, and time limits apply."
+  - q: "Does maximum medical improvement mean I'm fully recovered?"
+    a: "No. It means your condition has stabilized, and you can still have lasting limits. In California, this is the stage when a doctor evaluates whether you have a permanent disability."
+  - q: "Can I get permanent disability benefits if I've gone back to work?"
+    a: "In California, yes, you can be entitled to them even if you return to work. For injuries in 2013 or later, returning at certain wage levels can delay the payments until your award."
+  - q: "What is the difference between impairment and disability?"
+    a: "In California's system, impairment is how the injury affects your ability to do normal life activities. Disability is how that impairment affects your ability to work, and the rating also accounts for factors such as your age and occupation."
+  - q: "Is an impairment rating the same as a settlement amount?"
+    a: "No. A rating is a percentage that feeds into a benefit formula or serves as evidence, and the rules for turning it into money depend on the state and type of claim."
+lastmod: 2026-12-22T22:00:00Z
 ---
 
-Most injured people don't realize that a single three-word phrase in their medical file can freeze their entire settlement in place. That phrase is "maximum medical improvement," and by the time most claimants hear it, the clock is already running against them.
+Maximum medical improvement (MMI) is the point when your condition has stabilized and isn't expected to change much. It doesn't mean you're healed: you may still hurt, need care or have permanent limits.
 
-"Maximum medical improvement" (MMI, in the shorthand everyone uses once they're inside a claim) doesn't mean you're healed. It means a doctor has decided your condition has stabilized enough that further treatment isn't expected to change your baseline. You might still hurt every morning. You might still need medication indefinitely. MMI doesn't care. It's a legal and medical landmark, not a finish line on your recovery.
+It matters because it's when lasting damage can be measured. In workers' comp, it can change which benefits you're paid. In other injury claims, it helps you see what you'd be giving up by settling.
 
-Maximum Medical Improvement (MMI) catches many injury claimants by surprise. Here's what you need to know about it early in the process.
+## What the term means and what else it's called
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">MMI means your condition has stabilized, not that you are fully healed or pain-free.</li><li style="margin:5px 0">Insurance companies often push for an early MMI date to close claims faster and reduce payouts.</li><li style="margin:5px 0">Settlement before MMI is generally a mistake, you can't know your full damages yet.</li><li style="margin:5px 0">A permanent impairment rating assigned at MMI directly affects the value of your claim.</li><li style="margin:5px 0">You have the right to dispute an MMI finding with an independent medical evaluation (IME).</li></ul></div>
+California calls this stage "permanent and stationary," or P&S. The state's [guidebook for injured workers](https://www.dir.ca.gov/InjuredWorkerGuidebook/Chapter7.pdf) describes it as the point when your condition isn't getting better or worse, and treats it as the same thing as MMI.
 
-## What "Stable" Actually Means (and What It Doesn't)
+Other states and doctors may word it differently. If a report says your condition is "stable" or has "plateaued," ask the doctor directly whether that means you've reached MMI, and as of what date.
 
-Here's where a lot of people get confused. "Stable" in the medical-legal context doesn't mean "fine." It means a physician believes your condition won't materially improve with further treatment. You can be permanently disabled and at MMI. You can be in chronic daily pain and at MMI. The two concepts live in completely different universes.
+## Who decides you've reached it
 
-The American Medical Association's Guides to the Evaluation of Permanent Impairment are, according to [NCCI](https://www.ncci.com/Articles/Pages/Insights-AMA-Guides-Digital-Connection-WorkersComp.aspx), the most widely used basis for determining impairment ratings in state workers' compensation systems, although the edition used varies by state. That rating, expressed as a percentage of "whole person impairment," becomes a key input in calculating your settlement or workers' compensation benefit. A higher whole-person impairment rating generally carries more weight in a negotiation than a lower one.
+A doctor makes the medical call. In California, your primary treating physician writes a P&S report that describes your lasting medical problems. The doctor also says whether part of your disability comes from something else, such as a previous injury. This is called apportionment, and it can lower your rating.
 
-The physician who declares MMI may assign that rating at the same time, or it might be done separately. Depends on the state, the type of claim, and sometimes just the doctor's practice. Workers' comp claims almost always formalize the rating; third-party auto or premises liability claims use it more loosely, as one factor among many.
+That makes the choice of doctor important. Rules on [who can treat you in a workers' comp case](/workers-comp-doctor-vs-personal-doctor/) vary, so check your state's before switching.
 
-One detail that doesn't show up in the standard explanations: the actual MMI determination often happens at the end of a routine follow-up appointment, almost as an aside, not a formal sit-down conversation. For example, say an orthopedist mentions it in passing while you're getting off the exam table. You might not know what it means until the insurance company sends a letter days later asking to schedule a settlement conference. Don't let that happen to you. Ask at every appointment whether MMI has been documented in your chart.
+## What changes in a workers' comp claim
 
-## Why Insurance Companies Love an Early MMI
+MMI often marks the handoff from temporary benefits to the question of permanent ones.
 
-Here is the plain version: the insurer's interests and yours pull in opposite directions on MMI timing, and the pressure often starts before you notice it.
+In [Florida](https://www.flsenate.gov/Laws/Statutes/2026/440.15), temporary total disability payments stop when you reach MMI or hit the maximum number of weeks (generally 104), whichever comes first. Your permanent impairment is then determined. Permanent total disability is a separate, narrower benefit with its own tests.
 
-Insurers have a financial incentive to push for early MMI. The sooner MMI is declared, the sooner future medical costs get capped in the settlement conversation. If your treating physician declares MMI at six months when you're still actively symptomatic, the insurer can argue your damages are now finite and calculable. That argument is a lot easier to make if the clock has already stopped.
+In California, the P&S report starts the rating process. The claims administrator [estimates what you're owed and begins permanent disability payments](https://www.dir.ca.gov/dwc/FactSheets/FactSheet_D.pdf), even if the final percentage isn't calculated yet. For injuries in 2013 or later, those payments aren't due before your award if you return to your employer at 85% of your old wages, or to any employer at 100%.
 
-This pressure often comes through an independent medical examination, which is, candidly, not very independent. IMEs are paid for by the insurance company or the employer's workers' comp carrier. Because the party requesting the exam is also the one paying for it, the findings deserve a close read and, if you disagree with them, a second opinion.
+[New York](https://www.wcb.ny.gov/content/main/Workers/injured-workers-toolkit.jsp) splits permanent partial disability into two types. A schedule loss of use award covers permanent loss of use of a limb, eyesight or hearing. A non-schedule disability covers other body parts and conditions, and depends on your lost ability to earn wages.
 
-If you're told at an IME that you've reached MMI and you disagree, you have options. Get your own evaluation. Ask your treating physician to formally document disagreement in writing. In workers' comp contexts especially, the timeline for contesting an MMI finding is set by state rules, can be short, and missing it can be catastrophic.
+For the steps before this stage, see how a [workers' comp claim works](/workers-compensation-claim-process/).
 
-## How MMI Timing Affects Settlement Value
+## How an impairment rating follows
 
-The table below summarizes how the timing of MMI relates to settlement risk.
+An impairment rating is a percentage describing how much lasting damage you have. Many states base it on the American Medical Association's Guides to the Evaluation of Permanent Impairment, which are the [most widely used basis for ratings in state workers' comp systems](https://www.ncci.com/Articles/Pages/Insights-AMA-Guides-Digital-Connection-WorkersComp.aspx).
 
-| Scenario | Timing of MMI Relative to Settlement | Typical Risk |
-|---|---|---|
-| Settled before MMI | Months before condition stabilizes | Severely undervalued; future care costs unknown |
-| Settled immediately at MMI | Same week MMI declared | Moderate risk; impairment rating fresh, future care not fully priced |
-| Settled after MMI, once the rating is confirmed | After rating confirmed, future needs assessed | Lower risk than settling earlier; allows time to get a life care plan if needed |
-| MMI disputed, second opinion obtained | Before settlement, after counter-evaluation | Highest potential recovery if disputing a premature or inaccurate MMI |
-| MMI contested and overturned | Further treatment authorized | Claim reopened; value resets based on updated prognosis |
+States don't all use the same edition. California uses the [Fifth Edition](https://www.dir.ca.gov/wcab/Panel-Decisions-2024/Susan-GARIBAY-ADJ15533334.pdf). Alaska, Illinois, Louisiana, New Mexico, Tennessee and Wyoming require the Sixth and have provisions for using its latest version. Ask which edition applies to your claim and check that the report used it.
 
-Here are three general descriptions of how these cases can play out. They are not real cases and do not show typical results:
+The rating may not be the final number. California adjusts the doctor's impairment figure for your occupation and age, multiplies it by 1.4 for injuries in 2013 or later, and removes any apportioned share. The result helps set your [permanent disability payment](/permanent-disability-settlement-amounts/), along with your injury date and prior wages.
 
-Early settlement: a claimant settles right after an early MMI declaration, and later imaging shows a condition that needs surgery. The settlement is generally final, so the later costs fall on the claimant.
+## How to disagree
 
-Disputed MMI: a worker disagrees with an insurer's IME finding, the treating physician submits a written rebuttal, and a second physician assigns a higher impairment rating. A higher rating can increase the value of a workers' comp settlement, but the result depends on the state's benefit formula and the evidence.
+Read the whole report. Look for missing body parts or symptoms, wrong job duties, a wrong history and any apportionment. Then act quickly, because dispute deadlines can be short.
 
-Life care plan: in a serious injury with ongoing symptoms, a life care plan prepared before settlement documents projected future needs. Those projections can then be part of settlement negotiations, and the amount depends on the injury, the evidence and the insurer's response.
+| State | What you can do |
+|---|---|
+| California, medical findings | Request a panel of qualified medical evaluators (QMEs). You have [10 days from when the claims administrator tells you to start](https://www.dir.ca.gov/dwc/FactSheets/FactSheet_D.pdf). If you miss it, the administrator files the request and chooses the type of doctor. Your employer pays for the exam. |
+| California, rating | Negotiate, request a state disability rater or ask a workers' comp judge to decide. Without a lawyer, you can also ask for reconsideration of a state rater's rating. An Information and Assistance officer can help at 1-800-736-7401. |
+| New York, judge's decision | [Apply for Board review](https://www.wcb.ny.gov/content/main/Workers/injured-workers-toolkit.jsp) within 30 days of the filing of the notice of decision. |
+| Texas, dispute with the carrier | Try to resolve it with the adjuster, then request a [benefit review conference](https://www.tdi.texas.gov/wc/employee/dispute.html). A contested case hearing and appeals can follow. |
 
-The pattern is clear enough. Patience has value here. Settling in a hurry tends to favor the insurer, not the claimant.
+In Texas, the Office of Injured Employee Counsel offers free help at 866-393-6432, ext. 44186. Ask right away what deadline applies to an MMI date or rating. In Florida or any other state, ask the workers' comp agency the same question.
 
-## The Impairment Rating Process Up Close
+## Why it matters in a car crash or fall claim
 
-When a physician assigns a permanent impairment rating at MMI, they're following a structured protocol, not making a judgment call from the gut. Under the AMA Guides, impairment ratings combine objective clinical findings with validated outcome measures and functional assessments, and which edition applies depends on the state.
+The workers' comp benefit rules above don't run a claim against another driver or a property owner. There, MMI is mainly a way to know what your injury will cost.
 
-What most people don't know: the rating can differ significantly depending on which edition of the AMA Guides the state requires. The Fifth Edition is still used in some states. California, for example, directs physicians to use it in rating permanent disability, as [a Workers' Compensation Appeals Board panel decision](https://www.dir.ca.gov/wcab/Panel-Decisions-2024/Susan-GARIBAY-ADJ15533334.pdf) explains when quoting Labor Code section 4660.1 and the rating schedule. The Fifth and Sixth Editions use different methodologies and can produce different impairment percentages for the same injury. That gap matters when the rating feeds into a benefits calculation.
+Settling usually means signing a release. A [release gives up your right to sue](https://www.law.cornell.edu/wex/release) in exchange for payment. Courts may refuse to enforce one in limited circumstances, such as fraud or deception, but you shouldn't expect to reopen a claim because your condition got worse.
 
-[NCCI](https://www.ncci.com/Articles/Pages/Insights-AMA-Guides-Digital-Connection-WorkersComp.aspx) publishes research on how the AMA Guides are used to determine impairment ratings in state workers' compensation systems.
+Here's an example with round numbers. Say you settle for $20,000 while still in treatment. Six months later, a doctor recommends a $30,000 surgery for the same injury. If your release covered that claim, you generally can't go back for the surgery cost.
 
-One thing the guides can't fully capture: pain that doesn't show on imaging. Chronic pain syndromes, fibromyalgia triggered by trauma, CRPS (complex regional pain syndrome). These conditions exist in an awkward space in the MMI framework. Physicians can document them, but converting subjective pain into an impairment percentage is notoriously inconsistent. If any of these apply to your situation, you need a physician who specializes in pain medicine to document the functional impact carefully, not just a one-page MMI sign-off from a general practitioner.
+Before settling, try to get a written opinion on future treatment, work limits and whether symptoms are likely to last. These also affect [how pain and suffering is valued](/pain-and-suffering-calculation-formula/). Waiting for MMI may not extend your [deadline to file a lawsuit](/personal-injury-statute-of-limitations-by-state/), so check that date now.
 
-If you're tracking your own claim, a dedicated medical records organizer can make a real difference when you're trying to reconstruct timelines for your attorney or at deposition.  Not glamorous advice. True advice.
+A workers' comp settlement needs the same care. In California, a judge must approve it, and some settlements include payment for approved future medical treatment. Ask whether yours leaves medical care open or closes it.
 
-The single smartest thing you can do right now, before MMI is declared: ask your treating physician directly, "Have you noted maximum medical improvement in my chart?" Get the answer in writing. Everything that follows hinges on it.
+## Questions to ask your doctor
+
+1. Have I reached maximum medical improvement? If so, on what date?
+2. If not, what are you waiting to see, and when will you reassess?
+3. What treatment, medication or equipment am I likely to need from here?
+4. Could I need surgery or other major care later?
+5. What work and daily activity limits are permanent?
+6. Will you assign an impairment rating, and under which guide and edition?
+7. Are you attributing any of it to an earlier injury or condition?
+
+Ask for the answers in your medical record and get a copy. If you disagree with the findings, or a settlement would close future care, consider [talking with a lawyer](/when-to-hire-a-personal-injury-lawyer/) before you sign.
 
 ## Sources
 
-- [American Medical Association Guides to the Evaluation of Permanent Impairment, 6th Edition](https://www.ama-assn.org): Publisher of the Guides used to rate permanent impairment in many state systems.
-- [Insurance Information Institute](https://www.iii.org/): Industry data on workers' compensation benefit structures and claim resolution timelines.
-- [Nolo's Personal Injury Legal Encyclopedia](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-language guides on IME rights, settlement timing, and claimant protections.
-- [National Council on Compensation Insurance (NCCI)](https://www.ncci.com/pages/default.aspx): Workers' compensation insurance data, research, and reports
-- [The AMA Guides Digital Connection to Workers Compensation (NCCI)](https://www.ncci.com/Articles/Pages/Insights-AMA-Guides-Digital-Connection-WorkersComp.aspx): AMA Guides are the most widely used basis for state workers' comp impairment ratings.
-- [Susan Garibay ADJ15533334 (California WCAB Panel Decision)](https://www.dir.ca.gov/wcab/Panel-Decisions-2024/Susan-GARIBAY-ADJ15533334.pdf): California rates permanent disability using the AMA Guides, 5th Edition.
-
----
-
-*Photo: [Thirdman](https://www.pexels.com/@thirdman) via Pexels*
+- [California DIR, injured worker guidebook, chapter 7: permanent disability (PDF)](https://www.dir.ca.gov/InjuredWorkerGuidebook/Chapter7.pdf)
+- [Florida Statutes 440.15, compensation for disability (2026)](https://www.flsenate.gov/Laws/Statutes/2026/440.15)
+- [California Division of Workers' Compensation, permanent disability fact sheet (PDF)](https://www.dir.ca.gov/dwc/FactSheets/FactSheet_D.pdf)
+- [New York Workers' Compensation Board, injured worker's toolkit](https://www.wcb.ny.gov/content/main/Workers/injured-workers-toolkit.jsp)
+- [NCCI, AMA Guides and workers' compensation](https://www.ncci.com/Articles/Pages/Insights-AMA-Guides-Digital-Connection-WorkersComp.aspx)
+- [California Workers' Compensation Appeals Board, Garibay panel decision (PDF)](https://www.dir.ca.gov/wcab/Panel-Decisions-2024/Susan-GARIBAY-ADJ15533334.pdf)
+- [Texas Division of Workers' Compensation, dispute resolution](https://www.tdi.texas.gov/wc/employee/dispute.html)
+- [Cornell Legal Information Institute, release](https://www.law.cornell.edu/wex/release)
 
 ---
 

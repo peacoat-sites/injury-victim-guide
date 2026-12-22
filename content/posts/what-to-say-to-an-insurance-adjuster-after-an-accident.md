@@ -1,9 +1,8 @@
 ---
 title: "What to Say to an Insurance Adjuster After a Crash"
 date: 2026-07-09T13:59:57.796496+00:00
-lastmod: 2026-11-16T16:00:00Z
 draft: false
-description: "Talking to an insurance adjuster after an accident? Know exactly what to say, what to avoid, and how to protect your claim from the start."
+description: "What to tell an insurance adjuster after a crash, what to hold back until you know more, and how to handle recordings, forms and releases."
 image: "/img/heroes/967139.jpg"
 categories: ["Evidence and Documentation"]
 tags: ["insurance adjuster", "insurance tactics"]
@@ -14,98 +13,118 @@ author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insigh
 slug: "what-to-say-to-an-insurance-adjuster-after-an-accident"
 affiliate_disclosure: true
 faqs:
-  - q: "Do I have to give a recorded statement to the insurance adjuster?"
-    a: "If the call is from the other driver's insurance company, you generally have no legal obligation to give a recorded statement. If it's your own insurer, your policy's cooperation clause may require it, but you can typically request time to prepare and consult an attorney first. Never agree to record on the spot without being ready."
-  - q: "What if I already said something I shouldn't have?"
-    a: "Don't panic, but don't keep talking. Contact a personal injury attorney as soon as possible. Early statements can sometimes be addressed through your medical records, witness accounts, or other evidence, but you want someone in your corner before the situation compounds."
-  - q: "Can I ask for the adjuster's recorded statement to be transcribed?"
-    a: "Yes. You can request a copy of any recorded statement you give. Do it in writing, keep the request, and follow up if you don't receive it. You're entitled to this under most state insurance regulations."
-  - q: "How long do I have before I need to respond to the adjuster?"
-    a: "There's no universal rule, but you don't want to go weeks without any contact with your own insurer. A few business days to prepare is reasonable for anyone. For the other driver's insurer, there's no clock running on your cooperation with them specifically. Your own claim filing deadlines (statutes of limitations) are a separate, state-specific issue entirely."
-  - q: "Should I accept the first settlement offer the adjuster makes?"
-    a: "Almost never, especially if you're still treating or haven't reached what doctors call 'maximum medical improvement' (MMI), meaning the point where your condition has stabilized. Once you accept and sign a release, that's typically permanent. You can't go back for more if new complications emerge. At minimum, wait until your medical treatment is complete and you understand the full cost before you consider any offer."
+  - q: "Does an insurance adjuster work for me or for the insurance company?"
+    a: "The adjuster works for the insurance company paying the claim. That's true whether you're dealing with your own insurer or the other driver's."
+  - q: "Can I ask for a different adjuster?"
+    a: "Yes, you can ask. The Texas Department of Insurance advises calling the company if you have trouble reaching your adjuster or other problems, and asking for a different one if you can't work it out."
+  - q: "What if the adjuster hasn't contacted me after I reported the crash?"
+    a: "Call your agent or insurer and ask who has your claim. California says an insurer can take up to 15 days to make contact in certain circumstances, and you can contact the state insurance department about unresponsiveness or unreasonable delay."
+  - q: "What is an examination under oath?"
+    a: "It's a sworn round of questions that an insurer can sometimes request while investigating a claim, according to the California Department of Insurance. If you get a request for one, read your policy and consider getting legal advice before the date."
+lastmod: 2026-12-22T22:00:00Z
 ---
 
-Most people assume the insurance adjuster who calls after your accident is there to help you. Here's what's actually happening on that call.
+Give the adjuster the basic facts: who you are, when and where the crash happened, which vehicles were involved and the insurance details. Don't guess about speed or fault, don't say you're fine, and don't agree to a settlement until you understand your injuries and what you'd be signing.
 
-When an adjuster calls you, usually within 24 to 48 hours of a claim being filed, they're not your enemy, exactly. But they're not your advocate either. They work for the insurance company, their performance is often measured against how efficiently they close claims, and the recorded statement they're asking you to give? It's going to be reviewed by someone whose job is to find reasons to pay you less. That's not cynicism. That's how the system works, so treat the call as part of the claim itself, not a friendly check-in.
+An adjuster [works for the insurance company paying the claim](https://www.tdi.texas.gov/tips/working-with-adjuster.html). Their job includes reviewing what happened and estimating the payment, so be polite, truthful and precise.
 
-So if you're wondering what to say to an insurance adjuster after an accident, the honest answer is: less than you think, and more carefully than you'd expect.
+## Your insurer and the other driver's insurer are different calls
 
-## The Call You're Not Ready For
+Check which company is calling before you answer anything. Ask for the caller's name, company, phone number and claim number, and call back through a number you can verify if you're unsure.
 
-Most accident victims don't realize the first call is a tactic, not a formality. Adjusters are trained to call quickly, partly because it's efficient, and partly because you're more likely to say something inconsistent or damaging when you're still in shock, still in pain, and haven't had a chance to talk to anyone.
+**Your own insurer.** You have a contract with this company. Report the crash, answer its questions and read your policy for your duties. It may ask for [a written or recorded statement, and sometimes an examination under oath](https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/hadaccident.cfm). For medical payments or uninsured motorist claims, you'll also have to document your injuries, bills and lost wages. An [uninsured or underinsured motorist claim](/uninsured-motorist-claim-process/) is paid by your own company, so take the same care with accuracy there.
 
-A common mistake is downplaying symptoms in that first call. For example, someone in shock after a collision might say "I feel okay, just a little stiff." That phrase can be used later to minimize medical treatment, even if serious soft tissue injuries like whiplash take days or weeks to fully manifest. [The CDC's injury data](https://www.cdc.gov/injury/wisqars/) consistently shows delayed symptom presentation is common in motor vehicle collisions, which makes those early statements especially dangerous.
+**The other driver's insurer.** You can [report the crash to this company](https://www.tdi.texas.gov/tips/what-to-do-after-a-wreck.html) if you think its driver caused it. Your own policy's duties are owed to your insurer, not to this one. You can keep the first call short and follow up once you've had time to prepare.
 
-So step one: you don't have to take the call right now.
+## What to share and what to hold back
 
-You can say, "I'm not in a position to speak today. Can I call you back?" That's it. Get a name, a number, a claim number. That's all you owe them in that first contact.
+You can usually give these freely:
 
-## What You Actually Have to Say (And What You Don't)
+- Your name and contact information
+- The date, time and place of the crash
+- The vehicles and drivers involved
+- Insurance company names and policy numbers
+- The police report number, if you have it
 
-There's a real distinction that most people miss. If the claim is against the *other driver's* insurance company, you generally have no legal obligation to speak with their adjuster at all. They're not your insurer. Your obligation is to your own insurance company under your policy's cooperation clause.
+Hold back anything you'd have to guess at: speed, distances, timing, who was at fault and the full list of your injuries. Holding back a guess is different from hiding a fact. If you know something and answer the question, answer truthfully.
 
-If it's your own insurer calling, yes, you typically need to cooperate or risk claim denial. But "cooperate" doesn't mean "say everything you're thinking." It means provide factual information. There's a difference.
-
-Here's a practical breakdown of the calls you might receive and what's actually required:
-
-| Who's Calling | Your Obligation | What to Do |
+| They ask | A safe answer | Why |
 |---|---|---|
-| Other driver's insurer | None, legally speaking | You can decline to give a recorded statement |
-| Your own insurer | Cooperation clause applies | Provide facts, but you can request time to gather them |
-| Your own insurer (PIP/MedPay claim) | Generally required | Cooperate, but prepare first |
-| Third-party adjuster (hired firm) | Depends on context | Treat like other driver's insurer; verify who hired them |
-| Your own insurer after an attorney is retained | Attorney communicates for you | Direct them to your attorney |
+| "How are you doing?" | "I'm still finding out how I was affected." | A casual "fine" can end up in the claim notes. |
+| "What happened?" | "Two vehicles collided at Main and First on Tuesday." | It states the event without your theory of it. |
+| "How fast were you going?" | "I don't know exactly, and I don't want to guess." | An estimate can be treated as a firm fact. |
+| "Was any of this your fault?" | "I'm not going to assess fault. Please review the police report and evidence." | [Shared fault rules](/comparative-vs-contributory-negligence-states/) can affect payment. |
+| "Are you injured?" | "Yes, my neck hurts, and I'm still being evaluated." | It reports what you know without closing the list. |
+| "Can we record this?" | "Not today. Please send me your questions in writing first." | It gives you time to check your duties. |
+| "Can we settle this now?" | "I'm not ready. Please put the offer in writing." | You may not know your total losses yet. |
 
-As of July 2026, every state still has some version of the cooperation clause in standard auto policies, though the specific language varies. If you're unsure what your policy requires, that's worth a 20-minute call to a personal injury attorney before you talk to anyone, and most do free consultations.
+Some symptoms [show up after the day of the crash](/delayed-injury-symptoms-after-car-accident/). Get medical care promptly for new or worsening symptoms, and call 911 for severe ones. If you told an adjuster you weren't hurt and that changes, send a short written update.
 
-## The Specific Phrases That Will Hurt You
+## If they ask to record your statement
 
-It helps to look at specific phrases, because this is where people most often damage their own claims. Not through lying, not through anything malicious. Just through normal, well-intentioned human communication.
+Whether you must give a recorded statement depends on who's asking, your policy and your state's rules. Don't assume your own insurer's request is optional. Refusing outright could cause problems with your claim.
 
-**"I'm fine" or "I feel okay."** Don't say this. Ever. You might not know yet. Say: "I'm still being evaluated by my doctor."
+You can respond in this order:
 
-**"It was partly my fault."** Even if you believe this, do not volunteer it. Fault determination is complex, it involves police reports, witness statements, physical evidence, and comparative negligence law that varies by state. You don't have the full picture on day two. Say: "I'm not in a position to assess fault at this point."
+1. Ask who the caller represents and why the recording is needed.
+2. Ask whether your policy or a state rule requires it, and which section.
+3. Request the question list in writing.
+4. Take advice before agreeing, especially if you're badly hurt or fault is disputed.
+5. Offer a specific later date, or a written statement instead.
 
-**Speculating about speed, timing, or sequence of events.** "I think I was going about 40" or "I probably had the light for maybe three seconds" are the kinds of estimates that become "admissions" in claim files. If you're not certain, say you're not certain.
+For example: "I want to cooperate. Please email the questions and the policy language, and I'll reply by Friday."
 
-**Apologizing.** This one is hard because most of us are conditioned to apologize. "I'm so sorry this happened" reads as an admission of fault in a claims file. Skip it.
+If you do record, review the police report and your notes first. Ask for the question to be repeated if it's unclear. "I don't know" and "I don't remember" are complete answers when they're true. Ask for a copy of the recording or transcript.
 
-**Agreeing to a recorded statement on the spot.** You're allowed to say: "I'd prefer to prepare before giving a recorded statement. Can we schedule that for later this week?" A reasonable adjuster will agree. One who pushes hard when you ask for a few days to prepare is showing you something worth noting.
+It may be worth [talking with a personal injury lawyer](/when-to-hire-a-personal-injury-lawyer/) first if your injuries are serious. If you've been served with a lawsuit over the crash, California's insurance department says to [notify your insurer immediately](https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/hadaccident.cfm) and not to discuss the accident with anyone except a verified representative of your company.
 
-## What to Actually Say: A Framework
+## Medical release forms
 
-What works, based on years of watching claims play out on both sides, is the "confirm, limit, defer" approach.
+An insurer may send a form that lets it collect your medical records. Read it before signing. A broadly worded one can reach records that have nothing to do with the crash.
 
-**Confirm** the basics: your name, contact information, that the accident occurred, the date and general location. These are non-damaging and expected.
+Ask whether you can limit it to:
 
-**Limit** your description of what happened to the bare minimum: "There was a collision between my vehicle and another at [intersection] on [date]." Not a narrative. Not your interpretation. The facts you're sure of.
+- Named doctors, clinics and hospitals
+- Treatment for the injuries from this crash
+- A set date range, with an expiration date
 
-**Defer** anything medical, anything about fault, and anything you're not 100% certain about: "I'm still receiving medical treatment and don't have a full picture of my injuries yet." "I'd prefer not to speculate about fault while the investigation is ongoing." "I'd like to review the police report before discussing the specifics."
+You can also ask to send the relevant records and bills yourself. Your own policy may require certain authorizations, so ask your insurer to show you that language. Keep [a record of your treatment and expenses](/how-to-document-injury-for-insurance-claim/) either way.
 
-Recorded statements given too early often backfire. For example, someone might mention sleep problems or distraction before the accident without realizing how adjusters will frame those comments. Even irrelevant details can appear in claim notes and be used to counter pain and suffering demands, forcing attorneys to spend time correcting the record and potentially lowering settlement value.
+## Settlement papers and releases
 
-Here are a couple of scenarios showing how this plays out in practice:
+A release is a contract in which you [give up a right to sue in exchange for payment](https://www.law.cornell.edu/wex/release). Courts can refuse to enforce some releases, such as those obtained by fraud, but don't count on undoing one you signed.
 
-Driver rear-ended at a red light, soft tissue injuries → Gave recorded statement same day saying "nothing really hurts yet, just shaken up" → Adjuster noted "claimant reported no injuries at scene" and offered $1,400 to resolve everything within 10 days. Claimant signed. Needed months of physical therapy afterward with no recourse.
+Before signing, find out whether it covers vehicle damage, injuries or both, and who it releases. Wisconsin's insurance regulator advises signing an injury release only [when you're satisfied with the total settlement](https://oci.wi.gov/Documents/Consumers/PI-233.pdf), after getting a doctor's letter estimating the cost and length of future treatment. Reaching [maximum medical improvement](/what-is-maximum-medical-improvement-in-an-injury-claim/) matters for the same reason.
 
-By contrast, declining a recorded statement early and waiting until after diagnosis and full medical documentation allows your records to speak for themselves. Cases with no early statements contradicting the medical evidence tend to settle for more, though exact amounts vary by claim.
+Also check with your own insurer before signing anything from the other driver to recover your deductible. Releasing that driver can [harm your insurer's right to recover its money](https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/hadaccident.cfm).
 
-## What to Do Before Any Adjuster Call
+## If the adjuster gives you a deadline
 
-Document everything first. That means writing down your own account of what happened while it's fresh, before any call. Take photos of your vehicle, the scene if you haven't already, any visible injuries. Get a copy of the police report as soon as it's available (usually 3-7 days after the accident).
+Ask for the deadline in writing, with the reason for it: an offer expiring, a policy requirement or a legal filing limit. Then check it yourself. The [filing deadline in your state](/personal-injury-statute-of-limitations-by-state/) runs whether or not you're still talking with the adjuster.
 
-If you want a structured way to do this, keeping a personal injury documentation journal can walk you through everything worth capturing, from symptom tracking to medical appointments to out-of-pocket expenses. Disorganized documentation can cost claimants money, so structured tracking is worth the investment.
+California has a specific rule. Insurers there [can't tell you your rights may suffer if you don't complete a form or release by a set time](https://www.law.cornell.edu/regulations/california/10-CCR-2695.7), unless they're notifying you of a filing limit, a policy provision or a government claim deadline. Other states may differ, so ask your state insurance department.
 
-Write down the names of everyone you speak to at the insurance company, the date and time of every call, and a summary of what was said. This sounds tedious. It matters enormously if the claim gets contested.
+## Keep a call log
+
+After every conversation, [write down what was said and who to contact next](https://www.tdi.texas.gov/tips/getting-your-insurance-claim-paid.html). Include:
+
+- Date and time
+- Name, company and phone number
+- Questions asked and your answers
+- Anything promised, requested or offered
+- Your next step and its due date
+
+Follow important calls with a short email confirming your understanding. If the adjuster gets something wrong, correct it in writing. If you can't resolve a problem with the adjuster, contact the company, and then your state insurance department if needed.
 
 ## Sources
 
-- [CDC WISQARS Injury Data](https://www.cdc.gov/injury/wisqars/): National data on motor vehicle injury rates and patterns, including delayed-onset injury presentation
-- [American Bar Association Public Education Resources](https://www.americanbar.org/groups/public_education/): Guidance on consumer rights in insurance claims and when to seek legal counsel
-- [National Association of Insurance Commissioners (NAIC)](https://content.naic.org): Association of state insurance regulators with consumer and regulatory information
-- [Insurance Information Institute: How to file an auto insurance claim](https://www.iii.org/article/how-to-file-an-auto-insurance-claim): Overview of the auto claims process, including the adjuster's role
+- [Texas Department of Insurance, working with an adjuster](https://www.tdi.texas.gov/tips/working-with-adjuster.html)
+- [California Department of Insurance, what to do after an accident](https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/hadaccident.cfm)
+- [Texas Department of Insurance, tips after a wreck](https://www.tdi.texas.gov/tips/what-to-do-after-a-wreck.html)
+- [Cornell Legal Information Institute, release](https://www.law.cornell.edu/wex/release)
+- [Wisconsin Office of the Commissioner of Insurance, auto insurance FAQ (PDF)](https://oci.wi.gov/Documents/Consumers/PI-233.pdf)
+- [California Code of Regulations, title 10, section 2695.7, claim settlement standards](https://www.law.cornell.edu/regulations/california/10-CCR-2695.7)
+- [Texas Department of Insurance, getting your claim paid](https://www.tdi.texas.gov/tips/getting-your-insurance-claim-paid.html)
 
 ---
 

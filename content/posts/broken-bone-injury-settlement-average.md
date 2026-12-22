@@ -1,106 +1,129 @@
 ---
-title: "What Broken Bone Settlements Really Cost"
+title: "Broken Bone Settlements: Why There's No Reliable Average"
 date: 2026-05-20T11:39:21.736512+00:00
 draft: false
-description: "Find out the average settlement for broken bone injuries. Learn what factors affect compensation and how to maximize your claim with expert legal guidance."
+description: "No reliable average exists for a broken bone settlement. See what trial data shows, what changes a fracture claim's value, and what proves it."
 image: "/img/heroes/8376305.jpg"
 categories: ["Settlement Values"]
 tags: ["settlement amounts", "pain and suffering"]
 slug: "broken-bone-injury-settlement-average"
 affiliate_disclosure: true
 faqs:
- - q: "How long does a broken bone settlement typically take?"
-   a: "It varies widely. A straightforward claim with clear liability and a fully healed injury might resolve in three to six months. Complex cases, especially those involving surgery, disputed liability, or ongoing medical treatment, often take one to three years, and sometimes longer if litigation is necessary. One important principle: don't settle before you've reached 'maximum medical improvement' (MMI). That's the point at which your doctor says you've healed as much as you're likely to. Settling before MMI means you might not know the full extent of your damages yet."
- - q: "Should I accept the first offer from the insurance company?"
-   a: "Almost never. First offers from insurance adjusters are typically low, sometimes significantly so. They're testing whether you know your claim's value. That's not cynicism, it's how the system works. Claimants who come back with organized documentation and a clear demand are in a much stronger position to push an initial offer up. Always respond with a written counteroffer supported by your documented damages."
- - q: "Does my health insurance affect my settlement?"
-   a: "Yes, and this is something a lot of people don't realize until late in the process. If your health insurance paid for treatment related to the injury, they often have a right of subrogation, meaning they can seek reimbursement from your settlement. This is especially common with employer-sponsored insurance and Medicare/Medicaid. An attorney can sometimes negotiate these liens down, which affects your net recovery."
- - q: "What if I have a pre-existing condition in the same bone that was fractured?"
-   a: "You're still entitled to compensation. The legal concept that applies here is the 'eggshell plaintiff' rule: defendants take you as they find you. If your bone was weakened by osteoporosis and a fall that might cause a minor injury in a healthier person caused a severe fracture in you, that's still a compensable injury. The challenge is proving causation clearly, which makes medical documentation even more critical."
- - q: "Do I need an attorney for a broken bone claim?"
-   a: "For minor fractures with small medical bills and clear liability, some people successfully handle their own claims. But for anything involving surgery, significant lost wages, permanent hardware, lasting pain, or disputed fault, having legal representation almost always makes financial sense. Personal injury attorneys who handle these cases charge contingency fees, a percentage of the recovery that is often higher if the case goes to trial. Even after that fee, represented claimants typically recover more than unrepresented ones on comparable injuries."
+  - q: "Does surgery make a broken bone claim worth more?"
+    a: "Surgery to place plates, pins or screws usually adds bills and recovery time that can be documented, but it doesn't guarantee any particular amount. Fault, available insurance, lost income and lasting effects still matter."
+  - q: "Is an open fracture treated differently from a closed one in a claim?"
+    a: "An open fracture breaks through the skin and needs emergency treatment to prevent infection, so the records may show care and complications that a closed fracture doesn't involve. The value still depends on what actually happened in your treatment and recovery."
+  - q: "Can you get pain and suffering for a broken bone after a Florida car crash?"
+    a: "A fracture alone isn't listed as qualifying in Florida's statute. Where the law applies, the injury must involve a significant and permanent loss of an important bodily function, a permanent injury, significant and permanent scarring or disfigurement, or death."
+  - q: "What should you ask for if your fracture was repaired with hardware?"
+    a: "Ask for the operative report, the imaging reports taken before and after surgery, and itemized bills. Also ask your surgeon to note in writing whether the hardware may need to come out and whether you'll have lasting limits."
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Publisher (not an attorney)"
 author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-22T22:00:00Z
 ---
-You just got the call from the insurance adjuster. Your arm is still in a cast, the hospital bills are piling up on the kitchen table, and this person on the phone is throwing out a number that sounds like it might be fair, but you honestly have no idea. That moment, right there, is exactly why understanding broken bone settlements matters before you need the information, not after.
 
-Here's the uncomfortable truth: there is no single "average" broken bone settlement. That may not be what you searched for, but the explanation below will actually help you evaluate any offer you receive, which is far more useful than a number pulled from a database.
+There's no reliable average for a broken bone settlement, because settlements are generally private. A federal study of state courts notes that [settlement terms typically aren't part of the public record](https://bjs.ojp.gov/content/pub/pdf/tbjtsc05.pdf), so treat any "average" you see online with caution.
 
-## Why a Single "Average" Number Is Misleading
-When people search for average settlement amounts, they're really asking: "Is what I'm being offered fair?" That's the right question. It's just that the answer depends entirely on factors specific to your case.
+What you can do is pin down the facts that set your claim apart: how bad the break was, what it took to repair it, what it cost you and what hasn't gone back to normal.
 
-A hairline fracture in your pinky finger and a shattered femur that required surgery, a six-week hospital stay, and two years of physical therapy are both technically "broken bone injuries." Lumping them into one average is like averaging the price of a studio apartment with a Manhattan penthouse. The math works, but the result tells you nothing useful.
+## What public trial data shows
 
-A realistic framework for settlement amounts depends on injury severity and circumstances. Simple fractures with clean healing and minimal medical costs might settle in the low thousands. Complex fractures, especially those involving surgery, permanent hardware like rods or plates, significant lost wages, or lasting disability, can settle in six figures or more. Cases involving gross negligence, like a drunk driver or a property owner who ignored repeated safety warnings, sometimes result in verdicts well beyond that.
+The Bureau of Justice Statistics looked at injury and other tort cases decided by a judge or jury in state courts in 2005. In that study, [half of the winning plaintiffs were awarded $24,000 or less](https://bjs.ojp.gov/content/pub/pdf/tbjtsc05.pdf).
 
-The Insurance Information Institute consistently reports that bodily injury liability claims are among the most expensive categories insurers pay out, precisely because bone injuries often come with compounding costs: initial emergency care, imaging, surgery, follow-up appointments, physical therapy, and sometimes permanent complications.
+That figure isn't a broken bone value. It differs from what you might settle for in several ways:
 
-## The Specific Factors That Determine Your Settlement Value
+- It covers all kinds of tort trials, including some with no physical injury, such as slander cases.
+- It counts only people who won, and plaintiffs won only about half of tort trials.
+- Trials made up only about 4% of tort case outcomes, so it leaves out the settled claims.
+- It's from 2005 and isn't a measure of today's medical costs or wages.
 
-The following explains what actually moves the needle on a broken bone claim. This is the framework adjusters use internally, and knowing it puts claimants on equal footing.
+About 60% of those trials involved car accidents, but the figure above is for all tort trials combined.
 
-**The type and severity of the fracture.** Not all breaks are created equal. A closed fracture, where the bone breaks but doesn't pierce the skin, typically heals more predictably than a compound or comminuted fracture (where the bone shatters into fragments). Fractures requiring open reduction and internal fixation surgery, meaning a surgeon physically opens the site and installs screws, plates, or rods, signal far greater trauma and typically result in higher settlements. The medical costs, recovery time, and complication risk are all significantly greater.
+## What makes one fracture claim worth more than another
 
-**Where on your body the break occurred.** Weight-bearing bones like the femur, tibia, and hip joints get treated differently than non-weight-bearing bones. A broken hip in a 65-year-old carries catastrophic implications. The CDC's injury data consistently shows falls resulting in hip fractures are a leading cause of disability and death among older adults, and insurers know this. Spinal fractures are in their own category entirely, as are wrist fractures for someone who works with their hands.
+"Broken bone" covers a wide range of injuries. Breaks differ by [whether the bone is partly or completely broken, its pattern, its cause and which bone it is](https://medlineplus.gov/fractures.html). These are the differences to look for in your own records.
 
-**Your medical treatment and documentation.** This is where cases get won or lost before anyone files a lawsuit. Every gap in treatment is a gift to the defense. If you waited two weeks to see a doctor, an adjuster will argue the injury wasn't that serious. If you skipped physical therapy appointments, they'll argue you didn't mitigate your damages. Follow every treatment recommendation and keep records of everything.
+### Open or closed
 
-**Lost income.** A broken leg that costs a construction worker six months of income is a completely different claim than the same injury for someone who works from home and lost two weeks. Both are valid. They're just worth different amounts. Document everything: pay stubs, employer letters, tax returns, contracts.
+An [open fracture breaks through the skin](https://medlineplus.gov/ency/article/000001.htm), while a closed one doesn't. An open wound needs emergency care to prevent infection. If you had an infection or extra procedures, make sure the records show them.
 
-**Pain and suffering.** This is the component people are most confused by. Insurance companies typically calculate [pain and suffering](/pain-and-suffering-calculation-formula/) using one of two methods: a multiplier (taking your actual economic damages and multiplying by a number, depending on severity) or a per diem approach (assigning a daily dollar value to your suffering). Neither method is law. They're negotiating starting points.
+### Which bone, and whether a joint is involved
 
-**Liability and comparative fault.** If you were partly responsible for your own injury, most states will reduce your compensation proportionally. In a few states, being even slightly at fault can bar recovery entirely. Knowing your state's rules matters.
+A suspected break in the [head, neck, back, hip, pelvis or upper leg calls for 911](https://medlineplus.gov/ency/article/000001.htm). Beyond the emergency, the bone matters because of what you can't do while it heals, such as walk, drive or grip a tool.
 
-## How Insurance Companies Actually Value Your Claim
+If the break is near a joint, ask your doctor whether it reaches into the joint and what that could mean for movement or pain later. Get the answer into your chart.
 
-Understanding how adjusters think puts you in a far better position to evaluate any offer, so it helps to see how the process works behind the scenes.
+### Surgery and hardware
 
-Large insurers use software, with names like Colossus and Claims Outcome Advisor, to generate recommended settlement ranges. These programs weigh the factors above, but they're calibrated to minimize payouts. They're not neutral. Ask the adjuster what documents and records they relied on to reach their number, because those inputs are what you can challenge.
+A cast or splint is the most common treatment. Some fractures need [surgery to place plates, pins or screws](https://medlineplus.gov/fractures.html). Surgery can add hospital and surgeon bills, more time off and more follow-up care. Ask whether the hardware is expected to stay in or be removed later, since another procedure would be a future cost.
 
-The software doesn't know that the injury derailed your marathon training or that you can no longer lift your granddaughter. It sees codes. ICD codes for your diagnosis, CPT codes for your procedures, and date ranges. Human context has to be forced into the equation through documentation, demand letters, and sometimes litigation pressure.
+### Healing time
 
-That's why represented claimants typically receive higher settlements than unrepresented ones, even after legal fees. The Insurance Information Institute's research supports this pattern. An attorney who regularly handles personal injury cases knows how to frame your claim in terms the software and the adjuster have to take seriously.
+A cast or splint often stays on for several weeks, depending on the bone and type of break. Cast removal isn't necessarily the end of recovery. Physical therapy, work restrictions and follow-up imaging can show how long the injury really affected you.
 
-## A Practical Guide: Steps to Protect Your Claim Right Now
+### Lasting limits
 
-If you're in the middle of this right now, here's what you should be doing in roughly this order:
+Reduced motion, ongoing pain, scarring or trouble doing your job can change a claim considerably, because they point to losses that continue into the future. A doctor's written opinion about whether a limit is permanent carries more information than your description alone. These effects also feed into [how pain and suffering is valued](/pain-and-suffering-calculation-formula/).
 
-1. **Get a complete medical workup.** Don't assume one X-ray tells the whole story. Request an MRI if your doctor hasn't ordered one and you're still in significant pain. Some fractures, particularly stress fractures and hairline cracks near joints, don't always show clearly on initial X-rays.
+## Records that prove each point
 
-2. **Start a written injury journal today.** Record your pain level each day (1-10), what you can't do that you normally could, how your sleep is affected, and how your mood has changed. This is admissible evidence and extremely persuasive to juries and adjusters alike. A simple notebook works.
+| What you need to show | Records to get |
+|---|---|
+| Open or closed break | Ambulance and emergency room records, wound care notes, photos |
+| Bone and type of break | X-ray or other imaging reports |
+| Joint involvement | Imaging reports and orthopedic notes that address the joint |
+| Surgery and hardware | Operative report, implant details, hospital bills |
+| Healing time | Follow-up notes, repeat imaging, cast removal date, therapy records |
+| Lasting limits | Doctor's written restrictions and opinion on permanence |
+| Lost income | Work notes from your doctor, pay stubs, employer letter, tax returns |
+| Future care | Doctor's written estimate of further treatment or procedures |
+| Costs so far | Itemized bills and receipts for prescriptions, equipment and travel to care |
 
-3. **Get a medical records organizer.** You'll be collecting records from multiple providers: the ER, your orthopedic surgeon, physical therapy, your primary care physician. Keeping them organized in one place prevents gaps that opposing counsel will exploit. A dedicated system for organizing your medical records can make this manageable.
+Ask for the written imaging reports as well as the images. For daily effects, such as needing help to bathe or missing shifts, see [how to document an injury claim](/how-to-document-injury-for-insurance-claim/).
 
-4. **Never give a recorded statement to the other party's insurance company without legal advice.** This is one of the most common mistakes injured people make. Their adjuster sounds friendly. That's the job. A recorded statement is a permanent record they can use to limit your claim.
+## Why the same fracture can pay differently
 
-5. **Calculate your economic damages precisely.** Add up every medical bill, prescription, medical equipment purchase, and transportation cost to appointments. Add your lost income with documentation. This number, your "special damages," forms the foundation of any offer.
+Medical facts are only part of the value. Two people with matching X-rays can end up with different results for these reasons:
 
-6. **Consult a personal injury attorney before accepting any offer.** Most work on contingency, meaning you pay nothing unless you win. An initial consultation costs you nothing and could mean the difference between accepting pennies and receiving fair compensation.
+- **Fault.** If you're found partly responsible, [your state's shared fault rule](/comparative-vs-contributory-negligence-states/) may cut or block payment.
+- **Insurance and assets.** Check the policy limits that apply, including your own coverage. A serious fracture can cost more than the available insurance.
+- **Earlier bone problems.** Osteoporosis and low bone density [make fractures more likely](https://medlineplus.gov/fractures.html), so expect questions about your history and read about [claims involving a pre-existing condition](/pre-existing-injury-personal-injury-claim/).
+- **Paybacks.** Your health insurer or a provider may have a right to [repayment from the settlement](/medical-bills-personal-injury-settlement/), which affects what you keep.
 
-## Comparison: Factors That Increase vs. Decrease Settlement Value
+## Florida car crashes: a fracture may not be enough
 
-| Factor | Increases Value | Decreases Value |
-|---|---|---|
-| Fracture type | Compound, comminuted, surgical | Simple, hairline, non-displaced |
-| Medical treatment | Consistent, well-documented, specialist-directed | Gaps in care, self-treatment, missed appointments |
-| Recovery outcome | Permanent hardware, chronic pain, disability | Full recovery, no complications |
-| Liability | Clear fault by other party | Shared or disputed fault |
-| Lost income | Significant documented loss | Minimal or no time missed |
-| Your age/occupation | Younger person, physical occupation | Shorter work life remaining, sedentary work |
-| Documentation | Thorough records, injury journal, photos | Sparse records, no contemporaneous evidence |
+Some [no-fault states](/no-fault-car-insurance-states-explained/) limit when you can claim pain and suffering after a car accident. Florida is one example.
 
-Your broken bone claim is only as strong as the evidence supporting it. The adjuster on the other end of that phone call has handled thousands of these claims. You've likely handled one. Close that information gap, document everything starting today, consult an attorney before accepting any offer, and don't let the urgency of unpaid bills push you into a decision you'll regret for years.
+Where its no-fault law applies, you can recover those damages from a covered driver or owner only if the injury includes [one of these](https://www.flsenate.gov/Laws/Statutes/2026/627.737):
 
-## Sources & References
+- Significant and permanent loss of an important bodily function
+- Permanent injury within a reasonable degree of medical probability, other than scarring or disfigurement
+- Significant and permanent scarring or disfigurement
+- Death
 
-- [NAIC, Understanding Auto Insurance](https://content.naic.org/consumer/auto-insurance.htm), explains liability coverage and claims process basics
-- [III, How Auto Insurance Claims Work](https://www.iii.org/article/understanding-the-insurance-claims-payment-process), covers settlement process and what insurers evaluate
-- [Nolo, Personal Injury Settlements](https://www.nolo.com/legal-encyclopedia/personal-injury), explains factors affecting injury settlement values
+The list doesn't name fractures. A break that heals fully may not meet it, so ask your doctor to address permanence in writing. Other states set their own rules, so check the one that applies to your crash.
 
-*Photo: [Tima Miroshnichenko](https://www.pexels.com/@tima-miroshnichenko) via Pexels*
+## When to settle a fracture claim
+
+In general, wait until you and your doctor know how the bone has healed. A settlement usually ends the claim, even if you later need another operation. Ask your doctor whether you've reached [maximum medical improvement](/what-is-maximum-medical-improvement-in-an-injury-claim/) and what care you may still need.
+
+A practical order to follow:
+
+1. Get medical care right away if you [think a bone is broken](https://medlineplus.gov/fractures.html), and follow up as directed.
+2. Look up your [filing deadline](/personal-injury-statute-of-limitations-by-state/) early. Waiting to heal doesn't pause it.
+3. Collect records and bills as treatment goes on.
+4. Ask your doctor for a written statement on healing, limits and future care.
+5. Add up past costs, lost income and expected future costs before judging an offer.
+6. Read the release before signing to see which claims you're giving up.
+
+## Sources
+
+- [Bureau of Justice Statistics, tort trials in state courts, 2005 (PDF)](https://bjs.ojp.gov/content/pub/pdf/tbjtsc05.pdf)
+- [MedlinePlus, fractures](https://medlineplus.gov/fractures.html)
+- [MedlinePlus, broken bone](https://medlineplus.gov/ency/article/000001.htm)
+- [Florida Statutes 627.737, tort exemption (2026)](https://www.flsenate.gov/Laws/Statutes/2026/627.737)
 
 ---
 

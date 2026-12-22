@@ -1,8 +1,8 @@
 ---
-title: "What Your Motorcycle Accident Claim Is Actually Worth"
+title: "Motorcycle Accident Injury Claim: What Affects Its Value"
 date: 2026-07-01T13:44:13.594537+00:00
 draft: false
-description: "Injured in a motorcycle accident? Learn how to file a successful injury claim, maximize compensation, and protect your legal rights after a crash."
+description: "How motorcycle accident claims differ: PIP limits, helmet laws, left-turn and lane rules, your own coverage, and the evidence riders should keep."
 image: "/img/heroes/33293499.jpg"
 categories: ["Other Injury Types"]
 tags: ["motorcycle accident", "settlement amounts"]
@@ -13,124 +13,114 @@ author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insigh
 slug: "motorcycle-accident-injury-claim"
 affiliate_disclosure: true
 faqs:
- - q: "How long does a motorcycle accident claim typically take to settle?"
-   a: "Straightforward claims with clear liability and resolved injuries (meaning you've finished treatment) often settle in three to six months. Cases involving serious injury, disputed fault, or litigation can run two to four years. Don't settle before your injuries have stabilized, because once you sign a release, that's permanent."
- - q: "Should I accept the first settlement offer from the insurance company?"
-   a: "Almost never. First offers are generated to close the file cheaply, not to make you whole. They're a starting point. The one exception might be a clear-liability, minor-injury claim where the offer covers all your bills and lost income with something reasonable left over for pain and suffering, but even then, a quick free consultation with an attorney is worth the hour."
- - q: "What if the other driver doesn't have insurance?"
-   a: "Your own Uninsured Motorist (UM) coverage becomes your primary recovery. If you don't have UM coverage on your motorcycle policy, check your auto policy, it sometimes extends to motorcycle accidents depending on your state and policy language. UM claims are handled through your own insurer, but don't assume they're on your side just because you're the policyholder. They can be just as adversarial."
- - q: "Can I still recover damages if I was partially at fault?"
-   a: "In most states, yes. The majority of states use some form of comparative negligence, which reduces your recovery by your percentage of fault rather than eliminating it. A few states still use contributory negligence, where any fault on your part bars recovery entirely. Your state's rule matters enormously here, which is one more reason to get a local attorney involved early."
- - q: "My injuries didn't show up right away. Is it too late to file a claim?"
-   a: "No, and this is actually common after motorcycle accidents. Adrenaline masks pain. Soft tissue injuries swell over 24 to 48 hours. TBI symptoms can emerge over days or weeks. As long as you're within your state's statute of limitations, delayed symptom onset doesn't disqualify your claim. Document when symptoms appeared and connect them to your treating physician as early as possible."
-lastmod: 2026-12-21T19:00:00Z
+  - q: "Can I still bring a claim if I wasn't wearing a helmet?"
+    a: "Not wearing a helmet doesn't settle who caused the crash. The other side may argue it made your injuries worse, and the effect depends on your state's law and which injuries you have."
+  - q: "Is lane splitting legal for motorcycles?"
+    a: "It depends on the state. Florida, for example, bans riding between lanes of traffic or between rows of vehicles, so check the rule where your crash happened."
+  - q: "Does uninsured motorist coverage help if the driver who hit my motorcycle drove off?"
+    a: "It can. Texas says uninsured and underinsured motorist coverage pays in a hit-and-run when the driver can't be found, but you need to check that your own policy includes it and applies to your motorcycle."
+  - q: "Should I repair my motorcycle before the claim is finished?"
+    a: "Try not to repair, sell or scrap it until the damage has been fully documented and the insurers, and your lawyer if you have one, have had a chance to inspect it. Ask in writing that it be preserved if it's sitting in a tow yard."
+lastmod: 2026-12-22T22:00:00Z
 ---
 
-Most articles about motorcycle accident claims spend three paragraphs explaining what a personal injury lawsuit is, then bury the one thing you actually need to know: insurers treat motorcyclists differently, and almost none of the general "how to file a claim" advice accounts for that.
+A motorcycle accident claim has no standard value. It depends on your injuries and losses, who was at fault, and how much insurance is available, and for riders, helmet laws, lane rules and gaps in coverage can change each of those.
 
- Motorcycle claims get undervalued more consistently than almost any other vehicle category. Not always because of bad math. Often because of bias that gets baked into the process from the first call, and riders who don't know enough to push back.
+Start by finding every policy that might pay, and keep the bike and gear as they are.
 
-Here's what actually happens, and what you can do about it.
+## Who may pay after a motorcycle crash
 
----
+| Possible source | What to check |
+|---|---|
+| At-fault driver's liability insurance | Policy limits and whether fault is disputed |
+| Your uninsured/underinsured motorist coverage | Whether you bought it and whether it applies to this bike |
+| Your medical payments coverage | Whether your motorcycle policy includes it, and the limit |
+| Personal injury protection (PIP) | Whether your state's law and your policy cover motorcycle riders at all |
+| Your health insurance | Exclusions, and whether it expects repayment from a settlement |
 
-## Why Motorcycle Claims Are a Different Animal
+Don't assume the coverage you have for a car follows you onto a motorcycle. This matters most in [no-fault states](/no-fault-car-insurance-states-explained/), where drivers usually turn to PIP first. A state's no-fault law may define "motor vehicle" in a way that leaves motorcycles out. Ask your insurer to confirm in writing whether you have PIP for this crash, and check your state's definition.
 
-The moment a rider files a claim, an adjuster's internal framing shifts.  Riders should be prepared for an insurer to treat motorcycling itself as a risk factor, even when the rider did nothing wrong. How hard an adjuster pushes that framing varies.
+Your own policy can matter a great deal if the other driver has little or no insurance. The Texas Department of Insurance explains that [uninsured/underinsured motorist coverage](https://www.tdi.texas.gov/tips/uninsured-motorist-coverage.html) can pay medical bills and pain and suffering, and also applies when a hit-and-run driver can't be found. In Texas, insurers must offer uninsured motorist coverage, and you have to reject it in writing if you don't want it.
 
-That assumption shows up early. Adjusters will note whether you were wearing full gear. They'll flag any prior speeding violations. They'll look for any way to argue comparative negligence, which is the legal concept that says if you're partially at fault, your payout gets reduced by that percentage. In many states, a rider found too much at fault recovers nothing, and the cutoff differs by state. Tennessee, for example, follows a rule under which [a plaintiff can recover a reduced amount only if less than 50 percent at fault](https://law.justia.com/cases/tennessee/supreme-court/1992/833-s-w-2d-52-2.html).
+Other states set their own rules. Read your declarations page, then see how an [uninsured or underinsured motorist claim](/uninsured-motorist-claim-process/) works. If the driver fled, report it to police promptly and check the notice rules for a [hit-and-run claim](/hit-and-run-accident-injury-claim/).
 
-Hypothetical example, for illustration only: a rider is rear-ended at a red light and liability looks clear. The at-fault driver's insurer argues the rider's lane positioning contributed to the collision and assigns the rider 15% of the fault. If the claim were valued at $120,000, a 15% reduction would take off $18,000 unless the fault assignment is challenged.
+## How helmet laws differ by state
 
-The lesson isn't to panic. It's to understand the game early enough to play it well.
+According to the Insurance Institute for Highway Safety's [table of helmet laws](https://www.iihs.org/research-areas/motorcycles/motorcycle-helmet-laws-table), the rules fall into three groups:
 
----
+| Rule | Where |
+|---|---|
+| All riders must wear one | 17 states, including California, Georgia, New York and Virginia, plus Washington, D.C. |
+| Only some riders must, often based on age | 30 states, including Texas, Florida and Michigan |
+| No helmet law | Illinois, Iowa and New Hampshire |
 
-## The First 72 Hours Decide More Than You Think
+The exceptions have conditions. In Florida, riders 21 and older may skip a helmet only with proof of medical insurance coverage. Michigan requires additional insurance, plus a safety course or at least two years with a motorcycle endorsement. Check the current law for where and when you crashed.
 
-Not the whole case. But a lot of it.
+## How helmet use can come up in your claim
 
-The evidence that exists on day one starts vanishing fast. Skid marks. Road debris. Surveillance footage from nearby businesses (many systems overwrite recordings on a short cycle). Witness memories. Your own physical condition. Every one of these matters, and most injured riders are in the hospital or in shock, which is exactly when they need to be thinking about documentation. That's a cruel irony.
+The other driver's insurer may argue that your injuries would have been less serious with a helmet. That is a separate question from who caused the crash.
 
-What to do, in order of importance:
+Helmets do reduce certain risks. A [2008 Cochrane review](https://pubmed.ncbi.nlm.nih.gov/18254047/) of studies of riders who crashed estimated that helmets cut the risk of death by 42% and head injury by 69%. It found too little evidence to measure the effect on neck or facial injuries.
 
-Get medical care first. This is obvious but worth saying plainly: gaps in treatment will be used against you. Insurers love to argue that if you didn't see a doctor until five days later, you must not have been that hurt.
+So look at which injury is being disputed. An argument about a skull injury is different from one about a broken leg. Ask for the specific basis of any reduction, including the medical opinion behind it.
 
-Call the police and get the report number before you leave the scene if you're physically able.
+State law decides whether helmet evidence is allowed and what it can do to a payment. Following a helmet law doesn't end every argument, and breaking one doesn't automatically end a claim. If you wore a helmet, keep it, along with any receipt or photos showing you had it on.
 
-Photograph everything. The bike. Your gear. The road. The other vehicle's position. Your injuries. Do this before the scene is cleared.
+## Left-turn crashes
 
-Get the other driver's insurance information directly, not just their word that they're insured.
+A common dispute starts when a car turns left across a rider's path. In Virginia, a left-turning driver [must yield to oncoming vehicles](https://law.lis.virginia.gov/vacode/title46.2/chapter8/section46.2-825/) that are close enough to be a hazard. The rule changes at a light with a separate left-turn signal: a driver turning on that signal has the right-of-way.
 
-If anyone witnessed the crash, ask for their contact information on the spot. Don't wait for the police report to do it for you, because sometimes it doesn't.
+That makes these details worth pinning down early:
 
-One more thing: don't give a recorded statement to the other driver's insurance company before talking to an attorney. This point cannot be overstated. There is no legal obligation to do so at that stage. What gets said will be used to cap the claim. That's not paranoia, that's the purpose of the call.
+- The signal color or arrow for each direction
+- Where each vehicle was when the turn began
+- Your speed and lane position
+- Video from nearby businesses, homes, buses or your own camera
+- Witnesses who saw the light or heard the driver say they didn't see you
 
----
+Having the duty to yield doesn't guarantee the turning driver gets all the blame. Here's more on [fault in left-turn crashes](/who-is-at-fault-in-a-left-turn-accident/).
 
-## Documenting Your Injuries (And Why Medical Records Alone Aren't Enough)
+## Lane position and lane splitting
 
-A common misconception is that a solid stack of medical records is all an injury victim needs to prove damages. It's not.
+Lane rules vary by state. Florida is one example. Its [motorcycle lane law](https://www.flsenate.gov/Laws/Statutes/2026/316.209) says:
 
-Medical records prove treatment. They don't prove how that injury affected your ability to work, sleep, ride, parent, or live. That gap is where a lot of claim value gets lost.
+- A motorcycle is entitled to the full use of a lane.
+- Riders may not pass within the same lane as the vehicle being passed.
+- Riding between lanes or between rows of vehicles is banned.
+- No more than two motorcycles may ride side by side in one lane.
 
-Road rash, for instance, is chronically undervalued. Insurers treat it like a scrape. But severe road rash involves multiple debridement procedures, significant infection risk, visible scarring, and weeks of painful wound care. Photos, wound care records, and documentation of scarring matter when arguing for a realistic settlement.
+The first rule can help a rider who was crowded out of a lane. The others can be used to argue that the rider shares the blame. In Florida negligence cases, your share of fault reduces your damages, and someone [more than 50% at fault for their own harm](https://www.flsenate.gov/Laws/Statutes/2026/768.81) generally recovers nothing. Other states use [different shared-fault rules](/comparative-vs-contributory-negligence-states/).
 
-What fills the gap between records and reality is a personal injury journal. Start one the day after the accident. Write down your pain level each morning on a scale of 1 to 10. Note what you couldn't do that day: couldn't grip a steering wheel, couldn't sleep more than two hours, canceled a work commitment, missed your kid's soccer game. A daily log written contemporaneously carries enormous weight because it's hard to fabricate retroactively and it gives a human texture to what the medical records only sketch in clinical terms.
+## Keep the bike and gear unrepaired
 
-A basic injury documentation journal or medical records organizer gives you a structured format so you're not staring at a blank page when you're already exhausted. Not glamorous advice, but it's practical.
+Your motorcycle and equipment can show the point of impact, the direction of a slide and where your body hit.
 
-Consider a rider with a fractured clavicle and cracked ribs. With only medical records, an insurer may value the claim mostly on the bills. A daily journal covering recovery, plus employer documentation of missed shifts and modified duty, gives the claim evidence of how the injury affected work and daily life, which can support a higher valuation for the same injury. The size of any difference depends on the injuries, the evidence, and the state.
+1. Get medical care right away, especially after any blow to the head or loss of consciousness.
+2. Find out where the bike was towed. Ask in writing that it not be repaired, sold or scrapped before it's inspected, and ask about storage fees.
+3. Photograph all sides of the bike, plus the road, gouges, skid marks and debris.
+4. Store your helmet, jacket, gloves, boots and pants as they are. Don't wash, mend or throw them out.
+5. Save camera and phone files in their original form, and ask nearby businesses to preserve video.
+6. Photograph road rash and other wounds as they heal.
 
----
+If you suspect a part failed, such as brakes, a tire or the helmet itself, keeping the item is especially important. A product claim may involve different companies and different evidence. For medical records, work notes and a recovery log, see [how to document an injury claim](/how-to-document-injury-for-insurance-claim/).
 
-## How Insurers Value Motorcycle Injury Claims (And Where They Lowball)
+## Why the stakes are often high
 
-Many insurers use software-assisted valuation tools to help generate initial settlement ranges. The output depends on the data and inputs entered, so it may not reflect your actual damages. Treat it as an opening position in negotiation, not a limit.
+Riders have little physical protection. In 2024, [6,228 motorcyclists were killed and 86,887 injured](https://www.iii.org/fact-statistic/facts-statistics-motorcycle-crashes) in the US. Per mile traveled, the motorcyclist death rate was about 27 times the rate for passenger car occupants.
 
-The components adjusters are calculating:
+Serious injuries can bring costs that continue for years, and a driver's policy limit may not cover them. Before accepting money from any insurer, find out whether signing will affect your underinsured motorist claim, since your policy may require notice or consent first.
 
-**Special damages** are the hard numbers: medical bills, lost wages, future medical costs, property damage to the bike. These are provable and relatively straightforward to document.
-
-**General damages** are the subjective part: pain and suffering, emotional distress, loss of enjoyment of life, loss of consortium (the impact on your relationship with a spouse or partner). This is where the biggest swing happens, and where the insurer's software is most aggressive about suppressing the number.
-
-Traumatic brain injury (TBI) is significantly undervalued in motorcycle cases. Helmet or not, the rotational forces in a motorcycle crash can cause concussive injury that doesn't show up on an initial CT scan. Cognitive symptoms, mood changes, or sleep disruption after a crash are often not connected to the injury. If you had any head impact or were knocked unconscious, even briefly, push for a neurological evaluation. Don't let an adjuster tell you that "the CT was clear" means you're fine.
-
-Spinal injuries follow a similar pattern. An MRI done six weeks post-accident can show disc herniations that weren't visible (or weren't there yet) on the emergency room imaging. Pre-existing degenerative disc disease gets used as a weapon to minimize payouts, with insurers arguing that your injury was "pre-existing." A good orthopedic surgeon or physiatrist can speak to whether the accident accelerated or aggravated a pre-existing condition, which is still compensable.
-
----
-
-## When to Handle It Yourself (And When Not To)
-
-Soft tissue injury, you were wearing gear, clear liability, modest medical bills, no lost wages: those are the conditions under which a self-represented claim has a reasonable shot. Even then, you'll likely leave money on the table, but the legal fees might outweigh the difference.
-
-Everything else? Get an attorney involved before you negotiate.
-
-Serious injury cases, TBI, spinal damage, permanent scarring, surgical intervention, disputed liability, multiple parties, a commercial vehicle involved, a government vehicle involved: these are not DIY situations. Personal injury attorneys in motorcycle cases typically work on contingency, meaning no fee unless you win, with the percentage set out in a written fee agreement that can differ depending on whether the case settles or goes to litigation. Ask about the exact terms before signing. That structure means your interests and your attorney's interests align in a way they don't in almost any other professional relationship.
-
-A word of caution on timing: every state has a statute of limitations on personal injury claims. The filing period varies widely by state, and claims against government entities often require formal notice on a much shorter timeline. Check your state's deadlines promptly. Missing that deadline is fatal to your case. Not "reduces your payout." Eliminates it entirely.
-
-For example, a rider who needs ACL reconstruction after being sideswiped and accepts an early offer without an attorney may find that the settlement falls short once surgical costs, lost wages, and post-surgery physical therapy are accounted for. Because a signed release is permanent, the total of those costs should be known before accepting.
-
----
-
-## Gear, Fault, and the Helmet Defense
-
-Some states have contributory negligence arguments that explicitly factor in whether you were wearing a helmet or appropriate protective gear. Even in states that do not [require all adult riders to wear helmets](https://www.iihs.org/research-areas/motorcycles/motorcycle-helmet-laws-table), adjusters will note your gear in the file and use it if they can.
-
-This doesn't mean you lose your case without a helmet. It means the defense will argue your injuries were worse because of your choice, and a portion of your damages may be reduced accordingly. The counterargument is that the other driver's negligence caused the crash regardless of what you were wearing. Both things can be true.
-
-The gear argument is a pressure tactic more than a legal powerhouse, but it works on unrepresented claimants who don't know better. An attorney shuts it down quickly.
-
----
+Consider [talking with a lawyer](/when-to-hire-a-personal-injury-lawyer/) if you have a head, spine or other serious injury, the other side blames your riding or your helmet choice, or coverage is unclear. Also check your [state's filing deadline](/personal-injury-statute-of-limitations-by-state/) now, since missing it can end the claim and your own policy may have earlier notice requirements.
 
 ## Sources
 
-- [McIntyre v. Balentine (Tenn. 1992), Justia](https://law.justia.com/cases/tennessee/supreme-court/1992/833-s-w-2d-52-2.html): Tennessee Supreme Court decision adopting modified comparative fault.
-- [IIHS, Motorcycle helmet use laws](https://www.iihs.org/research-areas/motorcycles/motorcycle-helmet-laws-table): State-by-state table of who must wear a helmet.
-
-- [National Highway Traffic Safety Administration (NHTSA)](https://www.nhtsa.gov/road-safety/motorcycles): Annual traffic safety data on motorcycle crash causes, injury severity, and fatality trends.
-
+- [Texas Department of Insurance, uninsured motorist coverage](https://www.tdi.texas.gov/tips/uninsured-motorist-coverage.html)
+- [IIHS, motorcycle helmet use laws](https://www.iihs.org/research-areas/motorcycles/motorcycle-helmet-laws-table)
+- [Helmets for preventing injury in motorcycle riders (PubMed)](https://pubmed.ncbi.nlm.nih.gov/18254047/)
+- [Virginia Code 46.2-825, left turn traffic to yield right-of-way](https://law.lis.virginia.gov/vacode/title46.2/chapter8/section46.2-825/)
+- [Florida Statutes 316.209, operating motorcycles on roadways laned for traffic (2026)](https://www.flsenate.gov/Laws/Statutes/2026/316.209)
+- [Florida Statutes 768.81, comparative fault (2026)](https://www.flsenate.gov/Laws/Statutes/2026/768.81)
+- [Insurance Information Institute, motorcycle crash statistics](https://www.iii.org/fact-statistic/facts-statistics-motorcycle-crashes)
 
 ---
 

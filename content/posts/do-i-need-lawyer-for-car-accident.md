@@ -48,7 +48,7 @@ Zero yeses: handle it yourself. One yes: talk to a lawyer, since most offer free
 
 ## When you can handle it yourself
 
-A purely property-damage claim is the clearest case. The other driver is plainly at fault, you have photos and a [police report](/police-report-personal-injury-claim/) number, and their insurer accepts liability. You get estimates, the insurer pays, and you're done. A lawyer's cut would eat a meaningful share of a small payout, and there's little for them to add.
+A purely property-damage claim is the clearest case. The other driver is plainly at fault, you have photos and a [police report](/how-to-document-injury-for-insurance-claim/) number, and their insurer accepts liability. You get estimates, the insurer pays, and you're done. A lawyer's cut would eat a meaningful share of a small payout, and there's little for them to add.
 
 Minor injuries can also work without representation, but only if you've fully recovered. "Fully" means your doctor has released you, not that you feel better today. Soft-tissue injuries like whiplash often flare days after a crash, and settling early locks you in.
 

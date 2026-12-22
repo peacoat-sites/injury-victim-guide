@@ -2,133 +2,125 @@
 title: "Personal Injury Claim Process: Step-by-Step Guide"
 date: 2026-05-19T12:08:30.985168+00:00
 draft: false
-description: "The personal injury claim process in order: medical care, evidence, demand letter, negotiation, lawsuit and trial, plus the key filing deadline."
+description: "How a personal injury claim works, from first care and reporting to demand, release and payout, plus what happens if you have to file a lawsuit."
 image: "/img/heroes/37726678.jpg"
 categories: ["Personal Injury Basics"]
 tags: ["lawsuit process", "settlement negotiation"]
 slug: "personal-injury-claim-process-step-by-step"
 affiliate_disclosure: true
 faqs:
- - q: "How long does a personal injury claim typically take?"
-   a: "There's no honest single answer to this because it depends on too many variables. A straightforward car accident claim with clear liability and limited injuries might settle in three to six months. A complex case involving serious injuries, disputed fault, or multiple defendants can take two to four years, especially if it goes to trial. Don't let anyone guarantee you a timeline."
- - q: "Should I give a recorded statement to the other driver's insurance company?"
-   a: "You're generally not legally required to give a recorded statement to the other party's insurance company. Their adjuster will ask for one, and they're trained to do it quickly, before you've had time to think. Recorded statements can be used to minimize your claim. If you have an attorney, this communication should go through them. If you don't yet have an attorney, it's worth consulting with one before agreeing to any recorded statement."
- - q: "What if I can't afford a doctor?"
-   a: "You can't build a personal injury claim without medical documentation, full stop. If you don't have insurance and can't pay out of pocket, look into a few options. Some medical providers will treat patients under a 'letter of protection,' meaning they agree to wait for payment until your claim settles. Medicaid may cover your treatment if you qualify. Community health centers provide care on a sliding-scale fee basis. Your attorney, once you have one, may be able to help coordinate this."
- - q: "What does it mean to sign a release?"
-   a: "A release is the document that formally ends your claim in exchange for the settlement payment. Once you sign it, you cannot go back and ask for more money, even if your injuries turn out to be worse than expected. This is why settling before you've reached maximum medical improvement is so risky. Read any release carefully and make sure you understand every word before you sign."
- - q: "Can I handle my personal injury claim without an attorney?"
-   a: "Yes, and for minor claims it may make sense. If your injuries were minor, treatment is complete, and the insurance company is offering what seems fair, you may not need representation. But be realistic about what you don't know. Insurance adjusters handle hundreds of claims a year. Most injured people handle one in a lifetime. For any claim involving significant injury, surgery, disability, lost wages, or disputed liability, having professional representation typically results in a better outcome, even after deducting attorney fees."
- - q: "What if I was partly at fault for my injury?"
-   a: "In most states, your damages are reduced by your percentage of fault. Pure comparative negligence states let you recover even if you were mostly at fault, while modified states typically bar recovery at 50% or 51% fault, depending on the state."
+  - q: "Does filing a lawsuit mean my case will go to trial?"
+    a: "No. A case can still settle after it's filed, and a Bureau of Justice Statistics study estimated that bench and jury trials made up about 4% of tort case dispositions in state courts in 2005."
+  - q: "How long does an insurance company have to accept or deny a claim?"
+    a: "It depends on the state. California generally requires an insurer to accept or deny within 40 calendar days after receiving proof of claim, with some exceptions and written status notices if it needs more time."
+  - q: "Can I ask for more money after I sign a release?"
+    a: "Plan on the answer being no, because a release generally gives up your right to sue over the matters it covers. Courts can refuse to enforce some releases, such as those obtained through fraud or misrepresentation, so ask a lawyer if you think that happened."
+  - q: "Do I have to send a demand letter before I sue?"
+    a: "Not in every case, but some state laws require one before you can bring certain kinds of claims. Check the rule for your state and your type of claim before filing."
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Publisher (not an attorney)"
 author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
-lastmod: 2026-12-22T16:00:00Z
----
-You wake up in a hospital bed after a car accident that wasn't your fault. A nurse hands you paperwork. Your phone has fourteen missed calls. Somewhere across town, an insurance adjuster is already opening a new claim file with your name on it. That adjuster works for the insurer, and the company's financial interest is to close your file for as little money as possible. Your job is to understand what comes next before you make a single move that could hurt you.
-
-The personal injury claim process isn't complicated, but it is unforgiving if you stumble at the wrong moment. Let's walk through it together.
-
+lastmod: 2026-12-22T22:00:00Z
 ---
 
-## What are the steps in a personal injury claim?
+A personal injury claim usually starts with medical care and a report to insurance, moves to evidence, a demand and negotiation, and ends with a signed release and a payment. If you can't reach an agreement, you can file a lawsuit before your state's deadline, and the case can still settle after that.
 
-A personal injury claim moves through a fairly predictable sequence: medical care, evidence gathering, a demand letter, negotiation, and, if talks fail, a lawsuit. Most claims settle before trial, but each stage affects the value of the next.
+| Stage | Your main job | What can hold it up |
+|---|---|---|
+| 1. Care and reporting | Get checked, report the accident | Late reporting |
+| 2. Evidence | Collect proof and records | Missing witnesses or records |
+| 3. Claim opened | Get claim numbers, send proof | Fault or coverage questions |
+| 4. Treatment stabilizes | Follow your care plan | Ongoing symptoms |
+| 5. Demand | Total your losses and ask for payment | Incomplete bills or wage proof |
+| 6. Negotiation | Answer offers with evidence | Disputes over fault or value |
+| 7. Settlement and release | Check every term before signing | Unclear or overly broad wording |
+| 8. Liens and payout | Resolve repayment claims | Unconfirmed lien amounts |
+| 9. Complaint | File and serve the lawsuit | Wrong defendant or court |
+| 10. Discovery | Exchange information | Disputes and scheduling |
+| 11. Mediation | Try to settle with help | Parties too far apart |
+| 12. Trial | Prove your case | Court calendar |
 
-1. **Get medical attention and document the incident.** Treat injuries right away, photograph the scene, collect witness contacts, and get the police report number. Start an injury journal.
-2. **Notify your own insurer.** Most policies require prompt notice, but a detailed recorded statement is not required right away.
-3. **Decide on an attorney.** Most work on contingency, so there are no upfront fees and payment comes from a percentage of any recovery.
-4. **Build the claim.** Gather police reports, medical records, bills, and witness statements, then calculate economic and non-economic damages.
-5. **Reach maximum medical improvement (MMI).** Settling earlier can leave future medical costs uncovered, and signing a release closes the claim.
-6. **Send the demand letter.** It sets out the facts, injuries, costs, lost wages, and a specific dollar amount.
-7. **Negotiate.** Expect a lower counteroffer. Most cases settle at this stage.
-8. **File a lawsuit if needed.** This opens discovery, and the case may still settle before trial.
-9. **Trial.** A judge or jury decides fault and damages.
+## Stages 1 and 2: care, reporting and evidence
 
-Throughout, the statute of limitations controls the timing. It varies by state. Two or three years from the date of injury is common, but some states allow only one, so check yours early.
+Get medical care as soon as you can, and get emergency help for severe symptoms. Then report the accident to any insurer whose policy may apply. Your own policy [may require you to report it](https://selfhelp.courts.ca.gov/civil-lawsuit/personal-injury), and your insurance may pay some costs while the rest of the claim is pending.
 
-## What Happens Immediately After the Injury (The First 72 Hours Matter Most)
+If you were hurt at work, start with the [workers' comp claim process](/workers-compensation-claim-process/). You may also have a separate claim against an outside person or business that caused the injury.
 
-The decisions you make in the first three days after an injury can shape your entire claim. Strong cases can fall apart because of what someone does, or doesn't do, right after the accident.
+Save photos, witness statements, police reports, medical records, bills and proof of missed pay. The guide to [documenting an injury](/how-to-document-injury-for-insurance-claim/) covers what to gather in the first days.
 
-**Get medical attention. Today.** Not tomorrow, not "when you feel worse." Gaps in treatment are one of the first things an insurance company will use to argue that your injuries couldn't be serious. You saw a doctor on day one and then waited two weeks to follow up? The adjuster will be pointing to that gap during settlement negotiations.
+## Stage 3: the claim is opened
 
-At the scene, if you're physically able, document everything. Take photos of vehicle positions, property damage, visible injuries, road conditions, and skid marks. Get the names and phone numbers of witnesses before they disappear. If police respond, get the report number, not just a business card.
+The insurer assigns a claim number and looks into fault, coverage and your losses. Write down the number, the adjuster's name and the date of each contact. Before giving a detailed account, read [what to say to an adjuster](/what-to-say-to-an-insurance-adjuster-after-an-accident/).
 
-Notify your own insurance company about the accident, even if the other driver was at fault. Most policies require prompt notification. This doesn't mean you have to give a detailed recorded statement immediately, just alert them that an incident occurred.
+Find out who may be responsible. It could be the person who caused the injury, the owner of a car or property, or an employer if that person was working.
 
-One practical tool is a daily injury journal, started on day one. Write down your pain levels, what activities you couldn't do, and how the injury is affecting your sleep, work, and relationships. Courts and insurance companies both respond to specific, documented details. A general statement like "my back hurt" is far less compelling than "I was unable to lift my 3-year-old daughter for six weeks." (That line is just an example of the level of detail to aim for.) A simple notebook works fine for tracking medical and personal records during a claim.
+Response rules vary by state. In California, an insurer generally must [accept or deny a claim within 40 calendar days](https://www.law.cornell.edu/regulations/california/10-CCR-2695.7) after receiving proof of claim, in whole or in part. The clock starts with that proof, not the accident date, and there are exceptions. If the insurer needs more time, it must give written notice, with further updates every 30 days until it decides or is served with notice of legal action.
 
----
+If you hear nothing, ask in writing what proof is still missing and when to expect a decision.
 
-## Finding the Right Attorney and Understanding Fee Structures
+## Stages 4 to 6: treatment, demand and negotiation
 
-You don't technically need a lawyer for every personal injury claim. A minor fender-bender with a small medical bill and a cooperative insurance company? You might handle that yourself. Anything involving significant injuries, disputed fault, multiple parties, or insurance company pushback? Having an attorney changes the dynamic entirely.
+It's easier to total your losses once your condition has leveled off, often called [maximum medical improvement](/what-is-maximum-medical-improvement-in-an-injury-claim/). Settling before then can leave later care out of the number. Waiting doesn't pause your filing deadline.
 
-Most personal injury attorneys work on contingency. You pay nothing upfront. The attorney takes a percentage of your final settlement or court award, [often one-third to 40 percent, according to the American Bar Association](https://www.americanbar.org/groups/legal_services/milvets/aba_home_front/information_center/working_with_lawyer/fees_and_expenses/), depending on the agreement and whether it goes to trial. No recovery means no attorney fees. This makes legal representation accessible to people who couldn't otherwise afford it.
+A [demand letter](https://www.law.cornell.edu/wex/demand_letter) lays out the dispute, the harm and what you want, and it opens negotiation. Before sending one:
 
-When you consult with attorneys, ask specific questions. How many cases like mine have you handled? Will you personally work on my case or hand it to a junior associate? How do you communicate with clients, and how often? These aren't rude. An attorney who gets defensive is telling you something.
+1. Request your medical records and itemized bills.
+2. Get written proof of lost wages.
+3. List expected future treatment, with support from your providers.
+4. Describe how the injury has affected your daily life.
+5. Check whether your state requires a demand before your type of claim can go to court.
 
-The American Bar Association recommends checking an attorney's state bar membership status and any disciplinary history before you commit. That's five minutes of research that could save you considerable grief.
+The insurer may accept, deny or counter. Answer disputes with specific records and keep offers in writing. See [how to negotiate a settlement](/how-to-negotiate-higher-personal-injury-settlement/) for handling a low first offer.
 
----
+California bars insurers from making unreasonably low settlement offers. Whether an offer crosses that line depends on the facts, including how the insurer considered your evidence.
 
-## Building Your Claim: Evidence, Medical Records, and the Damages Calculation
+## Stage 7: settlement and release
 
-This is the phase most people don't understand well. It's also where the real value gets built or lost.
+A [settlement](https://www.law.cornell.edu/wex/settlement) is an agreement that ends the dispute, including any related lawsuit. You'll usually be asked to sign a [release](https://www.law.cornell.edu/wex/release), a contract that gives up your right to pursue what it covers.
 
-Your attorney, or you if you're handling this yourself, will gather several categories of evidence. Police reports establish the official account. Medical records connect your injuries directly to the incident. Bills and invoices document your economic losses. Photographs, witness statements, and expert opinions fill in the rest.
+Before signing, check:
 
-**Economic damages** are straightforward. Medical expenses, lost wages, cost of future treatment, costs of hiring help for things you can no longer do yourself. These come from actual records and bills.
+- Who is released, including people or companies not paying
+- Which claims are covered, such as injury, car damage or future problems
+- Who must pay medical bills and liens
+- The payment amount and timing
 
-**[Non-economic damages](/personal-injury-settlement-calculator/)** are messier. Pain and suffering, emotional distress, loss of enjoyment of life, loss of consortium (the impact on your relationship with a spouse). No receipts exist for these. Attorneys typically use one of two methods: the multiplier method (multiplying your economic damages by a number based on severity) or the per diem method (assigning a daily dollar value to your pain and multiplying by days of suffering). Neither guarantees what you'll receive. They're starting points for negotiation.
+Ask a lawyer to explain anything unclear. In California, an insurer that has accepted a claim generally must pay within 30 calendar days, counting from acceptance and, when a release is needed, receipt of a properly signed one. Exceptions apply. An insurer there also can't warn that your rights may suffer if you don't sign by a certain date, unless it's telling you about a real legal or policy time limit.
 
-Don't settle before you've reached maximum medical improvement, or MMI. MMI means your condition has stabilized and your doctor can give a realistic picture of long-term effects. Settle before MMI and you might be leaving future medical costs on the table. Once you sign a release, that claim is closed forever.
+## Stage 8: liens and payout
 
-Staying organized during this phase matters. Keeping a medical records organizer helps you track bills, appointment summaries, and correspondence in one place, especially if you're managing care across multiple providers.
+Your check may not equal the settlement figure. Health insurers and others may have [repayment claims against the settlement](/medical-bills-personal-injury-settlement/), and legal fees and costs may come out too.
 
----
+Ask for a written breakdown showing each deduction. Unconfirmed balances can delay your share, so request final lien amounts early.
 
-## The Demand Letter and Negotiation Process
+## Stages 9 to 12: if you file a lawsuit
 
-Once your medical treatment is complete, or at least stabilized, your attorney sends the insurance company a demand letter. This document lays out the facts of the incident, your injuries, your medical treatment and costs, your lost wages, and your non-economic damages. It closes with a specific dollar amount.
+Don't let talks run past your [filing deadline](/personal-injury-statute-of-limitations-by-state/). In California it's usually two years from the injury, and claims against government agencies have shorter deadlines.
 
-The insurance company will almost always respond with a counteroffer significantly lower than your demand. This is expected. It's not personal. It's the opening move of a negotiation.
+**Complaint.** A lawsuit begins with a [complaint](https://www.law.cornell.edu/wex/complaint) stating your claims and what you're asking for. It must be served on each defendant, who then responds. In California, the response is due within 30 days of service. The court depends partly on the amount: [small claims may be an option](https://selfhelp.courts.ca.gov/civil-lawsuit) for individuals seeking $12,500 or less.
 
-Back-and-forth can take weeks or months. The adjuster looks for reasons to reduce value: pre-existing conditions, gaps in treatment, inconsistencies in medical records, anything creating doubt about the connection between accident and injury. Your attorney counters these arguments with evidence.
+**Discovery.** Each side [gathers information](https://www.law.cornell.edu/wex/discovery) through written questions, document requests and other tools. You may have a [deposition](https://www.law.cornell.edu/wex/deposition), which is sworn testimony outside court. Answer truthfully and meet every response date.
 
-The majority of personal injury claims settle without trial. Insurers generally prefer certainty over the risk and expense of trial. But don't let that statistic make you complacent. A fair settlement depends on strong evidence and a credible attorney willing to litigate if necessary.
+**Mediation.** This is an attempt to settle with help from a neutral person. Ask your lawyer or court self-help center whether it's required or offered, what it costs and when an agreement becomes binding.
 
----
+**Trial.** A judge or jury decides the disputed issues. Few cases get this far: trials made up an estimated [4% of tort case dispositions in 2005](https://bjs.ojp.gov/library/publications/tort-bench-and-jury-trials-state-courts-2005), according to a Bureau of Justice Statistics study of state courts. That figure counts court cases, so it doesn't measure insurance claims settled without a lawsuit.
 
-## When Negotiation Fails: Filing a Lawsuit and What Comes After
+A lawsuit has strict procedural rules, and mistakes can get a case dismissed. Consider [when to hire a lawyer](/when-to-hire-a-personal-injury-lawyer/) early if your injury is severe or long-term, the losses are large, fault is unclear or several parties may be responsible.
 
-If negotiations break down, you file a lawsuit. This doesn't mean you're going to trial. It means the formal legal process has begun, which often creates new pressure on the insurance company to settle.
+## Sources
 
-After filing, the case enters **discovery**. Both sides exchange information and evidence. You may be deposed, meaning you'll answer questions under oath with both attorneys present. Medical experts may be hired by each side. This phase takes many months.
-
-Most cases settle during or after discovery, once both sides understand how a trial would likely go. If no settlement happens, you go to trial. A judge or jury hears the evidence and decides both liability (who was at fault and by how much) and damages (what you're owed).
-
-One concept worth understanding: **comparative negligence**. In most states, if you were partially at fault for the accident, your damages are reduced by your percentage of fault. In pure comparative negligence states, you could be 80% at fault and still recover 20% of your damages. In modified comparative negligence states, you're typically barred from recovery if you're 50% or 51% or more at fault (the threshold varies). This is why what you say at the scene matters so much.
-
-Throughout all of this, one deadline governs everything: the **statute of limitations**. This is the legal deadline for filing your lawsuit. Miss it, and your claim is almost certainly gone forever. The deadline varies by state and claim type, but for most personal injury cases it's between one and three years from the date of injury. Don't assume you have time. Talk to an attorney early.
-
----
-
-The personal injury claim process rewards the people who are organized, patient, and informed. It punishes people who act out of fear or urgency and accept the first offer just to make it disappear. You don't have to be a legal expert to protect yourself. You just need to know enough to ask the right questions, document everything, and get qualified help before making decisions you can't undo.
+- [California Courts, personal injury cases](https://selfhelp.courts.ca.gov/civil-lawsuit/personal-injury)
+- [California Code of Regulations, title 10, section 2695.7, claim settlement standards](https://www.law.cornell.edu/regulations/california/10-CCR-2695.7)
+- [Cornell Legal Information Institute, demand letter](https://www.law.cornell.edu/wex/demand_letter)
+- [Cornell Legal Information Institute, settlement](https://www.law.cornell.edu/wex/settlement)
+- [Cornell Legal Information Institute, release](https://www.law.cornell.edu/wex/release)
+- [Cornell Legal Information Institute, complaint](https://www.law.cornell.edu/wex/complaint)
+- [California Courts, civil cases](https://selfhelp.courts.ca.gov/civil-lawsuit)
+- [Cornell Legal Information Institute, discovery](https://www.law.cornell.edu/wex/discovery)
+- [Cornell Legal Information Institute, deposition](https://www.law.cornell.edu/wex/deposition)
+- [Bureau of Justice Statistics, tort trials in state courts, 2005](https://bjs.ojp.gov/library/publications/tort-bench-and-jury-trials-state-courts-2005)
 
 ---
 
 *This article is for general informational purposes only and does not constitute legal advice. Laws vary by state. Consult a licensed personal injury attorney in your jurisdiction for advice specific to your situation. Most personal injury attorneys offer free consultations.*
-
----
-
-## Sources and References
-
-The legal process described here follows established references from law and government:
-
-- [Cornell Legal Information Institute: Damages](https://www.law.cornell.edu/wex/damages)
-- [Cornell Legal Information Institute: Negligence](https://www.law.cornell.edu/wex/negligence)
-- [Cornell Legal Information Institute: Tort](https://www.law.cornell.edu/wex/tort)
