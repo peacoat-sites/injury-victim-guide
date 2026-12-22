@@ -6,7 +6,7 @@ categories: ["Evidence and Documentation"]
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 slug: "post-accident-checklist"
-image: "https://images.pexels.com/photos/11627918/pexels-photo-11627918.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+image: "/img/heroes/2265634.jpg"
 lastmod: 2026-12-14T16:00:00Z
 ---
 
