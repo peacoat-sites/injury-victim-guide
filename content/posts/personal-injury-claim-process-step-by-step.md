@@ -2,7 +2,7 @@
 title: "Personal Injury Claim Process: Step-by-Step Guide"
 date: 2026-05-19T12:08:30.985168+00:00
 draft: false
-description: "Learn how the personal injury claim process works step by step, from gathering evidence and filing your claim to negotiating a settlement or taking your case to"
+description: "The personal injury claim process in order: medical care, evidence, demand letter, negotiation, lawsuit and trial, plus the key filing deadline."
 image: "/img/heroes/37726678.jpg"
 categories: ["Personal Injury Basics"]
 tags: ["lawsuit process", "settlement negotiation"]
@@ -19,17 +19,35 @@ faqs:
    a: "A release is the document that formally ends your claim in exchange for the settlement payment. Once you sign it, you cannot go back and ask for more money, even if your injuries turn out to be worse than expected. This is why settling before you've reached maximum medical improvement is so risky. Read any release carefully and make sure you understand every word before you sign."
  - q: "Can I handle my personal injury claim without an attorney?"
    a: "Yes, and for minor claims it may make sense. If your injuries were minor, treatment is complete, and the insurance company is offering what seems fair, you may not need representation. But be realistic about what you don't know. Insurance adjusters handle hundreds of claims a year. Most injured people handle one in a lifetime. For any claim involving significant injury, surgery, disability, lost wages, or disputed liability, having professional representation typically results in a better outcome, even after deducting attorney fees."
+ - q: "What if I was partly at fault for my injury?"
+   a: "In most states, your damages are reduced by your percentage of fault. Pure comparative negligence states let you recover even if you were mostly at fault, while modified states typically bar recovery at 50% or 51% fault, depending on the state."
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Publisher (not an attorney)"
 author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-22T16:00:00Z
 ---
 You wake up in a hospital bed after a car accident that wasn't your fault. A nurse hands you paperwork. Your phone has fourteen missed calls. Somewhere across town, an insurance adjuster is already opening a new claim file with your name on it. That adjuster works for the insurer, and the company's financial interest is to close your file for as little money as possible. Your job is to understand what comes next before you make a single move that could hurt you.
 
 The personal injury claim process isn't complicated, but it is unforgiving if you stumble at the wrong moment. Let's walk through it together.
 
 ---
+
+## What are the steps in a personal injury claim?
+
+A personal injury claim moves through a fairly predictable sequence: medical care, evidence gathering, a demand letter, negotiation, and, if talks fail, a lawsuit. Most claims settle before trial, but each stage affects the value of the next.
+
+1. **Get medical attention and document the incident.** Treat injuries right away, photograph the scene, collect witness contacts, and get the police report number. Start an injury journal.
+2. **Notify your own insurer.** Most policies require prompt notice, but a detailed recorded statement is not required right away.
+3. **Decide on an attorney.** Most work on contingency, so there are no upfront fees and payment comes from a percentage of any recovery.
+4. **Build the claim.** Gather police reports, medical records, bills, and witness statements, then calculate economic and non-economic damages.
+5. **Reach maximum medical improvement (MMI).** Settling earlier can leave future medical costs uncovered, and signing a release closes the claim.
+6. **Send the demand letter.** It sets out the facts, injuries, costs, lost wages, and a specific dollar amount.
+7. **Negotiate.** Expect a lower counteroffer. Most cases settle at this stage.
+8. **File a lawsuit if needed.** This opens discovery, and the case may still settle before trial.
+9. **Trial.** A judge or jury decides fault and damages.
+
+Throughout, the statute of limitations controls the timing. It varies by state. Two or three years from the date of injury is common, but some states allow only one, so check yours early.
 
 ## What Happens Immediately After the Injury (The First 72 Hours Matter Most)
 
@@ -81,7 +99,7 @@ The insurance company will almost always respond with a counteroffer significant
 
 Back-and-forth can take weeks or months. The adjuster looks for reasons to reduce value: pre-existing conditions, gaps in treatment, inconsistencies in medical records, anything creating doubt about the connection between accident and injury. Your attorney counters these arguments with evidence.
 
-The majority of personal injury claims settle without trial. Roughly 95% of cases settle, according to Nolo's personal injury resources. Insurers generally prefer certainty over the risk and expense of trial. But don't let that statistic make you complacent. A fair settlement depends on strong evidence and a credible attorney willing to litigate if necessary.
+The majority of personal injury claims settle without trial. Most cases settle before trial. Insurers generally prefer certainty over the risk and expense of trial. But don't let that statistic make you complacent. A fair settlement depends on strong evidence and a credible attorney willing to litigate if necessary.
 
 ---
 

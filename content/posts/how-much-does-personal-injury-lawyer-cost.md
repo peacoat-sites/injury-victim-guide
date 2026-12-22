@@ -2,7 +2,7 @@
 title: "How Much Does a Personal Injury Lawyer Cost to Hire?"
 date: 2026-07-04T12:18:17.353248+00:00
 draft: false
-description: "Most personal injury lawyers take one-third to 40% of what you recover and nothing upfront. See how case costs, hourly rates, and state caps change what you pay."
+description: "Most personal injury lawyers charge no upfront fee and take one-third to 40% of your recovery, plus case costs. See what comes out and what to ask."
 image: "/img/heroes/4427500.jpg"
 categories: ["Finding an Attorney"]
 tags: ["choosing a lawyer", "settlement payments"]
@@ -23,7 +23,9 @@ faqs:
     a: "Most personal injury firms advertise free consultations and no upfront costs, and that's generally accurate for the attorney fee itself. Case costs (experts, filing fees, records retrieval) are usually advanced by the firm and recouped from settlement. A small number of firms do charge for costs as they arise, so confirm this before hiring anyone."
   - q: "How long does it take to get paid after a settlement?"
     a: "Once a settlement is signed, the insurer typically has 30 days to issue payment, though this varies by state. After the check arrives at the firm, there's a brief period to process any medical liens or subrogation claims before your net proceeds are disbursed. Realistically, plan for 4-6 weeks from signed settlement to money in your account, sometimes faster, occasionally slower if liens are complicated."
-lastmod: 2026-12-21T19:00:00Z
+  - q: "Does the order of deducting costs change how much I take home?"
+    a: "Yes. On a hypothetical $100,000 settlement with a 33% fee and $5,000 in costs, calculating the fee first leaves $62,000, while deducting costs first leaves $63,650. Ask the attorney which method the firm uses before signing."
+lastmod: 2026-12-22T16:00:00Z
 ---
 
 **Most personal injury lawyers charge a [contingency fee](https://www.law.cornell.edu/wex/attorney_fees), which is usually a percentage of your recovery, and you owe no attorney fee unless the case recovers money.** The fee is [often one-third to 40 percent, according to the American Bar Association](https://www.americanbar.org/groups/legal_services/milvets/aba_home_front/information_center/working_with_lawyer/fees_and_expenses/). The exact percentage is set in your fee agreement and often rises if a lawsuit is filed or the case goes to trial. Case costs, such as filing fees and expert witnesses, are separate. Firms usually advance them and deduct them from your recovery.
@@ -31,6 +33,22 @@ lastmod: 2026-12-21T19:00:00Z
 What you pay depends on your state and the type of case. Workers' compensation fees, for example, are often capped by state law. The rest of this article covers how case costs are deducted, when hourly billing applies, how fees differ by case type, worked examples, and what to check in a fee agreement.
 
 ---
+
+## How much does a personal injury lawyer cost?
+
+Most personal injury lawyers cost nothing upfront. They charge a contingency fee, often one-third to 40 percent of what is recovered, and the firm usually advances case costs and deducts them from the recovery.
+
+Here is what can make up the total:
+
+- **Attorney fee:** A percentage set in the fee agreement, often higher if a lawsuit is filed or the case goes to trial. No recovery, no fee.
+- **Case costs:** Filing fees, expert witnesses, medical record retrieval and deposition transcripts. These are separate from the fee.
+- **Hourly billing:** Uncommon. It mainly fits small damages, clear liability, or a short job such as reviewing an offer or writing a demand letter.
+- **Upfront retainer:** A yellow flag for a standard injury case. Ask why it is required, what it covers and whether any unused portion is refunded.
+- **Workers' compensation:** Fees are often capped by state law, so the limit depends on your state.
+
+The order of deductions changes what you keep. On a hypothetical $100,000 settlement with a 33% fee and $5,000 in case costs, you net $62,000 if the fee is calculated first and $63,650 if costs come out first. These are round numbers for illustration, not typical figures.
+
+Get the percentage at each stage and the cost-deduction method in writing before signing.
 
 ## The Contingency Fee Model (And Why It Actually Exists)
 
