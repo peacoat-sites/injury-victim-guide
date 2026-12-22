@@ -2,7 +2,7 @@
 title: "Hit by a Drunk Driver? How to File Your Injury Lawsuit"
 date: 2026-05-19T10:22:27.747756+00:00
 draft: false
-description: "Injured in a drunk driver accident? Learn how to file a lawsuit, prove liability, and recover maximum compensation for your injuries, medical bills, and damages"
+description: "Yes, you can sue a drunk driver for your injuries, even without a conviction. See who can be sued, what damages you can seek, and how the process works."
 image: "/img/heroes/10480827.jpg"
 categories: ["Car Accidents"]
 tags: ["car accident", "lawsuit process", "medical bills"]
@@ -19,11 +19,13 @@ faqs:
    a: "That depends on your state's fault rules. States use either 'contributory negligence' (where any fault on your part bars recovery, which only a handful of states still use), 'pure comparative negligence' (you recover minus your percentage of fault), or 'modified comparative negligence' (you recover as long as you're less than 50% or 51% at fault, depending on the state). Even if you bear some responsibility, you may still have a viable claim."
  - q: "Should I accept the first settlement offer?"
    a: "Almost never. First offers from insurance companies are almost always lower than what a fully documented claim is worth. Before accepting anything, you should have a clear understanding of your total damages, including future medical costs and non-economic losses. Have an attorney review any offer before you sign a release."
+ - q: "Who can be sued after a drunk driving accident besides the driver?"
+   a: "Depending on state law, a bar, restaurant or other alcohol seller that served a visibly intoxicated person may be liable under dram shop laws, and a party host may face social host liability. These additional defendants can matter when the driver has limited insurance or assets."
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
 author_title: "Publisher (not an attorney)"
 author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
-lastmod: 2026-12-21T19:00:00Z
+lastmod: 2026-12-22T16:00:00Z
 ---
 You survived the crash. The other driver failed a field sobriety test at the scene, blew a 0.14 on the breathalyzer, and is currently sitting in a jail cell. You'd think that makes your injury claim straightforward. It doesn't. A DUI arrest doesn't automatically win you a civil lawsuit, and the insurance company representing that drunk driver is already working to limit what they pay you. Here's what that process actually looks like, and what you can do about it.
 
@@ -37,6 +39,19 @@ You survived the crash. The other driver failed a field sobriety test at the sce
  <p class="vm-note">General information for comparison, confirm specifics for your situation.</p>
  </div>
 </div>
+
+## Can you sue a drunk driver after being hit?
+
+Yes. A drunk driver who injures you can be sued in civil court for compensation, and a DUI arrest or conviction is not required to bring the lawsuit. The civil case is separate from the criminal case, and you only need to show by a "preponderance of the evidence" that the driver more likely than not caused your harm.
+
+Key points about a drunk driver lawsuit:
+
+- **Who you can sue:** The drunk driver, and possibly a bar, restaurant or other alcohol seller under dram shop laws, or a party host under social host rules. These depend on state law, and a few states do not recognize dram shop liability.
+- **What you can seek:** Past and future medical expenses, lost wages, reduced earning capacity, property damage, pain and suffering, emotional distress, loss of enjoyment of life and loss of consortium. Punitive damages may also be available in many states because drunk driving is often treated as reckless conduct.
+- **How a conviction helps:** A guilty plea or DUI conviction can be used as evidence in the civil case, which cuts down arguments about what the driver was doing. It does not guarantee a win.
+- **How it usually goes:** Most attorneys handle these cases on contingency. A demand letter goes to the insurer once treatment stabilizes, most cases settle, and a lawsuit is filed if the offer is unreasonable.
+
+Before settling, make sure future medical costs are included, because signing a release generally ends the claim. Rules and deadlines vary by state, so a licensed personal injury attorney can confirm how they apply to your situation.
 
 ## Why a Criminal Case and a Civil Lawsuit Are Two Different Fights
 

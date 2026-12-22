@@ -1,9 +1,9 @@
 ---
 title: "No-Fault Car Insurance States and How the Rules Work"
 date: 2026-07-16T12:54:42.374984+00:00
-lastmod: 2026-12-21T19:00:00Z
+lastmod: 2026-12-22T16:00:00Z
 draft: false
-description: "No-fault insurance states are 12 states plus Puerto Rico where your own PIP pays medical bills after a crash. See the list, limits and when you can sue."
+description: "No-fault states: Florida, Michigan, New Jersey, New York, Pennsylvania, Hawaii, Kansas, Kentucky, Massachusetts, Minnesota, North Dakota, Utah."
 image: "/img/heroes/968881.jpg"
 categories: ["Car Accidents"]
 tags: ["car accident", "negligence laws"]
@@ -24,6 +24,8 @@ faqs:
     a: "No. Property damage claims follow traditional fault rules even in no-fault states. The at-fault driver's property damage liability coverage pays for your vehicle, or your own collision coverage pays if you have it (subject to your deductible, which you'd recover from the at-fault driver once fault is established)."
   - q: "If I'm visiting a no-fault state and get in an accident there, which rules apply?"
     a: "Generally, your home state's policy coverage travels with you, but the laws of the state where the accident occurred govern things like the right to sue. This gets legally complex fast. If you're seriously injured in a state that isn't your home state, talking to a personal injury attorney licensed in that state is worth doing, not just a precaution."
+  - q: "Are Texas and California no-fault states?"
+    a: "No. Texas and California are among the 38 states that use traditional fault rules. Drivers there may still add optional PIP or MedPay coverage for immediate payment of medical bills, but they can pursue pain and suffering damages without meeting an injury threshold."
 ---
 
 **No-fault insurance states are the 12 states, plus Puerto Rico, where your own car insurance pays your medical bills and lost wages after a crash, no matter who caused it.** They are Florida, Michigan, New Jersey, New York, Pennsylvania, Hawaii, Kansas, Kentucky, Massachusetts, Minnesota, North Dakota, and Utah. The coverage is called Personal Injury Protection (PIP), and in most of these states you can sue the at-fault driver only if your injuries meet a serious injury threshold that differs by state.
@@ -68,6 +70,16 @@ Here's a comparison of how PIP requirements and suing thresholds are structured 
 | Utah | $3,000 | $3,000+ in medical bills OR certain injuries | No |
 
 Michigan deserves special mention. The state overhauled its no-fault law in 2019, and what emerged is unlike anything else in the country. Drivers now choose a PIP medical coverage level, ranging from capped options up to unlimited coverage, and some options are open only to people with qualifying Medicaid, Medicare or other health coverage. Higher coverage levels generally cost more in premiums. The reform let some drivers pay less, but the level a driver picks could mean the difference between having a catastrophic injury covered for life versus running out of coverage at a critical moment. Check your policy's PIP selection form to see which level you actually have.
+
+## Which states are no-fault states, and how do they differ?
+
+The no-fault states are Florida, Michigan, New Jersey, New York, Pennsylvania, Hawaii, Kansas, Kentucky, Massachusetts, Minnesota, North Dakota, and Utah, plus Puerto Rico. The other 38 states use traditional fault rules, and no-fault states differ mainly in three ways.
+
+- **Choice states:** Kentucky, New Jersey, and Pennsylvania let you pick at purchase between full no-fault protection and keeping the right to sue.
+- **Dollar-based thresholds to sue:** Kentucky ($1,000+ in medical bills), Massachusetts ($2,000+), Utah ($3,000+), and Minnesota ($4,000 in expenses, or disability of 60+ days) tie the right to sue partly to medical costs. Florida, New York, New Jersey, Pennsylvania, and others rely on injury-type standards such as permanent injury or serious impairment.
+- **PIP minimums:** These range from $3,000 in Utah to $50,000 in New York. Minnesota requires $40,000 and North Dakota $30,000. Michigan has no single minimum because drivers choose a coverage tier.
+
+Minimums and thresholds are set by each state and change over time, so confirm current figures with the state insurance department or the policy declarations page.
 
 ## The Serious Injury Threshold: This Is Where It Gets Real
 

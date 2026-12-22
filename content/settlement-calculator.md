@@ -5,7 +5,7 @@ slug: "personal-injury-settlement-calculator"
 date: 2026-06-10
 author: "Stephen Brenish"
 author_slug: "stephen-brenish"
-description: "A personal injury settlement calculator estimates case value by multiplying economic damages by a severity factor, then adjusting for your share of fault."
+description: "A personal injury settlement calculator adds economic damages to a multiplier-based estimate of pain and suffering, then subtracts your fault share."
 categories: ["Settlement Values"]
 image: ""
 faqs:
@@ -17,7 +17,9 @@ faqs:
     a: "Yes. In states with comparative negligence rules, your recovery is reduced by your share of fault. If a jury finds you 20% at fault, your total damages are reduced by 20%."
   - q: "How much do personal injury lawyers charge?"
     a: "Most personal injury attorneys work on contingency, meaning they take a percentage of your recovery, typically 33% if settled before trial, rising to 40% if the case goes to court."
-lastmod: 2026-12-14T16:00:00Z
+  - q: "How accurate is a personal injury settlement calculator?"
+    a: "A calculator gives only a rough range, because it relies on rule-of-thumb multipliers that no court or insurer is bound by. Policy limits, disputed liability, evidence quality, jurisdiction, and state damage caps can all change the actual result."
+lastmod: 2026-12-22T16:00:00Z
 ---
 
 **A personal injury settlement calculator estimates case value by multiplying economic damages (medical bills, lost wages) by a factor tied to injury severity, then adding the result to those damages.** The multiplier runs from 1.0 to 2.5 for minor injuries up to 10.0 to 20.0 or more for catastrophic ones. Most states reduce the total by your share of fault, and some cap non-economic damages, so the result is only a rough range.
@@ -50,6 +52,20 @@ These are general rules of thumb, the same ranges explained in our [pain and suf
 If you were partially at fault for the accident, most states reduce your recovery by your fault percentage. For example, if your damages total $100,000 and a jury assigns you 20% of the fault, you recover $80,000. Some states bar any recovery if you are 50% or more at fault.
 
 {{< settlement-calc >}}
+
+## How does a personal injury settlement calculator work?
+
+A personal injury settlement calculator adds up your economic damages, applies a severity multiplier to estimate pain and suffering, and then reduces the total by your percentage of fault. The output is a rough range, not a prediction of what an insurer or jury will pay.
+
+**The steps behind the estimate:**
+
+1. **Total economic damages.** Add past medical bills, lost wages, and expected future medical costs.
+2. **Pick a severity multiplier.** Minor injuries such as whiplash use about 1.5 to 2. Moderate injuries such as fractures use about 2.5 to 3.5. Severe injuries involving surgery or permanent limitations use about 4 to 5. Catastrophic injuries use 5 or more and are highly case-specific.
+3. **Estimate non-economic damages.** Multiply economic damages by the multiplier.
+4. **Combine the two.** Economic damages plus the non-economic estimate gives the gross case value.
+5. **Subtract your share of fault.** If damages total $100,000 and you are assigned 20% of the fault, you recover $80,000.
+
+The calculator does not account for punitive damages, property damage, or state-specific caps on non-economic damages. It also cannot see policy limits, evidence quality, or jurisdiction, which can move a real settlement well away from the estimate.
 
 ## Why You Need an Attorney
 
