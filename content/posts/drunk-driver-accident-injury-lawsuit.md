@@ -60,6 +60,8 @@ Here's where it gets practical: a guilty plea or DUI conviction in criminal cour
 
 People focus on medical bills. Understandably. But a well-documented drunk driving injury claim covers more ground than that.
 
+![A car key beside an overturned glass and a gavel](/img/heroes/z2-drunk-driver-accident-injury-lawsuit.jpg)
+
 **Economic damages** are concrete and calculable:
 
 - Past and future medical expenses (surgeries, physical therapy, prescriptions, assistive devices)

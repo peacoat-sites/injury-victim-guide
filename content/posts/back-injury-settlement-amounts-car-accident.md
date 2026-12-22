@@ -52,6 +52,8 @@ Settlement values vary dramatically based on injury severity, treatment required
 
 Back injuries don't behave like a broken arm. A fracture shows up clean on an X-ray. A herniated disc at L4-L5, a torn facet joint, or a compression fracture can be debilitating but look surprisingly subtle on imaging, especially in the first 48 to 72 hours post-accident. Adjusters know this.
 
+![A human spine shape next to a small car](/img/heroes/z2-back-injury-settlement-amounts-car-accident.jpg)
+
 Skilled adjusters routinely challenge back injury claims by pointing to "pre-existing degeneration" or questioning whether the accident could physically have caused the reported symptoms. They're trained to spot the weaknesses that can reduce payout.
 
 The spine is also structurally complex in ways that make valuation difficult. The cervical spine (your neck), the thoracic spine (mid-back), and the lumbar spine (lower back) each carry different functional significance and different treatment pathways. A lumbar herniation that requires microdiscectomy surgery has a dramatically different claim profile than a cervical strain that resolves with six weeks of physical therapy. Both are "back injuries." The similarity ends there.

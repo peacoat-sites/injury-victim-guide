@@ -54,6 +54,8 @@ Damages in malpractice cases break into two buckets: economic and non-economic. 
 
 Here's the piece that surprises most people when they first hear it: many states cap non-economic damages in medical malpractice cases. Not total damages. Specifically non-economic damages. And those caps can gut a settlement in ways that feel fundamentally unfair.
 
+![A stethoscope wrapped around a gavel](/img/heroes/z2-medical-malpractice-settlement-amounts.jpg)
+
 California's cap under MICRA (the Medical Injury Compensation Reform Act) was stuck at $250,000 for non-economic damages for *decades*. AB 35 changed that in 2022, setting a higher cap of $350,000 for injury cases that increases every year, with a separate cap for wrongful death. Because the figure changes annually, check the amount for the year that applies to your case. Under the original cap, a patient who suffered genuine, life-altering harm with well-documented pain and suffering could recover only $250,000 on that portion of their claim, no matter what a jury thought the case was worth.
 
 Other states have their own versions of this. Texas [caps non-economic damages at $250,000 for each claimant](https://texas.public.law/statutes/tex._civ._practice_and_remedies_code_section_74.301) against physicians and other providers other than institutions, and the same statute sets separate limits for health care institutions. Caps have also faced legal challenges in some states, so the rules in force can differ from what older articles describe. Some states have no cap at all. The state where the malpractice occurred isn't a footnote in your case. It's one of the most consequential facts in the whole file.

@@ -46,6 +46,8 @@ Don't assume a PIP claim will be straightforward. The reimbursement schedules, t
 
 According to the [Insurance Information Institute](https://www.iii.org/article/background-on-no-fault-auto-insurance), twelve states and Puerto Rico have no-fault auto insurance laws. The states are Florida, Michigan, New Jersey, New York, Pennsylvania, Hawaii, Kansas, Kentucky, Massachusetts, Minnesota, North Dakota, and Utah.
 
+![A road junction with three cars seen from above](/img/heroes/z2-no-fault-car-insurance-states-explained.jpg)
+
 A few of these states, specifically Kentucky, New Jersey, and Pennsylvania, are what's called "choice" no-fault states. They let you choose at policy purchase whether you want the full no-fault protection or whether you want to retain the right to sue. If you're in one of these three states and you've never thought consciously about which option you picked, go check your declarations page right now. It matters more than most people think.
 
 Here's a comparison of how PIP requirements and suing thresholds are structured across the no-fault states. Dollar minimums and thresholds are set by each state and change over time, so confirm the current figures with your state insurance department or your policy declarations page. Michigan's tiered structure deserves its own paragraph.

@@ -49,6 +49,8 @@ The challenge is that our legal system asks juries, adjusters, and attorneys to 
 
 There's no universal law that dictates exactly how pain and suffering must be calculated. Different states, different insurance companies, and different attorneys approach this differently. But two methods dominate the conversation.
 
+![A blank calendar page with a bandage across it beside stacks of coins](/img/heroes/z2-pain-and-suffering-calculation-formula.jpg)
+
 **The Multiplier Method**
 
 This is the most widely used approach. You start with your total "special damages," which means your documented economic losses: medical bills, lost wages, out-of-pocket expenses related to the injury. Then you multiply that total by a number chosen to reflect how serious the injury is. That multiplier is a rule of thumb rather than a legal standard, and it is where things get interesting.

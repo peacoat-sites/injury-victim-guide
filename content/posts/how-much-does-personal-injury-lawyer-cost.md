@@ -53,6 +53,8 @@ Whether hiring an attorney leaves you with more money depends on how much the at
 
 The contingency percentage isn't the only number you need to understand. There are case costs, and this is where things get a little more complicated.
 
+![Three separate stacks of plain smooth coins, one tall, one medium and one short, beside a wooden gavel](/img/heroes/z2-how-much-does-personal-injury-lawyer-cost.jpg)
+
 Case costs are the actual expenses of building your claim: court filing fees, expert witness fees, medical record retrieval, deposition transcripts, accident reconstruction specialists, and so on. These are real costs, and the total depends on how complex the case is and how far it goes. Most personal injury firms advance these costs for you, then deduct them from your settlement at the end.
 
 The order of that deduction matters enormously, and it's something most people don't think to ask about.

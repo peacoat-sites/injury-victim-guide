@@ -46,6 +46,8 @@ Nothing here is a guarantee. Your actual outcome depends on policy limits, compa
 
 This is the part that costs people real money, and it usually happens in the first 72 hours after the crash when you're still in shock, possibly in the hospital, and the last thing on your mind is building a paper record.
 
+![A bicycle and a helmet beside a road](/img/heroes/z2-bicycle-accident-injury-settlement.jpg)
+
 Use this checklist as early as you can: photograph everything at the scene if you're physically able to. Not just the damage, but the road conditions, any skid marks, traffic control devices, sight lines, and the position of vehicles. Get the police report number before you leave. Get witness names and phone numbers yourself, because officers don't always do this reliably. Note the weather, the time, and whether you had lights on if it was dusk or dark.
 
 Request the police report as soon as it becomes available. The officer's narrative and their diagram of the accident scene are worth more than almost any other document you'll produce, because they were created contemporaneously by a neutral third party. Adjusters weight them heavily.

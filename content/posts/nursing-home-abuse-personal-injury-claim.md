@@ -43,6 +43,8 @@ Falls are where things get murky. Not every fall is the facility's fault. Elderl
 
 The first 30 to 60 days after an incident are crucial. Evidence can disappear, staff may be coached, and records may be amended during this period. The facility's insurance carrier, and they all have one, will begin their internal investigation immediately. Your family needs to start collecting evidence at the same time.
 
+![An empty wheelchair beside a window with a flower on the sill](/img/heroes/z2-nursing-home-abuse-personal-injury-claim.jpg)
+
 Start by getting the medical records. You have a legal right to them under HIPAA, and if your loved one is deceased or incapacitated, the legal next of kin or authorized representative can request them. Get everything: nursing notes, medication administration records (the MAR), incident reports, staffing logs, the original care plan and any amendments, and any internal "occurrence" reports. Don't accept a partial record. Facilities sometimes produce the clinical chart but leave out the incident documentation. Push back in writing.
 
 Next, file a complaint with your state's Long-Term Care Ombudsman program. This is a federally mandated oversight role, and every state has one. Filing a complaint creates an official record and sometimes triggers an inspection. It's not a lawsuit, but it matters because it establishes a documented complaint independent of anything you do legally.

@@ -50,6 +50,8 @@ Within 24 hours, go to an emergency room or urgent care if you haven't already. 
 
 This surprises a lot of people: you may need to file with multiple insurance companies depending on your state and the circumstances of the crash.
 
+![Two cars after a collision, one with a crumpled front](/img/heroes/z2-how-to-file-car-accident-injury-claim.jpg)
+
 **The other driver's liability insurance** covers your injuries and property damage when they're at fault. This is the most common claim path.
 
 **Your own insurance** may also come into play in several situations. If the at-fault driver has no insurance or minimal coverage, your uninsured/underinsured motorist (UM/UIM) coverage kicks in. If your injuries are severe and the other driver's policy limits are low, you might need both. You may also have medical payments coverage (MedPay) or personal injury protection (PIP) on your own policy, which pay your medical bills regardless of fault. According to the [Insurance Information Institute](https://www.iii.org/), roughly 1 in 8 drivers on the road has no insurance at all, so your own UM coverage matters more than most people realize.

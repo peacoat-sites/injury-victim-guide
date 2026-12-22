@@ -51,6 +51,8 @@ Fee terms and court practices vary by state, so confirm the details for your loc
 
 Geography matters less than most people assume, but it's not completely irrelevant. Both halves of that are explained below.
 
+![Two chairs facing each other across a desk with a balanced scale on it](/img/heroes/z2-how-to-choose-the-best-personal-injury-lawyer-near-me.jpg)
+
 For cases that go to trial, you want an attorney licensed in your state and ideally familiar with the local court system. Judges have personalities. Courtrooms have cultures. A lawyer who regularly appears in the 4th Judicial Circuit in Florida is going to have better instincts about what a local jury responds to than someone flying in from out of state. That's real, and worth factoring in.
 
 But here's the part most people don't hear: most personal injury cases resolve before trial. A [Bureau of Justice Statistics report](https://bjs.ojp.gov/library/publications/tort-bench-and-jury-trials-state-courts-2005) found that bench and jury trials accounted for an estimated 4% of all tort dispositions in 2005. Which means your lawyer's job is mostly negotiation, not litigation. And for negotiation? What matters is their track record with cases like yours, how aggressively they pursue documentation, and how well they understand medical damages. None of that requires them to be two miles from your house.
