@@ -389,3 +389,6 @@
 /wet-floor-slip-and-fall-injury /slip-and-fall-injury-claim-process/ 301
 /supermarket-slip-and-fall-lawsuit/ /slip-and-fall-injury-claim-process/ 301
 /supermarket-slip-and-fall-lawsuit /slip-and-fall-injury-claim-process/ 301
+# auto 2026-12-22: old URLs still requested (GA4 404 report)
+/tags/damage/ / 301
+/tags/damage / 301
