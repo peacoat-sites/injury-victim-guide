@@ -19,7 +19,7 @@ faqs:
   - q: "What is a life care plan and do I really need one?"
     a: "A life care plan is a document prepared by a certified specialist (CLCP) that projects every medical, equipment, and care cost you'll incur over your lifetime. In any serious SCI case, it's almost certainly worth the $5,000 to $10,000 cost, because it's the primary tool for forcing insurers to negotiate against real numbers rather than minimized projections."
   - q: "Are spinal cord injury settlements taxable?"
-    a: "Generally, no. Compensation for physical injuries is excluded from gross income under federal tax law. Structured annuity payments for physical injury are also tax-free. However, any portion allocated to lost wages or punitive damages may be taxable, and state tax rules vary, so a tax professional should review any large settlement."
+    a: "Generally, no. Compensation for physical injuries is excluded from gross income under federal tax law. Structured annuity payments for physical injury are also tax-free. Lost wages caused by the physical injury are normally excluded too. Punitive damages and interest are usually taxable, and state tax rules vary, so a tax professional should review any large settlement."
   - q: "What if the insurance policy limits aren't enough to cover my costs?"
     a: "This is a real and painful situation. Options include underinsured motorist coverage from your own auto policy, umbrella policies held by the at-fault party, or pursuing additional defendants (employers, vehicle owners, property owners). An experienced SCI attorney will investigate all potential coverage sources, sometimes including parties that weren't obvious at first."
   - q: "Should I accept the first settlement offer from the insurance company?"

@@ -14,99 +14,101 @@ slug: "medical-malpractice-settlement-amounts"
 affiliate_disclosure: true
 faqs:
  - q: "How long does a medical malpractice settlement take?"
-   a: "Most cases take between two and four years from filing to resolution, though some straightforward cases settle faster and complex ones can run longer. The discovery process, which includes depositions of experts and the defendant physician, is almost always the longest phase."
+   a: "It varies widely. Expert review, the exchange of evidence, and waiting for a stable prognosis all take time. A federal claim must go to the agency first, and you can sue once six months pass without a decision."
  - q: "Does the settlement amount get reduced by attorney fees?"
    a: "Yes. Contingency fees in malpractice cases are a percentage of the recovery, some states limit them by law, and litigation costs (expert fees, court costs, deposition expenses) are usually deducted from the settlement before or after the fee is calculated depending on the fee agreement. Always review the fee structure before signing a retainer."
  - q: "Can a hospital and a doctor both be defendants in the same case?"
    a: "They can, and often are. Hospitals can be liable for staff credentialing failures, systemic policy failures, and in cases involving employed physicians, under a theory called vicarious liability. Having multiple defendants with separate insurance policies sometimes increases total available coverage."
  - q: "What happens if the doctor's malpractice insurance doesn't cover the full verdict?"
-   a: "Large verdicts can exceed a physician's policy limits. In those situations, you may be able to pursue the physician's personal assets (difficult in practice) or argue bad faith against the insurer for failing to settle within policy limits when it had the chance. This is where an experienced attorney becomes non-negotiable."
+   a: "A verdict can be larger than the doctor's policy limit. Other defendants, such as the hospital, may have separate coverage. Collecting from a doctor's own assets is difficult in practice, so ask your attorney to identify all available insurance early."
  - q: "Is a settlement taxable?"
-   a: "Generally, compensation for physical injury is not subject to federal income tax under current IRS rules, but punitive damages (awarded to punish particularly egregious conduct) are taxable, and interest on a settlement can be taxable. Tax situations are individual, and it's worth asking a CPA or tax attorney about your specific case."
-lastmod: 2026-12-21T19:00:00Z
+   a: "Money for a physical injury is generally not taxable, unless it repays medical costs you deducted in an earlier year. Punitive damages and interest are generally taxable. The IRS explains the rules in Publication 4345, and a tax professional can apply them to your settlement."
+lastmod: 2026-12-22T12:00:00Z
 ---
+**No single average medical malpractice settlement figure is reliable, because payouts depend mainly on injury severity and the state where the case is filed.** Federal records show the problem: the average malpractice payment by the U.S. government over the past five years was about $389,000, but the middle payment was $150,000.
 
-**No single average medical malpractice settlement figure is reliable, because payouts depend mainly on injury severity and the state where the case is filed.** A minor missed-diagnosis case with no permanent harm is usually worth far less than a birth injury requiring lifelong care, where future care costs can drive the value much higher. Many states also cap non-economic damages, which changes what a case is worth.
-
-The rest of this article covers how economic and non-economic damages are calculated, how state caps work, why most cases settle instead of going to trial, what expert witnesses cost, and the factors that push offers up or down.
-
----
-
-## What the Numbers Actually Look Like (And Why Averages Lie)
-
-You'll see headlines citing an "average" medical malpractice settlement. Those figures usually come from payment databases such as the federal [National Practitioner Data Bank](https://www.npdb.hrsa.gov/resources/whatIsTheNPDB.jsp), which collects reports of payments made on malpractice claims. An average drawn from that kind of data is almost useless as a benchmark, because a small number of very large payments can pull it well above what a typical case is worth. It's like quoting one national average home price and then trying to price a studio in rural Kentucky against a four-bedroom in San Jose.
-
-The range in malpractice cases is staggering. A failure-to-diagnose case involving a missed infection that resolved without permanent damage is typically worth much less than a birth injury case resulting in cerebral palsy, where a child will need lifelong care and the future care costs drive the value up sharply. Surgical errors that leave someone permanently disabled occupy their own territory entirely. There's no single number that means anything.
-
-What matters is the *composition* of the damages, and this is where most injured patients have no idea what's actually being negotiated on their behalf.
-
-Damages in malpractice cases break into two buckets: economic and non-economic. Economic damages are the concrete losses: past and future medical bills, lost wages, the cost of in-home care, adaptive equipment, physical therapy. These get calculated by forensic economists and life care planners, and a thorough one makes a genuine difference. Non-economic damages are the harder ones: pain and suffering, loss of enjoyment of life, emotional distress. These are real but they're also the ones that vary most wildly between jurisdictions, and the ones that damage caps hit hardest.
+A small number of very large cases pull the average up. A missed diagnosis with no lasting harm and a birth injury needing lifelong care are both malpractice claims, and they have almost nothing in common in value.
 
 ---
 
-## Damage Caps Are the Most Important Thing Nobody Tells You About
+## What the Federal Government Has Paid
 
-| Damage Type | Description | Cap Status (Example: California) |
-| --- | --- | --- |
-| Economic Damages | Past and future medical bills, lost wages, in-home care, adaptive equipment, physical therapy | No cap; calculated by forensic economists |
-| Non-Economic Damages | Pain and suffering, loss of enjoyment of life, emotional distress | Capped by statute; the cap was $250,000 for decades and now rises every year under AB 35 |
-| Total Settlement Range | Varies by case severity | Lower for minor or temporary harm; much higher for permanent disability or birth injury with lifelong care |
+Hospitals and private insurers rarely disclose individual settlements. The federal government does. It pays malpractice claims from veterans' hospitals, military hospitals, the Indian Health Service, and federal prisons, and the Treasury publishes the payments made from its Judgment Fund.
 
-Here's the piece that surprises most people when they first hear it: many states cap non-economic damages in medical malpractice cases. Not total damages. Specifically non-economic damages. And those caps can gut a settlement in ways that feel fundamentally unfair.
+The chart sorts 2,045 paid claims from fiscal years 2022 through 2026 by size.
+
+{{< databars "jf_malpractice_bands" >}}
+
+*Calculated by Injury Victim Guide from the Treasury's [Judgment Fund payment records](https://fiscaldata.treasury.gov/datasets/judgment-fund-report-to-congress/judgment-fund-annual-report-to-congress), with payments added up by claim. About 79% of the individual payments came from the Department of Veterans Affairs.*
+
+| | Settled without a lawsuit | Paid after a lawsuit was filed | All paid claims |
+|---|---|---|---|
+| Claims | 1,219 | 826 | 2,045 |
+| Lower quarter paid up to | $50,000 | $60,000 | |
+| Middle payment | $135,000 | $250,000 | $150,000 |
+| Upper quarter paid from | $295,000 | $625,000 | |
+| Average | $216,758 | $642,250 | $388,620 |
+| Paid $1 million or more | 2% | 13% | 6% |
+
+Read these as a picture of the spread and not as a price for your claim:
+
+- **They are federal cases only.** The federal government [does not pay punitive damages](https://www.law.cornell.edu/uscode/text/28/2674), and [a judge decides these cases without a jury](https://www.law.cornell.edu/uscode/text/28/2402). Private cases can come out differently.
+- **They leave out claims that paid nothing.** Denied claims do not appear, so a new claim's odds are worse than the table looks.
+- **They do not show that suing raises the value.** Severe cases are more likely to go to court in the first place.
+
+---
+
+## How the Value of a Claim Is Built
+
+**Economic damages** are losses with a number attached: medical bills, future care, lost income, equipment, and help at home. In a severe injury, future care is often the largest part. A life care planner lists what the person will need, and an economist estimates the cost.
+
+**Non-economic damages** cover pain, disability, disfigurement, and loss of enjoyment of life. No bill proves them, so they vary more, and this is the part many states limit.
 
 ![A stethoscope wrapped around a gavel](/img/heroes/z2-medical-malpractice-settlement-amounts.jpg)
 
-California's cap under MICRA (the Medical Injury Compensation Reform Act) was stuck at $250,000 for non-economic damages for *decades*. AB 35 changed that in 2022, setting a higher cap of $350,000 for injury cases that increases every year, with a separate cap for wrongful death. Because the figure changes annually, check the amount for the year that applies to your case. Under the original cap, a patient who suffered genuine, life-altering harm with well-documented pain and suffering could recover only $250,000 on that portion of their claim, no matter what a jury thought the case was worth.
+These facts tend to matter most:
 
-Other states have their own versions of this. Texas [caps non-economic damages at $250,000 for each claimant](https://texas.public.law/statutes/tex._civ._practice_and_remedies_code_section_74.301) against physicians and other providers other than institutions, and the same statute sets separate limits for health care institutions. Caps have also faced legal challenges in some states, so the rules in force can differ from what older articles describe. Some states have no cap at all. The state where the malpractice occurred isn't a footnote in your case. It's one of the most consequential facts in the whole file.
+| Factor | Raises the likely value | Lowers it |
+|---|---|---|
+| Harm | Permanent disability, or a child with decades of care ahead | Full recovery within months |
+| Proof of the mistake | A record that shows it, such as an abnormal result nobody followed up | Experts who disagree about the standard of care |
+| Cause | The outcome would clearly have been better with proper care | The illness might have ended the same way |
+| Money available | A hospital or several insured defendants | One provider with a low policy limit |
+| State law | No cap on damages | A cap on non-economic damages |
 
-When non-economic damages are capped in a state, a victim's attorney may move aggressively on economic damages instead. A good life care planner who documents every future medical need, every medication, every piece of adaptive equipment, every aide hour over a 40-year life expectancy can build an economic damages case that a cap doesn't touch.
-
-Jurisdiction matters enormously in these cases, so prospective clients need attorneys who practice in that specific state. General consumer legal information is available from the [American Bar Association's public education resources](https://www.americanbar.org/groups/public_education/).
-
----
-
-## Why Cases Settle (And Why Going to Trial Is Usually the Last Resort)
-
-Most medical malpractice cases that result in any recovery do so through settlement, not trial.
-
-It's not because insurance companies are generous. It's because trials are expensive, slow, and unpredictable on both sides. A defense that expects to win still faces the cost of expert witnesses, months of attorney time, and the possibility that a sympathetic jury decides the doctor made a catastrophic mistake. Insurers do math. When their own internal assessment puts liability at, say, 60/40 in favor of the defense, they calculate expected value and settle at a number below what they think a jury might award, discounted for the plaintiff's own litigation risk.
-
-What this means practically: the strength of the liability case is not the only thing driving the settlement offer. The plaintiff's financial position matters. The attorney's reputation matters. Whether there's a trial date on the calendar matters (cases that get close to trial often settle higher or faster, because everyone's preparation costs escalate). Offers can change as trial approaches, not because new evidence emerged, but because the reality of trial costs becomes concrete.
-
-The insurer is also watching for desperation signals. A family that's overwhelmed, buried in medical bills, and communicating financial stress is more likely to accept an early, lower offer. Settling before reaching "maximum medical improvement" (MMI), the point where doctors can accurately project future medical needs, risks accepting less than the full cost of future care. General background on settlements is available in [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury).
+Cause is the point many patients do not expect. A doctor can make a clear mistake and still owe nothing if the result would have been the same.
 
 ---
 
-## The Expert Witness Problem Nobody Wants to Talk About
+## State Caps Can Decide the Ceiling
 
-Malpractice cases run on expert testimony. That's not optional. To establish that a healthcare provider deviated from the standard of care, you need a qualified physician in the same or similar specialty to say, under oath, that the defendant did something wrong that a reasonably competent physician wouldn't have done.
+Many states limit non-economic damages in malpractice cases. Economic damages are usually not capped, but some states limit the total.
 
-This is expensive. Expert witnesses bill by the hour for record review, report preparation, deposition, and trial testimony, and rates vary by specialty and region. A complex surgical malpractice case might require two or three different expert witnesses. Total expert costs before trial can be substantial.
+- **California** raised its old $250,000 limit in 2023 to [$350,000 for injury cases](https://dailyjournal.com/articles/369878-ab-35-makes-historic-amendments-to-micra-statutes), with a higher limit for wrongful death. Both rise every year, so use the figure for the year that applies to your case.
+- **Texas** limits non-economic damages to [$250,000 per claimant](https://texas.public.law/statutes/tex._civ._practice_and_remedies_code_section_74.301) against doctors and other individual providers, with separate limits for hospitals.
+- **Other states** have different limits or none, and courts have struck some down. The [table of damage caps by state](/state-damage-caps/) is a starting point.
 
-This cost asymmetry shapes which cases get filed. Attorneys who take malpractice cases on contingency (meaning they advance the costs and take a percentage of the recovery, with the percentage set in the fee agreement) are essentially investing their own capital in your case. They won't do that unless the expected settlement or verdict justifies the investment. Which means cases with genuine harm but lower damages are harder to place with a good attorney. It's a painful reality. A malpractice case whose likely recovery is small relative to the expert costs and attorney time it requires can be economically unworkable even if the malpractice is obvious.
-
-Don't interpret an attorney's reluctance to take your case as a sign that nothing wrong happened. It may mean the damages aren't large enough to support the costs of litigation. If one attorney declines, ask why. Find out whether the issue is the strength of the liability case or the size of the damages, and consider getting a second opinion from a lawyer who handles malpractice cases in your state. Frustrating? Absolutely. But that's the economic reality of these cases.
-
----
-
-## Factors That Specifically Move Settlement Amounts Up or Down
-
-Rather than a vague list, here are the factors that most often affect settlement numbers in real cases:
-
-**Severity and permanence of injury.** Permanent disability, permanent disfigurement, and reduced life expectancy all increase both economic and non-economic damages substantially. Cases involving children carry higher economic damages because the period of projected loss is longer.
-
-**Clarity of liability.** A case where the defendant's own records document a clear missed diagnosis (like a pathology report that was filed but never reviewed) moves faster and higher than a case requiring a genuine battle of experts over what "standard of care" meant in a nuanced clinical situation.
-
-**Venue.** Defense attorneys call certain counties "nuclear verdict" jurisdictions because juries there historically award very large verdicts. Insurers price cases filed in those venues higher even before trial. Plaintiff's attorneys know this and sometimes file where they're permitted to in order to benefit from it.
-
-**Documentation quality.** Patients who kept a detailed record of their symptoms, what they were told by whom, and how the injury affected their daily life give their attorney much better material to work with. Keep a journal to document daily impacts on function and quality of life. Date each entry and note things like missed work, tasks you needed help with, and pain levels. It sounds minor. It isn't.
-
-**Whether there's a prior adverse event.** If the same physician had a prior malpractice claim, prior disciplinary action from the state medical board, or internal hospital incident reports documenting similar errors, that evidence can dramatically affect settlement posture.
+**How a cap changes a case, with made-up numbers:** a jury finds $400,000 in economic losses and $900,000 for pain and disability. With no cap, the award is $1.3 million. With a $250,000 cap on the second part, it drops to $650,000. The injury is identical in both.
 
 ---
 
-Medical malpractice settlement amounts are driven more by leverage, documentation, jurisdiction, and the willingness of both sides to bear uncertainty than by abstract notions of justice. That sounds cold, but understanding it actually helps victims position their cases better. You can't change the law in your state, but you can make sure your damages are thoroughly documented, you're not communicating desperation to the other side, and the attorney you hire has actually tried malpractice cases in your jurisdiction before. Those three things, more than anything else, are what matter most.
+## Why Lawyers Turn Down Valid Cases
+
+A malpractice case normally needs a qualified medical expert who will say the care fell below the accepted standard and caused the harm. Complex cases need several. Under a contingency fee the law firm usually pays those costs up front and loses them if the case fails.
+
+That makes smaller cases hard to place, even when the mistake is plain. A claim worth $60,000 may not cover the experts it needs. If a lawyer says no, ask whether the reason is the proof or the amount. Weak proof is a reason to stop and think. A low amount is a reason to ask about other options, such as a complaint to the state medical board or a direct request to the hospital.
+
+The odds at trial explain the caution as well. In the last national study, plaintiffs won [23% of malpractice trials](https://bjs.ojp.gov/content/pub/pdf/tbjtsc05.pdf), against 64% of car accident trials. That is one reason [most cases settle](/what-percentage-of-personal-injury-cases-go-to-trial/).
+
+---
+
+## What to Do Before You Discuss a Number
+
+1. **Check the deadline first.** Malpractice deadlines are often shorter than for other injuries, and some states require a notice or an expert's certificate before filing. For federal facilities, the claim must reach the agency [within two years](https://www.law.cornell.edu/uscode/text/28/2401).
+2. **Request the complete records.** Ask for imaging, lab results, nursing notes, and the audit trail as well as the visit summary.
+3. **Write a timeline.** List dates, names, what you were told, and what changed afterward.
+4. **Wait for a stable prognosis when you can.** A release ends the claim, including costs that appear later.
+5. **Ask who has a right to be repaid.** Health insurers, Medicare, and Medicaid may claim part of a settlement, so compare offers by what you would keep.
 
 ---
 
@@ -116,9 +118,8 @@ Medical malpractice settlement amounts are driven more by leverage, documentatio
 
 ## Sources
 
-- [American Bar Association's guidance on medical malpractice](https://www.americanbar.org/groups/public_education/)
-- [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury)
-- [AB-35 makes historic amendments to MICRA statutes](https://dailyjournal.com/articles/369878-ab-35-makes-historic-amendments-to-micra-statutes): California MICRA cap: original $250,000, AB 35 $350,000 with annual increases.
-- [Texas Civil Practice and Remedies Code Section 74.301](https://texas.public.law/statutes/tex._civ._practice_and_remedies_code_section_74.301): Texas $250,000 noneconomic damages cap per claimant.
-- [The Growth Of Physician Medical Malpractice Payments: Evidence From The National Practitioner Data Bank](https://www.healthaffairs.org/doi/10.1377/hlthaff.W5.240): Judgments 4 percent of payments, settlements 96 percent.
-- [The NPDB - What is the NPDB?](https://www.npdb.hrsa.gov/resources/whatIsTheNPDB.jsp): Federal repository of malpractice payment reports.
+- [Judgment Fund: Annual Report to Congress](https://fiscaldata.treasury.gov/datasets/judgment-fund-report-to-congress/judgment-fund-annual-report-to-congress), U.S. Treasury, payments for fiscal years 2022 to 2026
+- [Tort Bench and Jury Trials in State Courts, 2005](https://bjs.ojp.gov/content/pub/pdf/tbjtsc05.pdf), Bureau of Justice Statistics
+- [28 U.S. Code section 2674](https://www.law.cornell.edu/uscode/text/28/2674), limits on federal liability, and [section 2401](https://www.law.cornell.edu/uscode/text/28/2401), time to file
+- [AB 35 amendments to the MICRA statutes](https://dailyjournal.com/articles/369878-ab-35-makes-historic-amendments-to-micra-statutes), Daily Journal
+- [Texas Civil Practice and Remedies Code section 74.301](https://texas.public.law/statutes/tex._civ._practice_and_remedies_code_section_74.301)

@@ -120,10 +120,6 @@ An injury claim workbook or documentation journal can help you organize all of t
 
 Getting hurt because of someone else's negligence is genuinely disorienting. The medical system, the insurance system, and the legal system all demand your attention at once, usually while you're in pain and stressed. The most useful thing you can do right now is start documenting everything, learn what categories of harm the law recognizes, and talk to a personal injury attorney in your state before you sign anything the insurance company puts in front of you. You don't have to do this blind, and you shouldn't have to accept less than what you're actually owed.
 
-## Sources
-
-- [Sora Shimazaki](https://www.pexels.com/@sora-shimazaki)
-
 ---
 
 ## Sources and References

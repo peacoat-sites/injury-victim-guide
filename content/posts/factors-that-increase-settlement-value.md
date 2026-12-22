@@ -139,4 +139,4 @@ Every injury claim is different, and the factors above don't all carry equal wei
 ## Sources & References
 
 - [NAIC, Understanding Auto Insurance](https://content.naic.org/consumer/auto-insurance.htm), Official state regulator guidance on auto insurance claims process
-- [III, How Auto Insurance Claims Work](https://www.iii.org/article/how-auto-insurance-claims-work), Industry nonprofit explains claims evaluation factors
+- [III, How Auto Insurance Claims Work](https://www.iii.org/article/understanding-the-insurance-claims-payment-process), Industry nonprofit explains claims evaluation factors

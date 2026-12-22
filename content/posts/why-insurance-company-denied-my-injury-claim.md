@@ -123,16 +123,14 @@ The [CDC's injury statistics](https://www.cdc.gov/injury/wisqars/) put into shar
 
 ---
 
+You've read this far, which tells me you're not ready to let this go. Good. The denial letter that's sitting on your kitchen table right now is not a verdict. It's a position. Positions change when you push back with evidence, persistence, and the right help. Start with the appeal. Document everything. And please, before you sign anything or accept anything, at least talk to an attorney who handles personal injury cases. Most of them offer free consultations, and that hour could change the outcome entirely.
+
 ## Sources
 
 - [Nolo Personal Injury Encyclopedia](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-language explanation of injury claims, insurance coverage, and state-specific rules.
 - [United Policyholders](https://www.uphelp.org): Nonprofit consumer advocacy organization with state-specific resources on insurance claim rights and appeal strategies.
 - [CDC Injury Data & Statistics (WISQARS)](https://www.cdc.gov/injury/wisqars/): National data on injury incidence, costs, and outcomes in the United States.
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org): Regulatory body overseeing state insurance commissioner guidelines, including complaint filing resources.
-
----
-
-You've read this far, which tells me you're not ready to let this go. Good. The denial letter that's sitting on your kitchen table right now is not a verdict. It's a position. Positions change when you push back with evidence, persistence, and the right help. Start with the appeal. Document everything. And please, before you sign anything or accept anything, at least talk to an attorney who handles personal injury cases. Most of them offer free consultations, and that hour could change the outcome entirely.
 
 ---
 

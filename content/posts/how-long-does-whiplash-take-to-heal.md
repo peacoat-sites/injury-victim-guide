@@ -85,6 +85,8 @@ What to track: pain level (0-10), location of pain, specific activities that mad
 
 The [CDC's injury data](https://www.cdc.gov/injury/wisqars/) puts motor vehicle crashes among the leading causes of injury-related emergency department visits year after year. Most of those visits don't capture the months of recovery that follow. Your journal does.
 
+Whiplash recovery outcomes depend significantly on whether someone pursues treatment early or waits for it to resolve on its own. This is what the data shows. If you're still in that early window, the most useful thing you can do is get to a physiotherapist this week, start your symptom log tonight, and stop expecting a two-week timeline that the research doesn't support.
+
 ## Sources
 
 - [Carroll et al. (2008), Spine: Course and Prognostic Factors for Neck Pain in Whiplash-Associated Disorders (WAD)](https://doi.org/10.1097/brs.0b013e3181643eb8): Research on recovery course and prognostic factors for neck pain after whiplash
@@ -92,8 +94,6 @@ The [CDC's injury data](https://www.cdc.gov/injury/wisqars/) puts motor vehicle 
 - [Nolo Personal Injury Resources](https://www.nolo.com/legal-encyclopedia/personal-injury): Accessible legal and medical background on whiplash claims.
 
 ---
-
-Whiplash recovery outcomes depend significantly on whether someone pursues treatment early or waits for it to resolve on its own. This is what the data shows. If you're still in that early window, the most useful thing you can do is get to a physiotherapist this week, start your symptom log tonight, and stop expecting a two-week timeline that the research doesn't support.
 
 *Photo: [www.kaboompics.com](https://www.pexels.com/@karola-g) via Pexels*
 

@@ -86,6 +86,10 @@ What most people don't know: the rating can differ significantly depending on wh
 
 One thing the guides can't fully capture: pain that doesn't show on imaging. Chronic pain syndromes, fibromyalgia triggered by trauma, CRPS (complex regional pain syndrome). These conditions exist in an awkward space in the MMI framework. Physicians can document them, but converting subjective pain into an impairment percentage is notoriously inconsistent. If any of these apply to your situation, you need a physician who specializes in pain medicine to document the functional impact carefully, not just a one-page MMI sign-off from a general practitioner.
 
+If you're tracking your own claim, a dedicated medical records organizer can make a real difference when you're trying to reconstruct timelines for your attorney or at deposition.  Not glamorous advice. True advice.
+
+The single smartest thing you can do right now, before MMI is declared: ask your treating physician directly, "Have you noted maximum medical improvement in my chart?" Get the answer in writing. Everything that follows hinges on it.
+
 ## Sources
 
 - [American Medical Association Guides to the Evaluation of Permanent Impairment, 6th Edition](https://www.ama-assn.org): Publisher of the Guides used to rate permanent impairment in many state systems.
@@ -96,10 +100,6 @@ One thing the guides can't fully capture: pain that doesn't show on imaging. Chr
 - [Susan Garibay ADJ15533334 (California WCAB Panel Decision)](https://www.dir.ca.gov/wcab/Panel-Decisions-2024/Susan-GARIBAY-ADJ15533334.pdf): California rates permanent disability using the AMA Guides, 5th Edition.
 
 ---
-
-If you're tracking your own claim, a dedicated medical records organizer can make a real difference when you're trying to reconstruct timelines for your attorney or at deposition.  Not glamorous advice. True advice.
-
-The single smartest thing you can do right now, before MMI is declared: ask your treating physician directly, "Have you noted maximum medical improvement in my chart?" Get the answer in writing. Everything that follows hinges on it.
 
 *Photo: [Thirdman](https://www.pexels.com/@thirdman) via Pexels*
 

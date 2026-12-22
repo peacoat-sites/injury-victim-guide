@@ -109,7 +109,7 @@ If your neck pain is not resolving, you're probably past the point where handlin
 
 - [Whiplash: diagnosis, treatment, and associated injuries (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2684148/): Review of long-term whiplash outcomes, including persistent symptoms after one year.
 - [CDC Injury Center (WISQARS)](https://www.cdc.gov/injury/wisqars/): National data on motor vehicle crash injuries.
-- [Bogduk & Marsland (1988), Spine: The Cervical Zygapophysial Joints as a Source of Neck Pain](https://doi.org/10.1097/00007632-198806000-00003): Research on cervical facet joints as a source of neck pain
+- Bogduk & Marsland (1988), Spine: The Cervical Zygapophysial Joints as a Source of Neck Pain: Research on cervical facet joints as a source of neck pain
 - [A comparison of the effectiveness of cervical medial branch radiofrequency ablation (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11373053/): Positive medial branch block defined as at least 80% relief on two occasions.
 - [BCBSRI Dynamic Spinal Visualization and Vertebral Motion Analysis policy](https://www.bcbsri.com/providers/sites/providers/files/policies/2026/01/Dynamic%20Spinal%20Visualization%20and%20Vertebral%20Motion%20Analysis.pdf): Plan does not cover digital motion X-ray style imaging; evidence insufficient.
 

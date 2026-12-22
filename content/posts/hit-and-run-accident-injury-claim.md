@@ -138,7 +138,7 @@ Hit-and-run crashes feel deeply unfair because they are. Someone caused harm and
 ## Sources & References
 
 - [NAIC, Uninsured Motorists Coverage](https://content.naic.org/cipr-topics/uninsured-motorists), explains UM coverage for hit-and-run claims
-- [III, What to do after an accident](https://www.iii.org/article/what-to-do-after-an-auto-accident), supports documentation steps after a crash
+- [III, What to do after an accident](https://www.iii.org/article/how-to-file-an-auto-insurance-claim), supports documentation steps after a crash
 
 *Photo: [Erik Mclean](https://www.pexels.com/@introspectivedsgn) via Pexels*
 

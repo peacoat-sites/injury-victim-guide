@@ -293,8 +293,8 @@
   {
    "state": "Oklahoma",
    "deadline": "2 years",
-   "negligence": "Modified comparative (50% bar)",
-   "fault_detail": "Your award is reduced by your share of fault and barred entirely once your share reaches 50%.",
+   "negligence": "Modified comparative (51% bar)",
+   "fault_detail": "Your award is reduced by your share of fault and barred entirely once your share passes 50%.",
    "note": ""
   },
   {
@@ -377,8 +377,8 @@
   {
    "state": "West Virginia",
    "deadline": "2 years",
-   "negligence": "Modified comparative (50% bar)",
-   "fault_detail": "Your award is reduced by your share of fault and barred entirely once your share reaches 50%.",
+   "negligence": "Modified comparative (51% bar)",
+   "fault_detail": "Your award is reduced by your share of fault and barred entirely once your share passes 50%.",
    "note": ""
   },
   {

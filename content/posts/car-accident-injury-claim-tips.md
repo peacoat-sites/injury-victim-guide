@@ -141,12 +141,6 @@ The car accident itself lasted a few seconds. The claim process that follows can
 
 ---
 
-## Sources
-
-- [Artyom Kulakov](https://www.pexels.com/@artyom-kulakov-1190754)
-
----
-
 ## Sources and References
 
 The liability and insurance-claim principles here draw on authoritative legal and industry references:

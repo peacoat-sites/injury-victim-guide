@@ -117,15 +117,6 @@ Consult at least two attorneys before choosing. Consultations are free. The comp
 
 ---
 
-
----
-
-## Sources
-
-- [www.kaboompics.com](https://www.pexels.com/@karola-g)
-
----
-
 ## Sources and References
 
 The legal process described here follows established references from law and government:

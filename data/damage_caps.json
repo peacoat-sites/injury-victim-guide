@@ -1,6 +1,6 @@
 {
   "title": "State Non-Economic Damage Caps in Personal Injury Cases",
-  "note": "Laws change frequently. This table reflects 2024 information. Always verify current law with a licensed attorney in your state. Some caps apply only to medical malpractice; others are general. 'None' means no statutory cap — juries may still award any amount.",
+  "note": "Checked December 2026 against the American Medical Association's 50-state chart of damage limits and state sources. Many limits depend on the date of injury or filing. 'None' means no limit that courts now apply to non-economic damages.",
   "search": true,
   "filters": [
     {
@@ -38,357 +38,357 @@
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "No statutory cap on non-economic damages; punitive damages capped at $1.5M or 3x compensatory."
+      "notes": "The state supreme court struck down the malpractice cap in 1991 (Moore). Punitive damages have separate limits."
     },
     {
       "state": "Alaska",
-      "general_cap": "$400,000 or 4x economic",
-      "med_mal_cap": "$400,000 or 4x economic",
+      "general_cap": "$400,000, or $8,000 per year of life expectancy if higher",
+      "med_mal_cap": "$250,000; $400,000 for death or severe impairment",
       "cap_type": "Both",
-      "notes": "Non-economic cap is $400k or 4x compensatory, whichever is greater. Adjusted periodically."
+      "notes": "For severe permanent impairment or disfigurement the general cap is $1,000,000, or $25,000 per year of life expectancy if higher (AS 09.17.010, 09.55.549)."
     },
     {
       "state": "Arizona",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "Arizona courts struck down damage caps; no current statutory cap on non-economic damages."
+      "notes": "The state constitution bars laws that limit damages for injury or death."
     },
     {
       "state": "Arkansas",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "No statutory cap on non-economic damages in personal injury or medical malpractice cases."
+      "notes": "The state constitution bars limits on damages for injury or death."
     },
     {
       "state": "California",
       "general_cap": "None",
-      "med_mal_cap": "$350,000 (rising to $750k by 2033)",
+      "med_mal_cap": "$470,000 in 2026; $510,000 in 2027",
       "cap_type": "Med Mal Only",
-      "notes": "MICRA cap increased from $250k in 2023; rises $40k/year until $750k (2033), then indexed to CPI."
+      "notes": "Wrongful death: $650,000 in 2026 and $700,000 in 2027. The caps rise each year until they reach $750,000 and $1,000,000 (Civ. Code 3333.2)."
     },
     {
       "state": "Colorado",
-      "general_cap": "$613,760 (2024, indexed)",
-      "med_mal_cap": "$613,760 (2024, indexed)",
+      "general_cap": "$1,500,000 for suits filed from Jan 1, 2025",
+      "med_mal_cap": "$530,000 in 2026; $645,000 in 2027",
       "cap_type": "Both",
-      "notes": "Unified cap applies to all personal injury and med mal; adjusted annually for inflation (CPI-W)."
+      "notes": "Wrongful death has its own limit. The malpractice cap steps up yearly to $875,000 in 2029 (HB24-1472)."
     },
     {
       "state": "Connecticut",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "No statutory cap. Courts may set aside excessive verdicts under remittitur."
+      "notes": "No cap. A judge can reduce a verdict seen as excessive."
     },
     {
       "state": "Delaware",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "No statutory cap on non-economic damages."
+      "notes": "No cap on non-economic damages."
     },
     {
       "state": "District of Columbia",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "DC has no non-economic damage cap."
+      "notes": "No cap on non-economic damages."
     },
     {
       "state": "Florida",
       "general_cap": "None",
-      "med_mal_cap": "$500,000 (practitioners) / $1,000,000 (non-practitioners)",
-      "cap_type": "Med Mal Only",
-      "notes": "Florida Supreme Court struck down med mal cap in 2017 (Kalitan). Caps technically on the books but constitutionally unenforceable in most cases."
+      "med_mal_cap": "None",
+      "cap_type": "None",
+      "notes": "The state supreme court struck down the malpractice caps, most recently in 2017 (Kalitan)."
     },
     {
       "state": "Georgia",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "Georgia Supreme Court struck down $350k med mal cap in 2010 (Atlanta Oculoplastic Surgery)."
+      "notes": "The state supreme court struck down the $350,000 malpractice cap in 2010 (Nestlehutt)."
     },
     {
       "state": "Hawaii",
-      "general_cap": "None",
-      "med_mal_cap": "$375,000",
-      "cap_type": "Med Mal Only",
-      "notes": "Medical malpractice non-economic damages capped at $375,000."
+      "general_cap": "$375,000 for pain and suffering",
+      "med_mal_cap": "$375,000 for pain and suffering",
+      "cap_type": "Both",
+      "notes": "Some kinds of cases are exempt (HRS 663-8.7)."
     },
     {
       "state": "Idaho",
-      "general_cap": "None",
-      "med_mal_cap": "$250,000 (indexed)",
-      "cap_type": "Med Mal Only",
-      "notes": "Med mal non-economic cap indexed to inflation; approximately $415k as of 2024."
+      "general_cap": "$538,425 from July 1, 2026",
+      "med_mal_cap": "$538,425 from July 1, 2026",
+      "cap_type": "Both",
+      "notes": "Adjusted every July. Does not apply to reckless conduct or felonies (Idaho Code 6-1603)."
     },
     {
       "state": "Illinois",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "Illinois Supreme Court struck down $500k/$1M caps in 2010 (Lebron v. Gottlieb). No current cap."
+      "notes": "The state supreme court struck down the malpractice caps in 2010 (Lebron)."
     },
     {
       "state": "Indiana",
       "general_cap": "None",
-      "med_mal_cap": "$1,800,000 (total)",
+      "med_mal_cap": "$1,800,000 total, all damages",
       "cap_type": "Med Mal Only",
-      "notes": "Total med mal recovery (economic + non-economic) capped at $1.8M; providers pay first $500k."
+      "notes": "Covers economic and non-economic losses together, for acts after June 30, 2019. A provider pays up to $500,000 and a state fund the rest."
     },
     {
       "state": "Iowa",
       "general_cap": "None",
-      "med_mal_cap": "None",
-      "cap_type": "None",
-      "notes": "No statutory cap on non-economic damages."
+      "med_mal_cap": "$250,000; up to $1,000,000, or $2,000,000 if a hospital is involved",
+      "cap_type": "Med Mal Only",
+      "notes": "The higher limits cover death, permanent impairment and similar serious harm (Iowa Code 147.136A, changed in 2023)."
     },
     {
       "state": "Kansas",
       "general_cap": "None",
-      "med_mal_cap": "$325,000 (indexed)",
-      "cap_type": "Med Mal Only",
-      "notes": "Non-economic med mal cap started at $250k (1988), adjusted for inflation; ~$325k as of 2024."
+      "med_mal_cap": "None",
+      "cap_type": "None",
+      "notes": "The state supreme court struck down the cap in 2019 (Hilburn)."
     },
     {
       "state": "Kentucky",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "No statutory cap; Kentucky courts have rejected damage caps as unconstitutional."
+      "notes": "The state constitution bars limits on damages for injury or death."
     },
     {
       "state": "Louisiana",
       "general_cap": "None",
-      "med_mal_cap": "$500,000 (total)",
+      "med_mal_cap": "$500,000 total, plus future medical care",
       "cap_type": "Med Mal Only",
-      "notes": "Total med mal recovery (incl. future medical) capped at $500k above a $100k patient compensation fund."
+      "notes": "Covers all damages except future medical care. A provider pays up to $100,000 and a state fund the rest."
     },
     {
       "state": "Maine",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "No statutory cap on non-economic damages."
+      "notes": "No general cap. Wrongful death claims have a separate limit on non-economic damages."
     },
     {
       "state": "Maryland",
-      "general_cap": "None",
-      "med_mal_cap": "$920,000 (2024, indexed)",
-      "cap_type": "Med Mal Only",
-      "notes": "Cap increases $15k/year; applies to all wrongful death and personal injury med mal claims."
+      "general_cap": "$980,000 for claims arising from Oct 1, 2026",
+      "med_mal_cap": "$920,000 in 2026; $935,000 in 2027",
+      "cap_type": "Both",
+      "notes": "Each cap rises $15,000 a year. The limit that applies depends on when the claim arose."
     },
     {
       "state": "Massachusetts",
       "general_cap": "None",
-      "med_mal_cap": "None",
-      "cap_type": "None",
-      "notes": "No statutory cap; punitive damages limited to egregious conduct."
+      "med_mal_cap": "$500,000, with exceptions",
+      "cap_type": "Med Mal Only",
+      "notes": "The cap does not apply to substantial or permanent loss of function, substantial disfigurement, or similar cases (ch. 231, s. 60H)."
     },
     {
       "state": "Michigan",
       "general_cap": "None",
-      "med_mal_cap": "$462,100 (2024, indexed)",
+      "med_mal_cap": "$596,400 in 2026; $1,065,000 for certain severe injuries",
       "cap_type": "Med Mal Only",
-      "notes": "Non-economic med mal cap indexed to CPI; higher threshold ($824,200) for death/permanent serious injury."
+      "notes": "Adjusted every January (MCL 600.1483). The 2026 figures come from secondary sources, so confirm them with the state Treasury notice."
     },
     {
       "state": "Minnesota",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "No statutory cap on non-economic damages."
+      "notes": "No cap on non-economic damages."
     },
     {
       "state": "Mississippi",
-      "general_cap": "None",
+      "general_cap": "$1,000,000",
       "med_mal_cap": "$500,000",
-      "cap_type": "Med Mal Only",
-      "notes": "Non-economic med mal cap of $500k. General personal injury cases have no cap."
+      "cap_type": "Both",
+      "notes": "Both caps are in Miss. Code 11-1-60."
     },
     {
       "state": "Missouri",
       "general_cap": "None",
-      "med_mal_cap": "$400,000",
+      "med_mal_cap": "About $481,000 in 2026; about $843,000 for catastrophic injury or death",
       "cap_type": "Med Mal Only",
-      "notes": "Med mal non-economic cap reinstated at $400k (catastrophic injury $700k) after 2015 amendment."
+      "notes": "Both figures rise 1.7% a year (RSMo 538.210)."
     },
     {
       "state": "Montana",
       "general_cap": "None",
-      "med_mal_cap": "None",
-      "cap_type": "None",
-      "notes": "Montana Supreme Court struck down $250k cap as unconstitutional. No current cap."
+      "med_mal_cap": "$350,000 in 2026; $400,000 in 2027",
+      "cap_type": "Med Mal Only",
+      "notes": "Raised from $250,000 by a 2025 law, with further steps each year (HB 195, MCA 25-9-411)."
     },
     {
       "state": "Nebraska",
       "general_cap": "None",
-      "med_mal_cap": "$2,250,000 (total)",
+      "med_mal_cap": "$2,250,000 total, all damages",
       "cap_type": "Med Mal Only",
-      "notes": "Total recovery cap (economic + non-economic combined) for med mal cases."
+      "notes": "Covers economic and non-economic losses together."
     },
     {
       "state": "Nevada",
       "general_cap": "None",
-      "med_mal_cap": "$350,000",
+      "med_mal_cap": "$590,000 in 2026; $670,000 in 2027",
       "cap_type": "Med Mal Only",
-      "notes": "Non-economic med mal cap of $350k. No general personal injury cap."
+      "notes": "Rises $80,000 a year to $750,000 in 2028 (NRS 41A.035)."
     },
     {
       "state": "New Hampshire",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "No statutory cap on non-economic damages."
+      "notes": "Earlier caps were struck down by the state supreme court."
     },
     {
       "state": "New Jersey",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "No statutory cap; courts use remittitur to address excessive verdicts."
+      "notes": "No cap on non-economic damages. Punitive damages have separate limits."
     },
     {
       "state": "New Mexico",
       "general_cap": "None",
-      "med_mal_cap": "$750,000 (total)",
+      "med_mal_cap": "Separate total limits for physicians, outpatient facilities and hospitals",
       "cap_type": "Med Mal Only",
-      "notes": "Total med mal recovery cap (excluding future medical); adjusted periodically by legislature."
+      "notes": "The limits exclude medical care and punitive damages, differ by type of provider and are adjusted for inflation. Ask for the figure that matches your date of injury."
     },
     {
       "state": "New York",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "No statutory cap. NY courts frequently reduce excessive verdicts via remittitur."
+      "notes": "No cap. Courts can reduce a verdict seen as excessive."
     },
     {
       "state": "North Carolina",
       "general_cap": "None",
-      "med_mal_cap": "$500,000 (indexed)",
+      "med_mal_cap": "$712,847 from Jan 1, 2026",
       "cap_type": "Med Mal Only",
-      "notes": "Non-economic med mal cap indexed to CPI from 2011 base of $500k; ~$600k+ as of 2024."
+      "notes": "Reset every three years. Does not apply when reckless or similar conduct caused death or serious permanent injury (G.S. 90-21.19)."
     },
     {
       "state": "North Dakota",
       "general_cap": "None",
       "med_mal_cap": "$500,000",
       "cap_type": "Med Mal Only",
-      "notes": "Non-economic med mal damages capped at $500,000."
+      "notes": "Applies to non-economic damages in malpractice cases."
     },
     {
       "state": "Ohio",
-      "general_cap": "$350,000 per person",
-      "med_mal_cap": "$350,000 per person",
+      "general_cap": "$250,000, or 3 times economic loss up to $350,000",
+      "med_mal_cap": "$250,000, or 3 times economic loss up to $350,000",
       "cap_type": "Both",
-      "notes": "Non-economic cap $350k per person / $500k per occurrence; $500k for catastrophic injury. Applies broadly."
+      "notes": "Limit of $500,000 per occurrence. General injury cases have no cap for catastrophic injury; malpractice cases rise to $500,000 per person and $1,000,000 per occurrence."
     },
     {
       "state": "Oklahoma",
       "general_cap": "None",
-      "med_mal_cap": "$350,000",
-      "cap_type": "Med Mal Only",
-      "notes": "Non-economic med mal cap of $350k reinstated by statute after earlier court challenges."
+      "med_mal_cap": "None",
+      "cap_type": "None",
+      "notes": "The state supreme court struck down the $350,000 cap in 2019 (Beason)."
     },
     {
       "state": "Oregon",
-      "general_cap": "None",
-      "med_mal_cap": "$500,000",
-      "cap_type": "Med Mal Only",
-      "notes": "Non-economic med mal damages capped at $500,000."
+      "general_cap": "$500,000 on the books, not applied to injury claims since 2020",
+      "med_mal_cap": "$500,000 on the books, not applied to injury claims since 2020",
+      "cap_type": "None",
+      "notes": "The state supreme court held in 2020 that applying the cap to an injured person's claim violates the state constitution (Busch)."
     },
     {
       "state": "Pennsylvania",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "No statutory cap; Pennsylvania courts rely on remittitur for excessive verdicts."
+      "notes": "The state constitution bars limits on damages for injury or death."
     },
     {
       "state": "Rhode Island",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "No statutory cap on non-economic damages."
+      "notes": "No cap on non-economic damages."
     },
     {
       "state": "South Carolina",
       "general_cap": "None",
-      "med_mal_cap": "$350,000 per defendant / $1.05M total",
+      "med_mal_cap": "$596,001 per provider; $1,788,002 total in 2026",
       "cap_type": "Med Mal Only",
-      "notes": "Non-economic med mal cap per defendant is $350k; aggregate $1.05M for all defendants. Adjusted periodically."
+      "notes": "Adjusted every year. Exceptions include gross negligence. The 2026 figures come from a secondary source."
     },
     {
       "state": "South Dakota",
       "general_cap": "None",
-      "med_mal_cap": "None",
-      "cap_type": "None",
-      "notes": "No statutory cap on non-economic damages."
+      "med_mal_cap": "$500,000",
+      "cap_type": "Med Mal Only",
+      "notes": "Applies to non-economic damages in malpractice cases (SDCL 21-3-11)."
     },
     {
       "state": "Tennessee",
-      "general_cap": "$750,000",
-      "med_mal_cap": "$750,000",
+      "general_cap": "$750,000; $1,000,000 for catastrophic injury",
+      "med_mal_cap": "$750,000; $1,000,000 for catastrophic injury",
       "cap_type": "Both",
-      "notes": "Non-economic cap of $750k applies broadly; $1M for catastrophic injury. Applies to personal injury and med mal."
+      "notes": "Applies to non-economic damages in all injury cases, with exceptions such as intentional harm."
     },
     {
       "state": "Texas",
       "general_cap": "None",
-      "med_mal_cap": "$250,000 (physicians) + $250,000 per hospital (max $500k total)",
+      "med_mal_cap": "$250,000 for physicians, plus $250,000 per facility up to $500,000",
       "cap_type": "Med Mal Only",
-      "notes": "Multi-tiered med mal cap: $250k per physician, $250k per health care institution, max $500k from institutions."
+      "notes": "Applies to non-economic damages, so the most possible is $750,000."
     },
     {
       "state": "Utah",
       "general_cap": "None",
       "med_mal_cap": "$450,000",
       "cap_type": "Med Mal Only",
-      "notes": "Non-economic med mal cap of $450,000."
+      "notes": "Does not apply to wrongful death claims."
     },
     {
       "state": "Vermont",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "No statutory cap on non-economic damages."
+      "notes": "No cap on non-economic damages."
     },
     {
       "state": "Virginia",
       "general_cap": "None",
-      "med_mal_cap": "$2,550,000 (2024, indexed)",
+      "med_mal_cap": "$2,750,000 total from July 1, 2026",
       "cap_type": "Med Mal Only",
-      "notes": "Total med mal recovery cap (economic + non-economic) indexed annually; increasing to $3M by 2031."
+      "notes": "Covers economic and non-economic losses together. Rises $50,000 a year to $3,000,000 in 2031."
     },
     {
       "state": "Washington",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "Washington Supreme Court struck down med mal cap. No current statutory cap."
+      "notes": "The state supreme court struck down a cap in 1989 (Sofie)."
     },
     {
       "state": "West Virginia",
       "general_cap": "None",
-      "med_mal_cap": "$300,000 per occurrence",
+      "med_mal_cap": "$250,000; $500,000 for death or severe injury, adjusted for inflation",
       "cap_type": "Med Mal Only",
-      "notes": "Non-economic med mal cap of $300k per occurrence. Legislature has repeatedly revisited this limit."
+      "notes": "With inflation the limits can reach $375,000 and $750,000."
     },
     {
       "state": "Wisconsin",
       "general_cap": "None",
       "med_mal_cap": "$750,000",
       "cap_type": "Med Mal Only",
-      "notes": "Non-economic med mal cap of $750k. Wisconsin Supreme Court upheld constitutionality in 2018."
+      "notes": "The state supreme court upheld the cap in 2018 (Mayo)."
     },
     {
       "state": "Wyoming",
       "general_cap": "None",
       "med_mal_cap": "None",
       "cap_type": "None",
-      "notes": "No statutory cap on non-economic damages."
+      "notes": "The state constitution bars limits on damages for injury or death."
     }
   ]
 }

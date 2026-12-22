@@ -109,6 +109,7 @@ function render(){
       var cb=document.createElement('div');
       cb.className='acw-cb'+(checked[id]?' checked':'');
       cb.id=id+'-cb';
+      cb.tabIndex=0;cb.setAttribute('role','checkbox');cb.setAttribute('aria-checked',checked[id]?'true':'false');cb.setAttribute('aria-labelledby',id+'-lbl');
       var lbl=document.createElement('div');
       lbl.className='acw-label'+(checked[id]?' checked':'');
       lbl.id=id+'-lbl';
@@ -116,13 +117,14 @@ function render(){
       function toggle(iid,icb,ilbl){
         return function(){
           checked[iid]=!checked[iid];
-          icb.className='acw-cb'+(checked[iid]?' checked':'');
+          icb.className='acw-cb'+(checked[iid]?' checked':'');icb.setAttribute('aria-checked',checked[iid]?'true':'false');
           ilbl.className='acw-label'+(checked[iid]?' checked':'');
           save();updateProgress();
         };
       }
       var fn=toggle(id,cb,lbl);
       cb.onclick=fn;lbl.onclick=fn;
+      cb.onkeydown=(function(f){return function(e){if(e.key===' '||e.key==='Enter'){e.preventDefault();f();}};})(fn);
       row.appendChild(cb);row.appendChild(lbl);
       sd.appendChild(row);
       idx++;

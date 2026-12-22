@@ -1,0 +1,41 @@
+{
+  "title": "How fatal bicycle crashes happen",
+  "as_of": "2024",
+  "source": "NHTSA Fatality Analysis Reporting System",
+  "source_url": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars",
+  "bars": {
+    "title": "Bicyclist deaths by crash type, 2024",
+    "items": [
+      {
+        "label": "Driver overtaking",
+        "value": 27.1,
+        "display": "27.1%"
+      },
+      {
+        "label": "Cyclist not yielding",
+        "value": 24.0,
+        "display": "24.0%"
+      },
+      {
+        "label": "Cyclist turning",
+        "value": 8.2,
+        "display": "8.2%"
+      },
+      {
+        "label": "Driver turning",
+        "value": 5.9,
+        "display": "5.9%"
+      },
+      {
+        "label": "Wrong-way riding",
+        "value": 5.1,
+        "display": "5.1%"
+      },
+      {
+        "label": "Driver not yielding",
+        "value": 2.8,
+        "display": "2.8%"
+      }
+    ]
+  }
+}

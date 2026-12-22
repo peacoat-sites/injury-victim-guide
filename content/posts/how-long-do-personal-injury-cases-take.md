@@ -58,14 +58,6 @@ For minor injuries with clean liability, this whole process can wrap up in 60 to
 
 ## When a Lawsuit Gets Filed: One to Three Years (Often Longer)
 
-| Scenario | Typical Timeframe |
-|---|---|
-| Minor injury, clear liability, pre-litigation settlement | 2 to 6 months |
-| Moderate injury, disputed damages, pre-litigation | 6 to 18 months |
-| Serious injury, surgery required, pre-litigation | 1 to 2+ years |
-| Lawsuit filed, settles during discovery | 1 to 3 years |
-| Lawsuit goes to trial | 2 to 5+ years |
-
 Filing a personal injury lawsuit doesn't mean you're heading to trial. In fact, the vast majority of civil cases settle before trial. But litigation does mean entering a formal process that has its own rules, deadlines, and pace.
 
 After a lawsuit is filed, you enter the **discovery phase**. This is where both sides exchange information: depositions (recorded sworn testimony), interrogatories (written questions), medical record subpoenas, expert witness designations, and more. Discovery alone can take six months to over a year in complex cases.

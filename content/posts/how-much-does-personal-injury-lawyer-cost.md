@@ -136,6 +136,10 @@ Read the agreement. Ask questions. A good attorney expects that.
 
 ---
 
+If you want to track your own medical expenses and documentation while your case is active, a simple medical expense journal or claim workbook can be surprisingly useful for keeping everything organized. Your attorney will ask for this information, and having it organized saves time and sometimes money.
+
+The cost of a personal injury attorney, structured correctly, is often the most financially rational decision you can make after a serious injury. The free consultation is there for a reason. Use it.
+
 ## Sources
 
 - [Insurance Information Institute (iii.org)](https://www.iii.org/): Industry data on insurance claims, consumer rights, and settlement processes.
@@ -143,12 +147,6 @@ Read the agreement. Ask questions. A good attorney expects that.
 - [Cornell Law School Legal Information Institute, Attorney Fees](https://www.law.cornell.edu/wex/attorney_fees): Describes hourly, flat and contingent fee types.
 - [The Ethics of Attorney Fees: The Rules for Charging and Collecting Payment (American Bar Association)](https://www.americanbar.org/groups/family_law/resources/family-advocate/2026-winter/ethics-attorney-fees-rules-charging-collecting-payment/): Rule 1.5(c): contingent fee agreements must be written, signed, and address costs.
 - [Compare Average Lawyer Hourly Rate by State (2026 Data) (Clio)](https://www.clio.com/resources/legal-trends/compare-lawyer-rates/): 2026 average personal injury lawyer hourly rate of $324.
-
----
-
-If you want to track your own medical expenses and documentation while your case is active, a simple medical expense journal or claim workbook can be surprisingly useful for keeping everything organized. Your attorney will ask for this information, and having it organized saves time and sometimes money.
-
-The cost of a personal injury attorney, structured correctly, is often the most financially rational decision you can make after a serious injury. The free consultation is there for a reason. Use it.
 
 ---
 

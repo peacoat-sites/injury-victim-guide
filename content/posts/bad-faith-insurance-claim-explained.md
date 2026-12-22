@@ -123,7 +123,7 @@ You don't have to accept whatever a claims department decides. You have rights, 
 
 ## Sources & References
 
-- [III, How to File a Claim](https://www.iii.org/article/how-file-insurance-claim), covers standard claims process and timelines
+- [III, How to File a Claim](https://www.iii.org/article/understanding-the-insurance-claims-payment-process), covers standard claims process and timelines
 - [CFPB, Insurance Complaints](https://www.consumerfinance.gov/complaint/), supports recourse options when insurers act improperly
 
 *Photo: [Pixabay](https://www.pexels.com/@pixabay) via Pexels*

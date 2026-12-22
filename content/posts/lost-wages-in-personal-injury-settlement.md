@@ -149,12 +149,6 @@ Lost wages aren't just numbers on a spreadsheet. They're your rent, your groceri
 
 ---
 
-## Sources
-
-- [Tara Winstead](https://www.pexels.com/@tara-winstead)
-
----
-
 ## Sources and References
 
 How damages are defined and treated here follows authoritative legal and government references:

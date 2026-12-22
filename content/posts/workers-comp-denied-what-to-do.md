@@ -114,7 +114,7 @@ A denial letter is an opening position, not a final verdict. The system is desig
 ## Sources & References
 
 - [NOLO, Workers' Compensation Claims Overview](https://www.nolo.com/legal-encyclopedia/workers-compensation), Explains denial reasons and appeals process by state
-- [III, Workers Compensation Insurance Basics](https://www.iii.org/article/what-workers-compensation-insurance), Covers how WC claims and denials work
+- III, Workers Compensation Insurance Basics, Covers how WC claims and denials work
 
 *Photo: [Tima Miroshnichenko](https://www.pexels.com/@tima-miroshnichenko) via Pexels*
 

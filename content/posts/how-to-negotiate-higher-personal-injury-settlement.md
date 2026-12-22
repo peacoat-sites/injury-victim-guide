@@ -56,11 +56,6 @@ If you're not sure what damages you can even claim, the guide on [how much your 
 
 ## Know Your Numbers: How to Calculate a Counter-Demand
 
-| Method | How It Works | Example |
-|---|---|---|
-| Multiplier Method | Multiply special damages by a factor chosen based on injury severity and permanence | Hypothetical arithmetic only: $32,000 x 3 = $96,000 |
-| Per Diem Method | Assign a daily dollar value to your suffering for each day you were impacted | Hypothetical arithmetic only: $150/day x 180 days = $27,000 |
-
 You can't just say "I want more." You need to anchor your counter-offer to a specific, defensible number. Here's how most personal injury attorneys approach it.
 
 **Special damages** are your out-of-pocket economic losses. Add them up exactly. If your medical bills total $22,500, your lost wages are $8,000, and your other expenses add $1,500, your special damages are $32,000.

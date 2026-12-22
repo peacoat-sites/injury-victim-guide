@@ -36,7 +36,7 @@ This page explains the three main negligence systems used across the United Stat
 
 ## How Attorney Fees Work
 
-Most personal injury attorneys work on a **contingency fee basis**, meaning they charge a percentage of your recovery, typically around 33%, and collect nothing if you lose ([Major Verdict](https://majorverdict.com/personal-injury-public-resources/how-much-does-a-personal-injury-lawyer-cost)). This makes legal representation accessible even when you cannot afford hourly rates. The calculator assumes a 33% contingency fee to estimate your net recovery. This is only an assumption, and your actual fee may be higher or lower depending on your agreement and state rules.
+Most personal injury attorneys work on a **contingency fee basis**, meaning they charge a percentage of your recovery, typically around 33%, and collect nothing if you lose. This makes legal representation accessible even when you cannot afford hourly rates. The calculator assumes a 33% contingency fee to estimate your net recovery. This is only an assumption, and your actual fee may be higher or lower depending on your agreement and state rules.
 
 ## Use the Calculator
 

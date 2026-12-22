@@ -119,7 +119,7 @@ A lowball offer is not the end of the conversation. It's the opening move in one
 
 ## Sources & References
 
-- [Insurance Information Institute, How Auto Insurance Claims Work](https://www.iii.org/article/how-auto-insurance-claims-work), Explains insurer claims process and settlement practices
+- [Insurance Information Institute, How Auto Insurance Claims Work](https://www.iii.org/article/understanding-the-insurance-claims-payment-process), Explains insurer claims process and settlement practices
 - [NAIC, Consumer Guide to Auto Insurance](https://content.naic.org/consumer/auto-insurance.htm), State regulator guidance on auto claims and consumer rights
 - [Consumer Financial Protection Bureau, Dealing with Debt Collectors](https://www.consumerfinance.gov/consumer-tools/debt-collection/), Supports context of medical bill pressure on claimants
 

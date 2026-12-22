@@ -97,6 +97,8 @@ Exceptions exist. Punitive damages are taxable. Emotional distress damages that 
 
 Don't take tax guidance from your personal injury attorney unless they're also a tax professional. Consult a CPA or tax attorney about your specific settlement before you file your return.
 
+To track your own claim expenses and documentation while waiting for disbursement, keeping a dedicated folder or spreadsheet for medical records, bills, and correspondence can help you stay organized and spot any discrepancies when the final settlement statement arrives.
+
 ## Sources
 
 - [Centers for Medicare & Medicaid Services](https://www.cms.gov/): Federal agency site with Medicare and Medicaid information, including Medicare Secondary Payer resources
@@ -106,8 +108,6 @@ Don't take tax guidance from your personal injury attorney unless they're also a
 - [National Center for State Courts](https://www.ncsc.org/): Court research and resources supporting state court administration and procedure
 
 ---
-
-To track your own claim expenses and documentation while waiting for disbursement, keeping a dedicated folder or spreadsheet for medical records, bills, and correspondence can help you stay organized and spot any discrepancies when the final settlement statement arrives.
 
 *Photo: [https://kaboompics.com/](https://www.pexels.com/@karola-g) via Pexels*
 

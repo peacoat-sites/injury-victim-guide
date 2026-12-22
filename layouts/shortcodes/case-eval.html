@@ -5,7 +5,7 @@
   </div>
   <div style="padding:20px">
     <div style="margin-bottom:18px;padding:14px 18px;border-radius:12px;background:color-mix(in srgb,var(--accent) 10%,#fff);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);font-size:.93rem;line-height:1.55">
-      <strong>Disclaimer:</strong> This tool provides general educational information. It is <strong>NOT legal advice</strong> and cannot predict legal outcomes. Consult a licensed personal injury attorney for a free case evaluation — most handle cases on contingency (no fee unless you win).
+      <strong>Disclaimer:</strong> This tool provides general educational information. It is <strong>NOT legal advice</strong> and cannot predict legal outcomes. Consult a licensed personal injury attorney for a free case evaluation. Most handle cases on contingency (no fee unless you win).
     </div>
 
     <div id="ce-wizard"></div>
@@ -40,7 +40,7 @@
       opts: [
         {text:'Yes, I have documented medical injuries', score:3, key:'injury_documented'},
         {text:'Yes, but I have not seen a doctor yet', score:2, key:'injury_undocumented'},
-        {text:'No physical injury — only property damage or emotional distress', score:0, key:'no_injury'}
+        {text:'No physical injury, only property damage or emotional distress', score:0, key:'no_injury'}
       ]
     },
     {
@@ -58,10 +58,10 @@
     {
       q: 'Was the other party at fault or negligent?',
       opts: [
-        {text:'Clearly — they violated a law or obvious duty (ran red light, wet floor with no sign, etc.)', score:3, key:'clear_fault'},
-        {text:'Probably — evidence suggests negligence', score:2, key:'probable_fault'},
-        {text:'Uncertain — it is complicated', score:1, key:'unclear_fault'},
-        {text:'Maybe partially — I was partly at fault too', score:1, key:'partial_fault'}
+        {text:'Clearly: they violated a law or obvious duty (ran red light, wet floor with no sign, etc.)', score:3, key:'clear_fault'},
+        {text:'Probably: evidence suggests negligence', score:2, key:'probable_fault'},
+        {text:'Uncertain, it is complicated', score:1, key:'unclear_fault'},
+        {text:'Maybe partially, I was partly at fault too', score:1, key:'partial_fault'}
       ]
     },
     {
@@ -71,13 +71,13 @@
         {text:'6 months to 1 year ago', score:3, key:'6mo_1yr'},
         {text:'1 to 2 years ago', score:2, key:'1_2yr'},
         {text:'2 to 3 years ago', score:1, key:'2_3yr'},
-        {text:'More than 3 years ago — note: statute of limitations may have passed (varies 1–6 years by state and claim type)', score:0, key:'gt3yr'}
+        {text:'More than 3 years ago (the filing deadline may have passed: it runs from 1 to 6 years by state and claim type)', score:0, key:'gt3yr'}
       ]
     },
     {
       q: 'Do you have documentation?',
       opts: [
-        {text:'Yes — medical records, police report, photos, witnesses', score:3, key:'strong_docs'},
+        {text:'Yes: medical records, police report, photos, witnesses', score:3, key:'strong_docs'},
         {text:'Some documentation but gaps', score:2, key:'some_docs'},
         {text:'Little to no documentation', score:1, key:'weak_docs'}
       ]
@@ -111,7 +111,7 @@
       var selected = (answers[current] !== undefined && answers[current].idx === i);
       var bg  = selected ? 'color-mix(in srgb,var(--accent) 15%,#fff)' : 'var(--surface2)';
       var bdr = selected ? 'var(--accent)' : 'var(--border-strong)';
-      html += '<div onclick="ceSelect('+i+')" style="cursor:pointer;padding:12px 16px;border-radius:10px;border:2px solid '+bdr+';background:'+bg+';margin-bottom:9px;font-size:.95rem;color:var(--text);transition:border-color .15s">'+opt.text+'</div>';
+      html += '<button type="button" aria-pressed="'+selected+'" onclick="ceSelect('+i+')" style="display:block;width:100%;text-align:left;font-family:inherit;cursor:pointer;padding:12px 16px;border-radius:10px;border:2px solid '+bdr+';background:'+bg+';margin-bottom:9px;font-size:.95rem;color:var(--text);transition:border-color .15s">'+opt.text+'</button>';
     });
 
     wiz.innerHTML = html;
@@ -141,6 +141,7 @@
     var q = QUESTIONS[current];
     answers[current] = {idx: idx, score: q.opts[idx].score, key: q.opts[idx].key, text: q.opts[idx].text};
     render();
+    var b=document.querySelector('#ce-wizard button[aria-pressed="true"]'); if(b) b.focus();
   };
 
   window.ceNav = function(dir){
@@ -168,7 +169,7 @@
     var level, color, levelDesc;
 
     // Q1 injury
-    if(answers[0].key==='injury_documented'){ strengths.push('Documented medical injuries — a key element of any PI claim.'); }
+    if(answers[0].key==='injury_documented'){ strengths.push('Documented medical injuries, a key element of any PI claim.'); }
     else if(answers[0].key==='injury_undocumented'){ risks.push('You have not yet seen a doctor. Gaps in medical treatment can weaken your claim. See a doctor as soon as possible.'); }
     else { risks.push('No physical injury reported. Personal injury claims typically require a physical injury.'); }
 
@@ -185,8 +186,8 @@
     else if(answers[2].key==='partial_fault'){ risks.push('Shared fault reduces your recovery and, in some states, can bar it entirely if your share is too high.'); }
 
     // Q4 timing
-    if(answers[3].key==='lt6mo'||answers[3].key==='6mo_1yr'){ strengths.push('Recent injury — well within most statutes of limitations.'); }
-    else if(answers[3].key==='1_2yr'){ risks.push('1–2 years have passed. Statutes of limitations vary (commonly 2 years for PI); consult an attorney immediately.'); }
+    if(answers[3].key==='lt6mo'||answers[3].key==='6mo_1yr'){ strengths.push('Recent injury. Most states allow at least 2 years to file, but some, including Kentucky and Tennessee, allow only 1, and claims against a government body can have notice deadlines of a few months. Check your state now.'); }
+    else if(answers[3].key==='1_2yr'){ risks.push('1–2 years have passed. Statutes of limitations vary (commonly 2 years for PI); in 1-year states such as Kentucky and Tennessee the deadline may already have passed. Consult an attorney immediately.'); }
     else if(answers[3].key==='2_3yr'){ risks.push('2–3 years have passed. You may be approaching or past the statute of limitations in many states. Consult an attorney immediately.'); }
     else if(answers[3].key==='gt3yr'){ risks.push('More than 3 years have passed. The statute of limitations may have expired in your state. An attorney can evaluate tolling exceptions, but time is critical.'); }
 
@@ -195,9 +196,15 @@
     else if(answers[4].key==='some_docs'){ risks.push('Incomplete documentation. Work with an attorney to gather additional evidence while it is still available.'); }
     else { risks.push('Little documentation makes proving damages and liability significantly harder. An attorney can guide evidence-gathering.'); }
 
-    if(total >= 12){
+    var noInjury = answers[0].key==='no_injury', late = answers[3].key==='gt3yr', maybeLate = answers[3].key==='2_3yr';
+    if(noInjury || late){
+      level = 'Difficult'; color = '#dc2626';
+      levelDesc = noInjury && late ? 'You reported no physical injury, and more than 3 years have passed. Either one can stop a personal injury claim, whatever your other answers are.'
+        : noInjury ? 'You reported no physical injury. Without one, a personal injury claim is usually not available, although a property damage claim may be.'
+        : 'More than 3 years have passed, so the filing deadline has probably expired in most states. A few exceptions can extend it, which is the first thing to ask an attorney about.';
+    } else if(total >= 12 && !maybeLate){
       level = 'Strong'; color = '#16a34a';
-      levelDesc = 'Your situation shows strong indicators for a personal injury claim. You have documented injuries, clear fault evidence, and timely action.';
+      levelDesc = 'Your answers line up with what a personal injury claim usually needs: '+[answers[0].key==='injury_documented'?'documented injuries':'an injury',answers[2].key==='clear_fault'?'clear fault':'some evidence of fault',answers[4].key==='strong_docs'?'good records':'some records'].join(', ')+', and time that has probably not run out. It does not mean a claim will succeed.';
     } else if(total >= 8){
       level = 'Moderate'; color = 'var(--accent)';
       levelDesc = 'Your situation shows moderate indicators. There are real elements of a potential claim, but some factors may complicate or limit recovery.';
@@ -242,7 +249,7 @@
     }
 
     html += '<div style="padding:16px 18px;border-radius:12px;background:color-mix(in srgb,var(--accent) 10%,#fff);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);font-size:.95rem;line-height:1.55">'
-      +'<strong>Get a free case evaluation.</strong> Most personal injury attorneys work on contingency — you pay nothing unless they win. A free consultation costs you nothing and can clarify your rights, the actual statute of limitations in your state, and the realistic value of your claim.'
+      +'<strong>Get a free case evaluation.</strong> Most personal injury attorneys work on contingency, so you pay a fee only if they win. A free consultation costs you nothing and can clarify your rights, the actual statute of limitations in your state, and the realistic value of your claim.'
       +'</div>';
 
     html += '<p style="margin:12px 0 0;font-size:12px;color:var(--stone)">This tool provides general educational information only. It is NOT legal advice and cannot predict legal outcomes. Consult a licensed personal injury attorney for advice on your specific situation.</p>';

@@ -11,9 +11,9 @@ faqs:
   - q: "What are non-economic damages?"
     a: "Non-economic damages compensate for harms that can't be precisely measured in dollars, pain and suffering, emotional distress, loss of consortium, disfigurement, and reduced quality of life."
   - q: "Which states cap non-economic damages?"
-    a: "About 30 states have some form of non-economic damage cap, though most apply only to medical malpractice cases. A smaller number, including Colorado, Ohio, and Tennessee, cap non-economic damages in all personal injury cases."
+    a: "In our December 2026 table, 28 states limit damages in at least some cases, and 20 of them only in medical malpractice. The other 8, including Colorado, Maryland, Ohio, and Tennessee, also cap non-economic damages in general injury cases."
   - q: "Can a state cap be unconstitutional?"
-    a: "Yes. Courts in several states, including Illinois, Florida, Georgia, Montana, and Washington, have struck down damage caps as violations of the state constitution's right to trial by jury or equal protection guarantees."
+    a: "Yes. Courts in several states, including Illinois, Florida, Georgia, Kansas, Oklahoma, and Washington, have struck down damage caps as violations of the state constitution's right to trial by jury or equal protection guarantees."
   - q: "Do damage caps affect my settlement?"
     a: "Caps directly limit jury awards at trial. In settlement negotiations, they also affect leverage, if a defendant knows a cap limits a plaintiff's maximum trial recovery, they negotiate accordingly."
 image: "/img/heroes/6077326.jpg"
@@ -46,7 +46,7 @@ State cap laws vary along several dimensions:
 
 Even when a case settles before trial, damage caps matter. Insurance defense attorneys know exactly what a plaintiff's maximum trial recovery would be after any applicable cap. That ceiling becomes their ceiling in negotiations.
 
-If your state caps med mal non-economic damages at $350,000, for example, the insurer knows a jury cannot award you more than that for pain and suffering, so they will not offer more in settlement, no matter how catastrophic your injury.
+If your state caps med mal non-economic damages at $500,000, for example, the insurer knows a jury cannot award you more than that for pain and suffering, so they will not offer more in settlement, no matter how catastrophic your injury.
 
 This is one reason why knowing your state's law from day one is essential. An experienced personal injury attorney, particularly one who handles med mal cases in your jurisdiction, will factor the cap into your case strategy from the start, including whether to pursue punitive damages (generally uncapped), economic damages more aggressively, or other theories of liability.
 
@@ -54,6 +54,6 @@ See our [personal injury settlement calculator](/personal-injury-settlement-calc
 
 ## Verify Current Law With an Attorney
 
-Laws change. Legislatures amend caps, courts strike them down, and new statutory exceptions emerge. The table above reflects 2024 information and is provided for general educational purposes only, not as legal advice. Always confirm current law with a licensed personal injury attorney in your state before making any decisions about your case.
+Laws change. Legislatures amend caps, courts strike them down, and new statutory exceptions emerge. The table above was checked in December 2026, mainly against the [American Medical Association's chart of state damage limits](https://ama-assn.org/system/files/mlr-state-laws-chart-I.pdf), [Idaho's published schedule](https://iic.idaho.gov/wp-content/uploads/2026/06/Benefits-Non-economic-caps-effective-07_01_26.pdf) and [Montana's 2025 law](https://archive.legmt.gov/content/Sessions/69th/Contractor_index/CH0034.pdf). It is for general education, not legal advice. Always confirm current law with a licensed personal injury attorney in your state before making any decisions about your case.
 
 *This content does not constitute legal advice and does not create an attorney-client relationship.*

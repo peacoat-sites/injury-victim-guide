@@ -121,14 +121,12 @@ The scenario described in the opening of this article reflects a pattern that pl
 
 ---
 
-## Sources
-
-- [Bijen Amatya](https://www.pexels.com/@bijenamatya)
-- [Motor Carrier Safety Planner: Property Carriers (387, Subpart A)](https://csa.fmcsa.dot.gov/safetyplanner/MyFiles/SubSections.aspx?ch=21&sec=60&sub=119): Lists $750,000 minimum for nonhazardous property carriers under 49 CFR 387.9.
-- [ELD Rule Frequently Asked Questions](https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/docs/ELD_Rule_Frequently_Asked_Questions.pdf): Carriers must retain ELD RODS data for six months.
----
 The liability and claim principles here draw on authoritative legal and industry references:
 - [Cornell Legal Information Institute: Damages](https://www.law.cornell.edu/wex/damages)
 - [Insurance Information Institute](https://www.iii.org/)
 - [Cornell Legal Information Institute: Tort](https://www.law.cornell.edu/wex/tort)
 
+## Sources
+
+- [Motor Carrier Safety Planner: Property Carriers (387, Subpart A)](https://csa.fmcsa.dot.gov/safetyplanner/MyFiles/SubSections.aspx?ch=21&sec=60&sub=119): Lists $750,000 minimum for nonhazardous property carriers under 49 CFR 387.9.
+- [ELD Rule Frequently Asked Questions](https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/docs/ELD_Rule_Frequently_Asked_Questions.pdf): Carriers must retain ELD RODS data for six months.

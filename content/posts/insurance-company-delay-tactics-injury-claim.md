@@ -98,5 +98,5 @@ Dealing with a delayed injury claim is genuinely exhausting. The frustration you
 
 ## Sources & References
 
-- [III, How to File an Insurance Claim](https://www.iii.org/article/how-file-insurance-claim), covers claims process and consumer expectations
+- [III, How to File an Insurance Claim](https://www.iii.org/article/understanding-the-insurance-claims-payment-process), covers claims process and consumer expectations
 - [FTC, Consumer Information](https://consumer.ftc.gov/), federal consumer protection guidance on dealing with companies

@@ -139,12 +139,6 @@ The decision between settling and pursuing a lawsuit isn't about which path is i
 
 ---
 
-## Sources
-
-- [SHOX ART](https://www.pexels.com/@shox)
-
----
-
 ## Sources and References
 
 The legal process described here follows established references from law and government:

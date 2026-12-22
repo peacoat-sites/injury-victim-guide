@@ -106,12 +106,6 @@ Start requesting records before you think you need them. That's the single most 
 
 ---
 
-## Sources
-
-- [RDNE Stock project](https://www.pexels.com/@rdne)
-
----
-
 ## Sources and References
 
 Guidance on records and evidence here draws on authoritative legal references:

@@ -140,7 +140,7 @@ The gap between what an insurance company offers and what you're actually owed d
 ## Sources & References
 
 - [NAIC, Understanding Auto Insurance](https://content.naic.org/consumer/auto-insurance.htm), Explains how auto claims and settlements work
-- [III, How Auto Insurance Claims Work](https://www.iii.org/article/how-does-the-auto-insurance-claims-process-work), Details claims process and settlement factors
+- [III, How Auto Insurance Claims Work](https://www.iii.org/article/understanding-the-insurance-claims-payment-process), Details claims process and settlement factors
 - [CFPB, Insurance basics](https://www.consumerfinance.gov/consumer-tools/), Consumer financial protection guidance on insurance
 
 *Photo: [Jakub Zerdzicki](https://www.pexels.com/@jakubzerdzicki) via Pexels*

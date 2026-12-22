@@ -1,0 +1,41 @@
+{
+  "title": "Federal medical malpractice payments by size",
+  "as_of": "Fiscal years 2022 to 2026",
+  "source": "U.S. Treasury, Judgment Fund",
+  "source_url": "https://fiscaldata.treasury.gov/datasets/judgment-fund-report-to-congress/judgment-fund-annual-report-to-congress",
+  "bars": {
+    "title": "Paid federal malpractice claims by total payment",
+    "items": [
+      {
+        "label": "Under $25,000",
+        "value": 14.0,
+        "display": "14.0%"
+      },
+      {
+        "label": "$25,000-$99,999",
+        "value": 22.4,
+        "display": "22.4%"
+      },
+      {
+        "label": "$100,000-$249,999",
+        "value": 23.5,
+        "display": "23.5%"
+      },
+      {
+        "label": "$250,000-$499,999",
+        "value": 20.4,
+        "display": "20.4%"
+      },
+      {
+        "label": "$500,000-$999,999",
+        "value": 13.3,
+        "display": "13.3%"
+      },
+      {
+        "label": "$1 million or more",
+        "value": 6.3,
+        "display": "6.3%"
+      }
+    ]
+  }
+}

@@ -98,12 +98,6 @@ Avoid sending all your photos to the insurance company immediately. I understand
 
 ---
 
-## Sources
-
-- [Rui Dias](https://www.pexels.com/@rui-dias-469842)
-
----
-
 ## Sources and References
 
 Guidance on records and evidence here draws on authoritative legal references:

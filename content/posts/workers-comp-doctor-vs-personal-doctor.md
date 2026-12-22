@@ -105,6 +105,8 @@ Write down: date, pain level on a 1-10 scale, specific limitations (couldn't gri
 
 ---
 
+The rules around employer-directed medical care and your right to see a personal physician vary by state and can change when legislatures or agencies update them. If you're not sure what your state allows, a free consultation with a workers' comp attorney in your state is worth an hour of your time before you make any decisions about your care. Not because you're planning to sue anyone, but because understanding the rules before you break them accidentally is the simplest form of self-protection available to you.
+
 ## Sources
 
 - [National Academy of Social Insurance (NASI)](https://www.nasi.org/): Annual workers' compensation data including claim volumes and benefit statistics.
@@ -114,8 +116,6 @@ Write down: date, pain level on a 1-10 scale, specific limitations (couldn't gri
 - [American Bar Association Public Education Resources](https://www.americanbar.org/groups/public_education/): State-specific overviews of injured worker rights within workers' compensation frameworks.
 
 ---
-
-The rules around employer-directed medical care and your right to see a personal physician vary by state and can change when legislatures or agencies update them. If you're not sure what your state allows, a free consultation with a workers' comp attorney in your state is worth an hour of your time before you make any decisions about your care. Not because you're planning to sue anyone, but because understanding the rules before you break them accidentally is the simplest form of self-protection available to you.
 
 *Photo: [Pavel Danilyuk](https://www.pexels.com/@pavel-danilyuk) via Pexels*
 

@@ -97,7 +97,7 @@ Your broken bone claim is only as strong as the evidence supporting it. The adju
 ## Sources & References
 
 - [NAIC, Understanding Auto Insurance](https://content.naic.org/consumer/auto-insurance.htm), explains liability coverage and claims process basics
-- [III, How Auto Insurance Claims Work](https://www.iii.org/article/how-auto-insurance-claims-work), covers settlement process and what insurers evaluate
+- [III, How Auto Insurance Claims Work](https://www.iii.org/article/understanding-the-insurance-claims-payment-process), covers settlement process and what insurers evaluate
 - [Nolo, Personal Injury Settlements](https://www.nolo.com/legal-encyclopedia/personal-injury), explains factors affecting injury settlement values
 
 *Photo: [Tima Miroshnichenko](https://www.pexels.com/@tima-miroshnichenko) via Pexels*
