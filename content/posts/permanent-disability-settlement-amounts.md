@@ -56,7 +56,7 @@ That weekly figure doesn't tell you how many weeks are paid. Ask the Workers' Co
 
 ### Florida
 
-Permanent total disability is limited to certain people. Some injuries, including certain amputations, severe paralysis and severe brain injuries, are presumed to qualify unless the employer or insurer shows you can do at least sedentary work within 50 miles of home. With other injuries, you have to prove you can't.
+Permanent total disability is limited to certain people. Some injuries, including certain [amputations](/amputation-injury-settlement-amount/), severe paralysis and [severe brain injuries](/average-settlement-for-traumatic-brain-injury/), are presumed to qualify unless the employer or insurer shows you can do at least sedentary work within 50 miles of home. With other injuries, you have to prove you can't.
 
 As an example, someone with a $900 average weekly wage would get about $600 a week, if that's within the state maximum. These benefits generally stop at age 75, with exceptions.
 

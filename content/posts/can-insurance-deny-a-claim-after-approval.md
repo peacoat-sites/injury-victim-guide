@@ -105,7 +105,7 @@ Stay calm and move in order.
 
 **Step 5: Escalate externally.** Health plans typically offer an independent external review after the internal appeal. For other claims, file a complaint with your state department of insurance. It's free, and insurers must respond.
 
-**Step 6: Talk to a lawyer** if significant money is involved, you suspect bad faith, or fraud has been alleged. Many personal injury lawyers offer free consultations. Not a bad idea to do this earlier if the denial involves accusations about you.
+**Step 6: Talk to a lawyer** if significant money is involved, you suspect bad faith, or fraud has been alleged. Many [personal injury lawyers](/how-to-choose-the-best-personal-injury-lawyer-near-me/) offer free consultations. Not a bad idea to do this earlier if the denial involves accusations about you.
 
 **Who shouldn't wait:** if fraud or misrepresentation is alleged, don't give another recorded statement or sign anything before getting legal advice.
 

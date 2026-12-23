@@ -49,7 +49,7 @@ The same records show the conditions around these crashes:
 | Posted speed limit of 40 mph or more | 60% |
 | A driver left the scene | 21% |
 
-These are deaths, so they lean toward high-speed roads and night riding. Crashes that cause a broken wrist or a concussion will follow a different mix.
+These are deaths, so they lean toward high-speed roads and night riding. Crashes that cause a [broken wrist](/broken-bone-injury-settlement-average/) or a concussion will follow a different mix.
 
 ## The Fault Argument to Expect, and What Answers It
 

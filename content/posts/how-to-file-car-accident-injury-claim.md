@@ -115,6 +115,18 @@ It depends on things to confirm for your own policy and state. Ask your agent ho
 
 If your own insurer keeps stalling or denies the claim without a clear reason, learn what may count as [insurance bad faith](/bad-faith-insurance-claim-explained/) in your state, and keep every letter and call note.
 
+## Guides for specific types of crash
+
+The steps above apply to most crashes. These guides cover what's different about each type:
+
+- [Rear-end crashes](/rear-end-accident-injury-settlement/)
+- [T-bone crashes](/t-bone-accident-injury-compensation/)
+- [Truck crashes](/truck-accident-injury-settlement/)
+- [Motorcycle crashes](/motorcycle-accident-injury-claim/)
+- [Bicycle crashes](/bicycle-accident-injury-settlement/)
+- [Crashes with a drunk driver](/drunk-driver-accident-injury-lawsuit/)
+- [Crashes with a robotaxi](/hit-by-a-robotaxi-how-to-file-an-injury-claim-against-an-av-company/)
+
 ## Sources
 
 - [Insurance Information Institute, how to file an auto insurance claim](https://www.iii.org/article/how-to-file-an-auto-insurance-claim)

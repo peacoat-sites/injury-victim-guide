@@ -36,7 +36,7 @@ The percentage often depends on how far the case goes. A claim that settles earl
 
 ## Florida's fee limits by stage and amount
 
-Florida is one state that publishes a [schedule of contingency fee limits](https://www.floridabar.org/public/consumer/pamphlet003/) for injury and property damage cases caused by another party's wrongful conduct, such as car crashes and defective products. These are Florida's rules only.
+Florida is one state that publishes a [schedule of contingency fee limits](https://www.floridabar.org/public/consumer/pamphlet003/) for injury and property damage cases caused by another party's wrongful conduct, such as car crashes and [defective products](/defective-product-injury-claim/). These are Florida's rules only.
 
 ![Three separate stacks of plain smooth coins, one tall, one medium and one short, beside a wooden gavel](/img/heroes/z2-how-much-does-personal-injury-lawyer-cost.jpg)
 

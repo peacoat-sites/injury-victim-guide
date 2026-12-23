@@ -26,7 +26,7 @@ lastmod: 2026-12-22T22:00:00Z
 
 Choose a lawyer who is licensed where your claim would be filed, regularly handles injury cases like yours, and explains clearly who will do the work and on what terms. Get a few names, check each one with the state bar, and compare their answers before you sign.
 
-Start soon. The time to file an injury claim [can be very short](https://www.nycbar.org/get-legal-help/article/personal-injury-and-accidents/), so check the [filing deadline in your state](/personal-injury-statute-of-limitations-by-state/) while you search. If you're still deciding whether you need representation at all, see [when a personal injury lawyer is worth it](/when-to-hire-a-personal-injury-lawyer/).
+Start soon. The time to [file an injury claim](/how-to-file-car-accident-injury-claim/) [can be very short](https://www.nycbar.org/get-legal-help/article/personal-injury-and-accidents/), so check the [filing deadline in your state](/personal-injury-statute-of-limitations-by-state/) while you search. If you're still deciding whether you need representation at all, see [when a personal injury lawyer is worth it](/when-to-hire-a-personal-injury-lawyer/).
 
 ## Where to find names
 

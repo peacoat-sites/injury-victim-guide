@@ -90,7 +90,7 @@ State rules on lost or withheld evidence may differ. Ask a lawyer before you del
 3. **Stop automatic deletion.** Look for disappearing messages or auto-delete features, including in direct messages, and switch them off.
 4. **Talk to family and close friends.** Ask them not to post photos of you, tag you or discuss the accident online. Don't ask them to erase what's already posted.
 5. **Be careful with new contacts.** Don't accept requests from people you don't know, and don't discuss your case in messages.
-6. **List what exists.** Write down accounts, relevant posts, tagged photos and fitness apps, with dates. Give the list to your lawyer, including anything that worries you.
+6. **List what exists.** Write down accounts, relevant posts, tagged photos and [fitness apps](/how-insurers-use-fitness-trackers-and-smart-devices-against-your-claim/), with dates. Give the list to your lawyer, including anything that worries you.
 
 If you don't have a lawyer and a post is already being raised against you, or you've received a formal request for your accounts, that's a good time to look at [when to hire one](/when-to-hire-a-personal-injury-lawyer/).
 

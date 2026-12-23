@@ -82,7 +82,7 @@ Washington's [unfair claims settlement rule](https://app.leg.wa.gov/wac/default.
 - Asking for documents and then asking again for substantially the same information
 - Failing to promptly explain the basis for a denial or compromise offer
 
-California has [its own claim handling standards](https://www.law.cornell.edu/regulations/california/10-CCR-2695.7). Insurers generally must accept or deny a claim within 40 days after receiving proof of it. If they need more time, they must say so in writing and update the claimant every 30 days. They also may not make unreasonably low offers.
+California has [its own claim handling standards](https://www.law.cornell.edu/regulations/california/10-CCR-2695.7). Insurers generally must accept or [deny a claim](/can-insurance-deny-a-claim-after-approval/) within 40 days after receiving proof of it. If they need more time, they must say so in writing and update the claimant every 30 days. They also may not make unreasonably low offers.
 
 A rule violation doesn't automatically give you the right to sue. That depends on your state's law.
 

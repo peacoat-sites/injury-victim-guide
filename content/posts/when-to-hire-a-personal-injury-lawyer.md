@@ -45,6 +45,7 @@ Some cases have their own rules:
 
 - **Death.** In New York, for example, only a court-appointed personal representative [can pursue a wrongful death claim](https://www.nycbar.org/get-legal-help/article/personal-injury-and-accidents/). See how [wrongful death claims](/wrongful-death-personal-injury-claim/) work.
 - **Injury at work.** You may have a [workers' comp claim](/workers-compensation-claim-process/) and sometimes a separate claim against another person or business. A lawyer can tell you whether both apply.
+- **Dog bite.** Who pays can depend on the owner's insurance and your state's rules. See [who pays for a dog bite injury](/how-to-file-a-dog-bite-injury-claim/).
 - **Car crash in a no-fault state.** Your first source of payment may be different. New York's no-fault coverage pays medical costs and lost wages [up to $50,000](https://www.nycbar.org/get-legal-help/article/personal-injury-and-accidents/) regardless of fault, while pain and suffering requires further legal action. Check how [no-fault rules](/no-fault-car-insurance-states-explained/) work where you live.
 
 ## When to make the call

@@ -84,6 +84,8 @@ Your own evidence matters too, including the shoes you wore. Here's [how to docu
 
 Before giving the property's insurer a detailed account, review [what to say to an adjuster](/what-to-say-to-an-insurance-adjuster-after-an-accident/).
 
+What the claim may be worth depends on your injury and proof. Here's [what affects slip and fall settlement amounts](/slip-and-fall-settlement-amounts/).
+
 ## Falls on public property
 
 A fall at a city building, public school or county facility can follow separate rules. You may have to file a written claim with the right agency before you can sue.

@@ -62,6 +62,8 @@ Whiplash symptoms may take at least 12 hours to appear, and sometimes a few days
 
 A clean scan at the first visit doesn't always settle things. The same review notes that whiplash often doesn't show on imaging early on, and some ligament and bone injuries can be missed at first. Go back if you're not improving.
 
+For more on the common ones, see the guides to [back pain that starts later](/back-pain-weeks-after-a-car-accident/), [delayed knee pain](/delayed-knee-pain-after-a-car-accident/) and [neck pain that isn't going away](/neck-pain-after-car-accident-not-going-away/).
+
 ## Stress, mood and sleep changes count too
 
 Tell your provider if you're having nightmares, trouble sleeping, fear of driving, anxiety, irritability or low mood since the crash. Irritability and sleep changes can also come with a brain injury, so don't assume it's only stress.

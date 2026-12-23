@@ -104,7 +104,7 @@ Tell your doctor and your attorney about earlier back trouble. An insurer that f
 
 An offer is easier to judge once treatment has ended or your doctor says your condition is stable. Add up past bills, likely future care, lost income, and any amount your health plan must be repaid. Compare the total with the offer after fees, then consider pain and lasting limits.
 
-A mild strain with a full recovery may not need a lawyer. Disc injuries, surgery, permanent limits, and disputes over an old condition usually justify at least one consultation, because the medical opinion on cause is likely to decide the case.
+A mild strain with a full recovery may not [need a lawyer](/do-i-need-lawyer-for-car-accident/). Disc injuries, surgery, permanent limits, and disputes over an old condition usually justify at least one consultation, because the medical opinion on cause is likely to decide the case.
 
 ---
 

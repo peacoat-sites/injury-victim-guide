@@ -111,7 +111,7 @@ Log prescriptions, braces or crutches, parking, travel to appointments and help 
 
 Ask each provider's records department for visit notes, test results, imaging reports and itemized bills. Put the request in writing, give the date range and ask about the fee and turnaround. Read what you get. If something is wrong or missing, ask the provider how to request a correction.
 
-Some settings have specific rules. A nursing home covered by federal resident rights rules must [give a resident access to records](https://www.ecfr.gov/current/title-42/section-483.10) within 24 hours of a request, excluding weekends and holidays. Copies require 2 working days' notice and may carry a cost-based fee.
+Some settings have specific rules. A [nursing home](/nursing-home-abuse-personal-injury-claim/) covered by federal resident rights rules must [give a resident access to records](https://www.ecfr.gov/current/title-42/section-483.10) within 24 hours of a request, excluding weekends and holidays. Copies require 2 working days' notice and may carry a cost-based fee.
 
 For a police report, contact the department that responded with the date, location and report number.
 

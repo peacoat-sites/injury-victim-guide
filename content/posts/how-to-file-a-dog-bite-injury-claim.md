@@ -41,7 +41,7 @@ Ask the owner for their name, address, insurer, policy number and the dog's rabi
 Then work through these steps:
 
 1. Notify the owner in writing of the date, place and injury, and ask them to report it to their insurer.
-2. Contact the insurer yourself if you have its name. Ask for a claim number and the adjuster's contact details.
+2. Contact the insurer yourself if you have its name. Ask for a claim number and the [adjuster](/insurance-adjuster-tactics-to-watch-out-for/)'s contact details.
 3. Ask whether the policy covers this dog and what the liability limit is.
 4. Send records as you get them: the animal control report, photos, medical bills and proof of missed work.
 5. Before giving a recorded account, read about [what to say to an insurance adjuster](/what-to-say-to-an-insurance-adjuster-after-an-accident/).
