@@ -76,7 +76,7 @@ Note that "walking away" is a legitimate choice. It's not always a failure.
 2. **Report it.** Animal control or local police. This creates an official record, and it may trigger a quarantine check on rabies status.
 3. **Photograph everything.** Wounds, torn clothing, the scene, and the dog if you can do so safely. Keep photographing as scars change.
 4. **Get the owner's details.** Name, address, and homeowner's or renter's insurer, plus the dog's vaccination information. Collect witness contacts.
-5. **Keep a simple log.** Pain, missed work, sleep trouble, anxiety. A [injury documentation journal](https://www.amazon.com/s?k=injury+documentation+journal) can help; the site may earn a commission if you buy through that link.
+5. **Keep a simple log.** Pain, missed work, sleep trouble, anxiety. An [injury documentation journal](https://www.amazon.com/s?k=injury+documentation+journal) can help; the site may earn a commission if you buy through that link.
 6. **Be careful with the insurer.** You can give basic facts, but think hard before giving a recorded statement or signing broad medical releases. And don't accept a first offer while you're still treating.
 {{< /ib >}}
 
