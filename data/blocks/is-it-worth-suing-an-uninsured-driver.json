@@ -1,0 +1,19 @@
+{
+ "steps": {
+  "title": "Handle a claim against an uninsured driver",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Get care and keep records",
+   "",
+   "Notify your insurer promptly",
+   "Read your policy sections",
+   "",
+   "Research the driver's assets lawfully",
+   "Decide your path"
+  ],
+  "watch": {
+   "5": "Your filing deadline keeps running while you negotiate with anyone, so look it up early.",
+   "4": "Some require you to avoid settling with the at-fault driver without the insurer's consent, because that can damage the company's right to recover from that driver."
+  }
+ }
+}
