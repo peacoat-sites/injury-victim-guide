@@ -68,7 +68,7 @@ Suing makes sense in a few situations:
 
 - **They have steady employment.** Wage garnishment can produce payments over time, subject to state limits.
 - **They own a home or other property.** A judgment can become a lien, which means it attaches to the property and typically must be paid when it's sold or refinanced.
-- **They were working at the time.** If the driver was on the job, the employer may be legally responsible, and an employer or its commercial policy is a far better target. Delivery, rideshare, and company vehicles are the usual examples.
+- **They were working at the time.** If the driver was on the job, the employer may be legally responsible, and an employer or its commercial policy is a far better target. Delivery and company vehicles are the usual examples. Rideshare drivers are often contractors, so ask whether the rideshare company's insurance covered the trip.
 - **Your losses exceed your UM limits.** Some people pursue the driver for the remainder, though collection still depends on assets.
 - **The vehicle's owner is someone else.** Some states hold owners responsible when they let an uninsured person drive, and the owner may have coverage.
 
@@ -112,16 +112,15 @@ If your only loss is car damage or a modest amount, small claims court can be a 
 
 For minor injuries that resolved quickly, many people handle a UM or MedPay claim themselves. For significant injuries, disputed fault, surgery, or lost work, a consultation is worth it, since the insurer on the other side is your own and the policy language matters. Many personal injury attorneys offer free consultations and work on contingency, meaning they're paid a percentage of what you recover. Ask about the fee percentage and whether case costs come out before or after it.
 
-For general background on how injury claims work, [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury) are a reasonable place to read up. To see roughly how claims get valued, the site's [Settlement Calculator](/personal-injury-settlement-calculator/) can give you a ballpark, and a journal or claim workbook can help you track symptoms, bills, and missed work (we may earn a commission on some product links).
+For general background on how injury claims work, [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury) are a reasonable place to read up. To see roughly how claims get valued, the site's [Settlement Calculator](/personal-injury-settlement-calculator/) can give you a ballpark. Keep a simple log of symptoms, bills, and missed work as you go.
 
 This is general information, not legal advice. State rules vary enough that a short conversation with a local attorney can save you real money.
 
 ## Sources
 
-- [Insurance Information Institute (III)](https://www.iii.org): Consumer explainers on uninsured and underinsured motorist coverage.
+- [Insurance Information Institute: uninsured motorist coverage](https://www.iii.org/article/protect-yourself-against-uninsured-motorists): What UM, UMPD and UIM coverage each pay for.
 - [National Association of Insurance Commissioners (NAIC)](https://content.naic.org): Consumer resources on auto insurance and links to state insurance regulators.
 - [Nolo, Personal Injury Legal Encyclopedia](https://www.nolo.com/legal-encyclopedia/personal-injury): Plain-English articles on injury claims and collecting judgments.
-- [CDC WISQARS](https://www.cdc.gov/injury/wisqars/): Federal injury data and statistics.
 
 
 ---
