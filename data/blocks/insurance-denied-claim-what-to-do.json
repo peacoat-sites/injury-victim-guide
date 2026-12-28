@@ -1,0 +1,19 @@
+{
+ "steps": {
+  "title": "Appeal a denied claim",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "1": "People accept a phone denial and never get paper",
+   "2": "They miss the deadline because the letter sat in a pile",
+   "5": "They send an emotional narrative with no evidence"
+  }
+ }
+}
