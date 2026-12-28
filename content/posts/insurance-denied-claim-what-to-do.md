@@ -12,7 +12,7 @@ author_slug: "stephen-brenish"
 author_title: "Publisher (not an attorney)"
 author_bio: "Stephen Brenish publishes Injury Victim Guide, which gathers insights from reputable sources such as state statutes, court rules, federal agencies and established legal references. Stephen is not an attorney or a medical professional. Articles are drafted with AI tools from those sources and pass an automated accuracy check; the process is explained in our editorial standards."
 slug: "insurance-denied-claim-what-to-do"
-affiliate_disclosure: true
+affiliate_disclosure: false
 faqs:
   - q: "Can I appeal a denied injury claim from the other driver's insurance?"
     a: "There's usually no formal appeal. You can send new evidence and ask for reconsideration, escalate to a supervisor, file a regulator complaint, or file a lawsuit within your state's deadline."
@@ -77,7 +77,7 @@ That's why evidence matters so much here: photos, the police report, witness con
 
 ## Build the file the insurer doesn't want to argue with
 
-A decent file wins more denials than a clever argument. Keep a running log of symptoms, treatment, missed work, and out-of-pocket costs. A simple notebook works, and a dedicated injury journal or claim organizer (some are sold on Amazon; the site may earn a commission if you buy through links) can keep things tidy. Medical records matter most. Gaps in treatment are what insurers point to when they say you weren't really hurt, so if you stopped care for a real reason such as cost, transportation, or a provider backlog, write that down.
+A decent file wins more denials than a clever argument. Keep a running log of symptoms, treatment, missed work, and out-of-pocket costs. A simple notebook works. Medical records matter most. Gaps in treatment are what insurers point to when they say you weren't really hurt, so if you stopped care for a real reason such as cost, transportation, or a provider backlog, write that down.
 
 The [Insurance Information Institute](https://www.iii.org/) publishes plain-language explanations of how claims and policies work, and [Nolo's personal injury resources](https://www.nolo.com/legal-encyclopedia/personal-injury) are a good place to read up on how fault, damages, and claim disputes generally fit together before you talk to anyone.
 
@@ -85,7 +85,7 @@ The [Insurance Information Institute](https://www.iii.org/) publishes plain-lang
 
 Not every denial needs one. If the fix is a resubmitted billing code, handle it yourself. Do consider a consultation if the injuries are significant, the insurer is disputing coverage or fault, the denial cites a policy exclusion you don't understand, or you suspect [bad faith](/bad-faith-insurance-claim-explained/), meaning the insurer isn't handling the claim honestly or promptly. Many personal injury attorneys offer free initial consultations, and many work on contingency, so ask about fees up front. This article is general information, not legal advice, and a licensed attorney in your state can tell you what actually applies to you.
 
-Deadlines deserve a separate warning. Apart from the insurer's appeal window, there's a legal statute of limitations for filing a lawsuit, and the appeal process does not pause it. Check yours on the [Filing Deadlines by State](/personal-injury-statute-of-limitations-by-state/) page. Spending eight months on appeals and then discovering the lawsuit window closed is a painful, avoidable mistake.
+Deadlines deserve a separate warning. Apart from the insurer's appeal window, there's a legal statute of limitations for filing a lawsuit. Don't assume an appeal or ongoing talks with the insurer pause it. Check yours on the [Filing Deadlines by State](/personal-injury-statute-of-limitations-by-state/) page. Spending eight months on appeals and then discovering the lawsuit window closed is a painful, avoidable mistake.
 
 ## Complaints and outside pressure
 
