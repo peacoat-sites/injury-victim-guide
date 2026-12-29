@@ -2,7 +2,7 @@
 title: "When to Sue After a Car Accident: Weighing Your Options"
 date: 2026-12-29T20:09:28.284064+00:00
 draft: false
-description: "Learn when filing a lawsuit makes financial sense after a car accident, including settlement thresholds and factors that affect your decision."
+description: "When a car accident claim is worth a lawsuit: injuries, fault, insurance limits and what you keep after fees, with a worked example and your next steps."
 image: "/img/heroes/g-is-it-worth-suing-after-a-car-accident.jpg"
 image_alt: ""
 categories: ["Car Accidents"]
@@ -17,13 +17,13 @@ faqs:
   - q: "How much does it cost to sue after a car accident?"
     a: "Many personal injury lawyers take cases on contingency, so you pay no fee upfront and they take a percentage of any recovery. Ask about case expenses separately, since those may come out of your share."
   - q: "Can I sue if I was partly at fault?"
-    a: "Often yes, though your recovery is usually reduced by your share of blame. A few states bar recovery if you're mostly or equally at fault, so the rule in your state matters."
+    a: "Often yes, though your recovery is usually reduced by your share of blame. Most states cut you off once you're about half at fault, and four states plus Washington, D.C. can bar recovery for almost any fault, so your state's rule matters."
   - q: "Will my case go to trial?"
     a: "Probably not. Most injury claims settle through negotiation, sometimes after a lawsuit is filed. A lawyer should still prepare as if trial is possible."
   - q: "Should I accept the insurer's first offer?"
     a: "Be cautious, especially if you're still treating. A first offer is a starting point, and accepting it usually means giving up any further claim."
   - q: "What if the other driver has no insurance?"
-    a: "Check your own policy for uninsured or underinsured motorist coverage. It may pay what the at-fault driver can't, though terms and limits vary, so read your policy or ask your insurer. This article is general information, not legal advice. A licensed attorney in your state can tell you how these rules apply to your situation."
+    a: "Check your own policy for uninsured or underinsured motorist coverage. It may pay what the at-fault driver can't, though terms and limits vary, so read your policy or ask your insurer."
 ---
 
 Most car accident claims never see a courtroom. That's the first thing to untangle, because "suing" and "making an insurance claim" get used as if they're the same thing, and they aren't. For most people the real question is whether to hire a lawyer and push a claim hard, and whether to file a lawsuit only if the insurer won't pay fairly.
@@ -42,9 +42,9 @@ Filing suit changes the dynamic. The insurer has to assign a defense lawyer, and
 
 Four things drive the answer, roughly in this order.
 
-**Injury and treatment.** Adjusters value claims largely from documented medical care. The [Insurance Information Institute](https://www.iii.org/) explains that bodily injury liability coverage pays for the other party's medical costs and related losses, which is why records matter so much. Gaps in treatment, or no treatment at all, drag the value down fast.
+**Injury and treatment.** Adjusters value claims largely from documented medical care. The at-fault driver's [bodily injury liability coverage](https://www.iii.org/article/auto-insurance-basics-understanding-your-coverage) is what pays for injuries that driver caused, and the insurer wants records before it pays. Gaps in treatment, or no treatment at all, drag the value down fast.
 
-**Fault.** If the other driver clearly ran the light or rear-ended you, the case is simpler. If fault is shared, most states reduce your recovery by your percentage of blame, and a few bar recovery entirely if you're past a threshold. Rules differ by state. You can see how shared fault might change a payout with the [Comparative Negligence Calculator](/comparative-negligence-calculator/).
+**Fault.** If the other driver clearly ran the light or rear-ended you, the case is simpler. If fault is shared, most states reduce your recovery by your percentage of blame. Thirty-five of them also cut you off completely at 50% or just past it, and Alabama, Maryland, North Carolina, Virginia and Washington, D.C. can bar recovery for almost any fault. Check [which rule your state uses](/comparative-vs-contributory-negligence-states/). You can see how shared fault might change a payout with the [Comparative Negligence Calculator](/comparative-negligence-calculator/).
 
 **Insurance limits.** A brilliant case against a driver with minimal coverage and no assets may only be worth the policy limit. Check whether you carry underinsured or uninsured motorist coverage, which can fill that gap. People overlook this constantly.
 
@@ -96,10 +96,8 @@ Plenty of people don't pursue claims because they feel guilty, or tired, or worr
 
 ## Sources
 
-- [Insurance Information Institute](https://www.iii.org/): consumer explanations of auto liability, uninsured motorist, and claims basics.
+- [Insurance Information Institute, auto insurance basics](https://www.iii.org/article/auto-insurance-basics-understanding-your-coverage): what bodily injury liability and uninsured motorist coverage pay for.
 - [Nolo, Personal Injury Law](https://www.nolo.com/legal-encyclopedia/personal-injury): plain-language guides on claims, fault, settlements, and attorney fees.
-- [National Association of Insurance Commissioners (NAIC)](https://content.naic.org/): consumer resources and links to each state's insurance regulator.
-- [American Bar Association](https://www.americanbar.org/): guidance on finding and working with a lawyer.
 
 
 ---
