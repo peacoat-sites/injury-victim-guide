@@ -1,0 +1,18 @@
+{
+ "steps": {
+  "title": "Decide whether to pursue a claim",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Get and keep up medical care",
+   "Keep thorough records",
+   "Report to your own insurer",
+   "",
+   "",
+   "Talk to attorneys and decide"
+  ],
+  "watch": {
+   "5": "Early offers are often made before you know the full extent of your injuries, and signing a release closes the claim for good.",
+   "6": "Percentages commonly shift upward if the case goes to suit, so ask for the fee agreement in writing and ask what happens to case expenses (records, experts, filing fees) too."
+  }
+ }
+}
