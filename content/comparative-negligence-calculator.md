@@ -16,7 +16,7 @@ faqs:
   - q: "How is fault percentage determined?"
     a: "Fault percentages are determined by courts, juries, or through negotiated settlements between attorneys and insurance companies. They are not calculated by a formula, they reflect the totality of the evidence, witness testimony, expert opinions, and applicable law."
   - q: "What is a typical attorney contingency fee?"
-    a: "Most personal injury attorneys charge a contingency fee of 33% (one-third) of the gross recovery, though this can range from 25% to 40% depending on complexity, trial involvement, and the state ([Global Law Experts](https://globallawexperts.com/news/personal-injury-lawyer-cost-usa)). You pay nothing unless you win."
+    a: "Most personal injury attorneys charge a contingency fee of 33% (one-third) of the gross recovery, though this can range from 25% to 40% depending on complexity, trial involvement, and the state (Global Law Experts). You pay nothing unless you win."
   - q: "What is the difference between economic and non-economic damages?"
     a: "Economic damages are objectively calculable: medical bills, lost wages, future medical care, and property damage. Non-economic damages include pain and suffering, emotional distress, loss of enjoyment of life, and loss of consortium. Some states cap non-economic damages in certain case types."
 image: "/img/heroes/11985224.jpg"
