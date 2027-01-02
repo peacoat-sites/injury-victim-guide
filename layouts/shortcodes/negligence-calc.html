@@ -125,9 +125,11 @@
     var state   = document.getElementById('nc-state').value;
     var res     = document.getElementById('nc-result');
 
-    if(isNaN(damages)||damages<0){ alert('Please enter valid total damages.'); return; }
-    if(isNaN(fault)||fault<0||fault>100){ alert('Please enter a fault percentage between 0 and 100.'); return; }
-    if(!state){ alert('Please select your state.'); return; }
+    var err='';
+    if(isNaN(damages)||damages<=0) err='Enter your total damages as an amount above zero.';
+    else if(isNaN(fault)||fault<0||fault>100) err='Enter a fault percentage between 0 and 100.';
+    else if(!state) err='Choose your state.';
+    if(err){ res.innerHTML='<p role="alert" style="margin:0;font-weight:700;color:var(--text)">'+err+'</p>'; res.style.display='block'; return; }
 
     var rule     = STATE_RULES[state];
     var ruleName = RULE_NAMES[rule];

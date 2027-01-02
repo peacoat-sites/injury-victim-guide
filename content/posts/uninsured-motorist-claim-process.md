@@ -3,7 +3,7 @@ title: "Uninsured Motorist Claim: How the Process Works"
 date: 2026-05-26T10:07:18.887172+00:00
 draft: false
 description: "How uninsured and underinsured motorist claims work: the steps, the consent-to-settle trap, insurer deadlines, and what to do if you're refused."
-image: "/img/heroes/7821935.jpg"
+image: "/img/heroes/35784044.jpg"
 categories: ["Car Accidents"]
 tags: ["uninsured motorist", "car accident"]
 slug: "uninsured-motorist-claim-process"
